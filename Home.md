@@ -4,6 +4,10 @@
 
 Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software](https://www.urjc.es/estudios/grado/3099-ingenieria-de-robotica-software). 4º curso. 1er cuatrimestre (Q1). 6 créditos
 
+* Curso 2021-2022
+* **Lugar**: Laboratorio L2.102
+* **Capacidad Covid**: 24 puestos
+
 # Temario
 
 * Mecánica
@@ -13,6 +17,8 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 * Comportamientos por Software
 
 # Estudiantes
+
+
 
 ## Grupo 1
 
