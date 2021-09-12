@@ -12,6 +12,12 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 * Comportamientos por Hardware
 * Comportamientos por Software
 
+# Estudiantes
+
+## Grupo 1
+
+## Grupo 2
+
 # Autor
 
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
