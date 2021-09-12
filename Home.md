@@ -6,6 +6,11 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 
 # Temario
 
+* Mecánica
+* Salidas: Actuación y Potencia
+* Entradas: Sensores
+* Comportamientos por Hardware
+* Comportamientos por Software
 
 # Autor
 
