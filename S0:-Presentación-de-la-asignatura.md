@@ -12,6 +12,7 @@
 ## Contenido
 
 * [Introducción](#introducci%C3%B3n)  
+* [Proyecta tu Robot](#proyecta-tu-robot)  
 
 ## Introducción
 
