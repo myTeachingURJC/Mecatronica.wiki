@@ -62,9 +62,10 @@ Debido a las limitaciones de este curso (Covid, docencia híbrida...), los crite
 
 ## Actividades a realizar
 
-* Envíame tu usuario de github (A través de una actividad de Aula Virtual)
+* Envíame tu usuario de github (A través de la actividad de Aula Virtual)
 * Formar los grupos
 * Id pensando sobre qué robot os gustaría construir. Haced un borrador de una propuesta inicial
+* Envíame los nombres de las personas que forman tu grupo
 
 # Autor
 
