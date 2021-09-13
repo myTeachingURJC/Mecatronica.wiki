@@ -14,6 +14,11 @@ TODO
 
 ## Introducción
 
+Los **robots** son entidades físicas situadas en un **entorno**. Que sean físicos significa que están **formados por material** (a diferencia de los robots software o bots)
+
+Definimos **El entorno** como el lugar que rodea al robot, y es donde desarrolla sus actividades
+
+(Dibujo)
 
 TODO
 
