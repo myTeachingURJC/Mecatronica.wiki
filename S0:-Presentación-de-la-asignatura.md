@@ -13,6 +13,7 @@
 
 * [Introducción](#introducci%C3%B3n)  
 * [Proyecta tu Robot](#proyecta-tu-robot)  
+* [Proyecto en Grupo](#proyecto-en-grupo)  
 
 ## Introducción
 
