@@ -27,7 +27,7 @@ Uno de los objetivos de esta asignatura es fomentar esta segunda parte: la **cre
 
 ## Proyecta tu robot
 
-La **misión** que tienes en esta asignatura es la de **crear tu propio robot educativo**, construido desde cero
+La **misión** que tienes en esta asignatura es la de **crear tu propio robot educativo**, construido desde cero. Es tu proyecto, que **presentarás públicamente** a la clase en las dos últimas semanas del cuatrimestre
 
 TODO
 
