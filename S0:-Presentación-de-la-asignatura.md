@@ -16,6 +16,7 @@
 * [Proyecto en Grupo](#proyecto-en-grupo)  
 * [Organización de las clases](#organizaci%C3%B3n-de-las-clases)  
 * [Evaluación](#evaluaci%C3%B3n)  
+* [](https://github.com/myTeachingURJC/Mecatronica/wiki/S0:-Presentaci%C3%B3n-de-la-asignatura#actividades-a-realizar-antes-de-la-pr%C3%B3xima-clase)
 
 ## Introducción
 
@@ -59,7 +60,7 @@ La nota final de la asignatura será determinada por la **realización** y **def
 
 Debido a las limitaciones de este curso (Covid, docencia híbrida...), los criterios de evaluación del proyecto no están todavía fijados y muchos de ellos los consensuaremos
 
-## Actividades a realizar antes de la próxima clase
+## Actividades a realizar
 
 * Envíame tu usuario de github (A través de una actividad de Aula Virtual)
 * Formar los grupos
