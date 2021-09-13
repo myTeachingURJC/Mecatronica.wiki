@@ -1,4 +1,4 @@
-![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S00/Portada/portada.png)  
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S01/Portada/Portada.png)  
 
 # Sesión 1: Robots
 
