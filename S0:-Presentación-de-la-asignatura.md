@@ -19,11 +19,13 @@ La [mecatrónica](https://es.wikipedia.org/wiki/Ingenier%C3%ADa_mecatr%C3%B3nica
 
 [![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S00/Intro-01.svg)](https://commons.wikimedia.org/w/index.php?curid=7999623)
 
+En todo **proceso de diseño** hay dos partes: una determinada por las **especificaciones del proyecto**, que se deben cumplir a rajatable, y la otra es la **creatividad del ingeniero**: qué soluciones que han empeado para la realización del proyecto
+
+
+
 TODO
 
-En todo proceso de diseño hay dos partes: una
-determinada por las especificaciones del proyecto, que se deben cumplir a rajatable, y la otra es la creatividad del
-ingeniero: qué soluciones que han empeado para la realización del proyecto
+
 Uno de los objetivos de esta asignatura es fomentar esta segunda parte: la creatividad del ingenierio. Desde el primer día de
 clase, los estudiantes formarán equipos de 2 ó3 integrantes y tendrán la misión de realizar su propio robot educativo,
 construido desde cero. Durante todo el cuatrimestre se irán enseñando los principios de diseños y conceptos más importantes
