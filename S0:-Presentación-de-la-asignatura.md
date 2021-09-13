@@ -16,7 +16,7 @@
 * [Proyecto en Grupo](#proyecto-en-grupo)  
 * [Organización de las clases](#organizaci%C3%B3n-de-las-clases)  
 * [Evaluación](#evaluaci%C3%B3n)  
-* [](https://github.com/myTeachingURJC/Mecatronica/wiki/S0:-Presentaci%C3%B3n-de-la-asignatura#actividades-a-realizar-antes-de-la-pr%C3%B3xima-clase)
+* [Actividades a Realizar](#actividades-a-realizar)  
 
 ## Introducción
 
