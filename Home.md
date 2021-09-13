@@ -38,6 +38,7 @@ Las clases serán semi-presenciales
 ## Grupo 2: Semanas pares
 
 * NURIA DIAZ JERICA ([Nuriadj](https://github.com/Nuriadj))	
+* JUAN CARLOS MANZANARES SERRANO ([Juancams](https://github.com/Juancams))
 * MARIA MARCOS HIDALGO	
 * IVAN LOPEZ BROCEÑO	
 * MIGUEL AZORES PICON	
@@ -47,7 +48,6 @@ Las clases serán semi-presenciales
 * DANIEL GRANIZO SANCHEZ	
 * ISABEL CEBOLLADA GRACIA	
 * DAVID TAPIADOR DE VERA	
-* JUAN CARLOS MANZANARES SERRANO	
 * CARLOTA VERA PALACIOS	
 * JAVIER MARTINEZ MADRUGA	
 * VERONICA TORNERO ECIJA	
