@@ -1,0 +1,21 @@
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S00/Portada/portada.png)  
+
+# Sesión 1: Robots
+
+* **Tiempo**: 1h 
+* **Fecha**: Lunes, 20 de Septiembre de 2021
+* **Objetivos de la sesión**:
+  * TODO
+
+## Contenido
+
+* [Introducción](#introducci%C3%B3n)  
+TODO  
+
+## Introducción
+
+
+TODO
+
+* Servos de rotación continua:  https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/VIDEO-15:-Servos-de-rotaci%C3%B3n-continua
+* Robots reactivos: https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/VIDEO-16:-Sensores-de-Infrarrojos-(IR)
