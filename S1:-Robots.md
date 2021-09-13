@@ -20,7 +20,7 @@ Definimos **el entorno** como el lugar que **rodea** al robot, y es donde desarr
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S01/Intro-01.png)  
 
-El robot **interactúa** con el entorno de dos formas diferentes. Por un lado **recibe estímulos** a través de los **sensores**. Es la manera que tiene el robot de leer información del entorno: ver objetos a través de sus "ojo", detectar colisiones con otros elementos, etc. Por otro lado, el robot **genera respuestas** para **actuar** sobre este entorno, modificándolo. Esto lo realiza a través de sus **actuadores**
+El robot **interactúa** con el entorno de dos formas diferentes. Por un lado **recibe estímulos** a través de los **sensores**. Es la manera que tiene el robot de leer información del entorno: ver objetos a través de sus "ojos", detectar colisiones con otros elementos, etc. Por otro lado, el robot **genera respuestas** para **actuar** sobre este entorno, modificándolo. Esto lo realiza a través de sus **actuadores**
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S01/Intro-02.png)
 
