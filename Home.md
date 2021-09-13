@@ -37,11 +37,11 @@ Las clases serán semi-presenciales
 
 ## Grupo 2: Semanas pares
 
+* NURIA DIAZ JERICA ([Nuriadj](https://github.com/Nuriadj))	
 * MARIA MARCOS HIDALGO	
 * IVAN LOPEZ BROCEÑO	
 * MIGUEL AZORES PICON	
 * MARINA GIL PENSADO	
-* NURIA DIAZ JERICA ([Nuriadj](https://github.com/Nuriadj))	
 * ALMUDENA MORENO LOPEZ	
 * JHON ALEJANDRO DELGADO LASPRILLA	
 * DANIEL GRANIZO SANCHEZ	
