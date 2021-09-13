@@ -42,19 +42,27 @@ Para la realización del proyecto tendréis que formar **equipos de 2 ó 3 integ
 
 ## Organización de las clases
 
-TODO
+Las clases se organizarán en **sesiones de teoría** y **sesiones de práctica**
 
+### Sesiones de Teoría
 
-. Desde el primer día de
-clase, los estudiantes formarán equipos de 2 ó3 integrantes y tendrán la misión de realizar su propio robot educativo,
-construido desde cero. Durante todo el cuatrimestre se irán enseñando los principios de diseños y conceptos más importantes
-relacionados con el diseño de robots educativos, así como las herramientas para su materialización. Estos conocimientos los
-irán aplicando los estudiantes gradualmente para la realización de su proyecto, que deberán defender frente al resto de
-compañeros a finales del cuatrimestre
+En esta sesiones se irán introduciendo los **principios de diseño** y conceptos más importantes relacionados con el **diseño de robots educativos**, así como las **herramientas** para su construcción. Estos serán los conocimientos que os servirán de guía para la realización de vuestro proyecto
 
-## Objetivos de la asignatura
+### Sesiones de Práctica
 
-TODO
+En estas sesiones se enseñará el funcionamiento básico de determinadas herramientas y se dará tiempo para que avancéis en vuestros proyectos, de forma tutelada
+
+## Evaluación
+
+La nota final de la asignatura será determinada por la **realización** y **defensa del proyecto**. NO HAY EXAMEN
+
+Debido a las limitaciones de este curso (Covid, docencia híbrida...), los criterios de evaluación del proyecto no están todavía fijados y muchos de ellos los consensuaremos
+
+## Actividades a realizar antes de la próxima clase
+
+* Envíame tu usuario de github (A través de una actividad de Aula Virtual)
+* Formar los grupos
+* Id pensando sobre qué robot os gustaría construir. Haced un borrador de una propuesta inicial
 
 # Autor
 
