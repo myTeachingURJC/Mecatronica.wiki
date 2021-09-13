@@ -21,12 +21,18 @@ La [mecatrónica](https://es.wikipedia.org/wiki/Ingenier%C3%ADa_mecatr%C3%B3nica
 
 En todo **proceso de diseño** hay dos partes: una determinada por las **especificaciones del proyecto**, que se deben cumplir a rajatable, y la otra es la **creatividad del ingeniero**: qué soluciones que han empeado para la realización del proyecto
 
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S00/Intro-02.png)
 
+Uno de los objetivos de esta asignatura es fomentar esta segunda parte: la **creatividad del ingenierio/a**
+
+## Proyecta tu robot
+
+La **misión** que tienes en esta asignatura es la de **crear tu propio robot educativo**, construido desde cero
 
 TODO
 
 
-Uno de los objetivos de esta asignatura es fomentar esta segunda parte: la creatividad del ingenierio. Desde el primer día de
+. Desde el primer día de
 clase, los estudiantes formarán equipos de 2 ó3 integrantes y tendrán la misión de realizar su propio robot educativo,
 construido desde cero. Durante todo el cuatrimestre se irán enseñando los principios de diseños y conceptos más importantes
 relacionados con el diseño de robots educativos, así como las herramientas para su materialización. Estos conocimientos los
