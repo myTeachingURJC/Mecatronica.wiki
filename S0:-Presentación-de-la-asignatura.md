@@ -15,7 +15,20 @@ TODO
 
 ## Introducción
 
+La [mecatrónica](https://es.wikipedia.org/wiki/Ingenier%C3%ADa_mecatr%C3%B3nica) es una rama **multidisciplinar** de la ingeniería en la que se combinan la **mecánica**, **electrónica**, **control** e **informática**. En esta asignatura nos centraremos en el **diseño de pequeños robots educativos** para comprender de manera práctica la relación entre todas estas partes, y tener intuición sobre ellas. 
+
+
 TODO
+
+En todo proceso de diseño hay dos partes: una
+determinada por las especificaciones del proyecto, que se deben cumplir a rajatable, y la otra es la creatividad del
+ingeniero: qué soluciones que han empeado para la realización del proyecto
+Uno de los objetivos de esta asignatura es fomentar esta segunda parte: la creatividad del ingenierio. Desde el primer día de
+clase, los estudiantes formarán equipos de 2 ó3 integrantes y tendrán la misión de realizar su propio robot educativo,
+construido desde cero. Durante todo el cuatrimestre se irán enseñando los principios de diseños y conceptos más importantes
+relacionados con el diseño de robots educativos, así como las herramientas para su materialización. Estos conocimientos los
+irán aplicando los estudiantes gradualmente para la realización de su proyecto, que deberán defender frente al resto de
+compañeros a finales del cuatrimestre
 
 ## Objetivos de la asignatura
 
