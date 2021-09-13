@@ -80,8 +80,6 @@ Debido a las limitaciones de este curso (Covid, docencia híbrida...), los crite
 
 * Imagen 1: Mecatrónica: De Siddharta.najera - Trabajo propio, CC BY-SA 3.0, https://commons.wikimedia.org/w/index.php?curid=7999623
 
-TODO
-
 # Enlaces
 
 * [Universidad Rey Juan Carlos de Madrid](https://www.urjc.es/)
