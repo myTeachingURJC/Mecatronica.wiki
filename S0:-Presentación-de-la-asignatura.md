@@ -30,6 +30,16 @@ Uno de los objetivos de esta asignatura es fomentar esta segunda parte: la **cre
 
 La **misión** que tienes en esta asignatura es la de **crear tu propio robot educativo**, construido desde cero. Es tu proyecto, que **presentarás públicamente** a la clase en las dos últimas semanas del cuatrimestre
 
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S00/Intro-03.png)  
+
+Aprovecha para investigar/estudiar sobre aquellos **tipos de robots** que maś te gusten: **robots móviles**, **brazos robóticos**, **robots articulados**, **robots modulares**... En esta asignatura tienes la oportunidad decidir qué es lo que quieres construir, o en qué parte de la mecatrónica quieres profundizar más: mecánica, electrónica, programación a bajo nivel...
+
+## Proyecto en grupo
+
+Para la realización del proyecto tendréis que formar **equipos de 2 ó 3 integrantes**, y en la presentación final deberán participar todos los miembros
+
+## Organización de las clases
+
 TODO
 
 
