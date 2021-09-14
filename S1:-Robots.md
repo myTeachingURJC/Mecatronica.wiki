@@ -26,6 +26,12 @@ El robot **interactúa** con el entorno de dos formas diferentes. Por un lado **
 
 Haciendo un símil con los **seres vivos**, los sensores son los **sentidos** y los actuadores son los **músculos**. La activación de los músculos en los seres vivos origina distintas respuestas: caminar, volar... Lo mismo en los robots. La activación de los actuadores genera diferentes respuestas: desplazarse, mover un brazo, cerrar un ojo...
 
+A partir de este esquema, **describimos** un robot como **una entidad** que **recibe estímulos** a través de los **sensores**, los **procesa** y **genera una respuesta** en el entorno mediante la **activación** de los **actuadores**
+
+(Dibujo)
+
+
+
 TODO
 
 * Servos de rotación continua:  https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/VIDEO-15:-Servos-de-rotaci%C3%B3n-continua
