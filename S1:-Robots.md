@@ -32,6 +32,8 @@ A partir de este esquema, **describimos** un robot como **una entidad** que **re
 
 Hay un elemento importantísimo: el **procesador**. Es el componente que recibe por sus **entradas** la información de los sensores, la procesa y saca por su **salida** las órdenes para los actuadores, que generan la respuesta en el entorno. Hay que entender aquí la palabra **Procesador** en su sentido más amplio: Es cualquier elemento capaz de realizar este **procesamiento de la información**. Puede ser un circuito analógico, uno digital (que no llevan software) o un microprocesador (que ejecuta un software)
 
+De manera más esquemática, representaremos nuestro robot de esta forma: 
+
 (Dibujo)
 
 
