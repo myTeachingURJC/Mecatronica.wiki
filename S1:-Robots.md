@@ -58,12 +58,12 @@ En la robótica existen dos grandes áreas: **Manipulación** y **Locomoción**.
 
 Los **robots manipuladores** actúan sobre otros objetos situados en el entorno, bien **trasladándolos**, o bien **modificándolos** (Ej. robot pintor). El robot manipulador por excelencia es el **Brazo robotizado**. Están formados por dos elementos independientes: El propio **brazo** y el **elemento terminal** o **efector final**
 
-(Dibujo)
+(Dibujo de un brazo y su elemento terminal, separados)
 
-
+* Misión del brazo: Localizar el extremo del robot (Posicionar y orientar)
+* Misión del elemento terminal: Realizar la tarea (interacción con el objeto): pintar, coger, taladrar...
 * Elemento terminal (Efector final)
 * Posición/orientación
-* 
 
 TODO
 
