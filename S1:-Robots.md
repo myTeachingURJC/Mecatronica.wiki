@@ -44,10 +44,14 @@ De manera esquemática representaremos nuestro robot así:
 * **Actuadores**: Elementos que generan una **acción** sobre el entorno, lo que provoca la respuesta del robot
 * **Procesador**: Circuito de procesamiento de la información. Genera como salidas señales para el control de los actuadores, a partir de la información recibida por sus entradas, provenientes de los sensores. 
 
-El **procesador** es el que define el **comportamiento del robot**
+El **procesador** es el que define el **comportamiento del robot**. Es el que determina la relación que hay entre los estímulos de entrada y las respuestas del robot
 
 
 TODO
+
+* Comportamientos
+* Robots Reactivos
+* Robots deliberativos
 
 * Servos de rotación continua:  https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/VIDEO-15:-Servos-de-rotaci%C3%B3n-continua
 * Robots reactivos: https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/VIDEO-16:-Sensores-de-Infrarrojos-(IR)
