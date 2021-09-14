@@ -12,8 +12,8 @@
 * [Introducción](#introducci%C3%B3n)  
 * [Modelo de robot](#modelo-de-robot)  
 * [Clasificación de los Robots](#clasificaci%C3%B3n-de-los-robots)  
-
-TODO  
+  * [Robots manipuladores](#robots-manipuladores)  
+  
 
 ## Introducción
 
