@@ -56,6 +56,14 @@ En la robótica existen dos grandes áreas: **Manipulación** y **Locomoción**.
 
 ### Robots manipuladores
 
+Los **robots manipuladores** actúan sobre otros objetos situados en el entorno, bien **trasladándolos**, o bien **modificándolos** (Ej. robot pintor). El robot manipulador por excelencia es el **Brazo robotizado**. Están formados por dos partes: El propio **brazo** y el **elemento terminal** o **efector final**
+
+(Dibujo)
+
+
+* Elemento terminal (Efector final)
+* Posición/orientación
+* 
 
 TODO
 
