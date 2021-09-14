@@ -60,14 +60,12 @@ Los **robots manipuladores** actúan sobre otros objetos situados en el entorno,
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S01/Brazo-01.png)
 
-
+TODO
 
 * Misión del brazo: Localizar el extremo del robot (Posicionar y orientar)
 * Misión del elemento terminal: Realizar la tarea (interacción con el objeto): pintar, coger, taladrar...
 * Elemento terminal (Efector final)
 * Posición/orientación
-
-TODO
 
 * Robots móviles
 * Comportamientos
