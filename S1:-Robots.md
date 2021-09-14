@@ -41,11 +41,10 @@ De manera esquemática representaremos nuestro robot así:
 
 * **Entorno**: Lugar que rodea al robot, y donde desarrolla sus actividades
 * **Sensores**: Elementos que captan los **estímulos** del entorno y los entregan al **procesador**
-* **Actuadores**: Elementos que generan una respuesta en el entorno
+* **Actuadores**: Elementos que generan una **acción** sobre el entorno, lo que provoca la respuesta del robot
 * **Procesador**: Circuito de procesamiento de la información. Genera como salidas señales para el control de los actuadores, a partir de la información recibida por sus entradas, provenientes de los sensores. 
 
 El **procesador** es el que define el **comportamiento del robot**
-
 
 
 TODO
