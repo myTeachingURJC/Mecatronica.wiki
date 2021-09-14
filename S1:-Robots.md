@@ -52,7 +52,8 @@ El **procesador** es el que define el **comportamiento del robot**. Es el que de
 
 En la robótica existen dos grandes áreas: **Manipulación** y **Locomoción**. La manipulación es la capacidad de actuar sobre los objetos, trasladándolos o modificándolos. Esta área se centra en la construcción de **manipuladores** y **brazos robóticos**. La **locomoción** es la facultad de un robot para poder desplazarse de un lugar a otro. Los robots con capacidad locomotiva se llaman **robots móviles**
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S01/Clasif-01.png)
+
 
 
 
