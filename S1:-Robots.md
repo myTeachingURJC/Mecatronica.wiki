@@ -32,7 +32,21 @@ A partir de este esquema, **describimos** un robot como **una entidad** que **re
 
 Hay un elemento importantísimo: el **procesador**. Es el componente que recibe por sus **entradas** la información de los sensores, la procesa y saca por su **salida** las órdenes para los actuadores, que generan la respuesta en el entorno. Hay que entender aquí la palabra **Procesador** en su sentido más amplio: Es cualquier elemento capaz de realizar este **procesamiento de la información**. Puede ser un circuito analógico, uno digital (que no llevan software) o un microprocesador (que ejecuta un software)
 
-De manera más esquemática, representaremos nuestro robot de esta forma: 
+## Modelo de robot
+
+De manera esquemática representaremos nuestro robot así:
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S01/Intro-04.png)
+
+* **Entorno**: Lugar que rodea al robot, y donde desarrolla sus actividades
+* **Sensores**: Elementos que captan los **estímulos** del entorno y los entregan al **procesador**
+* **Actuadores**: Elementos que generan una respuesta en el entorno
+* **Procesador**: Circuito de procesamiento de la información. Genera como salidas señales para el control de los actuadores, a partir de la información recibida por sus entradas, provenientes de los sensores. 
+
+
+
+
+Es la parte que define el comportamiento del robot. Nosotros usaremos circuitos digitales en la FPGA
 
 (Dibujo)
 
