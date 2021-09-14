@@ -54,7 +54,7 @@ En la robótica existen dos grandes áreas: **Manipulación** y **Locomoción**.
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S01/Clasif-01.png)
 
-
+### Robots manipuladores
 
 
 TODO
