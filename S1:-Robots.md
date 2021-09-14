@@ -46,6 +46,10 @@ De manera esquemática representaremos nuestro robot así:
 
 El **procesador** es el que define el **comportamiento del robot**. Es el que determina la relación que hay entre los estímulos de entrada y las respuestas del robot
 
+## Clasificación de los Robots
+
+
+
 
 TODO
 
