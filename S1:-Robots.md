@@ -49,6 +49,7 @@ El **procesador** es el que define el **comportamiento del robot**. Es el que de
 
 TODO
 
+* Robots móviles
 * Comportamientos
 * Robots Reactivos
 * Robots deliberativos
