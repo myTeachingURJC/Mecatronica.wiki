@@ -26,7 +26,11 @@ El robot **interactúa** con el entorno de dos formas diferentes. Por un lado **
 
 Haciendo un símil con los **seres vivos**, los sensores son los **sentidos** y los actuadores son los **músculos**. La activación de los músculos en los seres vivos origina distintas respuestas: caminar, volar... Lo mismo en los robots. La activación de los actuadores genera diferentes respuestas: desplazarse, mover un brazo, cerrar un ojo...
 
-A partir de este esquema, **describimos** un robot como **una entidad** que **recibe estímulos** a través de los **sensores**, los **procesa** y **genera una respuesta** en el entorno mediante la **activación** de los **actuadores**
+A partir de este esquema, **describimos** un robot como **una entidad** que **recibe estímulos** a través de los **sensores**, los **procesa** y **genera una respuesta** en el **entorno** mediante la **activación** de los **actuadores**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S01/Intro-03.png)  
+
+Hay un elemento importantísimo: el **procesador**. Es el componente que recibe por sus **entradas** la información de los sensores, la procesa y saca por su **salida** las órdenes para los actuadores, que generan la respuesta en el entorno. Hay que entender aquí la palabra **Procesador** en su sentido más amplio: Es cualquier elemento capaz de realizar este **procesamiento de la información**. Puede ser un circuito analógico, uno digital (que no llevan software) o un microprocesador (que ejecuta un software)
 
 (Dibujo)
 
