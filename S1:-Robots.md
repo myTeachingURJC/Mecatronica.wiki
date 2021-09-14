@@ -44,12 +44,7 @@ De manera esquemática representaremos nuestro robot así:
 * **Actuadores**: Elementos que generan una respuesta en el entorno
 * **Procesador**: Circuito de procesamiento de la información. Genera como salidas señales para el control de los actuadores, a partir de la información recibida por sus entradas, provenientes de los sensores. 
 
-
-
-
-Es la parte que define el comportamiento del robot. Nosotros usaremos circuitos digitales en la FPGA
-
-(Dibujo)
+El **procesador** es el que define el **comportamiento del robot**
 
 
 
