@@ -73,11 +73,14 @@ El conjunto de puntos del entorno donde llega el efector final se llama **Espaci
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S01/Brazo-03.png)
 
+#### Estructura
+
+* Estructura:  Cadena cineática. Eslabones y articulaciones
 
 TODO
 
-* Elementos principales: Brazo y ET
-* Estructura:  Cadena cineática. Eslabones y articulaciones
+
+
 * Grados de libertad
 * Posición/orientación
 
