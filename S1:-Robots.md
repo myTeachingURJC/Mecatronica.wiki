@@ -73,6 +73,7 @@ TODO
 
 * Elementos principales: Brazo y ET
 * Estructura:  Cadena cineática. Eslabones y articulaciones
+* Grados de libertad
 * Posición/orientación
 
 * Robots móviles
