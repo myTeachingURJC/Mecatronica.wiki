@@ -71,6 +71,8 @@ El conjunto de puntos del entorno donde llega el efector final se llama **Espaci
 
 TODO
 
+* Elementos principales: Brazo y ET
+* Estructura:  Cadena cineática. Eslabones y articulaciones
 * Posición/orientación
 
 * Robots móviles
