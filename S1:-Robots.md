@@ -62,6 +62,8 @@ Los **robots manipuladores** actúan sobre otros objetos situados en el entorno,
 
 La **misión del brazo** es **localizar** el extremo del robot: Llevarlo a una **posición** determinada en el espacio (x,y,z) con una cierta **orientación**. El **elemento terminal** es el que realiza la interacción con el objeto: lo coge, lo pinta, lo taladra... Típicamente, el elemento terminal es un componente autónomo que permite intercambiarse por otro. Así podemos utilizar el mismo brazo para Localizar diferentes **efectores**. Por ejemplo una **pinza mecánica** para mover objetos, o bien un **pincel** para pintarlos
 
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S01/Brazo-02.png)  
+
 TODO
 
 * Posición/orientación
