@@ -24,6 +24,7 @@ Las clases serán semi-presenciales
 
 * ACHRAF ERRAHMANI ([achrafnvl](https://github.com/achrafnvl))	
 * ALEJANDRO MAYORGA CARO ([amayorga27](https://github.com/amayorga27))	
+* ROXANA NICOLETA AANEI ([RoxanaAN](https://github.com/RoxanaAN))
 * IRENE BANDERA MORENO	
 * MARIO ESTEBAN FERNANDEZ	
 * NOEL JIMENEZ GARCIA	
@@ -32,13 +33,13 @@ Las clases serán semi-presenciales
 * PAULA MARTINEZ PEREZ	
 * DANIEL PARRA SEGOVIA	
 * CARLOS CAMINERO ABAD	
-* ROXANA NICOLETA AANEI 	
 * PABLO CASTELLANOS LOPEZ (Erasmus)	
 
 ## Grupo 2: Semanas pares
 
 * NURIA DIAZ JERICA ([Nuriadj](https://github.com/Nuriadj))	
 * JUAN CARLOS MANZANARES SERRANO ([Juancams](https://github.com/Juancams))
+* DAVID TAPIADOR DE VERA ([tapi1300](https://github.com/tapi1300))
 * MARIA MARCOS HIDALGO	
 * IVAN LOPEZ BROCEÑO	
 * MIGUEL AZORES PICON	
@@ -47,7 +48,6 @@ Las clases serán semi-presenciales
 * JHON ALEJANDRO DELGADO LASPRILLA	
 * DANIEL GRANIZO SANCHEZ	
 * ISABEL CEBOLLADA GRACIA	
-* DAVID TAPIADOR DE VERA	
 * CARLOTA VERA PALACIOS	
 * JAVIER MARTINEZ MADRUGA	
 * VERONICA TORNERO ECIJA	
