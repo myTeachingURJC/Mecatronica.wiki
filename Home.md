@@ -22,7 +22,7 @@ Las clases serán semi-presenciales
 
 ## Grupo 1: Semanas Impares
 
-* ACHRAF ERRAHMANI ([achrafnvl](https://github.com/achrafnvl))	
+* ACHRAF ERRAHMANI ([achrafnvl](https://github.com/achrafnvl)). GT1	
 * ALEJANDRO MAYORGA CARO ([amayorga27](https://github.com/amayorga27))	
 * ROXANA NICOLETA AANEI ([RoxanaAN](https://github.com/RoxanaAN))
 * IRENE BANDERA MORENO	
@@ -39,8 +39,8 @@ Las clases serán semi-presenciales
 
 * NURIA DIAZ JERICA ([Nuriadj](https://github.com/Nuriadj))	
 * JUAN CARLOS MANZANARES SERRANO ([Juancams](https://github.com/Juancams))
-* DAVID TAPIADOR DE VERA ([tapi1300](https://github.com/tapi1300))
-* DANIEL GRANIZO SANCHEZ ([granizo331](https://github.com/granizo331))
+* DAVID TAPIADOR DE VERA ([tapi1300](https://github.com/tapi1300)). GT1
+* DANIEL GRANIZO SANCHEZ ([granizo331](https://github.com/granizo331)). GT1
 * MARIA MARCOS HIDALGO	
 * IVAN LOPEZ BROCEÑO	
 * MIGUEL AZORES PICON	
@@ -52,6 +52,14 @@ Las clases serán semi-presenciales
 * JAVIER MARTINEZ MADRUGA	
 * VERONICA TORNERO ECIJA	
 * ALVARO MARISCAL AVILA
+
+# Grupos de Trabajo
+
+## Grupo GT1: Los legendarios
+
+* [Achraf Errahmani](https://github.com/achrafnvl)	
+* [Daniel Granizo](https://github.com/granizo331)
+* [David Tapiador](https://github.com/tapi1300)
 
 # Autor
 
