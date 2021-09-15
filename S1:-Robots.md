@@ -13,6 +13,7 @@
 * [Modelo de robot](#modelo-de-robot)  
 * [Clasificación de los Robots](#clasificaci%C3%B3n-de-los-robots)  
   * [Robots manipuladores](#robots-manipuladores)  
+    * [Elementos principales](#elementos-principales)  
   
 
 ## Introducción
