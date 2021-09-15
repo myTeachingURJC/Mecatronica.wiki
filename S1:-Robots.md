@@ -64,6 +64,10 @@ La **misión del brazo** es **localizar** el extremo del robot: Llevarlo a una *
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S01/Brazo-02.png)  
 
+El conjunto de puntos del entorno donde llega el efector final se llama **Espacio de trabajo**. Es el **volúmen** donde el robot puede realizar su trabajo. Si los objetos están situados fuera del espacio de trabajo no serán alcanzables por el brazo
+
+(Dibujo)
+
 TODO
 
 * Posición/orientación
