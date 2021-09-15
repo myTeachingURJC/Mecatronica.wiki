@@ -22,12 +22,12 @@ Las clases serán semi-presenciales
 
 ## Grupo 1: Semanas Impares
 
+* ACHRAF ERRAHMANI ([achrafnvl](https://github.com/achrafnvl))	
+* ALEJANDRO MAYORGA CARO ([amayorga27](https://github.com/amayorga27))	
 * IRENE BANDERA MORENO	
 * MARIO ESTEBAN FERNANDEZ	
-* ALEJANDRO MAYORGA CARO	
 * NOEL JIMENEZ GARCIA	
 * ALEJANDRO SANCHEZ ALVAREZ	
-* ACHRAF ERRAHMANI 	
 * ALBERTO DELGADO DEL CERRO	
 * PAULA MARTINEZ PEREZ	
 * DANIEL PARRA SEGOVIA	
