@@ -77,6 +77,16 @@ El conjunto de puntos del entorno donde llega el efector final se llama **Espaci
 
 #### Grados de libertad del espacio de trabajo
 
+Se definen los **grados de libertad** (GDL) de un **sólido rígido** como el **número mínimo** de **coordenadas independientes** que se necesitan para su **localización** en ese espacio
+
+Los **espacios de trabajos** que típicamente se usan son el **plano** (superficie) y el **espacio** (volúmen)
+
+* **Pregunta**:
+```
+¿Cuántos GDL tiene un objeto situado en un plano?
+```
+
+
 TODO
 
 #### Estructura mecánica
