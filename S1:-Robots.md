@@ -97,7 +97,7 @@ Sin embargo estos GDL se pueden **reducir** si se añaden **restricciones**, com
 
 Pero también se **reducen los GDL** si se trata de un objeto con **simetría de revolución** en el eje z (perpendicular al plano). Ya que en ese caso el objeto es el mismo con independencia de su orientación. Por ejemplo una ficha del juego de las damas
 
-En el caso general, los **GDL de un sólido rígido** en el **plano** son **3**, y si está situado en el **espacio** son **6**
+En el caso general, los **GDL de un sólido rígido** en el **plano** son **3**, y si está situado en el **espacio** son **6**. En el caso del espacio, necesitamos las tres **coordenadas de posición** (x,y,z) y los tres **ángulos de rotación** alrededor de los ejes para la orientación (α, Φ, θ)
 
 #### Estructura mecánica
 
