@@ -75,7 +75,7 @@ El conjunto de puntos del entorno donde llega el efector final se llama **Espaci
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S01/Brazo-03.png)
 
-### Grados de libertad del espacio de trabajo
+#### Grados de libertad del espacio de trabajo
 
 TODO
 
