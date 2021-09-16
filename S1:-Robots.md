@@ -89,6 +89,8 @@ La respuesta es: DEPENDE. Si se trata de un objeto cotidiano **sin ligaduras ext
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S01/GDL-llave-01.png)
 
+Necesitamos **2 coordenadas** (x,y) para **posicionar** la llave y una tercera para establecer su **orientación** (θ). En total 3 coordenadas independientes. Por tanto, el objeto tiene **3 GDL** cuando se apoya sobre el plano
+
 TODO
 
 #### Estructura mecánica
