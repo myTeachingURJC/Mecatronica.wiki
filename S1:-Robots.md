@@ -76,7 +76,14 @@ El conjunto de puntos del entorno donde llega el efector final se llama **Espaci
 
 #### Estructura mecánica
 
+La estructura mecánica de los brazos robóticos está compuesta por la unión de **eslabones** mediante **articulaciones**. Hay por tanto **2 elementos** fundamentales
 
+* **Eslabones**: Elementos rígidos
+* **Articulaciones**: Permiten el movimiento relativo entre dos eslabones
+
+
+
+TODO
 
 * Estructura:  Cadena cineática. Eslabones y articulaciones
 
