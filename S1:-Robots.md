@@ -117,10 +117,11 @@ El brazo de esta figura está formado por **3 eslabones** y **2 articulaciones**
 
 La **base** es el primer eslabón, y está **fijado** al suelo. Las articulaciones permiten un **movimiento relativo** entre los dos eslabones que unen
 
+Se denomina **Grado de Libertad de la articulación** (GDL) al número de **movimientos independientes** que puede realizar
+
 TODO
 
 * Cadena cinemática
-* Grados de libertad
 * Robots móviles
 * Comportamientos
 * Robots Reactivos
