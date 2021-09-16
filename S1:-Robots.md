@@ -74,6 +74,8 @@ El conjunto de puntos del entorno donde llega el efector final se llama **Espaci
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S01/Brazo-03.png)
 
+TODO: Grados de libertad del espacio de trabajo
+
 #### Estructura mecánica
 
 La estructura mecánica de los brazos robóticos está compuesta por la unión de **eslabones** mediante **articulaciones**. Hay por tanto **2 elementos** fundamentales
