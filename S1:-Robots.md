@@ -14,7 +14,7 @@
 * [Clasificación de los Robots](#clasificaci%C3%B3n-de-los-robots)  
   * [Robots manipuladores](#robots-manipuladores)  
     * [Elementos principales](#elementos-principales)  
-    * [Grados de libertad del espcio de trabajo](#grados-de-libertad-del-espacio-de-trabajo)  
+    * [Grados de libertad del espacio de trabajo](#grados-de-libertad-del-espacio-de-trabajo)  
     * [Estructura mecánica](#estructura-mec%C3%A1nica)  
   
 
