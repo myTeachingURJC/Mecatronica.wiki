@@ -85,7 +85,9 @@ Los **espacios de trabajos** que típicamente se usan son el **plano** (superfic
 ```
 ¿Cuántos GDL tiene un objeto situado en un plano?
 ```
-La respuesta es: DEPENDE. Si se trata de un objeto cotidiano **sin ligaduras externas**, como por ejeplo una llave sobre una mesa, la respuesta es **3 GDL** 
+La respuesta es: DEPENDE. Si se trata de un objeto cotidiano **sin ligaduras externas**, como por ejeplo **una llave sobre una mesa**, la respuesta es **3 GDL** 
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S01/GDL-llave-01.png)
 
 TODO
 
