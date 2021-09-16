@@ -91,14 +91,11 @@ La respuesta es: DEPENDE. Si se trata de un objeto cotidiano **sin ligaduras ext
 
 Necesitamos **2 coordenadas** (x,y) para **posicionar** la llave y una tercera para establecer su **orientación** (θ). En total 3 coordenadas independientes. Por tanto, el objeto tiene **3 GDL** cuando se apoya sobre el plano
 
-Sin embargo estos GDL se pueden **reducir** si se añaden **restricciones**, como por ejemplo que el elemento sólo se pueda mover por un **rail**. En ese caso tiene sólo **1 GDL** porque el único parámetro independiente es la distancia recorrida en el rail
+Sin embargo estos GDL se pueden **reducir** si se añaden **restricciones**, como por ejemplo que el elemento sólo se pueda mover por un **rail**. En ese caso tiene sólo **1 GDL** porque el único **parámetro independiente** es la **distancia** (d) recorrida en el rail
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S01/GDL-restricciones-01.png)
 
-Pero también se reducen los GDL si se trata de un objeto con **simetría de revolución** en el eje z (perpendicular al plano). Ya que en ese caso el objeto es el mismo con independencia de su orientación. Por ejemplo una ficha del juego de las damas
-
-(Dibujo)
-
+Pero también se **reducen los GDL** si se trata de un objeto con **simetría de revolución** en el eje z (perpendicular al plano). Ya que en ese caso el objeto es el mismo con independencia de su orientación. Por ejemplo una ficha del juego de las damas
 
 TODO
 
