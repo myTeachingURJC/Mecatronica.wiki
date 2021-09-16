@@ -117,7 +117,9 @@ El brazo de esta figura está formado por **3 eslabones** y **2 articulaciones**
 
 La **base** es el primer eslabón, y está **fijado** al suelo. Las articulaciones permiten un **movimiento relativo** entre los dos eslabones que unen
 
-Se denomina **Grado de Libertad de la articulación** (GDL) al número de **movimientos independientes** que puede realizar
+Se denomina **Grado de Libertad de la articulación** (GDL) al número de **movimientos independientes** que puede realizar. En esta figura se muestran dos articulaciones: una **esférica** (o rótula), que tiene **3 GDL** y una **Cilíndrica**, que tiene **2 GDL**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S01/articulacion-1.png)
 
 TODO
 
