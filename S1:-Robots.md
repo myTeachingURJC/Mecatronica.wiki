@@ -85,7 +85,7 @@ El brazo de esta figura está formado por **3 eslabones** y **2 articulaciones**
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S01/Brazo-04.png)  
 
-La **base** es el primer eslabón, y está fijado al suelo. Las articulaciones permiten un **movimiento relativo** entre los dos eslabones que unen
+La **base** es el primer eslabón, y está **fijado** al suelo. Las articulaciones permiten un **movimiento relativo** entre los dos eslabones que unen
 
 TODO
 
