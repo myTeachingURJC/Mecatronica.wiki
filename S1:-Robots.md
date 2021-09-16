@@ -99,6 +99,11 @@ Pero también se **reducen los GDL** si se trata de un objeto con **simetría de
 
 En el caso general, los **GDL de un sólido rígido** en el **plano** son **3**, y si está situado en el **espacio** son **6**. En el caso del espacio, necesitamos las tres **coordenadas de posición** (x,y,z) y los tres **ángulos de rotación** alrededor de los ejes para la orientación (α, Φ, θ)
 
+Así, diremos que los **GDL del espacio de trabajo** son:
+
+* Si es un **plano**: 3
+* Si es en el **espacio**: 6
+
 #### Estructura mecánica
 
 La estructura mecánica de los brazos robóticos está compuesta por la unión de **eslabones** mediante **articulaciones**. Hay por tanto **2 elementos** fundamentales
@@ -114,15 +119,8 @@ La **base** es el primer eslabón, y está **fijado** al suelo. Las articulacion
 
 TODO
 
-* Estructura:  Cadena cineática. Eslabones y articulaciones
-
-TODO
-
-
-
+* Cadena cinemática
 * Grados de libertad
-* Posición/orientación
-
 * Robots móviles
 * Comportamientos
 * Robots Reactivos
