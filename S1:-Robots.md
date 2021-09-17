@@ -127,7 +127,10 @@ En esta figura se muestra las articulaciones **Prisática** y de **Rotación**
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S01/articulacion-2.png)
 
-(Dibujo): Articulación de tornillo
+Y en esta la articulación de tipo **Tornillo**. Esta articulación se usa mucho para el movimiento del eje Z  de la **impresoras 3D**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S01/articulacion-3.png)
+
 
 TODO
 
