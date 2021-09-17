@@ -133,11 +133,11 @@ Y en esta la articulación de tipo **Tornillo**. Esta articulación se usa mucho
 
 Denominamos **cadena cinemática** a una serie de **eslabones** unidos mediante **articulaciones**. La estructura de los brazos robóticos son cadenas cinemáticas. Si hay dos caminos por lo que se puede llegar de un eslabón a otro, se llama cadena cinemática **cerrada**, y si sólo hay uno se denomina **abierta**
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S01/cadenas-1.png)
 
 Los **grados de libertad de una cadena cinemática**, foramada por articulaciones de **1 GDL**, se calcula según la siguiente **fórmula**:
 
-(Fórmula)
+(Fórmula): NGDL = 
 
 TODO
 
