@@ -123,7 +123,11 @@ Se denomina **Grado de Libertad de la articulación** (GDL) al número de **movi
 
 Hay **3 articulaciones** que tienen **1 GDL** y son las que normalmente usaremos: **Prismática**, **Rotación** y **Tornillo**. Las **articulaciones de más grados de libertad** se pueden **modelar** como articulaciones de **1 GDL** unidas por **eslabones de longitud 0**
 
-(Dibujo): Articulaciones de 1 GDL
+En esta figura se muestra las articulaciones **Prisática** y de **Rotación**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S01/articulacion-2.png)
+
+(Dibujo): Articulación de tornillo
 
 TODO
 
