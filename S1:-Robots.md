@@ -177,9 +177,11 @@ Se establece una **primera clasificación** de los robots móviles atendiendo al
 
 En la asignatura de Mecatrónica nos centraremos en los **robots terrestres**. Según los **efectores** empleados para conseguir esta locomoción, se establece la clasificación robots con **ruedas**, con **orugas**, con **patas** y **otros**
 
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S01/Robot-movil-clasific-02.png)
 
-
-(Dibujo)
+* **Ruedas**: Las ruedas son los efectores más eficientes
+* **Orugas**: Permiten moverse por terrenos más abruptos
+* **Patas**: Mayor versatilidad
 
 # Autor
 
