@@ -137,7 +137,8 @@ Denominamos **cadena cinemática** a una serie de **eslabones** unidos mediante 
 
 Los **grados de libertad de una cadena cinemática**, foramada por articulaciones de **1 GDL**, se calcula según la siguiente **fórmula**:
 
-(Fórmula): NGDL = 
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S01/GDL-formula-01.png)
+
 
 TODO
 
