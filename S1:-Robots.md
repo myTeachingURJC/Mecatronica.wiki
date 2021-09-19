@@ -161,6 +161,8 @@ Los **robots cartesianos** tiene 3 articulaciones lineales (prismáticas). Esta 
 
 ### Robots móviles
 
+La **locomoción** es la facultad de un robot para poder desplazarse de un lugar a otro. Los robots con capacidad locomotiva se llaman **robots móviles**. 
+
 TODO
 
 
