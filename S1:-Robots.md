@@ -187,6 +187,7 @@ En la asignatura de Mecatrónica nos centraremos en los **robots terrestres**. S
 TODO
 * Clasificación resumen
 * Tiempo para Instalación VSCode/hacer grupos...
+* Procesar información de grupos y usuarios github
 
 # Autor
 
