@@ -139,13 +139,12 @@ Los **grados de libertad de una cadena cinemática**, foramada por articulacione
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S01/GDL-formula-01.png)
 
-En este dibujo se muestra un **ejemplo** del cálculo de los grados de libertad de las cadenas cinemáticas de la figura anterior:
+En este dibujo se muestra un **ejemplo** del cálculo de los grados de libertad de las cadenas cinemáticas de la figura anterior, cuando el **espacio de trabajo** está sobre el **plano**:
 
-
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S01/GDL-formula-02.png)
 
 TODO
 
-* Cadena cinemática
 * Robots móviles
 * Comportamientos
 * Robots Reactivos
