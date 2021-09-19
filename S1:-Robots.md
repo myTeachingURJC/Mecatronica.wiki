@@ -167,8 +167,9 @@ La **locomoción** es la capacidad que tienen los seres vivos pertenecientes al 
 
 Los robots dotados de capacidad locomotiva se denominan **robots móviles**. El campo de la robótica que estudia el diseño de robots capaces de desenvolverse por sí mismos en entornos desconocidos se denomina **robótica móvil**. 
 
+Se establece una **primera clasificación** de los robots móviles atendiendo al **tipo de entorno** en el que realizan la **locomoción**. Igual que en el reino animal, tenemos **robots aéreos**, **robots acuáticos** y **robots terrestres**
 
-
+(Dibujo)
 
 # Créditos
 
