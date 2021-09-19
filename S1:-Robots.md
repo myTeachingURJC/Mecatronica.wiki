@@ -158,6 +158,8 @@ El **robot Scara** tiene dos articulaciones de rotación y una lineal. Se usa mu
 
 Los **robots cartesianos** tiene 3 articulaciones lineales (prismáticas). Esta es la configuración típica de las mayoría de **impresoras 3D**
 
+### Robots móviles
+
 TODO
 
 
