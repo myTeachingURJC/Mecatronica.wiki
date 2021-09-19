@@ -6,7 +6,7 @@
 * **Fecha**: Lunes, 20 de Septiembre de 2021
 * **Objetivos de la sesión**:
   * Aprender/repasar la terminología
-  * Breve introducción inicial a los robots
+  * Breve recapitulación de las ideas centrales sobre robots
 
 ## Contenido
 
