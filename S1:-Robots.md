@@ -171,6 +171,8 @@ Se establece una **primera clasificación** de los robots móviles atendiendo al
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S01/Robot-movil-clasific-01.png)
 
+En la asignatura de Mecatrónica nos centraremos en los **robots terrestres**. Según los **efectores** empleados para conseguir esta locomoción, se establece la clasificación:
+
 (Dibujo)
 
 # Créditos
