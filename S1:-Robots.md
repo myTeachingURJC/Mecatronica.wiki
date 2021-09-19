@@ -183,6 +183,10 @@ En la asignatura de Mecatrónica nos centraremos en los **robots terrestres**. S
 * **Orugas**: Permiten moverse por terrenos más abruptos
 * **Patas**: Mayor versatilidad
 
+TODO
+* Clasificación resumen
+* Tiempo para Instalación VSCode/hacer grupos...
+
 # Autor
 
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
