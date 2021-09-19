@@ -150,7 +150,8 @@ Para el caso de **cadenas cinemáticas abiertas**, con articulaciones de **1 GDL
 
 Los eslabones se pueden conectar entre sí utilizando cualquier tipo de **articulaciones**. Esto da lugar a **diferenes configuraciones**. Algunas configuraciones son el **Robot angular** (o antropomórfico), el **robot cartesiano** o  el **Robot scara**
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S01/configuraciones-1.png)
+
 
 TODO
 
