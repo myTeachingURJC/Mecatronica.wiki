@@ -143,8 +143,11 @@ En este dibujo se muestra un **ejemplo** del cálculo de los grados de libertad 
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S01/GDL-formula-02.png)
 
+Para el caso de **cadenas cinemáticas abiertas**, con articulaciones de **1 GDL** (que es el caso más habitual), el **número de grados de libertad** coincide con el de **articulaciones**
+
 TODO
 
+* Configuraciones: Robot cartesiano, Robot angular, Robot SCARA
 * Robots móviles
 * Comportamientos
 * Robots Reactivos
