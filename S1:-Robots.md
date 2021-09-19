@@ -19,7 +19,7 @@
     * [Configuraciones](#configuraciones)  
   * [Robots móviles](#robots-m%C3%B3viles)  
 * [Autor](#autor)  
-* 
+* [Licencia](#licencia)  
   
 
 ## Introducción
