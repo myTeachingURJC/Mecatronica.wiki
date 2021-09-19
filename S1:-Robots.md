@@ -152,10 +152,14 @@ Los eslabones se pueden conectar entre sí utilizando cualquier tipo de **articu
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S01/configuraciones-1.png)
 
+El **robot angular** tiene 3 articulaciones de rotación. Es la configuración típica usada por los robots industriales. Con estos 3 GDL se posiciona el extremo del robot en cualquier punto del espacio de trabajo (x,y,z)
+
+El **robot Scara** tiene dos articulaciones de rotación y una lineal. Se usa mucho en aplicaciones de *Pick and place**. Son pequeños y rápidos
+
+Los **robots cartesianos** tiene 3 articulaciones lineales (prismáticas). Esta es la configuración típica de las mayoría de **impresoras 3D**
 
 TODO
 
-* Configuraciones: Robot cartesiano, Robot angular, Robot SCARA
 * Robots móviles
 * Comportamientos
 * Robots Reactivos
