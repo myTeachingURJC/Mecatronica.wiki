@@ -175,10 +175,25 @@ En la asignatura de Mecatrónica nos centraremos en los **robots terrestres**. S
 
 (Dibujo)
 
+# Autor
+
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/Portada/logos-urjc-gsyc-peloto.png)
+
+# Licencia
+
+![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/attribution-share-alike-creative-commons-license.png)
+
 # Créditos
 
 * Foto del nenúfar: De Miguel303xm - Trabajo propio, CC BY-SA 2.5, https://commons.wikimedia.org/w/index.php?curid=841675
 * Icono del submarino: Diseñado por [Freepik](https://www.freepik.com). Descargado de [www.flaticon.es](www.flaticon.es)
+
+# Enlaces
+
+* [Universidad Rey Juan Carlos de Madrid](https://www.urjc.es/)
+* [Escuela Técnica Superior de Ingeniería de Telecomunicaciones (URJC)](https://www.urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones/content/etsit-escuela-tecnica-superior-de-ingenieria-de-telecomunicacion)
 
 TODO
 
