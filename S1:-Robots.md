@@ -161,7 +161,8 @@ Los **robots cartesianos** tiene 3 articulaciones lineales (prismáticas). Esta 
 
 ### Robots móviles
 
-La **locomoción** es la facultad de un robot para poder desplazarse de un lugar a otro. Los robots con capacidad locomotiva se llaman **robots móviles**. 
+La **locomoción** es la capacidad que tienen los seres vivos pertenecientes al reino animal que les permite **trasladarse voluntariamente** de un lugar a otro. Hay dos aspectos importantes a tener en cuenta: el **control** y la **voluntariedad**. Para que el movimiento sea considerado locomoción el individuo tiene que **querer realizarlo** y además **controlarlo**. Así, los nenúfares que reposan sobre la superficie del agua se mueven por las corrientes o la acción de otros animales, pero no se considerará locomoción ya que no son voluntarios ni controlados. Los robots dotados de capacidad locomotiva se denominan **robots móviles**. El campo de la robótica que estudia el diseño de robots capaces de desenvolverse por sí mismos en entornos desconocidos se denomina **robótica móvil**. 
+
 
 TODO
 
