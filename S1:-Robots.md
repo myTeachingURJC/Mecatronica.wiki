@@ -17,6 +17,7 @@
     * [Grados de libertad del espacio de trabajo](#grados-de-libertad-del-espacio-de-trabajo)  
     * [Estructura mecánica](#estructura-mec%C3%A1nica)  
     * [Configuraciones](#configuraciones)  
+  * [Robots móviles](#robots-m%C3%B3viles)  
   
 
 ## Introducción
