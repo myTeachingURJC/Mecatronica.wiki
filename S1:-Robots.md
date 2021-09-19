@@ -2,7 +2,7 @@
 
 # Sesión 1: Robots
 
-* **Tiempo**: 1h 
+* **Tiempo**: 2h 
 * **Fecha**: Lunes, 20 de Septiembre de 2021
 * **Objetivos de la sesión**:
   * TODO
