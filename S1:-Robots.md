@@ -145,6 +145,12 @@ En este dibujo se muestra un **ejemplo** del cálculo de los grados de libertad 
 
 Para el caso de **cadenas cinemáticas abiertas**, con articulaciones de **1 GDL** (que es el caso más habitual), el **número de grados de libertad** coincide con el de **articulaciones**
 
+#### Configuraciones
+
+Los eslabones se pueden conectar entre sí utilizando cualquier tipo de **articulaciones**. Esto da lugar a **diferenes configuraciones**. Algunas configuraciones son el **Robot angular** (o antropomórfico), el **robot cartesiano** o  el **Robot scara**
+
+(Dibujo)
+
 TODO
 
 * Configuraciones: Robot cartesiano, Robot angular, Robot SCARA
