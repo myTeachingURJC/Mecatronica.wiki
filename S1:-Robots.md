@@ -174,6 +174,7 @@ Se establece una **primera clasificación** de los robots móviles atendiendo al
 # Créditos
 
 * Foto del nenúfar: De Miguel303xm - Trabajo propio, CC BY-SA 2.5, https://commons.wikimedia.org/w/index.php?curid=841675
+* Icono del submarino: Diseñado por [Freepik](https://www.freepik.com). Descargado de [www.flaticon.es](www.flaticon.es)
 
 TODO
 
