@@ -203,6 +203,8 @@ En la asignatura de Mecatrónica nos centraremos en los **robots terrestres**. S
 * **Espacio de trabajo**: El conjunto de puntos del entorno donde llega el efector final de un robot manipulador. Es el volúmen donde el robot puede realizar su trabajo
 * **Grados de libertad: GDL**: En general, son las variables independientes necesarias para la localización
 * **GDL de un sólido rígido**: Número mínimo de coordenadas independientes que se necesitan para su localización en ese espacio
+* **GDL del espacio de trabajo**: Si está en un plano son 3. Si está en el espacio son 6
+
 
 # Tiempo para proyecto
 
