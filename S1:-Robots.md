@@ -7,6 +7,7 @@
 * **Objetivos de la sesión**:
   * Aprender/repasar la terminología
   * Breve recapitulación de las ideas centrales sobre robots
+  * Tiempo tutelado para trabajar
 
 ## Contenido
 
