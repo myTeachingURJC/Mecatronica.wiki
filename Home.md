@@ -25,6 +25,7 @@ Las clases serán semi-presenciales
 * ACHRAF ERRAHMANI ([achrafnvl](https://github.com/achrafnvl)). GT1	
 * ALEJANDRO MAYORGA CARO ([amayorga27](https://github.com/amayorga27))	
 * ROXANA NICOLETA AANEI ([RoxanaAN](https://github.com/RoxanaAN))
+* CARLOS CAMINERO ABAD	([Carlosalpha1](https://github.com/Carlosalpha1))
 * IRENE BANDERA MORENO	
 * MARIO ESTEBAN FERNANDEZ	
 * NOEL JIMENEZ GARCIA	
@@ -32,7 +33,7 @@ Las clases serán semi-presenciales
 * ALBERTO DELGADO DEL CERRO	
 * PAULA MARTINEZ PEREZ	
 * DANIEL PARRA SEGOVIA	
-* CARLOS CAMINERO ABAD	
+
 * PABLO CASTELLANOS LOPEZ (Erasmus)	
 
 ## Grupo 2: Semanas pares
