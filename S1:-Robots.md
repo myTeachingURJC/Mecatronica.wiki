@@ -227,6 +227,8 @@ En la asignatura de Mecatrónica nos centraremos en los **robots terrestres**. S
 
 # Tiempo para el proyecto
 
+En las sesiones de Teoría se dejará tiempo al final para que sigáis avanzando con el proyecto, de forma tutorizada
+
 Algunas de las actividades a realizar:
 
 * Enviadme vuestro usuario de Github
