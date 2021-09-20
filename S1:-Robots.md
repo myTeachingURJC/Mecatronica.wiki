@@ -201,10 +201,12 @@ En la asignatura de Mecatrónica nos centraremos en los **robots terrestres**. S
 * **Locomoción**: Capacidad para desplazarse de un lugar a otro (de manera controlada y voluntariamente)
 * **Localizar**: Establecer la posición y orientación de un objeto
 * **Espacio de trabajo**: El conjunto de puntos del entorno donde llega el efector final de un robot manipulador. Es el volúmen donde el robot puede realizar su trabajo
+* **Eslabones**: Elementos rígidos unidos mediante articulaciones. Son los elementos fundamentales de las estructuras de los robots manipuladores
+* **Articulaciones**: Elementos de unión entre los eslabones, que permiten su movimiento relativo
 * **Grados de libertad: GDL**: En general, son las variables independientes necesarias para la localización
 * **GDL de un sólido rígido**: Número mínimo de coordenadas independientes que se necesitan para su localización en ese espacio
 * **GDL del espacio de trabajo**: Si está en un plano son 3. Si está en el espacio son 6
-
+* **GDL de una articulación**: Número de movimiento independientes que tiene la articulación
 
 # Tiempo para proyecto
 
