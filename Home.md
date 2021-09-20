@@ -29,7 +29,7 @@ Las clases serán semi-presenciales
 * CARLOS CAMINERO ABAD	([Carlosalpha1](https://github.com/Carlosalpha1))
 * ALBERTO DELGADO DEL CERRO ([Alberto-D](https://github.com/Alberto-D))
 * ALEJANDRO SANCHEZ ALVAREZ ([alexs2900](https://github.com/alexs2900))
-* MARIO ESTEBAN FERNANDEZ	
+* MARIO ESTEBAN FERNANDEZ ([marioesteban11](https://github.com/marioesteban11))  
 * PAULA MARTINEZ PEREZ	
 * DANIEL PARRA SEGOVIA	
 * PABLO CASTELLANOS LOPEZ (Erasmus)
