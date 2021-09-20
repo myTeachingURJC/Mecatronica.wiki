@@ -217,6 +217,8 @@ En la asignatura de Mecatrónica nos centraremos en los **robots terrestres**. S
   * **Robot Angular** (o antropomórfico)
   * **Robot SCARA**
   * **Robot Cartesiano**
+* **Robots móviles**: Robots dotados de capacidad locomotiva
+* **Robótica móvil**: Campo de la robótica que estudia el diseño de robots capaces de desenvolverse por sí mismos en entornos desconocidos
 
 # Tiempo para proyecto
 
