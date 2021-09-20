@@ -26,7 +26,7 @@ Las clases serán semi-presenciales
 * ALEJANDRO MAYORGA CARO ([amayorga27](https://github.com/amayorga27))	
 * ROXANA NICOLETA AANEI ([RoxanaAN](https://github.com/RoxanaAN))
 * CARLOS CAMINERO ABAD	([Carlosalpha1](https://github.com/Carlosalpha1))
-* IRENE BANDERA MORENO	
+* IRENE BANDERA MORENO	([irenebm](https://github.com/irenebm))  
 * MARIO ESTEBAN FERNANDEZ	
 * NOEL JIMENEZ GARCIA	
 * ALEJANDRO SANCHEZ ALVAREZ	
