@@ -15,6 +15,7 @@
 
 * [Herramientas](#herramientas)  
 * [Instalando GIT](#instalando-git)  
+* [Configurando GIT](#configurando-git)  
 
 
 -----------
