@@ -30,8 +30,8 @@ Las clases serán semi-presenciales
 * ALBERTO DELGADO DEL CERRO ([Alberto-D](https://github.com/Alberto-D))
 * ALEJANDRO SANCHEZ ALVAREZ ([alexs2900](https://github.com/alexs2900))
 * MARIO ESTEBAN FERNANDEZ ([marioesteban11](https://github.com/marioesteban11))  
+* DANIEL PARRA SEGOVIA	([DanParSeg](https://github.com/DanParSeg))  
 * PAULA MARTINEZ PEREZ	
-* DANIEL PARRA SEGOVIA	
 * PABLO CASTELLANOS LOPEZ (Erasmus)
 * NOEL JIMENEZ GARCIA (Erasmus)	
 
