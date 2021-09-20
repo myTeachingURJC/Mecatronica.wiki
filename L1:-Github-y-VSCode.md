@@ -53,38 +53,7 @@ Las **herramientas** que usaremos serán el [navegador Firefox](https://www.mozi
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L01/herramientas-01.png)
 
-
 -----------
-
-
-
-
-
-## Preparando el entorno de Github
-
-* Deberás tener una cuenta en [Github](https://github.com/). Envía la **URL de tu usuario de github** a través de la **entrega de la práctica 0** en Aula virtual. Por ejemplo, la URL de mi usuario en github es: [https://github.com/Obijuan](https://github.com/Obijuan). Necesito tener acceso a tu repositorio para ver tus avances y bajarme tus prácticas para evaluarlas
-
-Esta es una imagen de mi página de usuario de github:
-
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/github-01.png)
-
-* **Prepara el respositorio de trabajo**. En este repositorio es donde irás haciendo las prácticas. Lo debes crear a partir de este repositorio **plantilla**: [2020-2021-LTAW-Practicas](https://github.com/myTeachingURJC/2020-2021-LTAW-Practicas). Entra en su web y pincha en el botón verde que dice **Use this template**
-
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/github-02.png)
-
-Como nombre del repositorio usa el **mismo** de la plantilla: **2020-2021-LTAW-Practicas** (¡¡ESPECIFICACIÓN!!). Añade una **descripción** y pincha en el botón verde: **Create Repository from Template**
-
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/github-03.png)
-
-En unos segundos se te creará un repositorio en **tu cuenta de github** con la estructura del repositorio plantilla
-
-* Entra en **tu página principal de github** y localiza el repositorio recién creado: **2020-2021-LTAW-Practicas**
-
-Este es el que se me acaba de crear a mí, como usuario Obijuan, y es el que usaré para enseñaros los ejemplos. A vosotros os aparecerá lo mismo pero con vuestro nombre de usuario:
-
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/github-04.png)
-
-Este será tu **repositorio OFICIAL donde hacer las prácticas**. En tu cuenta de Github puedes tener los repositorios que quieras y puedes hacer todas las pruebas que quieras, pero es en ESTE REPOSITORIO donde deberás desarrollar tus prácticas. Es el que se usará para **tu evaluación**
 
 ## Instalando Git
 
@@ -156,6 +125,36 @@ Si pulsas en el **menú Help/About** podrás ver la versión instalada, y el sis
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-04-about.png)
 
 La versión que se nos ha instalado es la **1.53**. Utilizaremos **esa o una superior** (hay releases con mucha frecuencia)
+
+
+
+
+## Preparando el entorno de Github
+
+* Deberás tener una cuenta en [Github](https://github.com/). Envía la **URL de tu usuario de github** a través de la **entrega de la práctica 0** en Aula virtual. Por ejemplo, la URL de mi usuario en github es: [https://github.com/Obijuan](https://github.com/Obijuan). Necesito tener acceso a tu repositorio para ver tus avances y bajarme tus prácticas para evaluarlas
+
+Esta es una imagen de mi página de usuario de github:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/github-01.png)
+
+* **Prepara el respositorio de trabajo**. En este repositorio es donde irás haciendo las prácticas. Lo debes crear a partir de este repositorio **plantilla**: [2020-2021-LTAW-Practicas](https://github.com/myTeachingURJC/2020-2021-LTAW-Practicas). Entra en su web y pincha en el botón verde que dice **Use this template**
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/github-02.png)
+
+Como nombre del repositorio usa el **mismo** de la plantilla: **2020-2021-LTAW-Practicas** (¡¡ESPECIFICACIÓN!!). Añade una **descripción** y pincha en el botón verde: **Create Repository from Template**
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/github-03.png)
+
+En unos segundos se te creará un repositorio en **tu cuenta de github** con la estructura del repositorio plantilla
+
+* Entra en **tu página principal de github** y localiza el repositorio recién creado: **2020-2021-LTAW-Practicas**
+
+Este es el que se me acaba de crear a mí, como usuario Obijuan, y es el que usaré para enseñaros los ejemplos. A vosotros os aparecerá lo mismo pero con vuestro nombre de usuario:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/github-04.png)
+
+Este será tu **repositorio OFICIAL donde hacer las prácticas**. En tu cuenta de Github puedes tener los repositorios que quieras y puedes hacer todas las pruebas que quieras, pero es en ESTE REPOSITORIO donde deberás desarrollar tus prácticas. Es el que se usará para **tu evaluación**
+
 
 ## VSCode y Github
 
