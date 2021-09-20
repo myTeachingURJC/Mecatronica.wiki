@@ -24,9 +24,9 @@ Las clases serán semi-presenciales
 
 * ACHRAF ERRAHMANI ([achrafnvl](https://github.com/achrafnvl)). **GT1**	
 * IRENE BANDERA MORENO	([irenebm](https://github.com/irenebm)). **GT2**
+* CARLOS CAMINERO ABAD	([Carlosalpha1](https://github.com/Carlosalpha1)). **GT3**
 * ALEJANDRO MAYORGA CARO ([amayorga27](https://github.com/amayorga27))	
 * ROXANA NICOLETA AANEI ([RoxanaAN](https://github.com/RoxanaAN))
-* CARLOS CAMINERO ABAD	([Carlosalpha1](https://github.com/Carlosalpha1))
 * ALBERTO DELGADO DEL CERRO ([Alberto-D](https://github.com/Alberto-D))
 * ALEJANDRO SANCHEZ ALVAREZ ([alexs2900](https://github.com/alexs2900))
 * MARIO ESTEBAN FERNANDEZ ([marioesteban11](https://github.com/marioesteban11))  
@@ -40,11 +40,11 @@ Las clases serán semi-presenciales
 * DAVID TAPIADOR DE VERA ([tapi1300](https://github.com/tapi1300)). **GT1**
 * DANIEL GRANIZO SANCHEZ ([granizo331](https://github.com/granizo331)). **GT1**
 * VERONICA TORNERO ECIJA ([Veronica274](https://github.com/Veronica274)). **GT2**
+* JAVIER MARTINEZ MADRUGA ([jmrtzma](https://github.com/jmrtzma)).  **GT3**
 * NURIA DIAZ JERICA ([Nuriadj](https://github.com/Nuriadj))	
 * JUAN CARLOS MANZANARES SERRANO ([Juancams](https://github.com/Juancams))
 * JHON ALEJANDRO DELGADO LASPRILLA ([JhonDL](https://github.com/JhonDL))
 * MARIA MARCOS HIDALGO	([mariamhidalgo](https://github.com/mariamhidalgo))  
-* JAVIER MARTINEZ MADRUGA ([jmrtzma](https://github.com/jmrtzma))  
 * ALVARO MARISCAL AVILA ([alvaro0308](https://github.com/alvaro0308))  
 * MARINA GIL PENSADO ([marinagilpen](https://github.com/marinagilpen))  
 * CARLOTA VERA PALACIOS	(Erasmus)
@@ -64,6 +64,10 @@ Las clases serán semi-presenciales
 ## Grupo GT2
 * [Irene Bandera](https://github.com/irenebm)
 * [Verónica tornero](https://github.com/Veronica274)	
+
+## Grupo GT3
+* [Carlos caminero](https://github.com/Carlosalpha1)
+* [Javier Martínez](https://github.com/jmrtzma)  
 
 # Autor
 
