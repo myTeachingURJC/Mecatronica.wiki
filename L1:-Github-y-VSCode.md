@@ -21,9 +21,6 @@
 
 -----------
 * [Preparando el entorno de Github](#preparando-el-entorno-de-github)  
-* [Instalando Git](#instalando-git)  
-* [Configurando Git](#configurando-git)
-* [Instalando VSCode](#instalando-vscode)
 * [VSCode y Github](#vscode-y-github)  
   * [Clonando el repositorio](#clonando-el-repositorio)  
   * [Haciendo una modificación](#haciendo-una-modificaci%C3%B3n)  
