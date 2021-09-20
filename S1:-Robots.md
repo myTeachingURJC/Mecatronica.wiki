@@ -22,7 +22,7 @@
   * [Robots móviles](#robots-m%C3%B3viles)  
 * [Resumen](#resumen)  
 * [Terminología](#terminolog%C3%ADa)  
-* [Tiempo para el proyecto](#tiempo-para-proyecto)  
+* [Tiempo para el proyecto](#tiempo-para-el-proyecto)  
 * [Autor](#autor)  
 * [Licencia](#licencia)  
 * [Créditos](#cr%C3%A9ditos)  
