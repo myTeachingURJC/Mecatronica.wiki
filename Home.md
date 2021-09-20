@@ -33,7 +33,6 @@ Las clases serán semi-presenciales
 * ALBERTO DELGADO DEL CERRO	
 * PAULA MARTINEZ PEREZ	
 * DANIEL PARRA SEGOVIA	
-
 * PABLO CASTELLANOS LOPEZ (Erasmus)	
 
 ## Grupo 2: Semanas pares
