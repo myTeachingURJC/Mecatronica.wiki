@@ -20,6 +20,7 @@
     * [Configuraciones](#configuraciones)  
   * [Robots móviles](#robots-m%C3%B3viles)  
 * [Resumen](#resumen)  
+* [Tiempo para el proyecto](#tiempo-para-proyecto)  
 * [Autor](#autor)  
 * [Licencia](#licencia)  
 * [Créditos](#cr%C3%A9ditos)  
