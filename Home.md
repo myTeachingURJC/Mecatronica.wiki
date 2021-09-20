@@ -41,6 +41,7 @@ Las clases serán semi-presenciales
 * JUAN CARLOS MANZANARES SERRANO ([Juancams](https://github.com/Juancams))
 * DAVID TAPIADOR DE VERA ([tapi1300](https://github.com/tapi1300)). GT1
 * DANIEL GRANIZO SANCHEZ ([granizo331](https://github.com/granizo331)). GT1
+* VERONICA TORNERO ECIJA ([Veronica274](https://github.com/Veronica274))	
 * MARIA MARCOS HIDALGO	
 * IVAN LOPEZ BROCEÑO	
 * MIGUEL AZORES PICON	
@@ -50,7 +51,6 @@ Las clases serán semi-presenciales
 * ISABEL CEBOLLADA GRACIA	
 * CARLOTA VERA PALACIOS	
 * JAVIER MARTINEZ MADRUGA	
-* VERONICA TORNERO ECIJA	
 * ALVARO MARISCAL AVILA
 
 # Grupos de Trabajo
