@@ -196,6 +196,7 @@ Algunas de las actividades a realizar:
 
 * Enviadme vuestro usuario de Github
 * Completad los grupos de trabajo
+* Id pensando sobre el proyecto
 
 ## Herramientas a Instalar
 
