@@ -201,6 +201,7 @@ En la asignatura de Mecatrónica nos centraremos en los **robots terrestres**. S
 * **Locomoción**: Capacidad para desplazarse de un lugar a otro (de manera controlada y voluntariamente)
 * **Localizar**: Establecer la posición y orientación de un objeto
 * **Espacio de trabajo**: El conjunto de puntos del entorno donde llega el efector final de un robot manipulador. Es el volúmen donde el robot puede realizar su trabajo
+* **Elemento terminal** (o efector final): Es la parte del robot manipulador que realiza la interacción con el objeto (cogerlo, pintarlo, taladrarlo...) 
 * **Eslabones**: Elementos rígidos unidos mediante articulaciones. Son los elementos fundamentales de las estructuras de los robots manipuladores
 * **Articulaciones**: Elementos de unión entre los eslabones, que permiten su movimiento relativo
   * **Prismáticas** (o lineales): (1 GDL) Desplazamiento lineal entre los eslabones
@@ -219,6 +220,7 @@ En la asignatura de Mecatrónica nos centraremos en los **robots terrestres**. S
   * **Robot Cartesiano**
 * **Robots móviles**: Robots dotados de capacidad locomotiva
 * **Robótica móvil**: Campo de la robótica que estudia el diseño de robots capaces de desenvolverse por sí mismos en entornos desconocidos
+* **Efectores**: Elementos del robot móvil con el que realiza la locomoción (ruedas, orugas, patas...)
 
 # Tiempo para proyecto
 
