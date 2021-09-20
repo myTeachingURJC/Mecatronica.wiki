@@ -123,8 +123,27 @@ Si pulsas en el **menú Help/About** podrás ver la versión instalada, y el sis
 
 La versión que se nos ha instalado es la **1.60**. Utilizaremos **esa o una superior** (hay releases con mucha frecuencia)
 
+## Creando el repositorio de prueba
+
+Para aprender a manejar Github desde el VSCode **créate un repositorio de pruebas**, llamado **Mecatronica-TEST**. Para ello vete a tu página principal de github y pincha en la pestaña que dice **Repositories**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L01/Github-repo-01.png)
+
+Ahora pincha en el botón verde de la esquina superior derecha que dice **New**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L01/Github-repo-02.png)
+
+Nos aparece una pantalla para introducir los datos del repositorio. Como nombre utiliza **Mecatronica-TEST**. Añade una descripción, como por ejemplo: `Repositorio para hacer pruebas. Asignatura de Mecatrónica`. Marca para que el repositorio sera **Público** y para que se añada un fichero **README** por defecto. Elige una licencia y aprieta el botón verde inferior que dice **Create repository**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L01/Github-repo-03.png)
+
+¡Listo! Ya tenemos el repositorio creado. Estamos preparados para hacer pruebas desde el VSCode
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L01/Github-repo-04.png)
 
 -----------
+
+
 
 ## Preparando el entorno de Github
 
