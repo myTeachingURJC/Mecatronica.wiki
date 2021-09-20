@@ -100,11 +100,11 @@ Tras la configuración **vuelve a ejecutar** ```git config --global -l``` para c
 
 ## Instalando VSCode
 
-El **entorno de desarrollo** que vamos a usar en las prácticas es [VSCode](https://code.visualstudio.com/). Para hacer las prácticas valdría cualquiera, pero uno de los objetivos de las prácticas será que aprendáis a usar este entorno
+Aprenderemos a trabar con git desde el **entorno de desarrollo** [VSCode](https://code.visualstudio.com/). Para el proyecto de la asignatura puedes utilizar el repositorio como quieras: con línea de comandos o desde otro entorno, pero es importante que aprendas a usarlo también desde VSCode
 
-Se trata de un entorno que es **software libre** y **Multiplataforma**. Esto os permitirá usarlo con cualquier sistema operativo (Linux, Max, Windows) y para cualquier proyecto en cualquier empresa, ya que no necesitaréis ni pedir permiso ni adquirir licencias para usarlo.
+Se trata de un entorno que es **software libre** y **Multiplataforma**. Esto te permitirá usarlo con cualquier sistema operativo (Linux, Max, Windows) y para cualquier proyecto en cualquier empresa, ya que no necesitarás ni pedir permiso ni adquirir licencias para usarlo.
 
-Es un IDE que está **muy extendido**, y lo usan **muchos desarrolladores**, por eso es importante que lo conozcáis y lo sepáis manejar
+Es un IDE que está **muy extendido**, y lo usan **muchos desarrolladores**, por eso es importante que lo conozcas y lo sepas manejar
 
 * Entra en la [página principal de VSCODE](https://code.visualstudio.com/)
 
