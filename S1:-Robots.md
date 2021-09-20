@@ -184,9 +184,22 @@ En la asignatura de Mecatrónica nos centraremos en los **robots terrestres**. S
 * **Orugas**: Permiten moverse por terrenos más abruptos
 * **Patas**: Mayor versatilidad
 
-TODO
-* Clasificación resumen
-* Tiempo para Instalación VSCode/hacer grupos...
+# Resumen
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S01/Clasificacion-robots-resumen-02.png)
+
+# Tiempo para proyecto
+
+Algunas de las actividades a realizar:
+
+* Enviadme vuestro usuario de Github
+* Completad los grupos de trabajo
+
+## Herramientas a Instalar
+
+* [Inkscape](https://inkscape.org/es/): Dibujo vectorial 2D
+* [Freecad](https://www.freecadweb.org/): Diseño 3D
+* [VSCode](https://code.visualstudio.com/): Acceso a Github
 
 # Autor
 
