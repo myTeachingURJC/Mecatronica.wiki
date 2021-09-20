@@ -225,7 +225,7 @@ En la asignatura de Mecatrónica nos centraremos en los **robots terrestres**. S
 * **Robótica móvil**: Campo de la robótica que estudia el diseño de robots capaces de desenvolverse por sí mismos en entornos desconocidos
 * **Efectores**: Elementos del robot móvil con el que realiza la locomoción (ruedas, orugas, patas...)
 
-# Tiempo para proyecto
+# Tiempo para el proyecto
 
 Algunas de las actividades a realizar:
 
