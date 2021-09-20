@@ -1,0 +1,5 @@
+* Un paseo por github (PNE/LTAW)
+* Instalación de VSCode
+* Manejo de github a través de VSCode
+* Repositorio de objetos-2D (svg) (Duda)
+
