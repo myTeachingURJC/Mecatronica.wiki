@@ -74,8 +74,6 @@ sudo apt install git
 
 Una vez instalado en tu ordenador, realiza la prueba incial: Ejecuta otra vez el comando ```git --version``` para asegurarnos que está funcionando
 
------------
-
 ## Configurando git
 
 Indicaremos a git el **nombre de tu usuario** en github y la **dirección de correo** que tienes como principal en github. Puedes comprobar si ya lo tienes configura abiendo un terminal y ejecutando el comando: ```git config --global -l```
@@ -96,6 +94,8 @@ $ git config --global user.email TU_MAIL
 ```
 
 Tras la configuración **vuelve a ejecutar** ```git config --global -l``` para confirmar que ahora ya sí que está todo OK
+
+-----------
 
 ## Instalando VSCode
 
