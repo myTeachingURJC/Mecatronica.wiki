@@ -97,8 +97,6 @@ $ git config --global user.email TU_MAIL
 
 Tras la configuración **vuelve a ejecutar** ```git config --global -l``` para confirmar que ahora ya sí que está todo OK
 
------------
-
 ## Instalando VSCode
 
 Aprenderemos a trabar con git desde el **entorno de desarrollo** [VSCode](https://code.visualstudio.com/). Para el proyecto de la asignatura puedes utilizar el repositorio como quieras: con línea de comandos o desde otro entorno, pero es importante que aprendas a usarlo también desde VSCode
@@ -116,20 +114,20 @@ Es un IDE que está **muy extendido**, y lo usan **muchos desarrolladores**, por
 
 Si usas **Ubuntu**, lo puedes instalar muy fácilmente desde el menú de **Ubuntu Software** (tienda de aplicaciones). Busca vscode e instálalo
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-02-ubuntu.png)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L01/VScode-02-ubuntu.png)
 
 * **Arranca VScode**. Te aparecerá una pantalla similar a esta:
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-03-start.png)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L01/VScode-03-start.png)
 
 Si pulsas en el **menú Help/About** podrás ver la versión instalada, y el sistema operativo
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-04-about.png)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L01/VScode-04-about.png)
 
-La versión que se nos ha instalado es la **1.53**. Utilizaremos **esa o una superior** (hay releases con mucha frecuencia)
+La versión que se nos ha instalado es la **1.60**. Utilizaremos **esa o una superior** (hay releases con mucha frecuencia)
 
 
-
+-----------
 
 ## Preparando el entorno de Github
 
