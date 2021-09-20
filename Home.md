@@ -28,8 +28,8 @@ Las clases serán semi-presenciales
 * ROXANA NICOLETA AANEI ([RoxanaAN](https://github.com/RoxanaAN))
 * CARLOS CAMINERO ABAD	([Carlosalpha1](https://github.com/Carlosalpha1))
 * ALBERTO DELGADO DEL CERRO ([Alberto-D](https://github.com/Alberto-D))
+* ALEJANDRO SANCHEZ ALVAREZ ([alexs2900](https://github.com/alexs2900))
 * MARIO ESTEBAN FERNANDEZ	
-* ALEJANDRO SANCHEZ ALVAREZ	
 * PAULA MARTINEZ PEREZ	
 * DANIEL PARRA SEGOVIA	
 * PABLO CASTELLANOS LOPEZ (Erasmus)
