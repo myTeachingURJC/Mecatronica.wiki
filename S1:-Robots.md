@@ -23,6 +23,7 @@
 * [Resumen](#resumen)  
 * [Terminología](#terminolog%C3%ADa)  
 * [Tiempo para el proyecto](#tiempo-para-el-proyecto)  
+  * [Herramientas a Instalar](#herramientas-a-instalar)
 * [Autor](#autor)  
 * [Licencia](#licencia)  
 * [Créditos](#cr%C3%A9ditos)  
