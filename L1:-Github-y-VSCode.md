@@ -141,9 +141,13 @@ Nos aparece una pantalla para introducir los datos del repositorio. Como nombre 
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L01/Github-repo-04.png)
 
+## VSCode y Github
+
+
+
 -----------
 
-## VSCode y Github
+
 
 Nuestro **repositorio de github**, con las prácticas, lo **gestionaremos desde VSCode**. También se podría hacer desde el Atom o bien desde la consola (línea de comandos), pero **aprenderemos a usarlo desde VSCode**
 
