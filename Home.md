@@ -44,8 +44,8 @@ Las clases serán semi-presenciales
 * JUAN CARLOS MANZANARES SERRANO ([Juancams](https://github.com/Juancams))
 * JHON ALEJANDRO DELGADO LASPRILLA ([JhonDL](https://github.com/JhonDL))
 * MARIA MARCOS HIDALGO	([mariamhidalgo](https://github.com/mariamhidalgo))  
+* JAVIER MARTINEZ MADRUGA ([jmrtzma](https://github.com/jmrtzma))  
 * MARINA GIL PENSADO	
-* JAVIER MARTINEZ MADRUGA	
 * ALVARO MARISCAL AVILA
 * CARLOTA VERA PALACIOS	(Erasmus)
 * ALMUDENA MORENO LOPEZ	(Erasmus)
