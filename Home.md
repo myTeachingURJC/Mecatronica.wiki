@@ -43,7 +43,7 @@ Las clases serán semi-presenciales
 * NURIA DIAZ JERICA ([Nuriadj](https://github.com/Nuriadj))	
 * JUAN CARLOS MANZANARES SERRANO ([Juancams](https://github.com/Juancams))
 * JHON ALEJANDRO DELGADO LASPRILLA ([JhonDL](https://github.com/JhonDL))
-* MARIA MARCOS HIDALGO	
+* MARIA MARCOS HIDALGO	([mariamhidalgo](https://github.com/mariamhidalgo))  
 * MARINA GIL PENSADO	
 * JAVIER MARTINEZ MADRUGA	
 * ALVARO MARISCAL AVILA
