@@ -207,6 +207,10 @@ En la asignatura de Mecatrónica nos centraremos en los **robots terrestres**. S
 * **GDL de un sólido rígido**: Número mínimo de coordenadas independientes que se necesitan para su localización en ese espacio
 * **GDL del espacio de trabajo**: Si está en un plano son 3. Si está en el espacio son 6
 * **GDL de una articulación**: Número de movimiento independientes que tiene la articulación
+* **Cadena cinemática**: Serie de eslabones unidos mediante articulaciones. La estructura de los brazos robóticos son cadenas cinemáticas
+  * **Abiertas**: Sólo se llega de un eslabón a otro por un único camino
+  * **Cerradas**: Hay al menos dos caminos por lo que se puede llegar de un eslabón a otro
+
 
 # Tiempo para proyecto
 
