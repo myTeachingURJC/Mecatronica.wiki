@@ -200,6 +200,7 @@ En la asignatura de Mecatrónica nos centraremos en los **robots terrestres**. S
 * **Manipulación**: Capacidad para actúar sobre los objetos del entorno, bien trasladándolos, o bien modificándolos
 * **Locomoción**: Capacidad para desplazarse de un lugar a otro (de manera controlada y voluntariamente)
 * **Localizar**: Establecer la posición y orientación de un objeto
+* **Espacio de trabajo**: El conjunto de puntos del entorno donde llega el efector final de un robot manipulador. Es el volúmen donde el robot puede realizar su trabajo
 * **Grados de libertad: GDL**: En general, son las variables independientes necesarias para la localización
 * **GDL de un sólido rígido**: Número mínimo de coordenadas independientes que se necesitan para su localización en ese espacio
 
