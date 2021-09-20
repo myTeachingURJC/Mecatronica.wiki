@@ -197,6 +197,8 @@ En la asignatura de Mecatrónica nos centraremos en los **robots terrestres**. S
 * **Sensores**: Elementos que captan los **estímulos** del entorno y los entregan al **procesador**
 * **Actuadores**: Elementos que generan una **acción** sobre el entorno, lo que provoca la respuesta del robot
 * **Procesador**: Circuito de procesamiento de la información. Genera como salidas señales para el control de los actuadores, a partir de la información recibida por sus entradas, provenientes de los sensores
+* **Manipulación**: Capacidad para actúar sobre los objetos del entorno, bien trasladándolos, o bien modificándolos
+* **Locomoción**: Capacidad para desplazarse de un lugar a otro (de manera controlada y voluntariamente)
 
 
 # Tiempo para proyecto
