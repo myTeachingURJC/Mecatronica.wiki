@@ -31,7 +31,7 @@ Las clases serán semi-presenciales
 * ALEJANDRO SANCHEZ ALVAREZ ([alexs2900](https://github.com/alexs2900))
 * MARIO ESTEBAN FERNANDEZ ([marioesteban11](https://github.com/marioesteban11))  
 * DANIEL PARRA SEGOVIA	([DanParSeg](https://github.com/DanParSeg))  
-* PAULA MARTINEZ PEREZ	
+* PAULA MARTINEZ PEREZ	([paulamartinezperez](https://github.com/paulamartinezperez))  
 * PABLO CASTELLANOS LOPEZ (Erasmus)
 * NOEL JIMENEZ GARCIA (Erasmus)	
 
