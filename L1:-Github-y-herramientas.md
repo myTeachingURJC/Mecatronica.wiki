@@ -2,4 +2,7 @@
 * Instalación de VSCode
 * Manejo de github a través de VSCode
 * Repositorio de objetos-2D (svg) (Duda)
+* Deben crear el repo de trabajo (pensar)
+* Manejo de la wiki (Markdown)
+
 
