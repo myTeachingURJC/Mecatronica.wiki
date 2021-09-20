@@ -19,6 +19,7 @@
     * [Estructura mecánica](#estructura-mec%C3%A1nica)  
     * [Configuraciones](#configuraciones)  
   * [Robots móviles](#robots-m%C3%B3viles)  
+* [Resumen](#resumen)  
 * [Autor](#autor)  
 * [Licencia](#licencia)  
 * [Créditos](#cr%C3%A9ditos)  
