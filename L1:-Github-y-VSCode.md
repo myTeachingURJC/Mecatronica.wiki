@@ -47,7 +47,7 @@
 
 Las **herramientas** que usaremos serán el [navegador Firefox](https://www.mozilla.org/es-ES/firefox/), el [entorno de desarrollo VSCode](https://code.visualstudio.com/) y [Github](https://github.com)
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/herramientas-01.png)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L01/herramientas-01.png)
 
 
 -----------
