@@ -26,7 +26,7 @@ Las clases serán semi-presenciales
 * ALEJANDRO MAYORGA CARO ([amayorga27](https://github.com/amayorga27))	
 * ROXANA NICOLETA AANEI ([RoxanaAN](https://github.com/RoxanaAN))
 * CARLOS CAMINERO ABAD	([Carlosalpha1](https://github.com/Carlosalpha1))
-* IRENE BANDERA MORENO	([irenebm](https://github.com/irenebm))  
+* IRENE BANDERA MORENO	([irenebm](https://github.com/irenebm)). GT2
 * ALBERTO DELGADO DEL CERRO ([Alberto-D](https://github.com/Alberto-D))
 * MARIO ESTEBAN FERNANDEZ	
 * ALEJANDRO SANCHEZ ALVAREZ	
@@ -41,7 +41,7 @@ Las clases serán semi-presenciales
 * JUAN CARLOS MANZANARES SERRANO ([Juancams](https://github.com/Juancams))
 * DAVID TAPIADOR DE VERA ([tapi1300](https://github.com/tapi1300)). GT1
 * DANIEL GRANIZO SANCHEZ ([granizo331](https://github.com/granizo331)). GT1
-* VERONICA TORNERO ECIJA ([Veronica274](https://github.com/Veronica274))	
+* VERONICA TORNERO ECIJA ([Veronica274](https://github.com/Veronica274)). GT2
 * JHON ALEJANDRO DELGADO LASPRILLA ([JhonDL](https://github.com/JhonDL))
 * MARIA MARCOS HIDALGO	
 * MARINA GIL PENSADO	
@@ -60,6 +60,10 @@ Las clases serán semi-presenciales
 * [Achraf Errahmani](https://github.com/achrafnvl)	
 * [Daniel Granizo](https://github.com/granizo331)
 * [David Tapiador](https://github.com/tapi1300)
+
+## Grupo GT2
+* [Irene Bandera](https://github.com/irenebm)
+* [Verónica tornero](https://github.com/Veronica274)	
 
 # Autor
 
