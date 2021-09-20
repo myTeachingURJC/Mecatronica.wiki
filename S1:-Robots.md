@@ -199,7 +199,7 @@ En la asignatura de Mecatrónica nos centraremos en los **robots terrestres**. S
 * **Procesador**: Circuito de procesamiento de la información. Genera como salidas señales para el control de los actuadores, a partir de la información recibida por sus entradas, provenientes de los sensores
 * **Manipulación**: Capacidad para actúar sobre los objetos del entorno, bien trasladándolos, o bien modificándolos
 * **Locomoción**: Capacidad para desplazarse de un lugar a otro (de manera controlada y voluntariamente)
-
+* **Localizar**: Establecer la posición y orientación de un objeto
 
 # Tiempo para proyecto
 
