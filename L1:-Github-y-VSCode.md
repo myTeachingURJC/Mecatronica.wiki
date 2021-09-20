@@ -1,3 +1,7 @@
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L01/Portada/Portada.png)  
+
+
+------------------------
 * Un paseo por github (PNE/LTAW)
 * Instalación de VSCode
 * Manejo de github a través de VSCode
