@@ -210,7 +210,7 @@ En la asignatura de Mecatrónica nos centraremos en los **robots terrestres**. S
 * **Cadena cinemática**: Serie de eslabones unidos mediante articulaciones. La estructura de los brazos robóticos son cadenas cinemáticas
   * **Abiertas**: Sólo se llega de un eslabón a otro por un único camino
   * **Cerradas**: Hay al menos dos caminos por lo que se puede llegar de un eslabón a otro
-
+* **Configuraciones**: Maneras de unir los eslabones entre sí usando tipos concretos de articulaciones para formar cadenas cinemáticas
 
 # Tiempo para proyecto
 
