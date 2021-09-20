@@ -143,15 +143,11 @@ Nos aparece una pantalla para introducir los datos del repositorio. Como nombre 
 
 ## VSCode y Github
 
-
-
------------
-
-
-
-Nuestro **repositorio de github**, con las prácticas, lo **gestionaremos desde VSCode**. También se podría hacer desde el Atom o bien desde la consola (línea de comandos), pero **aprenderemos a usarlo desde VSCode**
+Vamos a aprender a gestionar nuestro repositorio de pruebas desde el VSCode. Lo podríamos hacer también desde la línea de comandos, o desde otra aplicación, pero **aprenderemos a usarlo desde VSCode**
 
 ### Clonando el repositorio
+
+-----------
 
 El repositorio **2020-2021-LTAW** está alojado en github, que se encuentra en algún lugar de internet, en una **máquina remota**. Para poder trabajar necesitamos tenerlo en nuestra máquina local. Por ello, la primera operación que hacemos se llama **CLONAR**: Bajar el repositorio del **ordenador remoto** y hacer una **copia local**, en **mi máquina**. Esta es una operación que se hace sólo la primera vez. Una vez clonado no habrá que volver a hacerlo (salvo que cambiemos de máquina local en la que trabajar)
 
