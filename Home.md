@@ -27,8 +27,8 @@ Las clases serán semi-presenciales
 * CARLOS CAMINERO ABAD	([Carlosalpha1](https://github.com/Carlosalpha1)). **GT3**
 * PAULA MARTINEZ PEREZ	([paulamartinezperez](https://github.com/paulamartinezperez)). **GT4** 
 * ALEJANDRO SANCHEZ ALVAREZ ([alexs2900](https://github.com/alexs2900)). **GT5**
-* ALEJANDRO MAYORGA CARO ([amayorga27](https://github.com/amayorga27))	
-* ROXANA NICOLETA AANEI ([RoxanaAN](https://github.com/RoxanaAN))
+* ROXANA NICOLETA AANEI ([RoxanaAN](https://github.com/RoxanaAN)). **GT6**	
+* ALEJANDRO MAYORGA CARO ([amayorga27](https://github.com/amayorga27)).
 * ALBERTO DELGADO DEL CERRO ([Alberto-D](https://github.com/Alberto-D))
 * MARIO ESTEBAN FERNANDEZ ([marioesteban11](https://github.com/marioesteban11))  
 * DANIEL PARRA SEGOVIA	([DanParSeg](https://github.com/DanParSeg))  
@@ -43,10 +43,10 @@ Las clases serán semi-presenciales
 * JAVIER MARTINEZ MADRUGA ([jmrtzma](https://github.com/jmrtzma)).  **GT3**
 * MARIA MARCOS HIDALGO	([mariamhidalgo](https://github.com/mariamhidalgo)). **GT4** 
 * ALVARO MARISCAL AVILA ([alvaro0308](https://github.com/alvaro0308)).  **GT5**
+* MARINA GIL PENSADO ([marinagilpen](https://github.com/marinagilpen)). **GT6**  
+* JUAN CARLOS MANZANARES SERRANO ([Juancams](https://github.com/Juancams)). **GT6**
 * NURIA DIAZ JERICA ([Nuriadj](https://github.com/Nuriadj))	
-* JUAN CARLOS MANZANARES SERRANO ([Juancams](https://github.com/Juancams))
 * JHON ALEJANDRO DELGADO LASPRILLA ([JhonDL](https://github.com/JhonDL))
-* MARINA GIL PENSADO ([marinagilpen](https://github.com/marinagilpen))  
 * CARLOTA VERA PALACIOS	(Erasmus)
 * ALMUDENA MORENO LOPEZ	(Erasmus)
 * IVAN LOPEZ BROCEÑO (Erasmus)
@@ -76,6 +76,11 @@ Las clases serán semi-presenciales
 ## Grupo GT5
 * [Alejandro Sánchez](https://github.com/alexs2900)
 * [Álvaro Mariscal](https://github.com/alvaro0308)
+
+## Grupo GT6
+* [Roxana Nicoleta](https://github.com/amayorga27)
+* [Juan Carlos Manzanares](https://github.com/Juancams)  
+* [Marina Gil Pensado](https://github.com/marinagilpen)
 
 # Autor
 
