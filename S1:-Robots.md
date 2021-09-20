@@ -203,6 +203,9 @@ En la asignatura de Mecatrónica nos centraremos en los **robots terrestres**. S
 * **Espacio de trabajo**: El conjunto de puntos del entorno donde llega el efector final de un robot manipulador. Es el volúmen donde el robot puede realizar su trabajo
 * **Eslabones**: Elementos rígidos unidos mediante articulaciones. Son los elementos fundamentales de las estructuras de los robots manipuladores
 * **Articulaciones**: Elementos de unión entre los eslabones, que permiten su movimiento relativo
+  * **Prismáticas** (o lineales): (1 GDL) Desplazamiento lineal entre los eslabones
+  * **Rotacionales** (1 GDL): Rotación relativa entre dos eslabones
+  * **Tornillo** (1 GDL): Articulación lineal con mecanismo de tornillo 
 * **Grados de libertad: GDL**: En general, son las variables independientes necesarias para la localización
 * **GDL de un sólido rígido**: Número mínimo de coordenadas independientes que se necesitan para su localización en ese espacio
 * **GDL del espacio de trabajo**: Si está en un plano son 3. Si está en el espacio son 6
