@@ -53,8 +53,6 @@ Las **herramientas** que usaremos serán el [navegador Firefox](https://www.mozi
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L01/herramientas-01.png)
 
------------
-
 ## Instalando Git
 
 Para manejar los **repositorios** tenemos que tener **instalada** la herramienta [Git](https://es.wikipedia.org/wiki/Git). Comprueba primero si ya la tienes instalada (seguramente ya la hayas usado en otras prácticas). Abre un **terminal de comandos** (en Linux, Mac o Windows) y escribe ```git --version```:
@@ -75,6 +73,8 @@ sudo apt install git
 ```
 
 Una vez instalado en tu ordenador, realiza la prueba incial: Ejecuta otra vez el comando ```git --version``` para asegurarnos que está funcionando
+
+-----------
 
 ## Configurando git
 
