@@ -109,7 +109,7 @@ Es un IDE que está **muy extendido**, y lo usan **muchos desarrolladores**, por
 
 * Entra en la [página principal de VSCODE](https://code.visualstudio.com/)
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-01.png)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L01/VScode-01.png)
 
 * **Descárgate** el Ejecutable para tu plataforma
 * **Instala** el entorno
