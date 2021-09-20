@@ -45,8 +45,8 @@ Las clases serán semi-presenciales
 * JHON ALEJANDRO DELGADO LASPRILLA ([JhonDL](https://github.com/JhonDL))
 * MARIA MARCOS HIDALGO	([mariamhidalgo](https://github.com/mariamhidalgo))  
 * JAVIER MARTINEZ MADRUGA ([jmrtzma](https://github.com/jmrtzma))  
+* ALVARO MARISCAL AVILA ([alvaro0308](https://github.com/alvaro0308))  
 * MARINA GIL PENSADO	
-* ALVARO MARISCAL AVILA
 * CARLOTA VERA PALACIOS	(Erasmus)
 * ALMUDENA MORENO LOPEZ	(Erasmus)
 * IVAN LOPEZ BROCEÑO (Erasmus)
