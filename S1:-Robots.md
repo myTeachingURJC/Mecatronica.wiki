@@ -189,7 +189,15 @@ En la asignatura de Mecatrónica nos centraremos en los **robots terrestres**. S
 
 # Resumen
 
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S01/Intro-04.png)
+
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S01/Clasificacion-robots-resumen-02.png)
+
+* **Entorno**: Lugar que rodea al robot, y donde desarrolla sus actividades
+* **Sensores**: Elementos que captan los **estímulos** del entorno y los entregan al **procesador**
+* **Actuadores**: Elementos que generan una **acción** sobre el entorno, lo que provoca la respuesta del robot
+* **Procesador**: Circuito de procesamiento de la información. Genera como salidas señales para el control de los actuadores, a partir de la información recibida por sus entradas, provenientes de los sensores
+
 
 # Tiempo para proyecto
 
