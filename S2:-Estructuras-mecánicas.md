@@ -1,4 +1,4 @@
-![]()  
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/Portada/Portada.png)  
 
 # Sesión 2: Estructuras mecánicas
 
