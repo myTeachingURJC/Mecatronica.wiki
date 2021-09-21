@@ -25,11 +25,11 @@
 * [Historial de aportaciones](#historial-de-aportaciones-commits)  
 * [Un segundo commit](#un-segundo-commit)  
 * [Sincronizando los repositorios la primera vez](#sincronizando-los-repositorios-la-primera-vez)  
+* [Sincronizando los repositorios](#sincronizando-los-repositorios)  
 
 -----------
    
  
-  * [Sincronizando los repositorios](#sincronizando-los-repositorios)  
   * [Descartando cambios](#descartando-cambios)  
   * [Añadiendo ficheros al proyecto](#a%C3%B1adiendo-ficheros-al-proyecto)  
     * [Copiando archivos a nuestra carpeta de proyecto](#copiando-archivos-a-nuestra-carpeta-de-proyecto)  
@@ -344,17 +344,17 @@ Aparece el **comentario** del último commit. En la otra parte señalada vemos q
 
 ¡Ya sabemos cómo subir nuestras contribuciones al repositorio de github!!
 
------------
-
 ### Sincronizando los repositorios
 
 Una vez que ya estamos autenticados, VSCode recordará nuestras credenciales y el proceso es más rápido. Para comprender el proceso completo, haremos un **tercer cambio**, añadiendo más texto al fichero README.md. Luego haremos el **commit** y finalmente el **push**. Se muestra en esta **animación**:
 
- ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-19-push2-01.gif)
+ ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L01/VSCode-github-36.gif)
 
 El proceso es muy rápido. La grabación del fichero se ha hecho con el atajo **Ctrl-S**. Así es como ha quedado nuestro proyecto:
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-19-push2-02.png)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L01/VSCode-github-37.png)
+
+-----------
 
 ### Descartando cambios
 
