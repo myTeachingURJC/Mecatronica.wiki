@@ -54,6 +54,8 @@ TODO
 * Latón: baja fricción
 * Tubos de latón como ejes
 * Rodamientos
+* Eje: tornillos
+* Fijación: Tuercas/Tuercas autoblocantes/Tuercas de plástico
 
 
 
