@@ -32,13 +32,9 @@
     * [Añadiendo el fichero al repositorio (commit)](#a%C3%B1adiendo-el-fichero-al-repositorio-commit)  
     * [Añadiendo un fichero de texto desde vscode](#a%C3%B1adiendo-un-fichero-de-texto-desde-vscode)  
     * [Eliminando ficheros del repositorio](#eliminando-ficheros-del-repositorio)  
-
+* [¡A practicar!](#a-practicar)
 -----------
    
-  
-    
-  
-* [Actividades NO guiadas](#actividades-no-guiadas)  
   * [Ejercicio 1](#ejercicio-1)
   * [Ejercicio 2](#ejercicio-2)
   * [Ejercicio 3](#ejercicio-3)
