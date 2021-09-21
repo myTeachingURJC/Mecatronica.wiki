@@ -31,11 +31,13 @@
     * [Copiando archivos a nuestra carpeta de proyecto](#copiando-archivos-a-nuestra-carpeta-de-proyecto)  
     * [Añadiendo el fichero al repositorio (commit)](#a%C3%B1adiendo-el-fichero-al-repositorio-commit)  
     * [Añadiendo un fichero de texto desde vscode](#a%C3%B1adiendo-un-fichero-de-texto-desde-vscode)  
+    * [Eliminando ficheros del repositorio](#eliminando-ficheros-del-repositorio)  
+
 -----------
    
   
     
-  * [Eliminando ficheros del repositorio](#eliminando-ficheros-del-repositorio)  
+  
 * [Actividades NO guiadas](#actividades-no-guiadas)  
   * [Ejercicio 1](#ejercicio-1)
   * [Ejercicio 2](#ejercicio-2)
@@ -444,8 +446,6 @@ Ahora lo incluimos en el **repositorio** siguiendo exactamente el mismo flujo de
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L01/VSCode-github-55.png)
 
------------
-
 ### Eliminando ficheros del repositorio
 
 La **eliminación** de ficheros del repositorio se trata exactametne igual que cuando se añaden o se modifican. **Una eliminación es un cambio**: un fichero que en la versión anterior estaba y que en la nueva NO. Como cualquier cambio, tendremos que aceptarlo, hacer el **commit** y luego el **push**
@@ -477,6 +477,9 @@ Como cualquier otro cambio, lo **aceptamos** dándole al +, por lo que pasa a la
 Tras el commit hacemos un push, para **sincronizar los repositorios**. Nuestro fichero **ha desaparecido**, tanto del repositorio local como del remoto. En el **repositorio remoto** vemos el comentario del último commit:
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L01/VSCode-github-62.png)
+
+
+-----------
 
 ## Actividades NO guiadas
 
