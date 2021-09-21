@@ -150,15 +150,11 @@ Vamos a aprender a gestionar nuestro repositorio de pruebas desde el VSCode. Lo 
 
 El repositorio **Mecatronica-TEST** está alojado en github, en un servidor **remoto** situado en algún lugar de internet. Para poder trabajar necesitamos tenerlo en nuestra **máquina local**. Por ello, la primera operación que hacemos se llama **CLONAR**: Bajar el repositorio del **ordenador remoto** y hacer una **copia local**, en **mi máquina**. Esta es una operación que se hace **sólo la primera vez**. Una vez clonado no habrá que volver a hacerlo (salvo que cambiemos de máquina local en la que trabajar)
 
-Para clonar el respositorio **necesitamos obtener su URL**. Desde el **navegador**, Nos vamos a la **página principal del repositorio**, que en mi caso sería esta:
+Para clonar el respositorio **necesitamos obtener su URL**. Desde el **navegador**, Nos vamos a la **página principal del repositorio**, pinchamos en el botón verde que pone **CODE** y pulsamos en el icono de **Copiar**
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L01/VSCode-github-01.png)
 
 (**NOTA**. Asegúrate que es TU REPOSITORIO!!  ¡¡NO CLONES EL MIO!! No hay nada que te impida clonarte mi repo, o el de otro estudiante, pero como NO es tu repositorio, NO tendrás permisos para subir ficheros)
-
-Pinchamos en el botón verde que pone **CODE** y pulsamos en el icono de **Copiar**
-
-![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L01/VSCode-github-01.png)
 
 La **URL** de nuestro repo se queda **copiada**
 
