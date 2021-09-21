@@ -19,10 +19,11 @@
 * [Instalando VSCode](#instalando-vscode)  
 * [Creando el repositorio de Prueba](#creando-el-repositorio-de-prueba)  
 * [VSCode y Github](#vscode-y-github)  
+* [Clonando el repositorio](#clonando-el-repositorio)  
 
 -----------
 
-  * [Clonando el repositorio](#clonando-el-repositorio)  
+  
   * [Haciendo una modificación](#haciendo-una-modificaci%C3%B3n)  
   * [Guardando el cambio en el repositorio local (Commit)](#guardando-el-cambio-en-el-repositorio-local-commit)  
   * [Historial de aportaciones](#historial-de-aportaciones-commits)  
