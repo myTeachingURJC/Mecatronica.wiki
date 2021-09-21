@@ -28,10 +28,10 @@
   * [Sincronizando los repositorios](#sincronizando-los-repositorios)  
   * [Descartando cambios](#descartando-cambios)  
   * [Añadiendo ficheros al proyecto](#a%C3%B1adiendo-ficheros-al-proyecto)  
-
+    * [Copiando archivos a nuestra carpeta de proyecto](#copiando-archivos-a-nuestra-carpeta-de-proyecto)  
 -----------
    
-    * [Copiando archivos a nuestra carpeta de proyecto](#copiando-archivos-a-nuestra-carpeta-de-proyecto)  
+   
     * [Añadiendo el fichero al repositorio (commit)](#a%C3%B1adiendo-el-fichero-al-repositorio-commit)  
     * [Añadiendo un fichero de texto desde vscode](#a%C3%B1adiendo-un-fichero-de-texto-desde-vscode)  
   * [Eliminando ficheros del repositorio](#eliminando-ficheros-del-repositorio)  
@@ -379,35 +379,31 @@ El **proyecto** que estamos haciendo se llama **Mecatronica-TEST**, que es el no
 
 Para **añadir ficheros** a nuestro proyecto primero hay que **crearlos** desde el propio VSCode o bien **copiarlos** desde otra carpeta de nuestro ordenador. Después hay que realizar un **commit**
 
------------
-
 #### Copiando archivos a nuestra carpeta de proyecto
 
 **Accedemos** a nuestra **carpeta del proyecto en el sistema** muy fácilmente seleccionando un archivo o carpeta en VSCode y dando a la opción **Open Containing Folder** que aparece al darle al botón derecho del ratón. Por ejemplo, nos ponemos encima de la carpeta P0 y le damos al botón derecho del ratón:
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-20-adding-01.png)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L01/VSCode-github-42.png)
 
 Al pinchar en **Open Containing Folder** se nos abre el navegador de archivos de nuestro sistema en el directorio que contiene a esa carpeta:
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-20-adding-02.png)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L01/VSCode-github-43.png)
 
-Ahora podemos navegar entre las carpetas con normalidad. Nos metemos dentro de **P0**:
+Descarga este fichero [logo-urjc.png](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/Logo-urjc.png) y cópialo (en mi caso se encuentra en la carpeta de Downloads)
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-20-adding-03.png)
-
-y copiamos ahí el fichero [logo-urjc.png](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/Logo-urjc.png) que hemos descargado previamente y que se encuentra en la carpeta de **descargas**:
-
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-20-adding-04.gif)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L01/VSCode-github-44.gif)
 
 Nos vamos al VSCode y ahí podemos ver el **nuevo fichero**:
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-20-adding-05.png)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L01/VSCode-github-45.png)
 
 Aparece en **color verde**. Significa que es un **fichero nuevo**, que está en la carpeta del proyecto pero que **NO está guardado en el repositorio**. En su parte derecha vemos que tiene la **letra U** (Untracked). Significa que no se le está haciendo un seguimiento a este fichero, porque no es está en repositorio. Es decir, que no hay control de versiones
 
 Es un **archivo de imagen**. VSCode nos permite verlo. Si pinchamos en el fichero se **visualiza la imagen** en la parte de la derecha:
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-20-adding-06.png)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L01/VSCode-github-46.png)
+
+-----------
 
 #### Añadiendo el fichero al repositorio (commit)
 
