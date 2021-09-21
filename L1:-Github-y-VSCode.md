@@ -478,8 +478,6 @@ Tras el commit hacemos un push, para **sincronizar los repositorios**. Nuestro f
 
 Para manejar **VSCode** y **Github** con solturas necesitas "horas de vuelo". La única forma de interiorizar el **flujo de trabajo** y aprender a usar las herramientas es **practicando**. No hay otro secreto. Cuanto más practiques mejor. Además de los ejercicios propuestos, te recomiendo que te crees **tus propios repositorios** para practicar. Haz tus propios proyectos y súbelos a github. Practica con ellos usando VSCode
 
------------
-
 ### Ejercicio 1
 
 * a) Crea los ficheros de texto **prueba1.txt**, **prueba2.txt**, **prueba3.txt** y **prueba4.txt** desde el VSCode. Mete en cada uno de ellos un texto cualquiera, de la longitud que quieras
@@ -498,12 +496,12 @@ Sube estas dos imágenes al repositorio, cada una con su propio commit:
 ### Ejercicio 3
 
 * a) Elimina el fichero prueba4.txt del repositorio, que añadiste en el ejercicio 1. Haz un commit con este cambio
-* b) **Mover un fichero** de una carpeta a otra implica dos operaciones: una de **eliminación** y otra de **añadir un fichero nuevo**. Mueve los ficheros **prueba1.txt**, **prueba2.txt** y **prueba3.txt** a la **carpeta Prueba** que deberás crear dentro de P0. Haz un commit con todos los cambios del apartado b
-  * Consejo: Crea primero el directorio Prueba (Los directorios sueltos, sin ficheros dentro, no son elementos que se puedan subir al repositorio). Mueve los ficheos al nuevo directorio, desde el navegador de archivos. Acepta los cambios en VSCode, haz el commit y luego el push
+* b) **Mover un fichero** de una carpeta a otra implica dos operaciones: una de **eliminación** y otra de **añadir un fichero nuevo**. Mueve los ficheros **prueba1.txt**, **prueba2.txt** y **prueba3.txt** a la **carpeta Prueba** que deberás crear. Haz un commit con todos los cambios del apartado b
+  * **Consejo**: Crea primero el directorio Prueba (Los directorios sueltos, sin ficheros dentro, no son elementos que se puedan subir al repositorio). Mueve los ficheos al nuevo directorio, desde el navegador de archivos. Acepta los cambios en VSCode, haz el commit y luego el push
 
 ### Ejercicio 4
 
-* a) Añade en el fichero README.md de la carpeta P0 la siguiente línea al final:
+* a) Añade en el fichero README.md la siguiente línea al final:
 
 ```
 ![](Ejercicio2-img1.gif)
@@ -518,11 +516,9 @@ Sube estas dos imágenes al repositorio, cada una con su propio commit:
 
 - [ ] Instalar **Git**
 - [ ] Instalar **VSCode**
-- [ ] Crearte **cuenta** en Github
-- [ ] Enviar por la entrega de **Aula virtual** la URL de tu **usuario de github** (Ej. https://github.com/Obijuan )
-- [ ] Crearte el repositorio **2020-2021-LTAW-Practicas** (A partir de [este repositorio plantilla](https://github.com/myTeachingURJC/2020-2021-LTAW-Practicas) )
-- [ ] Hacer las actividades guiadas de la sesión, para aprender
-- [ ] Hacer las actividades NO guiadas (Ejercicios) para practicar
+- [ ] Crearte el repositorio **Mecatronica-TEST** 
+- [ ] Hacer as actividades guiadas de la sesión, para aprender
+- [ ] Hacer los ejercicios para practicar
 
 ## Conclusiones
 
@@ -550,12 +546,5 @@ Tras esta sesión deberías **saber hacer** lo siguiente desde **VSCode** en tu 
 * [Escuela Técnica Superior de Ingeniería de Telecomunicaciones (URJC)](https://www.urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones/content/etsit-escuela-tecnica-superior-de-ingenieria-de-telecomunicacion)
 
 
-------------------------
-* Un paseo por github (PNE/LTAW)
-* Instalación de VSCode
-* Manejo de github a través de VSCode
-* Repositorio de objetos-2D (svg) (Duda)
-* Deben crear el repo de trabajo (pensar)
-* Manejo de la wiki (Markdown)
-* [LTAW](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/L1:-Practica-0)
+
 
