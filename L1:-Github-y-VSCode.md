@@ -20,11 +20,10 @@
 * [Creando el repositorio de Prueba](#creando-el-repositorio-de-prueba)  
 * [VSCode y Github](#vscode-y-github)  
 * [Clonando el repositorio](#clonando-el-repositorio)  
+* [Haciendo una modificación](#haciendo-una-modificaci%C3%B3n)  
 
 -----------
-
   
-  * [Haciendo una modificación](#haciendo-una-modificaci%C3%B3n)  
   * [Guardando el cambio en el repositorio local (Commit)](#guardando-el-cambio-en-el-repositorio-local-commit)  
   * [Historial de aportaciones](#historial-de-aportaciones-commits)  
   * [Un segundo commit](#un-segundo-commit)  
@@ -186,7 +185,7 @@ Se **baja el contenido del repositorio** y se guarda en la carpeta que le has in
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L01/VSCode-github-08.png)
 
-Ahora nos pregunta si confiamos en los autores de ese repositorio. Por supuesto que sí, porque lo has creado tu 😀️. Pincha en **Yes, I trust the authors...."
+Ahora nos pregunta si confiamos en los autores de ese repositorio. Por supuesto que sí, porque lo has creado tu 😀️. Pincha en **Yes, I trust the authors....**
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L01/VSCode-github-09.png)
 
@@ -194,35 +193,31 @@ Ahora nos pregunta si confiamos en los autores de ese repositorio. Por supuesto 
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L01/VSCode-github-10.png)
 
------------
-
 ### Haciendo una modificación
 
-Es importante tener en la cabeza que ahora **tenemos 2 repositorios**: uno está en github (en la nube), que llamamos **repositorio remoto** y el otro está en nuestra **máquina local**. Los cambios que hagamos desde VSCode nos afectan a lo que tenemos en nuestra máquina local, pero **NO** al repositorio remoto
+Es importante tener en la cabeza que ahora **tenemos 2 repositorios**: uno está en github (en la nube), que llamamos **repositorio remoto** y el otro está en nuestra **máquina local**. Los cambios que hagamos desde VSCode nos afectan a lo que tenemos en nuestra **máquina local**, pero **NO** al repositorio remoto
 
-Vamos a hacer nuestros **primeros cambios** en el proyecto local. Desplegamos la **carepta P0** y pinchamos en el fichero **README.md** para que se nos abra en la parte derecha del VSCode:
+Vamos a hacer nuestros **primeros cambios** en el proyecto local. Pinchamos en el fichero **README.md** para que se nos abra en la parte derecha del VSCode, y escribimos una línea de texto. Por ejemplo "Probando el VSCode..."
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-15-commit.png)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L01/VSCode-github-11.png)
 
-Ahora escribimos una línea de texto, por ejemplo "Probando el VSCode..."
+Vemos lo que ha ocurrido. En la parte superior izquierda nos aparece un "1" en azul. Esto nos está indicando que hay un fichero modificado, que NO SE HA GUARDADO. En la derecha del README.md vemos un punto blanco: lo mismo, nos indica que este fichero está **SIN GRABAR** a fichero
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-15-commit-2.png)
-
-Vemos lo que ha ocurrido. En la parte superior izquierda nos aparece un "1" en azul. Esto nos está indicando que hay un fichero modificado, que NO SE HA GUARDADO. En la derecha del README.md vemos un punto blanco: lo mismo, nos indica que este fichero está SIN GRABAR a fichero
-
-En la parte izquierda del texto que hemos introducido nos aparecen una **línea vertical en verde**. Esto nos indica que las líneas 3 y 4 son **elementos nuevos** que **NO estan** en la versión anterior del fichero README.md. Es decir, nos indica los CAMBIOS con respecto a la versión anterior que teníamos en nuestro **repositorio local**
+En la parte izquierda del texto que hemos introducido nos aparecen una **línea vertical en verde**. Esto nos indica que las líneas 4 y 5 son **elementos nuevos** que **NO estan** en la versión anterior del fichero README.md. Es decir, nos indica los CAMBIOS con respecto a la versión anterior que teníamos en nuestro **repositorio local**
 
 Ahora grabamos el fichero, bien desde la opción **File/Save** o bien pulsando el atajo **Ctrl-S** (modo pro). Al hacerlo vemos los siguientes cambios:
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-15-commit-3.png)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L01/VSCode-github-12.png)
 
 La **línea vertical verde** sigue estando: nos indica que esas dos líneas son nuevas, y que no estaban en la versión anterior. Las hemos añadido (igual que antes). Las notificaciones anteriores han desaparecido porque ahora ya **no hay ningún archivo sin grabar**
 
-Aparece una notificación nueva en la parte izquierda ("1"). Esto nos indica que hay **1 fichero modificado** con respecto a la versión anterior. El fichero **README.md** ha cambiado a color naranja: significa que este fichero está modificado. También se indica con la **letra M** en su parte derecha. El nombre de la **carpeta P0** también está en naranja: significa que contiene un fichero que se ha modificado
+Aparece una notificación nueva en la parte izquierda ("1"). Esto nos indica que hay **1 fichero modificado** con respecto a la versión anterior. El fichero **README.md** ha cambiado a color naranja: significa que este fichero está modificado. También se indica con la **letra M** en su parte derecha
 
-Pinchamos en el icono que tiene la notificación, en la parte izquierda (SOURCE CONTROL). Aquí nos aparecen ahora s**ólo los ficheros con los cambios** con respecto a la versión anterior. No vemos el resto de fichero, sólo los modificados. En este caso sólo hay 1 modificado: README.md
+Pinchamos en el icono que tiene la notificación, en la parte izquierda (SOURCE CONTROL). Aquí nos aparecen ahora **sólo los ficheros con los cambios** con respecto a la versión anterior. No vemos el resto de fichero, sólo los modificados. En este caso sólo hay 1 modificado: README.md
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-15-commit-4.png)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L01/VSCode-github-13.png)
+
+-----------
 
 ### Guardando el cambio en el repositorio local (commit)
 
