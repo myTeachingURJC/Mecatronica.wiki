@@ -40,6 +40,8 @@ https://es.slideshare.net/tomtem/equipping-the-mearm-open-source-robot-arm-with-
 ## URLS
 * My 3D parts: https://github.com/Obijuan/3D-parts/wiki
 
+* Pinza portaacreditaciones: https://github.com/Obijuan/3D-parts/wiki/Pinza-rob%C3%B3tica-porta-acreditaciones
+
 
 
 
