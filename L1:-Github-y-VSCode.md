@@ -26,11 +26,12 @@
 * [Un segundo commit](#un-segundo-commit)  
 * [Sincronizando los repositorios la primera vez](#sincronizando-los-repositorios-la-primera-vez)  
 * [Sincronizando los repositorios](#sincronizando-los-repositorios)  
+* [Descartando cambios](#descartando-cambios)  
 
 -----------
    
  
-  * [Descartando cambios](#descartando-cambios)  
+
   * [Añadiendo ficheros al proyecto](#a%C3%B1adiendo-ficheros-al-proyecto)  
     * [Copiando archivos a nuestra carpeta de proyecto](#copiando-archivos-a-nuestra-carpeta-de-proyecto)  
     * [Añadiendo el fichero al repositorio (commit)](#a%C3%B1adiendo-el-fichero-al-repositorio-commit)  
@@ -354,32 +355,27 @@ El proceso es muy rápido. La grabación del fichero se ha hecho con el atajo **
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L01/VSCode-github-37.png)
 
------------
-
 ### Descartando cambios
 
 Cada vez que **modificamos** alguno de los ficheros del proyecto nos cambiará a color naranja y tendrá la letra M en su derecha. Estos cambios podemos aceptarlos como ya sabemos y haciendo luego el **commit**, o bien los podemos **rechazar**, volviendo a la versión anterior
 
 Añadimos otro cambio al fichero README.md 
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-19-push2-03.png)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L01/VSCode-github-38.png)
 
-Lo guardamos
+Lo guardamos. Entramos en el **Source Control** y localizamos la opción de **rechazar** el cambio: Es una flecha hacia atrás que está a la derecha del README.md:
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-19-push2-04.png)
-
-Entramos en el **Source Control** y localizamos la opción de **rechazar** el cambio: Es una flecha hacia atrás que está a la derecha del README.md:
-
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-19-push2-06.png)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L01/VSCode-github-39.png)
 
 Hacemos click. Nos aparece un mensaje de confirmación
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-19-push2-07.png)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L01/VSCode-github-40.png)
 
 Pulsamos en **Discard changes**. Y volvemos al estado anterior. Ahora nos diche que NO hay cambios. Es decir, que estamos en la última versión
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-19-push2-08.png)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L01/VSCode-github-41.png)
 
+-----------
 
 ### Añadiendo ficheros al proyecto
 
