@@ -30,11 +30,11 @@ Este es el **modelo alhámbrico**. La articulación se ha reducido a un único p
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/cadena-art-x1-link-x2-1.png)
 
-En esta **animación** se muestra el movimento entre los eslabones, suponiendo que el eslabón izquierdo está **fijado al plano**
+En esta **animación** se muestra el movimento entre los eslabones, suponiendo que el eslabón izquierdo está **fijado al plano**. La articulación puede ser **pasiva** (no actuada) o **activa** (Hay un actuador que fija el ángulo) 
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/Art-x1-link-x2-1.gif)
 
-La articulación puede ser **pasiva** (no actuada) o **activa** (Hay un actuador que fija el ángulo). Veremos ejemplos de implementación de este mecanismo
+Se trata de un mecanismo muy sencillo, pero... ¿Cómo lo construimos?
 
 #### Implementación pasiva
 
