@@ -46,6 +46,6 @@ https://es.slideshare.net/tomtem/equipping-the-mearm-open-source-robot-arm-with-
 * Pinza mecánica: http://www.iearobotics.com/wiki/index.php?title=Freecad:_Pinza_mecanica
 
 
-
+https://awesomeopensource.com/projects/3d-printing
 
 
