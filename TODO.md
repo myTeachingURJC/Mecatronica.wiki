@@ -43,6 +43,8 @@ https://es.slideshare.net/tomtem/equipping-the-mearm-open-source-robot-arm-with-
 * Pinza portaacreditaciones: https://github.com/Obijuan/3D-parts/wiki/Pinza-rob%C3%B3tica-porta-acreditaciones
 
 
+* Pinza mecánica: http://www.iearobotics.com/wiki/index.php?title=Freecad:_Pinza_mecanica
+
 
 
 
