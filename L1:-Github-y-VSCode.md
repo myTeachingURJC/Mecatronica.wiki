@@ -147,21 +147,21 @@ Vamos a aprender a gestionar nuestro repositorio de pruebas desde el VSCode. Lo 
 
 ### Clonando el repositorio
 
------------
-
-El repositorio **2020-2021-LTAW** está alojado en github, que se encuentra en algún lugar de internet, en una **máquina remota**. Para poder trabajar necesitamos tenerlo en nuestra máquina local. Por ello, la primera operación que hacemos se llama **CLONAR**: Bajar el repositorio del **ordenador remoto** y hacer una **copia local**, en **mi máquina**. Esta es una operación que se hace sólo la primera vez. Una vez clonado no habrá que volver a hacerlo (salvo que cambiemos de máquina local en la que trabajar)
+El repositorio **Mecatronica-TEST** está alojado en github, en un servidor **remoto** situado en algún lugar de internet. Para poder trabajar necesitamos tenerlo en nuestra **máquina local**. Por ello, la primera operación que hacemos se llama **CLONAR**: Bajar el repositorio del **ordenador remoto** y hacer una **copia local**, en **mi máquina**. Esta es una operación que se hace **sólo la primera vez**. Una vez clonado no habrá que volver a hacerlo (salvo que cambiemos de máquina local en la que trabajar)
 
 Para clonar el respositorio **necesitamos obtener su URL**. Desde el **navegador**, Nos vamos a la **página principal del repositorio**, que en mi caso sería esta:
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-05-github-clone-1.png)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L01/VSCode-github-01.png)
 
 (**NOTA**. Asegúrate que es TU REPOSITORIO!!  ¡¡NO CLONES EL MIO!! No hay nada que te impida clonarte mi repo, o el de otro estudiante, pero como NO es tu repositorio, NO tendrás permisos para subir ficheros)
 
-y pinchamos en el botón verde que pone **CODE**:
+Pinchamos en el botón verde que pone **CODE** y pulsamos en el icono de **Copiar**
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-06-github-clone-2.png)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L01/VSCode-github-01.png)
 
-La **URL** de nuestro repo se queda **copiada**.
+La **URL** de nuestro repo se queda **copiada**
+
+-----------
 
 Ahora nos vamos al **VSCode** y pinchamos en el botón de la barra lateral izquierda que dice **Source Control**
 
