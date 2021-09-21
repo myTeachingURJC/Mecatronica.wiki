@@ -38,4 +38,6 @@ La articulación puede ser **pasiva** (no actuada) o **activa** (Hay un actuador
 
 #### Implementación pasiva
 
+Para implementar la **articulación pasiva** necesitamos un **eje** que atraviese los **dos eslabones** por sus extremos de unión. Al eje se le deben añadir unos **topes** para que no se salga
 
+(Dibujo)
