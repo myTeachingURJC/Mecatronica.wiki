@@ -16,3 +16,14 @@ TODO
 
 TODO
 
+## Cadenas cinemáticas
+
+La **estructura mecánica** de los robots manipuladores está formada por **cadenas cinemáticas**, abiertas o cerradas. Estas están a su vez formadas por **eslabones** unidos mediante **articulaciones**
+
+Las articulaciones que usaremos en nuestros diseños serán **rotacionales**, que son las más comunes
+
+### Configuración mínima: dos eslabones y una articulación
+
+
+
+
