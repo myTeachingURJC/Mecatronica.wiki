@@ -6,6 +6,13 @@
 * Servos de rotación continua:  https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/VIDEO-15:-Servos-de-rotaci%C3%B3n-continua
 * Robots reactivos: https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/VIDEO-16:-Sensores-de-Infrarrojos-(IR)
 
+------------------------
+* Un paseo por github (PNE/LTAW)
+* Repositorio de objetos-2D (svg) (Duda)
+* Deben crear el repo de trabajo (pensar)
+* Manejo de la wiki (Markdown)
+* [LTAW](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/L1:-Practica-0)
+
 ## Estructura mecánica
 
 Enseñar estructuras de robots abiertos
