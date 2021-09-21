@@ -19,20 +19,18 @@
 * [Instalando VSCode](#instalando-vscode)  
 * [Creando el repositorio de Prueba](#creando-el-repositorio-de-prueba)  
 * [VSCode y Github](#vscode-y-github)  
-* [Clonando el repositorio](#clonando-el-repositorio)  
-* [Haciendo una modificación](#haciendo-una-modificaci%C3%B3n)  
-* [Guardando el cambio en el repositorio local (Commit)](#guardando-el-cambio-en-el-repositorio-local-commit)  
-* [Historial de aportaciones](#historial-de-aportaciones-commits)  
-* [Un segundo commit](#un-segundo-commit)  
-* [Sincronizando los repositorios la primera vez](#sincronizando-los-repositorios-la-primera-vez)  
-* [Sincronizando los repositorios](#sincronizando-los-repositorios)  
-* [Descartando cambios](#descartando-cambios)  
+  * [Clonando el repositorio](#clonando-el-repositorio)  
+  * [Haciendo una modificación](#haciendo-una-modificaci%C3%B3n)  
+  * [Guardando el cambio en el repositorio local (Commit)](#guardando-el-cambio-en-el-repositorio-local-commit)  
+  * [Historial de aportaciones](#historial-de-aportaciones-commits)  
+  * [Un segundo commit](#un-segundo-commit)  
+  * [Sincronizando los repositorios la primera vez](#sincronizando-los-repositorios-la-primera-vez)  
+  * [Sincronizando los repositorios](#sincronizando-los-repositorios)  
+  * [Descartando cambios](#descartando-cambios)  
+  * [Añadiendo ficheros al proyecto](#a%C3%B1adiendo-ficheros-al-proyecto)  
 
 -----------
    
- 
-
-  * [Añadiendo ficheros al proyecto](#a%C3%B1adiendo-ficheros-al-proyecto)  
     * [Copiando archivos a nuestra carpeta de proyecto](#copiando-archivos-a-nuestra-carpeta-de-proyecto)  
     * [Añadiendo el fichero al repositorio (commit)](#a%C3%B1adiendo-el-fichero-al-repositorio-commit)  
     * [Añadiendo un fichero de texto desde vscode](#a%C3%B1adiendo-un-fichero-de-texto-desde-vscode)  
@@ -375,13 +373,13 @@ Pulsamos en **Discard changes**. Y volvemos al estado anterior. Ahora nos diche 
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L01/VSCode-github-41.png)
 
------------
-
 ### Añadiendo ficheros al proyecto
 
-El **proyecto** que estamos haciendo se llama **2020-2021-LTAW-Practicas**, que es el nombre que tiene el **repositorio en github**. Un proyecto es **una carpeta** almacenada en nuestro disco duro que tiene en su interior **ficheros** y **otras carpetas**
+El **proyecto** que estamos haciendo se llama **Mecatronica-TEST**, que es el nombre que tiene el **repositorio en github**. Un proyecto es **una carpeta** almacenada en nuestro disco duro que tiene en su interior **ficheros** y **otras carpetas**
 
 Para **añadir ficheros** a nuestro proyecto primero hay que **crearlos** desde el propio VSCode o bien **copiarlos** desde otra carpeta de nuestro ordenador. Después hay que realizar un **commit**
+
+-----------
 
 #### Copiando archivos a nuestra carpeta de proyecto
 
