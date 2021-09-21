@@ -37,7 +37,8 @@ https://es.slideshare.net/tomtem/equipping-the-mearm-open-source-robot-arm-with-
 ## Githubs
 * De Antonio Gómez: https://github.com/agomezgar
 
-
+## URLS
+* My 3D parts: https://github.com/Obijuan/3D-parts/wiki
 
 
 
