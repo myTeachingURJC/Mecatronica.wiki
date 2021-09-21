@@ -22,7 +22,7 @@ La **estructura mecánica** de los robots manipuladores está formada por **cade
 
 Las articulaciones que usaremos en nuestros diseños serán **rotacionales**, que son las más comunes
 
-### Configuración mínima: dos eslabones y una articulación
+### Configuración mínima: una articulación
 
 La cadena cinemática más sencilla es la formada únicamente por **dos eslabones** unidos por una articulación. **Sólo puede ser abierta**, ya que si la cerramos se convierte en un único eslabón
 
@@ -51,6 +51,9 @@ TODO
 * Fabricando tu propio prisionero
 * Clemas de electricista
 * Clips como ejes
+* Latón: baja fricción
+* Tubos de latón como ejes
+* Rodamientos
 
 
 
