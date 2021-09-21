@@ -29,10 +29,10 @@
   * [Descartando cambios](#descartando-cambios)  
   * [Añadiendo ficheros al proyecto](#a%C3%B1adiendo-ficheros-al-proyecto)  
     * [Copiando archivos a nuestra carpeta de proyecto](#copiando-archivos-a-nuestra-carpeta-de-proyecto)  
+    * [Añadiendo el fichero al repositorio (commit)](#a%C3%B1adiendo-el-fichero-al-repositorio-commit)  
 -----------
    
-   
-    * [Añadiendo el fichero al repositorio (commit)](#a%C3%B1adiendo-el-fichero-al-repositorio-commit)  
+  
     * [Añadiendo un fichero de texto desde vscode](#a%C3%B1adiendo-un-fichero-de-texto-desde-vscode)  
   * [Eliminando ficheros del repositorio](#eliminando-ficheros-del-repositorio)  
 * [Actividades NO guiadas](#actividades-no-guiadas)  
@@ -403,29 +403,29 @@ Es un **archivo de imagen**. VSCode nos permite verlo. Si pinchamos en el ficher
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L01/VSCode-github-46.png)
 
------------
-
 #### Añadiendo el fichero al repositorio (commit)
 
-Para incluir este fichero en el respositorio hay que seguir el mismo flujo de trabajo que anteriormente: nos vamos a CONTROL SOURCE y pinchamos en el botón de + para aceptar este fichero como una **contribución**:
+Para incluir este fichero en el respositorio hay que seguir el **mismo flujo de trabajo** que anteriormente: nos vamos a CONTROL SOURCE y pinchamos en el botón de + para aceptar este fichero como una **contribución**:
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-20-adding-07.png)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L01/VSCode-github-47.png)
 
 Al hacerlo pasa a la parte superior, para indicar que se va a añadir en el próximo commit. En su derecha aparece una **A**. Esto nos indica que es un fichero que se va a **AÑADIR al repositorio**: antes no estaba
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/blob/main/L01/VScode-20-adding-08.png)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L01/VSCode-github-48.png)
 
 Ahora hacemos el **commit** como ya sabemos: Escribimos un comentario y pulsamos en commit (O le damos al Ctrl-Enter)
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-20-adding-09.png)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L01/VSCode-github-49.png)
 
 Y **sincronizamos** con el repositorio remoto. Una vez terminado, así es como nos queda VSCode:
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-20-adding-10.png)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L01/VSCode-github-50.png)
 
 Desde el navegador vemos que el fichero ya está subido al **repositorio remoto**
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-20-adding-11.png)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L01/VSCode-github-51.png)
+
+-----------
 
 #### Añadiendo un fichero de texto desde VSCode
 
