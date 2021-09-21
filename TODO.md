@@ -24,6 +24,8 @@ https://www.thingiverse.com/thing:360108
 
 http://learn.mearm.com/docs/building-the-mearm-v3/
 
+https://es.slideshare.net/tomtem/equipping-the-mearm-open-source-robot-arm-with-mobile-sensory-and-enhanced-motor-capabilities-to-simulate-the-reception-transport-and-release-of-packages-in-a-warehouse
+
 
 
 
