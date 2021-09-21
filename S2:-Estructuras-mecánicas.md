@@ -38,6 +38,20 @@ La articulación puede ser **pasiva** (no actuada) o **activa** (Hay un actuador
 
 #### Implementación pasiva
 
-Para implementar la **articulación pasiva** necesitamos un **eje** que atraviese los **dos eslabones** por sus extremos de unión. Al eje se le deben añadir unos **topes** para que no se salga
+Para implementar la **articulación pasiva** necesitamos un **eje** que atraviese los **dos eslabones** por sus extremos de unión. Al eje se le añadem unos **topes** en los extremos para que no se salga
 
 (Dibujo)
+
+TODO
+
+* Topes de plástico 
+* Tornillos prisioneros
+* Eje de latón
+* Tope de latón con prisionero
+* Fabricando tu propio prisionero
+* Clemas de electricista
+* Clips como ejes
+
+
+
+
