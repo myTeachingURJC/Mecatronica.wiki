@@ -23,10 +23,10 @@
 * [Haciendo una modificación](#haciendo-una-modificaci%C3%B3n)  
 * [Guardando el cambio en el repositorio local (Commit)](#guardando-el-cambio-en-el-repositorio-local-commit)  
 * [Historial de aportaciones](#historial-de-aportaciones-commits)  
+* [Un segundo commit](#un-segundo-commit)  
 
 -----------
    
-  * [Un segundo commit](#un-segundo-commit)  
   * [Sincronizando los repositorios la primera vez](#sincronizando-los-repositorios-la-primera-vez)  
   * [Sincronizando los repositorios](#sincronizando-los-repositorios)  
   * [Descartando cambios](#descartando-cambios)  
@@ -267,25 +267,25 @@ Si pulsamos por ejemplo en el **commit inicial**, vemos los cambios introducidos
 
 No había ninguna línea (por eso está en rojo la línea 1: no existía) y se han introducido dos líneas de texto, la 1 y la 2
 
------------
-
 ### Un segundo commit
 
-Para seguir practicando, vamos a hace un segundo cambio, en el mismo fichero: READM.md de la práctica P0. Lo editamos y añadimos otra línea más líneas de texto:
+Para seguir practicando, vamos a hace un segundo cambio, en el mismo fichero: READM.md. Lo editamos y añadimos otra línea de texto adicional:
 
 ```
-***********************
-**  Mi segundo cambio....
-*************************
+==========================
+Mi segundo cambio....
+==========================
 ```
 
 Lo guardamos y hacemos el commit. En esta **animación** se muestra el proceso completo:
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-17-commit2-1.gif)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L01/VSCode-github-23.gif)
 
 Tras los cambios esto es lo que veremos en la ventana. En la parte inferior, en el historial, vemos que aparece el comentario de este último commit:
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-17-commit2-2.png)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L01/VSCode-github-24.png)
+
+-----------
 
 ### Sincronizando los repositorios la primera vez
 
