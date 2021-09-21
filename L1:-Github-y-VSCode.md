@@ -478,14 +478,11 @@ Tras el commit hacemos un push, para **sincronizar los repositorios**. Nuestro f
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L01/VSCode-github-62.png)
 
+## ¡A Practicar!
+
+Para manejar **VSCode** y **Github** con solturas necesitas "horas de vuelo". La única forma de interiorizar el **flujo de trabajo** y aprender a usar las herramientas es **practicando**. No hay otro secreto. Cuanto más practiques mejor. Además de los ejercicios propuestos, te recomiendo que te crees **tus propios repositorios** para practicar. Haz tus propios proyectos y súbelos a github. Practica con ellos usando VSCode
 
 -----------
-
-## Actividades NO guiadas
-
-Para manejar **VSCode** y **Github** con solturas necesitas "horas de vuelo". La única forma de interiorizar el **flujo de trabajo** y aprender a usar las herramientas es **practicando**. No hay otro secreto. Cuanto más practiques mejor. Además de los ejercicios de esta asignatura, te recomiendo que te crees **tus propios repositorios** para practicar. Haz tus propios proyectos y súbelos a github. Practica con ellos usando VSCode
-
-Estos ejercicios hazlos dentro de la **carpeta P0** de tu repositorio **2020-2021-LTAW-PRACTICAS**
 
 ### Ejercicio 1
 
