@@ -22,11 +22,10 @@
 * [Clonando el repositorio](#clonando-el-repositorio)  
 * [Haciendo una modificación](#haciendo-una-modificaci%C3%B3n)  
 * [Guardando el cambio en el repositorio local (Commit)](#guardando-el-cambio-en-el-repositorio-local-commit)  
+* [Historial de aportaciones](#historial-de-aportaciones-commits)  
 
 -----------
-  
-  
-  * [Historial de aportaciones](#historial-de-aportaciones-commits)  
+   
   * [Un segundo commit](#un-segundo-commit)  
   * [Sincronizando los repositorios la primera vez](#sincronizando-los-repositorios-la-primera-vez)  
   * [Sincronizando los repositorios](#sincronizando-los-repositorios)  
@@ -248,27 +247,27 @@ Si nos fijamos en la parte inferior izquierda, ha aparecido un símbolo nuevo qu
 
 Podemos trabajar en local todo lo que queramos, añadiendo los commits necesarios. De vez en cuando, o al final de nuestra jornada de trabajo, será cuando **sincronicemos** y lo **subimos todo al repositorio remoto**. Yo normalmente por cada commit realizado en local lo subo también al directorio en remoto. Me gusta tenerlo en remoto para no perderlo (por si se me pierde el portátil o me falla el disco duro). Pero esto ya es elección de cada uno
 
------------
-
 ### Historial de aportaciones (commits)
 
-Lo potente de trabajar con los repositorios es que poder **ver la historia completa de cada fichero** de nuestro proyecto, desde que fue creado hasta la versión actual. Como acabamos de hacer un cambio, vamos a echar un vistazo a su historia. Seleccioamos el fichero **READM.md** de la **práctica P0** y en la parte inferior desplegamos la opción que pone **TIMELINE**
+Lo potente de trabajar con los repositorios es que poder **ver la historia completa de cada fichero** de nuestro proyecto, desde que fue creado hasta la versión actual. Como acabamos de hacer un cambio, vamos a echar un vistazo a su historia. Seleccioamos el fichero **READM.md** y en la parte inferior desplegamos la opción que pone **TIMELINE**
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-16-log-1.png)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L01/VSCode-github-19.png)
 
 Vemos los comentarios de los cambios introducidos, ordenados de más antiguo a más reciente, estando el más antiguo en la parte inferior. El fichero fue creado en el commit que tiene por comentario **initial commit** y luego fue modificado en **Mi primera modificación de un fichero**. Si pasamos el ratón por encima nos aparece más información sobre el commit en cuestión:
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-16-log-2.png)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L01/VSCode-github-20.png)
 
-Y si hacemos click en el commit en cuestión, en la parte derecha del VSCode se muestran los cambios: En la izquierda se encuentra el **fichero ANTES** de haber realizado el **Commit**, y en la derecha el **cambio introducido** por ese commit:
+Y si hacemos click en el commit, en la parte derecha del VSCode se muestran los cambios: En la izquierda se encuentra el **fichero ANTES** de haber realizado el **Commit**, y en la derecha el **cambio introducido** por ese commit:
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-16-log-3.png)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L01/VSCode-github-21.png)
 
 Si pulsamos por ejemplo en el **commit inicial**, vemos los cambios introducidos:
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-16-log-4.png)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L01/VSCode-github-22.png)
 
 No había ninguna línea (por eso está en rojo la línea 1: no existía) y se han introducido dos líneas de texto, la 1 y la 2
+
+-----------
 
 ### Un segundo commit
 
