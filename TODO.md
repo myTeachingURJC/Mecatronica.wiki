@@ -22,6 +22,8 @@ https://www.thingiverse.com/thing:248009
 
 https://www.thingiverse.com/thing:360108
 
+http://learn.mearm.com/docs/building-the-mearm-v3/
+
 
 
 
