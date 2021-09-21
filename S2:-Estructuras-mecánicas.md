@@ -24,6 +24,6 @@ Las articulaciones que usaremos en nuestros diseños serán **rotacionales**, qu
 
 ### Configuración mínima: dos eslabones y una articulación
 
-
+La cadena cinemática más sencilla es la formada únicamente por **dos eslabones** unidos por una articulación. **Sólo puede ser abierta**, ya que si la cerramos se convierte en un único eslabón
 
 
