@@ -47,8 +47,10 @@ En la **vista superior** se puede ver el eje. Debe existir una cierta **holgura*
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/articulacion-1-2.png)
 
 
-TODO
 
+
+TODO
+* Implementación del eje: Un objeto cilíndrico
 * Tornillos prisioneros
 * Eje de latón
 * Tope de latón con prisionero
