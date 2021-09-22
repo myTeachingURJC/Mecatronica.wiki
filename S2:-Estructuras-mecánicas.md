@@ -29,7 +29,7 @@ La cadena cinemática más sencilla es la formada únicamente por **dos eslabone
 
 Las articulaciones puedes ser **pasivas** (no actuadas) o **activas** (Hay un actuador que fija el ángulo)
 
-### Modelo alhámbrico
+### Modelo alámbrico
 
 En el **modelo alhámbrico** las articulaciones se reducen a un punto y los eslabones a rectas. En ángulo entre ellos es φ. Esta configuración sólo tiene 1 GDL
 
