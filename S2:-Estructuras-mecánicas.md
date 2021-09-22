@@ -26,13 +26,15 @@ Las articulaciones que usaremos en nuestros diseños serán **rotacionales**, qu
 
 La cadena cinemática más sencilla es la formada únicamente por **dos eslabones** unidos por **una articulación**. Esta configuración **Sólo puede ser abierta**, ya que si la cerramos se convierte en un único eslabón
 
+Las articulaciones puedes ser **pasivas** (no actuadas) o **activas** (Hay un actuador que fija el ángulo)
+
 ### Modelo alhámbrico
 
 En el **modelo alhámbrico** las articulaciones se reducen a un punto y los eslabones a rectas. En ángulo entre ellos es φ. Esta configuración sólo tiene 1 GDL
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/cadena-art-x1-link-x2-1.png)
 
-En esta **animación** se muestra el movimento entre los eslabones, suponiendo que el eslabón izquierdo está **fijado al plano**. La articulación puede ser **pasiva** (no actuada) o **activa** (Hay un actuador que fija el ángulo) 
+En esta **animación** se muestra el movimento entre los eslabones, suponiendo que el eslabón izquierdo está **fijado al plano**
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/Art-x1-link-x2-1.gif)
 
