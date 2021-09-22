@@ -46,10 +46,16 @@ En la **vista superior** se puede ver el eje. Debe existir una cierta **holgura*
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/articulacion-1-2.png)
 
+Para el **eje** vale cualquier pieza **cilíndrica**, que tenga la suficiente robustez: tubos, varillas, tornillos... El **tornillo** es una opción muy buena y simple, cuando el eje no tiene que aguantar mucho peso. En el caso de usar tornillos, uno de los topes es la propia cabeza del tornillo y el otro una **tuerca autoblocante**. 
 
-
+(Dibujo)
 
 TODO
+No conviene usar tuercas normales porque se terminan soltando (ya que no se pueden apretar mucho para no gnerar fricción). Se pueden usar tuercas normales, pero hay que tener la precaución de no apretarlas de 
+
+
+
+TODOE
 * Implementación del eje: Un objeto cilíndrico
 * Tornillos prisioneros
 * Eje de latón
