@@ -13,7 +13,7 @@
 * [Introducción](#introducci%C3%B3n)  
 * [Articulaciones](#articulaciones)  
   * [Modelo alámbrico](#modelo-al%C3%A1mbrico)  
-  * [Implementación de articulaciones pasivas](implementaci%C3%B3n-de-articulaciones-pasivas)  
+  * [Implementación de articulaciones pasivas](#implementaci%C3%B3n-de-articulaciones-pasivas)  
 TODO
 
 ## Introducción
