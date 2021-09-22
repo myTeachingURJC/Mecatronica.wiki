@@ -80,6 +80,7 @@ TODOE
 * Rodamientos
 * Eje: tornillos
 * Fijación: Tuercas/Tuercas autoblocantes/Tuercas de plástico
+* Visagra
 
 
 
