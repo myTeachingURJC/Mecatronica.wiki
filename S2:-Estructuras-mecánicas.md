@@ -31,7 +31,7 @@ Las articulaciones puedes ser **pasivas** (no actuadas) o **activas** (Hay un ac
 
 ### Modelo alámbrico
 
-En el **modelo alhámbrico** las articulaciones se reducen a un punto y los eslabones a rectas. En ángulo entre ellos es φ. Esta configuración sólo tiene 1 GDL
+En el **modelo alámbrico** las articulaciones se reducen a un punto y los eslabones a rectas. En ángulo entre ellos es φ. Esta configuración sólo tiene 1 GDL
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/cadena-art-x1-link-x2-1.png)
 
