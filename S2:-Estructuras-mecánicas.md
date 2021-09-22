@@ -10,19 +10,18 @@
 
 ## Contenido
 
+* [Introducción](#introducci%C3%B3n)  
 TODO
 
 ## Introducción
 
 TODO
 
-## Cadenas cinemáticas
+## Articulaciones
 
 La **estructura mecánica** de los robots manipuladores está formada por **cadenas cinemáticas**, abiertas o cerradas. Estas están a su vez formadas por **eslabones** unidos mediante **articulaciones**
 
 Las articulaciones que usaremos en nuestros diseños serán **rotacionales**, que son las más comunes
-
-### Configuración mínima: una articulación
 
 La cadena cinemática más sencilla es la formada únicamente por **dos eslabones** unidos por una articulación. **Sólo puede ser abierta**, ya que si la cerramos se convierte en un único eslabón
 
@@ -36,7 +35,7 @@ En esta **animación** se muestra el movimento entre los eslabones, suponiendo q
 
 Se trata de un mecanismo muy sencillo, pero... ¿Cómo lo construimos?
 
-#### Implementación pasiva
+### Implementación de articulaciones pasivas
 
 Para implementar la **articulación pasiva** necesitamos un **eje** que atraviese los **dos eslabones** por sus extremos de unión. Al eje se le añadem unos **topes** en los extremos para que no se salga
 
