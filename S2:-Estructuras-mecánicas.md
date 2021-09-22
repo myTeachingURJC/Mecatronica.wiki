@@ -40,11 +40,15 @@ Se trata de un mecanismo muy sencillo, pero... ¿Cómo lo construimos?
 
 Para implementar la **articulación pasiva** necesitamos un **eje** que atraviese los **dos eslabones** por sus extremos de unión. Al eje se le añadem unos **topes** en los extremos para que no se salga
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/articulacion-1-1.png)
+
+En la **vista superior** se puede ver el eje. Debe existir una cierta **holgura** entre la unión de los dos eslabones y también entre los tapones y los eslabones. Si se aprisionan con mucha fuerza, el rozamiento sería muy alto y la articulación estaría dura
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/articulacion-1-2.png)
+
 
 TODO
 
-* Topes de plástico 
 * Tornillos prisioneros
 * Eje de latón
 * Tope de latón con prisionero
