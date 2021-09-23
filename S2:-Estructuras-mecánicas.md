@@ -131,7 +131,7 @@ El tope está formado por un **cuerpo** que típicamente tiene forma cilíndrica
 
 En esta figura se muestra la colocación de **dos topes con prisionero** en ambos extremos del eje (los eslabones no se muestran, irían dentro del eje)
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/tope-prisionero-3.png)
 
 TODO
 
