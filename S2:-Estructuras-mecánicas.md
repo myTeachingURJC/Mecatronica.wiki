@@ -103,6 +103,14 @@ Son muy útiles no sólo para ejes, sino para **hacer estructuras**. Por ejemplo
 
 * **Cualquier objeto cilídrico** en general: trozos de clips, alambres, latas de pringles, cilidros de cartón... todos sirven para implementar ejes
 
+#### Implementación de los topes
+
+La misión de los topes es **mantener el eje en su posición** correcta, **impidiendo** que los eslabones se salgan. Se pueden implementar de múltiples maneras. El usar uno u otro depende los requisitos de diseño: peso que tiene que soportar el eje, tamaño, etc...
+
+* **Topes de plástico encajados por presión**. Pueden tener cualquier forma en la parte exterior, pero deben tener un hueco cilíndrico en el interior por donde se introduce el eje y queda fijado por presión. Si este hueco tiene holgura, la presión no será suficiente y se caerá
+
+(Dibujo)
+
 
 
 
