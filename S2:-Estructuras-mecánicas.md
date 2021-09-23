@@ -85,23 +85,30 @@ Estas son las **piezas** que se pueden usar para la implementación de ejes
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/varilla-roscada.jpg)
 
-Son muy útiles no sólo para ejes, sino para hacer estructuras. Por ejemplo, la primera generación de la [impresora Prusa](http://www.iearobotics.com/wiki/index.php?title=Guia_de_montaje_de_la_Prusa_2) se construía con varillas roscadas y piezas impresas
+Son muy útiles no sólo para ejes, sino para **hacer estructuras**. Por ejemplo, la primera generación de la [impresora Prusa](http://www.iearobotics.com/wiki/index.php?title=Guia_de_montaje_de_la_Prusa_2) se construía con varillas roscadas y piezas impresas
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/Prusa.jpg)  
 
-: tubos
+* **Varillas lisas**: No tiene roscas y son macizas
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/varillas-lisas.png)
+
+* **Tubos**: El hueco interior está vaciado
+
+https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/tubos-laton.png
+
+* **Cualquier objeto cilídrico** en general: trozos de clips, alambres, latas de pringles, cilidros de cartón... todos sirven para implementar ejes
+
+
+
+
 TODO
-
-* Tornillo
-* pernos
-
 
 No conviene usar tuercas normales porque se terminan soltando (ya que no se pueden apretar mucho para no gnerar fricción). Se pueden usar tuercas normales, pero hay que tener la precaución de no apretarlas de 
 
 
 
 TODOE
-* Implementación del eje: Un objeto cilíndrico
 * Tornillos prisioneros
 * Eje de latón
 * Tope de latón con prisionero
