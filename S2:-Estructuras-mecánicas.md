@@ -60,6 +60,8 @@ Esta es la **configuración ensamblada**, vista desde arriba y desde los dos lat
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/articulacion-1-4.png)
 
+#### Implementación del Eje
+
 
 
 TODO
