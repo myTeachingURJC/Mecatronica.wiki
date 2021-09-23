@@ -81,11 +81,15 @@ Estas son las **piezas** que se pueden usar para la implementación de ejes
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/tornillo.png)
 
-* [Varillas Roscadas](https://es.wikipedia.org/wiki/Roscado): Son pernos sin cabeza, que tiene rosca por todo su cuerpo. Se compran por metros y luego se cortan a la medida. Son muy útiles no sólo para ejes, sino para hacer estructuras. Por ejemplo, la primera generación de la impresora Prusa se construía con varillas roscadas y piezas impresas
+* [Varillas Roscadas](https://es.wikipedia.org/wiki/Roscado): Son pernos sin cabeza, que tiene rosca por todo su cuerpo. Se compran por metros y luego se cortan a la medida
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/varilla-roscada.jpg)
 
-: tubos, varillas
+Son muy útiles no sólo para ejes, sino para hacer estructuras. Por ejemplo, la primera generación de la [impresora Prusa](http://www.iearobotics.com/wiki/index.php?title=Guia_de_montaje_de_la_Prusa_2) se construía con varillas roscadas y piezas impresas
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/Prusa.jpg)  
+
+: tubos
 TODO
 
 * Tornillo
