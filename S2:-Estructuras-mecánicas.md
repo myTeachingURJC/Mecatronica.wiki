@@ -115,7 +115,7 @@ Tiene tres partes. Una es el **alojamiento del eje**, que es un hueco cilíndrid
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/tope-presi%C3%B3n.png)
 
 También es útil que tenga una forma geométrica con **lados rectos** (cuadrado, rectángulo, hexágono...) para poder rotarlo.  
-El ejercer presión sobre la cabeza los topes se insertan en el eje. Si se colocan lados cuadrados se puede acompañar la presión con una rotación, para que encaje mejor
+El **ejercer presión** sobre la cabeza los topes se insertan en el eje. Si se colocan lados cuadrados se puede acompañar la presión con una rotación, para que encaje mejor
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/tope-presi%C3%B3n2.png)
 
