@@ -77,9 +77,13 @@ Estas son las **piezas** que se pueden usar para la implementación de ejes
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/esparrago.jpg)
 
-* Tornillos
+* [Tornillos](https://es.wikipedia.org/wiki/Tornillo). Esta es una opción muy buena para nuestros robots educativos, porque los tornillos son fáciles de encontrar y hay de muchos tipos y tamaños
 
-: tubos, varillas, tornillos
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/tornillo.png)
+
+* **Varillas Roscadas**: 
+
+: tubos, varillas
 TODO
 
 * Tornillo
