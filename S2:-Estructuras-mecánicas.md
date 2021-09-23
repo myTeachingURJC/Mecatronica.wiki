@@ -99,7 +99,7 @@ Son muy útiles no sólo para ejes, sino para **hacer estructuras**. Por ejemplo
 
 * **Pieza impresa con eje integrado**: El eje se puede incorporar directamente a uno de los eslabones, formando un **único sólido rígido**. El otro eslabón se inserta y se añade un **tope**. La parte cilíndrica saliente que hace de eje se llama **tetón**
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/Eslabon-con-eje.png)  
 
 * **Cualquier objeto cilídrico** en general: trozos de clips, alambres, latas de pringles, cilidros de cartón... todos sirven para implementar ejes
 
