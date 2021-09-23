@@ -95,7 +95,7 @@ Son muy útiles no sólo para ejes, sino para **hacer estructuras**. Por ejemplo
 
 * **Tubos**: El hueco interior está vaciado
 
-https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/tubos-laton.png
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/tubos-laton.png)
 
 * **Cualquier objeto cilídrico** en general: trozos de clips, alambres, latas de pringles, cilidros de cartón... todos sirven para implementar ejes
 
