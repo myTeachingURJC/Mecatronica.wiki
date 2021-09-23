@@ -119,6 +119,7 @@ El **ejercer presión** sobre la cabeza los topes se insertan en el eje. Si se c
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/tope-presi%C3%B3n2.png)
 
+* **Topes con prisioneros**
 
 
 TODO
