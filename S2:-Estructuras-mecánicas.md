@@ -125,7 +125,11 @@ Son piezas que se insertan en el eje y se **fijan** mediante un **tornillo prisi
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/tope-prisionero-1.png)
 
-En esta figura se muestra la colocación de uno de los extremos del eje
+El tope está formado por un **cuerpo** que típicamente tiene forma cilíndrica (pero que podría ser otra), con un **hueco interior cilíndrico** por donde se inserta **el eje**. Tiene un **taladro lateral**, roscado, por donde se introduce el **tornillo prisionero** que fija el tope al eje
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/tope-prisionero-2.png)
+
+En esta figura se muestra la colocación de **dos topes con prisionero** en ambos extremos del eje (los eslabones no se muestran, irían dentro del eje)
 
 (Dibujo)
 
