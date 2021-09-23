@@ -121,13 +121,17 @@ El **ejercer presión** sobre la cabeza los topes se insertan en el eje. Si se c
 
 * **Topes con prisioneros**
 
-Son piezas que se insertan en el eje y permiten su fijación mediante un **tornillo prisionero**. Permiten ajustar el tope exactamente en la posición que se quiera. Estos topes son muy fáciles de poner y cambiar de posición
+Son piezas que se insertan en el eje y se **fijan** mediante un **tornillo prisionero**. Permiten ajustar el tope exactamente en la posición que se quiera. Estos topes son muy fáciles de poner y cambiar de posición
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/tope-prisionero-1.png)
 
+En esta figura se muestra la colocación de uno de los extremos del eje
+
+(Dibujo)
+
 TODO
 
-No conviene usar tuercas normales porque se terminan soltando (ya que no se pueden apretar mucho para no gnerar fricción). Se pueden usar tuercas normales, pero hay que tener la precaución de no apretarlas de 
+No conviene usar tuercas normales porque se terminan soltando (ya que no se pueden apretar mucho para no gnerar fricción). Se pueden usar tuercas normales, pero hay que tener la precaución de no apretarlas demasiado 
 
 
 
