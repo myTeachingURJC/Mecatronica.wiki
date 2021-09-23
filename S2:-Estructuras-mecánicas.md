@@ -133,6 +133,12 @@ En esta figura se muestra la colocación de **dos topes con prisionero** en ambo
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/tope-prisionero-3.png)
 
+* **Topes impresos en 3D**, con tornillo
+
+Los topes se pueden diseñar para ser impresos en 3D, y se fijan al eje a través de un tornillo que atraviesa una **tuerca empotrada** en el tope. Estos topes están formados por el **cuerpo**, el **alojamiento de la tuerca**, el **hueco del eje**, el **taladro** para el tornillo y el **tornillo de fijación**
+
+(Dibujo)
+
 TODO
 
 No conviene usar tuercas normales porque se terminan soltando (ya que no se pueden apretar mucho para no gnerar fricción). Se pueden usar tuercas normales, pero hay que tener la precaución de no apretarlas demasiado 
