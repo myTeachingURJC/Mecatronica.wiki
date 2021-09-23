@@ -107,7 +107,17 @@ Son muy útiles no sólo para ejes, sino para **hacer estructuras**. Por ejemplo
 
 La misión de los topes es **mantener el eje en su posición** correcta, **impidiendo** que los eslabones se salgan. Se pueden implementar de múltiples maneras. El usar uno u otro depende los requisitos de diseño: peso que tiene que soportar el eje, tamaño, etc...
 
-* **Topes de plástico encajados por presión**. Pueden tener cualquier forma en la parte exterior, pero deben tener un hueco cilíndrico en el interior por donde se introduce el eje y queda fijado por presión. Si este hueco tiene holgura, la presión no será suficiente y se caerá
+* **Topes de plástico encajados por presión**
+
+Tiene tres partes. Una es el **alojamiento del eje**, que es un hueco cilíndrido dentro del **cuerpo** donde se sitúa el eje en su interior. Es importante que no haya excesiva holgura, o de lo contrario se saldrá. En la parte exterior está la **cabeza**, que puede tener cualquier forma. Es importante que el plano exterior de la cabeza sea **plano**, para poder ejercer presión sobre él para introducirlo en el eje. 
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/tope-presi%C3%B3n.png)
+
+También es útil que tenga una forma geométrica con **lados rectos** (cuadrado, rectángulo, hexágono...) para poder rotarlo
+El ejercer presión sobre la cabeza los topes se insertan en el eje. Si se colocan lados cuadrados se puede acompañar la presión con una rotación, para que encaje mejor
+
+
+
 
 (Dibujo)
 
