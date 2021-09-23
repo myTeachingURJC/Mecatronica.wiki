@@ -53,7 +53,7 @@ En la **vista superior** se puede ver el eje. Debe existir una cierta **holgura*
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/articulacion-1-2.png)
 
-Para el **eje** vale cualquier pieza **cilíndrica**, que tenga la suficiente robustez: tubos, varillas, tornillos... El **tornillo** es una opción muy buena y simple, cuando el eje no tiene que aguantar mucho peso. En el caso de usar tornillos, uno de los topes es la propia cabeza del tornillo y el otro una **tuerca autoblocante**. 
+El **tornillo** es una opción muy buena y simple para la implementación del eje, cuando no tiene que aguantar mucho peso. En el caso de usar tornillos, uno de los topes es la propia cabeza del tornillo y el otro una **tuerca autoblocante**. 
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/articulacion-1-3.png)
 
@@ -63,9 +63,29 @@ Esta es la **configuración ensamblada**, vista desde arriba y desde los dos lat
 
 #### Implementación del Eje
 
+Para el **eje** vale cualquier pieza **cilíndrica**, que tenga la suficiente robustez. Los **parámetros** son el **diámetro** del eje y su **longitud**
 
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/Eje-parametros.png)
 
+Estas son las **piezas** que se pueden usar para la implementación de ejes
+
+* [Pernos](https://es.wikipedia.org/wiki/Perno): Piezas metálicas de diferentes largos, con cabeza que nos sirve de tope. Como tope del otro extremo se pueden usar tuercas 
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/Perno-tuerca.jpg)
+
+* **Espárrago**: Pernos sin cabeza. Típicamente tiene roscas a ambos lados para colocar las tuercas que se usan de topes
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/esparrago.jpg)
+
+* Tornillos
+
+: tubos, varillas, tornillos
 TODO
+
+* Tornillo
+* pernos
+
+
 No conviene usar tuercas normales porque se terminan soltando (ya que no se pueden apretar mucho para no gnerar fricción). Se pueden usar tuercas normales, pero hay que tener la precaución de no apretarlas de 
 
 
@@ -86,5 +106,7 @@ TODOE
 * Visagra
 
 
+## Créditos
 
-
+* Foto del Perno: De Pavel Krok - Trabajo propio, CC BY-SA 2.5, https://commons.wikimedia.org/w/index.php?curid=796826
+* Foto del Espárrago: De Jibiki - Fotografía propia, Dominio público, https://commons.wikimedia.org/w/index.php?curid=2399896
