@@ -146,6 +146,9 @@ No conviene usar tuercas normales porque se terminan soltando (ya que no se pued
 
 
 TODOE
+* Abrazaderas
+* Bridas
+* Ej. Prusa decorators
 * Tornillos prisioneros
 * Eje de latón
 * Tope de latón con prisionero
