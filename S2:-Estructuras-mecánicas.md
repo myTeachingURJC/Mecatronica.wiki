@@ -137,6 +137,8 @@ En esta figura se muestra la colocación de **dos topes con prisionero** en ambo
 
 Los topes se pueden diseñar para ser impresos en 3D, y se fijan al eje a través de un tornillo que atraviesa una **tuerca empotrada** en el tope. Estos topes están formados por el **cuerpo**, el **alojamiento de la tuerca**, el **hueco del eje**, el **taladro** para el tornillo y el **tornillo de fijación**
 
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/tope-impresion3D-tornillo-1.png)
+
 (Dibujo)
 
 TODO
