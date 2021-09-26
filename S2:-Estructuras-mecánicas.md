@@ -146,7 +146,7 @@ En esta figura se muestra el **despiece** y el **ensamble** de dos topes en un e
 
 * **Pasadores**
 
-https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/tope-pasador-1.png
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/tope-pasador-1.png)
 
 TODO
 
