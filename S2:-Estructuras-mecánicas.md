@@ -16,6 +16,7 @@
   * [Implementación de articulaciones pasivas](#implementaci%C3%B3n-de-articulaciones-pasivas)  
     * [Implementación del eje](#implementaci%C3%B3n-del-eje)  
     * [Implementación de los topes](#implementaci%C3%B3n-de-los-topes)  
+    
 TODO
 
 ## Introducción
@@ -144,6 +145,8 @@ En esta figura se muestra el **despiece** y el **ensamble** de dos topes en un e
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/tope-impresion3D-tornillo-1.png)
 
 * **Pasadores**
+
+https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/tope-pasador-1.png
 
 TODO
 
