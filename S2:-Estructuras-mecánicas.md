@@ -160,9 +160,15 @@ Las **abrazaderas** son elementos que nos permite **fijar piezas cilíncricas** 
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/abrazadera-1.png)
 
-Las abrazaderas también se pueden utilizar como topes de los ejes. Hay **diferentes configuraciones** que se pueden emplear. Una es la unión de dos abrazadares mediante **tornillos** y **tuercas** o bien **abrazaderas de una pieza** fijadas también con tornillos y tuercas
+Las abrazaderas también se pueden utilizar como topes de los ejes. Hay **diferentes configuraciones** que se pueden emplear. Esta es una abrazadera divida en dos mitades, que se une mediante **tornillos** y **tuercas** 
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/abrazadera-2.png)
+
+Esta abrazadera es de una única pieza, y se une al eje también mediante un tornillo y su tuerca
 
 (Dibujo)
+
+TODO
 
 También están las **abrazaderas de tipo clip**, que se ajustan al eje por **presión**. Estas se fabrican muy bien mediante **impresora 3D**
 
