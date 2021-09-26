@@ -146,7 +146,13 @@ En esta figura se muestra el **despiece** y el **ensamble** de dos topes en un e
 
 * **Pasadores**
 
+Los pasadores son elementos que se introducen por un taladro del eje, atravesándolo, impidiendo que los eslabones se salgan. Los hay de muchos tipos, según cómo se fijen al eje. En esta figura se muestra un **pasador de aleta**
+
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/tope-pasador-1.png)
+
+Se introduce por el orificio del eje y las aletas se doblan para impedir que se salga
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/tope-pasador-2.png)
 
 TODO
 
