@@ -158,7 +158,9 @@ Se introduce por el orificio del eje y **las aletas se doblan** para impedir que
 
 Las **abrazaderas** son elementos que nos permite **fijar piezas cilíncricas** (tubos, cables, mástiles...) a otras piezas, como por ejemplo un plano. En esta figura se muestra la típica abrazadera para **fijar una tubería a una pared**
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/abrazadera-1.png)
+
+
 
 TODO
 
