@@ -150,7 +150,7 @@ Los pasadores son elementos que se introducen por un taladro del eje, atravesán
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/tope-pasador-1.png)
 
-Se introduce por el orificio del eje y las aletas se doblan para impedir que se salga
+Se introduce por el orificio del eje y **las aletas se doblan** para impedir que se salga. Cuando el pasador está en su estado original, el **pasador está abierto** y se puede introducir y sacar por el eje. Al doblar las aletas se **cierra*
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/tope-pasador-2.png)
 
