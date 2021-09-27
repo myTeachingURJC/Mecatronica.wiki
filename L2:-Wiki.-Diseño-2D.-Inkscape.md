@@ -120,6 +120,22 @@ Nos permite trabajor con gráficos vectoriales, y guardarlo de forma nativa en f
   * **Concepto**: Eje z (altura)
   * Uso de pag-up, home, end, pag-down
   * Edición de puntos: Añadir. Conectar. Desconectar
+  * Puntos y pendientes: Curvas
+  * Unir puntos/separarlos
+  * **Concepto**: Operaciones booleanas
+  * **Conepto**: Agrupar/desagrupar
+  * **Concepto** Capas!!
+  * **Objeto**: Círculo
+  * Ajuste de puntos (Snap!)
+  * Relleno con patrón
+  * Guías
+  * Vectorización manual de imágenes (copiar)
+
+
+
+
+
+
 
   
 
