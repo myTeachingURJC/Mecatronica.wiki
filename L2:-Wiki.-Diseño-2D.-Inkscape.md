@@ -79,8 +79,30 @@ El objeto de esta bitácora, además de servir de documentación, es la de **pra
 
 ## Parte II: Diseño 2D e Inkscape
 
+En esta parte empezaremos a practicar con el **diseño 2D**, aprendiendo **técnicas básicas**. Usaremos el programa **Inkscape**
 
+Los **gráficos generador por ordenador** son de dos tipos: **Mapas de bits** y **gráficos vectoriales**
 
+### Mapa de bits
+
+Las imágenes están formadas por una **rejilla de píxeles**. Reciben también el nombre de imágnes ráster (o imágenes de pixels). Cada posición de la rejilla contiene el **color del píxel**
+
+Si se hace **zoom** de estas imágenes se podrán ver los píxeles
+
+### Graficos vectoriales
+
+Los gráficos están definidos por ecuaciones matemáticas que modelan los diferentes elementos: rectas, curvas, polígonos... A partir de estos modelos se obtienen los píxeles a mostrar. Permite **zoom infinito**. No se aprecian los píxeles
+
+### El formato SVG: Scalable Vector Graphics
+
+Formato de gráficos vectoriales 2D, que está estandarizado por el W3C. Se ha integrado como parte de las tecnologías web. Los ficheros en formato SVG con ficheros de texto, definidos en **XML**
+
+### El programa Inkscape
+
+Nos permite trabajor con gráficos vectoriales, y guardarlo de forma nativa en ficheros .SVG
+
+* Tutorial sobre el uso de Inkscape
+  * 
 
 ## ¡A Practicar!
 
