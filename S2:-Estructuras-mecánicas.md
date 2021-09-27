@@ -5,7 +5,8 @@
 * **Tiempo**: 2h 
 * **Fecha**: Lunes, 27 de Septiembre de 2021
 * **Objetivos de la sesión**:
-  * TODO
+  * Implementación de articulaciomes lineales y de rotación, tanto activas como pasivas
+  * Conocer la terminología y usos de los elementos necesarios: Ejes, topes, tornillos, pernos, tuercas, pasadores...
   * Tiempo de proyecto
 
 ## Contenido
@@ -30,8 +31,6 @@ Comenzaremos el **estudio** de las estructuras mecánicas por lo más básico: l
 Nuestro estudio será **eminentemente práctico**: queremos conocer los elementos necesarios para sus implementaciones, así como la **terminología**
 
 ## Articulaciones de rotación
-
-
 
 Las articulaciones puedes ser **pasivas** (no actuadas) o **activas** (Hay un actuador que fija el ángulo)
 
