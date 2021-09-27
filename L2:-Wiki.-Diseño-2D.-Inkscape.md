@@ -22,6 +22,7 @@
 * [Parte II: Diseño 2D e Inkscape](#parte-ii-dise%C3%B1o-2d-e-inkscape)  
   * [Mapa de bits](mapa-de-bits)
   * [Gráficos vectoriales](#graficos-vectoriales)  
+  * [El formato SVG](#el-formato-svg-scalable-vector-graphics)  
 * [¡A practicar!](#a-practicar) 
   * [Ejercicio 1](#ejercicio-1)
   * [Ejercicio 2](#ejercicio-2)
