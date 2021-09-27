@@ -11,7 +11,7 @@
 ## Contenido
 
 * [Introducción](#introducci%C3%B3n)  
-* [Articulaciones de Rotación](#articulaciones)  
+* [#articulaciones-de-rotaci%C3%B3n)  
   * [Modelo alámbrico](#modelo-al%C3%A1mbrico)  
   * [Implementación de articulaciones pasivas](#implementaci%C3%B3n-de-articulaciones-pasivas)  
     * [Implementación del eje](#implementaci%C3%B3n-del-eje)  
