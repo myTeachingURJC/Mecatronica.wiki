@@ -51,6 +51,12 @@ El **proyecto de mecatrónica** lo realizarás con tu **grupo de trabajo** en un
 
 * En la **página principal de la wiki** deberá figurar también la información de todos los miembros del grupo, con los enlaces a sus cuentas de github
 
+### Repositorio: Mecatronica-2021-2022
+
+Cada uno de los miembros (incluido el representante) deberán **crear un repositorio** personal llamado **Mecatronica-2021-2022**. Este repositorio también será **público**, y en él se irán subiendo todos los archivos relativos a las pruebas/experimentos que cada uno realiza para aprender o practicar
+
+* En este repositorio se debe crear otra wiki que alojará la **bitácora de trabajo** personal de cada uno: dibujos, diseños, ... en general la **evolución personal** dentro del proyecto. Las bitácoras son **documentos personales** y por tanto el lenguaje puede ser coloquial y poco preciso. Dan una idea cómo has ido **evolucionando** en el proyecto: qué cosas estás aprendiendo, qué diseños estás haciendo y qué errores se han producido y cómo se han solucionado. Todo esto a título personal. Muchos de estos elementos luego se utilizarán en la memoria final del proyecto (en el repositorio Mecatronica-Proyecto)
+
 ## Parte I: Wiki y Markdown
 
 ## Parte II: Diseño 2D e Inkscape
