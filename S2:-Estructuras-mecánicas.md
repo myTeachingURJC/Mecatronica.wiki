@@ -11,7 +11,7 @@
 ## Contenido
 
 * [Introducción](#introducci%C3%B3n)  
-* [Articulaciones](#articulaciones)  
+* [Articulaciones de Rotación](#articulaciones)  
   * [Modelo alámbrico](#modelo-al%C3%A1mbrico)  
   * [Implementación de articulaciones pasivas](#implementaci%C3%B3n-de-articulaciones-pasivas)  
     * [Implementación del eje](#implementaci%C3%B3n-del-eje)  
@@ -23,7 +23,7 @@ TODO
 
 TODO
 
-## Articulaciones
+## Articulaciones de rotación
 
 La **estructura mecánica** de los robots manipuladores está formada por **cadenas cinemáticas**, abiertas o cerradas. Estas están a su vez formadas por **eslabones** unidos mediante **articulaciones**
 
