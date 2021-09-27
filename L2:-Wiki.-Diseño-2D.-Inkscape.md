@@ -106,7 +106,7 @@ Formato de gráficos vectoriales 2D, que está estandarizado por el W3C. Se ha i
 Nos permite trabajor con gráficos vectoriales, y guardarlo de forma nativa en ficheros .SVG
 
 * Tutorial sobre el uso de Inkscape
-  * 
+  * TODO
 
 ## ¡A Practicar!
 
