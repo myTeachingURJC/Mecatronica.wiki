@@ -34,9 +34,13 @@ Las articulaciones se denominan **pasivas** cuando **no consumen energía**. No 
 
 Hay **3 articulaciones** de **1 GDL**: **Tornillo**, de **rotación** y **Prismáticas**, que las agrupamos  en dos categorías: **Lineales** y de **rotación**
 
+(Dibujo)
+
 ## Articulaciones de rotación
 
+Las articulaciones de rotación imponen una **restriccion** en los eslabonen, y sólo permite que exista un **movimiento relativo de rotación** entre ellos
 
+Un conjunto de **2 sólidos rígidos** (eslabones) en el **plano** tiene un total de **6 GDL**. Sin embargo, al unirlos mediante una **articulación de rotación**, tienen un punto en común (el del eje) y el sistema se reduce a **4 GDL**: la **posición** (x,y) y **orientación** () de uno de los eslabones, y el **ángulo de rotación** (φ) de ese eslabón con el otro
 
 ### Modelo alámbrico
 
