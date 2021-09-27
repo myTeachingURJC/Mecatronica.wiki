@@ -73,6 +73,7 @@ El objeto de esta bitácora, además de servir de documentación, es la de **pra
   * La wiki es otro repo
   * Creando una barra lateral personalizada
   * Extensión: Markdown PDF
+  * El fichero README.md y otros .md
   * Practicar: Página principal que contenga información sobre tí (¡¡no pongas información personal!!)
 
 ## Parte II: Diseño 2D e Inkscape
