@@ -34,6 +34,22 @@ TODO
 
 ## Repositorios de trabajo
 
+En la asignatura trabajaremos con **dos repositorios**: El **repositorio del proyecto** y un **repositorio personal**. Ambos serán **públicos**
+
+### Repositorio: Mecatronica-Proyecto
+
+El **proyecto de mecatrónica** lo realizarás con tu **grupo de trabajo** en un **repositorio público de Github**. Primero debéis elegir a un **representante** de vuestro grupo de trabajo
+
+* El **representante** de cada grupo deberá **crear** el repositorio: **Mecatronica-Proyecto**. En ese repositorio se almacenarán todos los ficheros del proyecto (dibujos, imágenes, archivos 3D, código...)
+
+* El **representante** del grupo deberá dar **permisos de escritura** en ese repositorio a **todos** los **miembros de su grupo de trabajo**, para que puedan hacer sus *commits* directamente (Los miembros también pueden hacer un *fork* y emitir *pull-request*, pero es más rápido y fácil si envían directamente los commits)
+
+* La **memoria del proyecto** se realizará en formato **markdown** en la wiki del proyecto
+
+* El **representante deberá crear** la wiki, y dar permisos al resto de miembros de su grupo para editarla
+
+* En la **página principal de la wiki** deberá figurar también la información de todos los miembros del grupo, con los enlaces a sus cuentas de github
+
 ## Parte I: Wiki y Markdown
 
 ## Parte II: Diseño 2D e Inkscape
@@ -60,7 +76,8 @@ TODO
 
 ## Resumen de tareas a realizar
 
-- [ ] Tarea 1...
+- [ ] Elige un responsable de tu grupo de trabajo
+- [ ] 
 
 
 ## Conclusiones
