@@ -63,6 +63,7 @@ El objeto de esta bitácora, además de servir de documentación, es la de **pra
 
 ## Parte I: Wiki y Markdown
 
+* [Markdown](https://es.wikipedia.org/wiki/Markdown). Lenguaje de marcado ligero
 * Tutorial en vivo sobre el uso de la wiki (Pendiente de documentarse)
   * Crear el repositorio **Mecatronica-2021-2022**
   * Crear la wiki
@@ -71,6 +72,7 @@ El objeto de esta bitácora, además de servir de documentación, es la de **pra
   * Subiendo imágenes
   * La wiki es otro repo
   * Creando una barra lateral personalizada
+  * Extensión: Markdown PDF
   * Practicar: Página principal que contenga información sobre tí (¡¡no pongas información personal!!)
 
 ## Parte II: Diseño 2D e Inkscape
