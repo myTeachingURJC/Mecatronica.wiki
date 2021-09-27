@@ -130,8 +130,10 @@ TODO
 
 ## Resumen de tareas a realizar
 
+- [ ] Créate el repositorio **Mecatronica-2021-2022**
+- [ ] Créate una wiki en ese repositorio
 - [ ] Elige un responsable de tu grupo de trabajo
-- [ ] 
+- [ ] TODO
 
 
 ## Conclusiones
