@@ -180,9 +180,37 @@ Esta abrazadera es de una única pieza, y se une al eje también mediante un tor
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/abrazadera-3.png)
 
+* TODO
+  * Abrazadera de clip. [Decoradores para la Prusa](http://www.iearobotics.com/wiki/index.php?title=Objeto_3D:_Decoradores_para_la_Prusa)
+  * Abrazadera de Brida
+    * Brida suelta
+    * Brida + pieza
+ 
+* Fijación por tuerca
+  * Autoblocantes
+  * Doble tuerca
+  * Fijador de tuercas
+
+[Mis diseños 3D](https://github.com/Obijuan/3D-parts/wiki)
+
+### El problema de la fricción
+
+
+
 ### Implementación de articulaciones activas
 
+(Por hacer)
+
+* Servos
+  * Rotación continua
+  * Rango limitado
+
+[ServoBit](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-10:-ServoBit)
+
 ## Articulaciones lineales
+
+### Pasivas
+### Activas
 
 ## TODO
 
