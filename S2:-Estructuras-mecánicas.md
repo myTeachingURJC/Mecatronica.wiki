@@ -17,14 +17,14 @@
   * [Implementación de articulaciones pasivas](#implementaci%C3%B3n-de-articulaciones-pasivas)  
     * [Implementación del eje](#implementaci%C3%B3n-del-eje)  
     * [Implementación de los topes](#implementaci%C3%B3n-de-los-topes)  
-    
-TODO
 
 ## Introducción
 
 La **estructura mecánica** de los robots manipuladores está formada por **cadenas cinemáticas**, abiertas o cerradas. Estas están a su vez formadas por **eslabones** unidos mediante **articulaciones**
 
 La cadena cinemática más sencilla es la formada únicamente por **dos eslabones** unidos por **una articulación**. Es la **configuración mínima**, y sólo puede ser **abierta**
+
+(Dibujo comf. Minima)
 
 Comenzaremos el **estudio** de las estructuras mecánicas por lo más básico: la **configuración mínima** dotada únicamente de una articulación y dos eslabones
 
