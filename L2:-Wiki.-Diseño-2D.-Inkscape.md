@@ -72,6 +72,10 @@ TODO
 
 ![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/attribution-share-alike-creative-commons-license.png)
 
+# Créditos
+
+* **Logo de Markdown**: De Dustin Curtis - https://github.com/dcurtis/markdown-mark/tree/master/svg, CC0, https://commons.wikimedia.org/w/index.php?curid=31095459
+
 # Enlaces
 
 * [Universidad Rey Juan Carlos de Madrid](https://www.urjc.es/)
