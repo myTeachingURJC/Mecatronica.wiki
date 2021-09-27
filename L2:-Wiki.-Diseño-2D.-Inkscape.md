@@ -75,6 +75,7 @@ TODO
 # Créditos
 
 * **Logo de Markdown**: De Dustin Curtis - https://github.com/dcurtis/markdown-mark/tree/master/svg, CC0, https://commons.wikimedia.org/w/index.php?curid=31095459
+* **Logo de SVG**: By W3C, CC BY-SA 4.0, https://commons.wikimedia.org/w/index.php?curid=89557878
 
 # Enlaces
 
