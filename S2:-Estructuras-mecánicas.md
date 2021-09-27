@@ -16,8 +16,10 @@
   * [Modelo alámbrico](#modelo-al%C3%A1mbrico)  
   * [Implementación de articulaciones pasivas](#implementaci%C3%B3n-de-articulaciones-pasivas)  
     * [Implementación del eje](#implementaci%C3%B3n-del-eje)  
-    * [Implementación de los topes](#implementaci%C3%B3n-de-los-topes)  
+    * [Implementación de los topes](#implementaci%C3%B3n-de-los-topes)
+  * [Implementación de articulaciones activas](#implementaci%C3%B3n-de-articulaciones-activas)  
 * [Articulaciones lineales](#articulaciones-lineales)  
+ 
 
 ## Introducción
 
