@@ -21,6 +21,7 @@
 * [Parte I: Wiki y Markdown](#parte-i-wiki-y-markdown)  
 * [Parte II: Diseño 2D e Inkscape](#parte-ii-dise%C3%B1o-2d-e-inkscape)  
   * [Mapa de bits](mapa-de-bits)
+  * [Gráficos vectoriales](#graficos-vectoriales)  
 * [¡A practicar!](#a-practicar) 
   * [Ejercicio 1](#ejercicio-1)
   * [Ejercicio 2](#ejercicio-2)
