@@ -63,7 +63,20 @@ El objeto de esta bitácora, además de servir de documentación, es la de **pra
 
 ## Parte I: Wiki y Markdown
 
+* Tutorial en vivo sobre el uso de la wiki (Pendiente de documentarse)
+  * Crear el repositorio **Mecatronica-2021-2022**
+  * Crear la wiki
+  * Editar la wiki
+  * Elementos de Markdown
+  * Subiendo imágenes
+  * La wiki es otro repo
+  * Creando una barra lateral personalizada
+  * Practicar: Página principal que contenga información sobre tí (¡¡no pongas información personal!!)
+
 ## Parte II: Diseño 2D e Inkscape
+
+
+
 
 ## ¡A Practicar!
 
