@@ -106,7 +106,29 @@ Formato de gráficos vectoriales 2D, que está estandarizado por el W3C. Se ha i
 Nos permite trabajor con gráficos vectoriales, y guardarlo de forma nativa en ficheros .SVG
 
 * Tutorial sobre el uso de Inkscape
-  * TODO
+  * Movimientos básicos: zoom, desplazamientos
+  * Página
+  * Dibujando líneas
+  * Seleccionando y moviendo
+  * Multilineas
+  * **Figuras**: **Trazos** y **relleno**
+  * Cambiando el color del trazo y del fondo
+  * Figuras abiertas y cerradas
+  * Rotación de figuras
+  * Editando puntos
+  * Práctica: Dibuja un tornillo plano
+  * **Concepto**: Eje z (altura)
+  * Uso de pag-up, home, end, pag-down
+  * Edición de puntos: eliminar. Añadir. Conectar. Desconectar
+
+  
+
+
+
+
+
+
+  
 
 ## ¡A Practicar!
 
