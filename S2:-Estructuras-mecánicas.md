@@ -178,7 +178,7 @@ Esta abrazadera es de una única pieza, y se une al eje también mediante un tor
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/abrazadera-3.png)
 
-
+### Implementación de articulaciones activas
 
 ## Articulaciones lineales
 
