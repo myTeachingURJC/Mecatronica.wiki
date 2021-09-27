@@ -119,7 +119,7 @@ Nos permite trabajor con gráficos vectoriales, y guardarlo de forma nativa en f
   * Práctica: Dibuja un tornillo plano
   * **Concepto**: Eje z (altura)
   * Uso de pag-up, home, end, pag-down
-  * Edición de puntos: eliminar. Añadir. Conectar. Desconectar
+  * Edición de puntos: Añadir. Conectar. Desconectar
 
   
 
