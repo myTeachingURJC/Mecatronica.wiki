@@ -34,7 +34,7 @@ Las articulaciones se denominan **pasivas** cuando **no consumen energía**. No 
 
 Hay **3 articulaciones** de **1 GDL**: **Tornillo**, de **rotación** y **Prismáticas**, que las agrupamos  en dos categorías: **Lineales** y de **rotación**
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/intro-2.png)
 
 ## Articulaciones de rotación
 
