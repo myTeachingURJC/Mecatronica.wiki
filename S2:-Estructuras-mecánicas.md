@@ -30,9 +30,13 @@ Comenzaremos el **estudio** de las estructuras mecánicas por lo más básico: l
 
 Nuestro estudio será **eminentemente práctico**: queremos conocer los elementos necesarios para sus implementaciones, así como la **terminología**
 
+Las articulaciones se denominan **pasivas** cuando **no consumen energía**. No tienen **ningún actuador** que fije posición relativa de los eslabones. Se denominan **activas** o **actuadas** cuando se necesita aportar energía para su movimiento. Disponen de un **actuador** que genera el cambio de posición
+
+Hay **3 articulaciones** de **1 GDL**: **Tornillo**, de **rotación** y **Prismáticas**, que las agrupamos  en dos categorías: **Lineales** y de **rotación**
+
 ## Articulaciones de rotación
 
-Las articulaciones puedes ser **pasivas** (no actuadas) o **activas** (Hay un actuador que fija el ángulo)
+
 
 ### Modelo alámbrico
 
