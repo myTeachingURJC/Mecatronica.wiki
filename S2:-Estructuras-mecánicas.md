@@ -195,8 +195,23 @@ Esta abrazadera es de una única pieza, y se une al eje también mediante un tor
 [Mis diseños 3D](https://github.com/Obijuan/3D-parts/wiki)
 
 ### El problema de la fricción
+* Partes donde hay fricción
+  * Eje-eslabonñ
+  * Eslabón-Eslabón
+* Reglas generales
+  * Fricción entre metales es baja
+  * Fricción se incrementa con la superficie
+  * El latón tiene baja fricción
 
+* Reduciendo la fricción (Eje-eslabon):
+  * Añadiendo casquillos (de latón)
+  * Eslabones estrechos
+  * Eje metálico
+  * RODAMIENTOS (Carga grande)
 
+* Reduciendo la fricción (Eslabón-eslabón)
+  * No apretar topes
+  * Arandelas
 
 ### Implementación de articulaciones activas
 
@@ -212,6 +227,8 @@ Esta abrazadera es de una única pieza, y se une al eje también mediante un tor
 
 ### Pasivas
 ### Activas
+
+## Tiempo de proyecto
 
 ## TODO
 
