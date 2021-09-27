@@ -21,15 +21,17 @@ TODO
 
 ## Introducción
 
-TODO
+La **estructura mecánica** de los robots manipuladores está formada por **cadenas cinemáticas**, abiertas o cerradas. Estas están a su vez formadas por **eslabones** unidos mediante **articulaciones**
+
+La cadena cinemática más sencilla es la formada únicamente por **dos eslabones** unidos por **una articulación**. Es la **configuración mínima**, y sólo puede ser **abierta**
+
+Comenzaremos el **estudio** de las estructuras mecánicas por lo más básico: la **configuración mínima** dotada únicamente de una articulación y dos eslabones
+
+Nuestro estudio será **eminentemente práctico**: queremos conocer los elementos necesarios para sus implementaciones, así como la **terminología**
 
 ## Articulaciones de rotación
 
-La **estructura mecánica** de los robots manipuladores está formada por **cadenas cinemáticas**, abiertas o cerradas. Estas están a su vez formadas por **eslabones** unidos mediante **articulaciones**
 
-Las articulaciones que usaremos en nuestros diseños serán **rotacionales**, que son las más comunes
-
-La cadena cinemática más sencilla es la formada únicamente por **dos eslabones** unidos por **una articulación**. Esta configuración **Sólo puede ser abierta**, ya que si la cerramos se convierte en un único eslabón
 
 Las articulaciones puedes ser **pasivas** (no actuadas) o **activas** (Hay un actuador que fija el ángulo)
 
