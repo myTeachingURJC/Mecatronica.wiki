@@ -24,7 +24,7 @@ La **estructura mecánica** de los robots manipuladores está formada por **cade
 
 La cadena cinemática más sencilla es la formada únicamente por **dos eslabones** unidos por **una articulación**. Es la **configuración mínima**, y sólo puede ser **abierta**
 
-(Dibujo comf. Minima)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/intro-1.png)
 
 Comenzaremos el **estudio** de las estructuras mecánicas por lo más básico: la **configuración mínima** dotada únicamente de una articulación y dos eslabones
 
