@@ -1,4 +1,4 @@
-![]()  
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L02/Portada/Portada.png)  
 
 # Sesión Laboratorio 2
 
@@ -9,6 +9,7 @@
   * Familiarzarse con el formato Markdown
   * Introducción al diseño 2D
   * Primeros diseños con Inkscape
+  * Formato SVG
   * ¡Practicar!
 
 ## Contenido 
