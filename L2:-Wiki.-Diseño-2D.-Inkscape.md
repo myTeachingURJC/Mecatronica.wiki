@@ -19,6 +19,7 @@
   * [Repositorio Mecatronica-Proyecto](#repositorio-mecatronica-proyecto)  
   * [Repositorio Mecatronica-2021-2022](#repositorio-mecatronica-2021-2022) 
 * [Parte I: Wiki y Markdown](#parte-i-wiki-y-markdown)  
+* [Parte II: Diseño 2D e Inkscape](#parte-ii-dise%C3%B1o-2d-e-inkscape)  
 * [¡A practicar!](#a-practicar) 
   * [Ejercicio 1](#ejercicio-1)
   * [Ejercicio 2](#ejercicio-2)
