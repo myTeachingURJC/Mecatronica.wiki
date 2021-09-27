@@ -230,6 +230,13 @@ Esta abrazadera es de una única pieza, y se une al eje también mediante un tor
 
 ## Tiempo de proyecto
 
+* En responsable de cada proyecto
+* El responsable tiene el repositorio oficial del proyecto: Mecatronica-proyecto
+* El resto del grupo enviarán pull-request/push directos a ese repo maestro
+* El proyecto debe tener una página principal (wiki)
+* Todos deben tener un repositorio personal: mecatronica-2021-2022
+* Bitácora en la wiki
+
 ## TODO
 
 (Por hacer)
