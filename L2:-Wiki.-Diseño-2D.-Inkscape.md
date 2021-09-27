@@ -23,6 +23,7 @@
   * [Mapa de bits](mapa-de-bits)
   * [Gráficos vectoriales](#graficos-vectoriales)  
   * [El formato SVG](#el-formato-svg-scalable-vector-graphics)  
+  * [El programa Inkscape](#el-programa-inkscape)  
 * [¡A practicar!](#a-practicar) 
   * [Ejercicio 1](#ejercicio-1)
   * [Ejercicio 2](#ejercicio-2)
