@@ -148,7 +148,15 @@ Para hacer las **antenas** dibuja primero una en **posición vertical** a partir
 
 ### Reto 2: Dibuja un eslabón utilizando guías y ajustes a elementos
 
-TODO
+Dibuja un eslabón similar a este. Las dimensiones pueden variar, y las proporciones, pero el eslabón debe ser geométricamente perfecto, compuesto por la **unión** de **dos círculos** en los extremos y un **rectángulo** central
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L02/Reto-2.png)
+
+La clave están en usar las guías y los ajustes a elementos. Crea un círculo y ajústale dos guías, una vertical y una horizontal que pasen por su centro. Luego ajusta otras dos guías que pasen por la parte superior y por la inferior
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L02/Reto-2-2.png)
+
+
 
 ### Ejercicio 3
 
