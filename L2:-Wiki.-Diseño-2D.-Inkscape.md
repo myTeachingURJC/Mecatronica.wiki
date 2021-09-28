@@ -101,6 +101,8 @@ Los gráficos están definidos por ecuaciones matemáticas que modelan los difer
 
 Formato de gráficos vectoriales 2D, que está estandarizado por el W3C. Se ha integrado como parte de las tecnologías web. Los ficheros en formato SVG con ficheros de texto, definidos en **XML**
 
+https://www.w3.org/TR/SVG/paths.html#PathElement
+
 ### El programa Inkscape
 
 Nos permite trabajor con gráficos vectoriales, y guardarlo de forma nativa en ficheros .SVG
