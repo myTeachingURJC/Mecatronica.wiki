@@ -30,8 +30,8 @@ Las clases serán semi-presenciales
 * ROXANA NICOLETA AANEI ([RoxanaAN](https://github.com/RoxanaAN)). **GT6**	
 * DANIEL PARRA SEGOVIA	([DanParSeg](https://github.com/DanParSeg)). **GT7**
 * MARIO ESTEBAN FERNANDEZ ([marioesteban11](https://github.com/marioesteban11)). **GT7**  
-* ALEJANDRO MAYORGA CARO ([amayorga27](https://github.com/amayorga27)).
-* ALBERTO DELGADO DEL CERRO ([Alberto-D](https://github.com/Alberto-D))
+* ALEJANDRO MAYORGA CARO ([amayorga27](https://github.com/amayorga27)). **GT8**
+* ALBERTO DELGADO DEL CERRO ([Alberto-D](https://github.com/Alberto-D)). **GT8**
 * PABLO CASTELLANOS LOPEZ (Erasmus)
 * NOEL JIMENEZ GARCIA (Erasmus)	
 
@@ -85,6 +85,13 @@ Las clases serán semi-presenciales
 ## Grupo GT7
 * [Mario Esteban](https://github.com/marioesteban11)  
 * [Daniel Parra Segovia](https://github.com/DanParSeg)
+
+## Grupo GT8
+* [Alejandro Mayorga](https://github.com/amayorga27). **GT8**
+* [Alberto Delgado](https://github.com/Alberto-D)). **GT8**
+
+## Grupo GT9
+
 
 # Autor
 
