@@ -131,21 +131,6 @@ Nos permite trabajor con gráficos vectoriales, y guardarlo de forma nativa en f
   * Guías
   * Vectorización manual de imágenes (copiar)
 
-
-
-
-
-
-
-  
-
-
-
-
-
-
-  
-
 ## ¡A Practicar!
 
 Para practicar las diferentes técnicas de dibujo te propongo estos retos
@@ -154,7 +139,7 @@ Para practicar las diferentes técnicas de dibujo te propongo estos retos
 
 Dibuja esta cabeza de robot, lo más parecida posible (sin usar la técnica de calcado). El dibujo es un boceto, por lo que las dimensiones no importan. Hazlo lo más parecido que puedas, pero las proporciones pueden cambiar
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L02/Reto-1.png)
 
 Para hacer las **antenas** dibuja primero una en **posición vertical** a partir de la **unión** de un **rectángulo** y un **círculo**. Luego **rótalo**, **cópialo** y aplica una **simetría en el eje y**
 
