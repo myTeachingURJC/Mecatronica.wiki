@@ -163,7 +163,7 @@ Aplica una **operación Booleana de Unión**. Coloca dos nuevos círculos encima
 
 ### Reto 3: Eslabón con medidas
 
-Haz este eslabón, de medidas exactas. Añade también las dimensiones y las líneas auxiliares
+Haz este eslabón, de medidas exactas. Añade también las dimensiones y las líneas auxiliares, en una **capa** diferente
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L02/Reto-3-1.png)
 
