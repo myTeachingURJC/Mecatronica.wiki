@@ -25,7 +25,7 @@
   * [El formato SVG](#el-formato-svg-scalable-vector-graphics)  
   * [El programa Inkscape](#el-programa-inkscape)  
 * [¡A practicar!](#a-practicar) 
-  * [Ejercicio 1](#ejercicio-1)
+  * [Reto 1: Cabeza de un robot](#reto-1-cabeza-de-un-robot)  
   * [Ejercicio 2](#ejercicio-2)
   * [Ejercicio 3](#ejercicio-3)
   * [Ejercicio 4](#ejercicio-4)
