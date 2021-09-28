@@ -174,6 +174,11 @@ Dibuja esta cadena cinemática, compuesta por los eslabones del reto 3 (mismas d
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L02/Reto-4-1.png)
 
+### Reto 5: Calcando a Peper
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L02/Reto-5-1.png)
+
+
 ## Resumen de tareas a realizar
 
 - [ ] Créate el repositorio **Mecatronica-2021-2022**
