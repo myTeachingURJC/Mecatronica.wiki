@@ -45,8 +45,8 @@ Las clases serán semi-presenciales
 * ALVARO MARISCAL AVILA ([alvaro0308](https://github.com/alvaro0308)).  **GT5**
 * MARINA GIL PENSADO ([marinagilpen](https://github.com/marinagilpen)). **GT6**  
 * JUAN CARLOS MANZANARES SERRANO ([Juancams](https://github.com/Juancams)). **GT6**
-* NURIA DIAZ JERICA ([Nuriadj](https://github.com/Nuriadj))	
-* JHON ALEJANDRO DELGADO LASPRILLA ([JhonDL](https://github.com/JhonDL))
+* NURIA DIAZ JERICA ([Nuriadj](https://github.com/Nuriadj)). **GT9** 	
+* JHON ALEJANDRO DELGADO LASPRILLA ([JhonDL](https://github.com/JhonDL)) **GT9**
 * CARLOTA VERA PALACIOS	(Erasmus)
 * ALMUDENA MORENO LOPEZ	(Erasmus)
 * IVAN LOPEZ BROCEÑO (Erasmus)
@@ -87,10 +87,12 @@ Las clases serán semi-presenciales
 * [Daniel Parra Segovia](https://github.com/DanParSeg)
 
 ## Grupo GT8
-* [Alejandro Mayorga](https://github.com/amayorga27). **GT8**
-* [Alberto Delgado](https://github.com/Alberto-D)). **GT8**
+* [Alejandro Mayorga](https://github.com/amayorga27)
+* [Alberto Delgado](https://github.com/Alberto-D))
 
-## Grupo GT9
+## Grupo GT9: U.R.E: Universal Robotics Education
+* [Nuria Diaz](https://github.com/Nuriadj)) 
+* [Jhon Alejandro Delgado](https://github.com/JhonDL)) 
 
 
 # Autor
