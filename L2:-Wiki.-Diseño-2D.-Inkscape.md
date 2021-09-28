@@ -137,7 +137,7 @@ Nos permite trabajor con gráficos vectoriales, y guardarlo de forma nativa en f
 
 ## ¡A Practicar!
 
-Para practicar las diferentes técnicas de dibujo te propongo estos retos
+Para practicar las diferentes técnicas de dibujo te propongo estos retos. Aprovecha además, para subirlos al repositorio **Mecatrónica-2021-2022**, e incluirlos en tu bitácora (en la wiki)
 
 ### Reto 1: Cabeza de un robot
 
