@@ -153,7 +153,7 @@ Dibuja un eslabón similar a este. Las dimensiones pueden variar, y las proporci
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L02/Reto-2.png)
 
-La clave están en usar las guías y los ajustes a elementos. Crea un círculo y ajústale dos guías, una vertical y una horizontal que pasen por su centro. Luego ajusta otras dos guías que pasen por la parte superior y por la inferior
+La clave están en usar **las guías** y **los ajustes a elementos** (snap). Crea un círculo y ajústale dos guías, una vertical y una horizontal que pasen por su centro. Luego ajusta otras dos guías que pasen por la parte superior y por la inferior
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L02/Reto-2-2.png)
 
