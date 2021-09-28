@@ -157,6 +157,12 @@ La clave están en usar **las guías** y **los ajustes a elementos** (snap). Cre
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L02/Reto-2-2.png)
 
+**Copia** el círculo y muévelo al otro extremo. Coloca una **guía vertical** central. Añade el **rectángulo** central
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L02/Reto-2-3.png)
+
+Aplica una **operación Booleana de Unión**. Coloca dos nuevos círculos encima, que hacen de alojamientos para el eje. **Agrúpalo** todo para que sea un único eslabón
+
 ### Ejercicio 3
 
 
