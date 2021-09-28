@@ -163,9 +163,11 @@ La clave están en usar **las guías** y **los ajustes a elementos** (snap). Cre
 
 Aplica una **operación Booleana de Unión**. Coloca dos nuevos círculos encima, que hacen de alojamientos para el eje. **Agrúpalo** todo para que sea un único eslabón
 
-### Ejercicio 3
+### Reto 3: Eslabón con medidas
 
+Haz este eslabón, de medidas exactas. Añade también las dimensiones y las líneas auxiliares
 
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L02/Reto-3-1.png)
 
 ### Ejercicio 4
 
