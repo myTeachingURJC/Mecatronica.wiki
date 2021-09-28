@@ -156,8 +156,6 @@ La clave están en usar las guías y los ajustes a elementos. Crea un círculo y
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L02/Reto-2-2.png)
 
-
-
 ### Ejercicio 3
 
 
