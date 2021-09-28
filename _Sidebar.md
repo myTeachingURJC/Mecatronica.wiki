@@ -11,3 +11,4 @@
 ## PRÁCTICA
 
 * [L1: Github y VSCode](https://github.com/myTeachingURJC/Mecatronica/wiki/L1:-Github-y-VSCode)  
+* [L2: Wiki. Diseño 2D. Inkscape](https://github.com/myTeachingURJC/Mecatronica/wiki/L2:-Wiki.-Dise%C3%B1o-2D.-Inkscape)  
