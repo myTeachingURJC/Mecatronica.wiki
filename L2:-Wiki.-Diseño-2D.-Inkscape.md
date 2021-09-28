@@ -35,7 +35,6 @@
 * [Autores](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
-TODO
 
 ## Introducción
 
