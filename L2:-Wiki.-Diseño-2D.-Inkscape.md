@@ -146,9 +146,9 @@ Dibuja esta cabeza de robot, lo más parecida posible (sin usar la técnica de c
 Para hacer las **antenas** dibuja primero una en **posición vertical** a partir de la **unión** de un **rectángulo** y un **círculo**. Luego **rótalo**, **cópialo** y aplica una **simetría en el eje y**
 
 
-### Ejercicio 2
+### Reto 2: Dibuja un eslabón utilizando guías y ajustes a elementos
 
-
+TODO
 
 ### Ejercicio 3
 
