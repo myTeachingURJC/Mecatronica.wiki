@@ -167,9 +167,11 @@ Haz este eslabón, de medidas exactas. Añade también las dimensiones y las lí
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L02/Reto-3-1.png)
 
-### Ejercicio 4
+### Reto 4: Cadena cinemática
 
+Dibuja esta cadena cinemática, compuesta por los eslabones del reto 3 (mismas dimensiones). Une unos eslabones con otros utilizando los ajustes a elementos. Coloca el texto en una capa separada
 
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L02/Reto-4-1.png)
 
 ## Resumen de tareas a realizar
 
