@@ -176,7 +176,13 @@ Dibuja esta cadena cinemática, compuesta por los eslabones del reto 3 (mismas d
 
 ### Reto 5: Calcando a Peper
 
-![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L02/Reto-5-1.png)
+En este reto te propongo que crees tu propio robot Peper, usando la técnica de calcado. Esta es la imagen de cómo me ha quedado a mí. Yo no sé dibujar apenas, pero gracias al calcado puedo hacer cosas dignas 😀️
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L02/Reto-5-1.png) 
+
+Esta es la imagen original para utilizar en el calcado:
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L02/pepper_500x.webp)
 
 
 ## Resumen de tareas a realizar
