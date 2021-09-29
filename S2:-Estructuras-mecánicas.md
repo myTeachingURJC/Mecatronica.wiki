@@ -236,6 +236,10 @@ Los topes se pueden implementar con una pieza en la que se han hecho unos **aloj
 
 Esta pieza se coloca en el eje y se **aprieta la brida** para fijarla al eje
 
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/brida-2.png)
+
+Muchas veces no hace falta ni siquiera pieza. Se puede utilizar **sólo la brida** para hacer de tope
+
 (Dibujo)
 
 * TODO
