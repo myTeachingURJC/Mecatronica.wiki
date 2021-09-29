@@ -99,11 +99,15 @@ Los **espárragos** son pernos sin cabeza. Típicamente tiene roscas a ambos lad
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/esparrago.jpg)
 
-* [Tornillos](https://es.wikipedia.org/wiki/Tornillo). Esta es una opción muy buena para nuestros robots educativos, porque los tornillos son fáciles de encontrar y hay de muchos tipos y tamaños
+##### Tornillos
+
+Los [Tornillos](https://es.wikipedia.org/wiki/Tornillo) son una **opción muy buena** para nuestros robots educativos, porque son fáciles de encontrar y hay de muchos tipos y tamaños
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/tornillo.png)
 
-* [Varillas Roscadas](https://es.wikipedia.org/wiki/Roscado): Son pernos sin cabeza, que tiene rosca por todo su cuerpo. Se compran por metros y luego se cortan a la medida
+##### Varillas roscadas
+
+Las [Varillas Roscadas](https://es.wikipedia.org/wiki/Roscado) son pernos sin cabeza, que tiene rosca por todo su cuerpo. Se compran por metros y luego se cortan a la medida
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/varilla-roscada.jpg)
 
