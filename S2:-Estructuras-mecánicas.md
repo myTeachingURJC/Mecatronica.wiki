@@ -215,10 +215,17 @@ Esta abrazadera es de una única pieza, y se une al eje también mediante un tor
 
 Son abrazaderas que tienen **dos brazos** ligeramente flexibles y que se ajustan al eje **por presión**. Al aplicar la presión los brazos se abren y al introducir el eje se cierran provocando un sonido caraterístico de "click"
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/abrazadera-clip-1.png)
+
+Estas abrazaderas son muy cómodas porque **no necesitan tornillos ni tuercas**. Además de para fijar ejes, se pueden utilizar para **amarrar** otras piezas a piezas cilíndricas. Por ejemplo, se utilizaban mucho para la **decoración** de las estructuras de las impresoras **Prusa originales**, ya que su estructura está formada por varillas roscadas
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/Prusa-decorators.jpg)
+
+Puedes encontrar más información en este enlace: [Decoradores para la Prusa](http://www.iearobotics.com/wiki/index.php?title=Objeto_3D:_Decoradores_para_la_Prusa)
+
+##### Abrazadera de Brida
 
 * TODO
-  * Abrazadera de clip. [Decoradores para la Prusa](http://www.iearobotics.com/wiki/index.php?title=Objeto_3D:_Decoradores_para_la_Prusa)
   * Abrazadera de Brida
     * Brida suelta
     * Brida + pieza
