@@ -21,6 +21,7 @@
       * [Espárragos](#esp%C3%A1rragos)  
       * [Tornillos](#tornillos)  
       * [Varillas roscadas](#varillas-roscadas)  
+      * [Varillas Lisas](#varillas-lisas)  
   * [El problema de la fricción](#el-problema-de-la-fricci%C3%B3n)
   * [Implementación de articulaciones activas](#implementaci%C3%B3n-de-articulaciones-activas)  
 * [Articulaciones lineales](#articulaciones-lineales)  
