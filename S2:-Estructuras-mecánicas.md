@@ -242,14 +242,14 @@ Muchas veces no hace falta ni siquiera pieza. Se puede utilizar **sólo la brida
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/brida-3.png)
 
+##### Fijación por tuerca
 
-* TODO
+* Autoblocantes
+* Doble tuerca
+* Fijador de tuercas
+
+## TODO
  
-* Fijación por tuerca
-  * Autoblocantes
-  * Doble tuerca
-  * Fijador de tuercas
-
 [Mis diseños 3D](https://github.com/Obijuan/3D-parts/wiki)
 
 ### El problema de la fricción
