@@ -158,7 +158,7 @@ El **ejercer presión** sobre la cabeza los topes se insertan en el eje. Si se c
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/tope-presi%C3%B3n2.png)
 
-* **Topes con prisioneros**
+##### Topes con prisioneros
 
 Son piezas que se insertan en el eje y se **fijan** mediante un **tornillo prisionero**. Permiten ajustar el tope exactamente en la posición que se quiera. Estos topes son muy fáciles de poner y cambiar de posición
 
