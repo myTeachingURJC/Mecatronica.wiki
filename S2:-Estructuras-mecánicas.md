@@ -146,9 +146,9 @@ Los **tetones** son elementos salientes de otra pieza que se usan para encajar e
 
 La misión de los topes es **mantener el eje en su posición** correcta, **impidiendo** que los eslabones se salgan. Se pueden implementar de múltiples maneras. El usar uno u otro depende los requisitos de diseño: peso que tiene que soportar el eje, tamaño, etc...
 
-* **Topes de plástico encajados por presión**
+##### Tapones de plástico
 
-Tiene tres partes. Una es el **alojamiento del eje**, que es un hueco cilíndrido dentro del **cuerpo** donde se sitúa el eje en su interior. Es importante que no haya excesiva holgura, o de lo contrario se saldrá. En la parte exterior está la **cabeza**, que puede tener cualquier forma. Es importante que el plano exterior de la cabeza sea **plano**, para poder ejercer presión sobre él para introducirlo en el eje. 
+**Piezas de plástico** que se insertan en **ambos extremos del eje** y se ajustan por **presión**. Típicamente son impresos en 3D. Tiene tres partes. Una es el **alojamiento del eje**, que es un hueco cilíndrido dentro del **cuerpo** donde se sitúa el eje en su interior. Es importante que no haya excesiva holgura, o de lo contrario se saldrá. En la parte exterior está la **cabeza**, que puede tener cualquier forma. Es importante que el plano exterior de la cabeza sea **plano**, para poder ejercer presión sobre él para introducirlo en el eje. 
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/tope-presi%C3%B3n.png)
 
