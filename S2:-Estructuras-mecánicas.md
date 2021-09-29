@@ -31,6 +31,7 @@
       * [Pasadores](#pasadores)  
       * [Abrazaderas](#abrazaderas)  
       * [Abrazadera de Clip](#abrazadera-de-clip)  
+      * [Bridas](#)
   * [El problema de la fricción](#el-problema-de-la-fricci%C3%B3n)
   * [Implementación de articulaciones activas](#implementaci%C3%B3n-de-articulaciones-activas)  
 * [Articulaciones lineales](#articulaciones-lineales)  
@@ -223,7 +224,7 @@ Estas abrazaderas son muy cómodas porque **no necesitan tornillos ni tuercas**.
 
 Puedes encontrar más información en este enlace: [Decoradores para la Prusa](http://www.iearobotics.com/wiki/index.php?title=Objeto_3D:_Decoradores_para_la_Prusa)
 
-##### Abrazadera de Brida
+##### Bridas
 
 * TODO
   * Abrazadera de Brida
