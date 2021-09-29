@@ -298,38 +298,17 @@ Muchas veces no hace falta ni siquiera pieza. Se puede utilizar **sólo la brida
 
 ## TODO
 
-(Por hacer)
-
-También están las **abrazaderas de tipo clip**, que se ajustan al eje por **presión**. Estas se fabrican muy bien mediante **impresora 3D**
-
-(Dibujo)
-
-*Enlace a las decoraciones para la prusa
-
-* Bridas sueltas
-* Piezas amarradas mediante bridas
-
-
-TODO
-
 No conviene usar tuercas normales porque se terminan soltando (ya que no se pueden apretar mucho para no gnerar fricción). Se pueden usar tuercas normales, pero hay que tener la precaución de no apretarlas demasiado 
 
-
-
 TODO
-* Abrazaderas
-* Bridas
-* Ej. Prusa decorators
-* Tornillos prisioneros
+
 * Eje de latón
-* Tope de latón con prisionero
 * Fabricando tu propio prisionero
 * Clemas de electricista
 * Clips como ejes
 * Latón: baja fricción
 * Tubos de latón como ejes
 * Rodamientos
-* Eje: tornillos
 * Fijación: Tuercas/Tuercas autoblocantes/Tuercas de plástico
 * Visagra
 
