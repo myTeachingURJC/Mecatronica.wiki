@@ -240,12 +240,10 @@ Esta pieza se coloca en el eje y se **aprieta la brida** para fijarla al eje
 
 Muchas veces no hace falta ni siquiera pieza. Se puede utilizar **sólo la brida** para hacer de tope
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/brida-3.png)
+
 
 * TODO
-  * Abrazadera de Brida
-    * Brida suelta
-    * Brida + pieza
  
 * Fijación por tuerca
   * Autoblocantes
