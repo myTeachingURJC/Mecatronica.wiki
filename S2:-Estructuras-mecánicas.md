@@ -230,7 +230,13 @@ Las **bridas** son elementos de fijación, típicamente hechas de nylon. Una vez
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/bridas-foto.png)
 
+Los topes se pueden implementar con una pieza en la que se han hecho unos **alojamientos interiores** por donde **se introduce la brida**
 
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/brida-1.png)
+
+Esta pieza se coloca en el eje y se **aprieta la brida** para fijarla al eje
+
+(Dibujo)
 
 * TODO
   * Abrazadera de Brida
