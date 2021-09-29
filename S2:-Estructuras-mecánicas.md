@@ -84,7 +84,9 @@ Para el **eje** vale cualquier pieza **cilíndrica**, que tenga la suficiente ro
 
 Estas son las **piezas** que se pueden usar para la implementación de ejes
 
-* [Pernos](https://es.wikipedia.org/wiki/Perno): Piezas metálicas de diferentes largos, con cabeza que nos sirve de tope. Como tope del otro extremo se pueden usar tuercas 
+##### Pernos
+
+Los [Pernos](https://es.wikipedia.org/wiki/Perno) son piezas metálicas de diferentes largos, con cabeza que nos sirve de tope. Como tope del otro extremo se pueden usar tuercas 
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/Perno-tuerca.jpg)
 
