@@ -226,6 +226,12 @@ Puedes encontrar más información en este enlace: [Decoradores para la Prusa](h
 
 ##### Bridas
 
+Las **bridas** son elementos de fijación, típicamente hechas de nylon. Una vez que se introduce la cabeza de la cinta, queda atrapada y no se puede sacar
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/bridas-foto.png)
+
+
+
 * TODO
   * Abrazadera de Brida
     * Brida suelta
