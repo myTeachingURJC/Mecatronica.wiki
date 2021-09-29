@@ -123,7 +123,9 @@ Las varillas lisas son listones macizos que no tienen roscas
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/varillas-lisas.png)
 
-* **Tubos**: El hueco interior está vaciado
+###### Tubos
+
+El hueco interior está vaciado
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/tubos-laton.png)
 
