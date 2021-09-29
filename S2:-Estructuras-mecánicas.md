@@ -23,7 +23,6 @@
       * [Varillas roscadas](#varillas-roscadas)  
   * [El problema de la fricción](#el-problema-de-la-fricci%C3%B3n)
   * [Implementación de articulaciones activas](#implementaci%C3%B3n-de-articulaciones-activas)  
-
 * [Articulaciones lineales](#articulaciones-lineales)  
 * [Tiempo de Proyecto](#tiempo-de-proyecto)
 
