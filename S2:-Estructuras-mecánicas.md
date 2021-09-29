@@ -210,6 +210,8 @@ Esta abrazadera es de una única pieza, y se une al eje también mediante un tor
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/abrazadera-3.png)
 
+##### Abrazadera de clip
+
 * TODO
   * Abrazadera de clip. [Decoradores para la Prusa](http://www.iearobotics.com/wiki/index.php?title=Objeto_3D:_Decoradores_para_la_Prusa)
   * Abrazadera de Brida
