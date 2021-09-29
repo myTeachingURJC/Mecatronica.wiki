@@ -140,7 +140,7 @@ Los **tetones** son elementos salientes de otra pieza que se usan para encajar e
 
 ##### Otros
 
-* **Cualquier objeto cilídrico** en general: trozos de clips, alambres, latas de pringles, cilidros de cartón... todos sirven para implementar ejes
+**Cualquier objeto cilídrico** en general, nos servirá de eje: trozos de clips, alambres, latas de pringles, cilidros de cartón, bolígrafos... todos sirven para implementar ejes
 
 #### Implementación de los topes
 
