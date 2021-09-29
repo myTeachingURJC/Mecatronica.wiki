@@ -32,6 +32,7 @@
       * [Abrazaderas](#abrazaderas)  
       * [Abrazadera de Clip](#abrazadera-de-clip)  
       * [Bridas](#bridas)  
+      * [Fijación por tuerca](#fijaci%C3%B3n-por-tuerca)  
   * [El problema de la fricción](#el-problema-de-la-fricci%C3%B3n)
   * [Implementación de articulaciones activas](#implementaci%C3%B3n-de-articulaciones-activas)  
 * [Articulaciones lineales](#articulaciones-lineales)  
