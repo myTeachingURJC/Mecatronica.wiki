@@ -195,7 +195,7 @@ Se introduce por el orificio del eje y **las aletas se doblan** para impedir que
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/tope-pasador-2.png)
 
-* **Abrazaderas**
+##### Abrazaderas
 
 Las **abrazaderas** son elementos que nos permite **fijar piezas cilíncricas** (tubos, cables, mástiles...) a otras piezas, como por ejemplo un plano. En esta figura se muestra la típica abrazadera para **fijar una tubería a una pared**
 
