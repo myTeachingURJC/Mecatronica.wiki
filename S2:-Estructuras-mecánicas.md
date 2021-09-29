@@ -118,21 +118,25 @@ Son muy útiles no sólo para ejes, sino para **hacer estructuras**. Por ejemplo
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/Prusa.jpg)  
 
-###### Varillas lisas
+##### Varillas lisas
 
 Las varillas lisas son listones macizos que no tienen roscas
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/varillas-lisas.png)
 
-###### Tubos
+##### Tubos
 
 El hueco interior está vaciado
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/tubos-laton.png)
 
-* **Pieza impresa con eje integrado**: El eje se puede incorporar directamente a uno de los eslabones, formando un **único sólido rígido**. El otro eslabón se inserta y se añade un **tope**. La parte cilíndrica saliente que hace de eje se llama **tetón**
+##### Tetón
+
+Los **tetones** son elementos salientes de otra pieza que se usan para encajar en otras piezas. Si estos tetones tienen forma cilíndrica se pueden usar como Ejes. Especialmente interesantes son las **Pieza impresa** con un tetón que hace de eje integrado. El eje se incorpora directamente a uno de los eslabones, formando un **único sólido rígido**. El otro eslabón se inserta y se añade un **tope**. La parte cilíndrica saliente que hace de eje se llama **tetón**
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/Eslabon-con-eje.png)  
+
+##### Otros
 
 * **Cualquier objeto cilídrico** en general: trozos de clips, alambres, latas de pringles, cilidros de cartón... todos sirven para implementar ejes
 
