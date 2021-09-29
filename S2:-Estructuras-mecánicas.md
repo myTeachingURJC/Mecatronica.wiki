@@ -116,7 +116,9 @@ Son muy útiles no sólo para ejes, sino para **hacer estructuras**. Por ejemplo
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/Prusa.jpg)  
 
-* **Varillas lisas**: No tiene roscas y son macizas
+###### Varillas lisas
+
+Las varillas lisas son listones macizos que no tienen roscas
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/varillas-lisas.png)
 
