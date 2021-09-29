@@ -91,7 +91,9 @@ Los [Pernos](https://es.wikipedia.org/wiki/Perno) son piezas metálicas de difer
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/Perno-tuerca.jpg)
 
-* **Espárrago**: Pernos sin cabeza. Típicamente tiene roscas a ambos lados para colocar las tuercas que se usan de topes
+##### Espárragos
+
+Los **espárragos** son pernos sin cabeza. Típicamente tiene roscas a ambos lados para colocar las tuercas que se usan de topes
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/esparrago.jpg)
 
