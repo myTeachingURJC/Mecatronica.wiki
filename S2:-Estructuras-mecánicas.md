@@ -213,6 +213,10 @@ Esta abrazadera es de una única pieza, y se une al eje también mediante un tor
 
 ##### Abrazadera de clip
 
+Son abrazaderas que tienen **dos brazos** ligeramente flexibles y que se ajustan al eje **por presión**. Al aplicar la presión los brazos se abren y al introducir el eje se cierran provocando un sonido caraterístico de "click"
+
+(Dibujo)
+
 * TODO
   * Abrazadera de clip. [Decoradores para la Prusa](http://www.iearobotics.com/wiki/index.php?title=Objeto_3D:_Decoradores_para_la_Prusa)
   * Abrazadera de Brida
