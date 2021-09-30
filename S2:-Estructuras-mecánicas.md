@@ -39,6 +39,7 @@
       * [Ejes aplanados](#ejes-aplanados)  
       * [Ejes estriados](#ejes-estriados)  
     * [Acoplamientos con el eje](#acoplamientos-con-el-eje)  
+      * [Tapones](#tapones)  
 * [Articulaciones lineales](#articulaciones-lineales)  
 * [Tiempo de Proyecto](#tiempo-de-proyecto)
 
