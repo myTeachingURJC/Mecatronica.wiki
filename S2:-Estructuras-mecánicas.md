@@ -315,6 +315,10 @@ Para implementar nuestras articulaciones activas necesitamos **acoplar** uno de 
 
 ##### Tapones
 
+Los **tapones** son **piezas de plástico** que se insertan por **presión** en el extremo del eje. Es necesario que el **eje NO sea cilíndrico** para imporner la restricción de no rotación
+
+(Dibujo)
+
 ## TODO
 
 - Tapón por presión (Eje estriado. Servos) (Corona). Tope por tornillo
