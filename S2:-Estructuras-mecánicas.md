@@ -330,11 +330,14 @@ Llevan un **tornillo** adicional para **fijar la pieza al eje** y evitar que se 
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/servos-coronas-2.png)
 
+##### Acoplamiento por prisionero o tornillo
+
 ## TODO
 
-- Tapón por presión (Eje estriado. Servos) (Corona). Tope por tornillo
 - Prisionero (pieza o tapón con prisionero)
 - Acopladores (Clemas como acopladores!)
+
+#### Servos
 
 * Servos
 -Acoplamiento por corona del servo
