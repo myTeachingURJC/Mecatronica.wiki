@@ -276,7 +276,7 @@ Muchas veces no hace falta ni siquiera pieza. Se puede utilizar **sólo la brida
 
 Las **articulaciones de rotación activas** se implementan mediante un **actuador** rotativo: **el motor**. El motor tiene dos partes, el **rotor**, que es móvil y el **estátor** que permanece fijo. La parte fija también la denominamos como **cuerpo del motor** en cuyo interior está el **rotor** conectado a un eje móvil
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/motor-1.png)
 
 Para nosotros el **cuerpo del motor** será uno de los **eslabones** de la articulación, y sobre el **eje de salida** se acopla el otro eslabón. Necesitamos implementar este acoplamiento entre eslabón y eje, para que queden fijados y el eje le transmita la potencia. Lo representaremos de manera genérica así:
 
