@@ -38,6 +38,7 @@
     * [Eje del motor](#eje-del-motor)  
       * [Ejes aplanados](#ejes-aplanados)  
       * [Ejes estriados](#ejes-estriados)  
+    * [Acoplamientos con el eje](#acoplamientos-con-el-eje)  
 * [Articulaciones lineales](#articulaciones-lineales)  
 * [Tiempo de Proyecto](#tiempo-de-proyecto)
 
