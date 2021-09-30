@@ -40,6 +40,7 @@
       * [Ejes estriados](#ejes-estriados)  
     * [Acoplamientos con el eje](#acoplamientos-con-el-eje)  
       * [Tapones](#tapones)  
+      * [Coronas](#coronas)  
 * [Articulaciones lineales](#articulaciones-lineales)  
 * [Tiempo de Proyecto](#tiempo-de-proyecto)
 
