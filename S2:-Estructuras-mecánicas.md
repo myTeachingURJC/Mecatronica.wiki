@@ -333,6 +333,12 @@ Llevan un **tornillo** adicional para **fijar la pieza al eje** y evitar que se 
 
 ##### Acoplamiento por prisionero o tornillo
 
+Son similares a los topes con prisionero. Son piezas metálicas que tienen un hueco por donde se inserta un **tornillo prisionero** que se **aprieta contra el eje del motor**, logrando su fijación
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/motor-prisionero-2.png)
+
+Esta pieza nos la podemos fabricar nosotros mediante impresión 3D. Hay que añadir un **alojamiento** para la **tuerca empotrada** y se puede usar un **tornillo** en vez de un prisionero
+
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/motor-prisionero-1.png)
 
 ## TODO
