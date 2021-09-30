@@ -303,7 +303,11 @@ Los ejes puedes estar **aplanados por ambos lados**, con una sección rectangula
 
 ##### Ejes estriados
 
+Otros ejes vienen con unos surcos internos, llamados **estrías**, que permiten transferir la potencia a las piezas que se encajan
 
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/motor-eje-3.png)
+
+#### Acoplamientos con el eje
 
 ## TODO
 
