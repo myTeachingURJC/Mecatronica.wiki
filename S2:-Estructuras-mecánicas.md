@@ -294,7 +294,10 @@ Para mejorar el acople se pueden utilizar otros **tipos de ejes**. Vienen ya dir
 
 ##### Ejes aplanados
 
-- Eje aplanado
+Son ejes cilíndricos en los que se **rebaja** uno de los lados, dándole una **sección semicircular**. Esta operación se puede realizar fácilmente utilizando una **lima metálica** sobre el propio eje
+
+(Dibujo)
+
 - Eje estriado
 
 * Implementación de acoplamientos
