@@ -296,9 +296,15 @@ Para mejorar el acople se pueden utilizar otros **tipos de ejes**. Vienen ya dir
 
 Son ejes cilíndricos en los que se **rebaja** uno de los lados, dándole una **sección semicircular**. Esta operación se puede realizar fácilmente utilizando una **lima metálica** sobre el propio eje
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/motor-eje-2.png)
 
-- Eje estriado
+Los ejes puedes estar **aplanados por ambos lados**, con una sección rectangular
+
+##### Ejes estriados
+
+
+
+## TODO
 
 * Implementación de acoplamientos
 - Tapón por presión (Eje estriado. Servos) (Corona). Tope por tornillo
