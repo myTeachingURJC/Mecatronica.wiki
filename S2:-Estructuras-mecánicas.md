@@ -341,9 +341,10 @@ Esta pieza nos la podemos fabricar nosotros mediante impresión 3D. Hay que aña
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/motor-prisionero-1.png)
 
+##### Acopladores de eje
+
 ## TODO
 
-- Prisionero (pieza o tapón con prisionero)
 - Acopladores (Clemas como acopladores!)
 
 #### Servos
