@@ -322,9 +322,15 @@ Los **tapones** son **piezas de plástico** que se insertan por **presión** en 
 
 ##### Coronas
 
-Son las **piezas de tipo** tapón que llevan los **servos**. Se insertan por **presión** en el **eje estriado** y llevan un **tornillo** adicional para **fijar la pieza al eje** y evitar que se salga. Este tornillo no influye en la transmisión de la potencia del eje a la corona (esa es la misión de las estrías). Es simplemente una fijación para que no se salga si hay una fuerza de tracción
+Son las **piezas de tipo** tapón que llevan los **servos**. Se ajustan mediante **presión** al **eje estriado**. Son intercambiables y tienen diferentes formas
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/servos-coronas.png)
+
+Llevan un **tornillo** adicional para **fijar la pieza al eje** y evitar que se salga. Este tornillo no influye en la transmisión de la potencia del eje a la corona (esa es la misión de las estrías). Es simplemente una fijación para que no se salga si hay una fuerza de tracción
 
 (Dibujo)
+
+
 
 ## TODO
 
