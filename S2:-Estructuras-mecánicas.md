@@ -41,6 +41,7 @@
     * [Acoplamientos con el eje](#acoplamientos-con-el-eje)  
       * [Tapones](#tapones)  
       * [Coronas](#coronas)  
+      * [Acoplamiento por prisionero o tornillo](#acoplamiento-por-prisionero-o-tornillo)  
 * [Articulaciones lineales](#articulaciones-lineales)  
 * [Tiempo de Proyecto](#tiempo-de-proyecto)
 
