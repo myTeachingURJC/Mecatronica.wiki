@@ -317,6 +317,12 @@ Para implementar nuestras articulaciones activas necesitamos **acoplar** uno de 
 
 Los **tapones** son **piezas de plástico** que se insertan por **presión** en el extremo del eje. Es necesario que el **eje NO sea cilíndrico** para imporner la restricción de no rotación
 
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/motor-tapon-1.png)
+
+##### Coronas
+
+Son las **piezas de tipo** tapón que llevan los **servos**. Se insertan por **presión** en el **eje estriado** y llevan un **tornillo** adicional para **fijar la pieza al eje** y evitar que se salga. Este tornillo no influye en la transmisión de la potencia del eje a la corona (esa es la misión de las estrías). Es simplemente una fijación para que no se salga si hay una fuerza de tracción
+
 (Dibujo)
 
 ## TODO
