@@ -274,11 +274,29 @@ Muchas veces no hace falta ni siquiera pieza. Se puede utilizar **sólo la brida
 
 ### Implementación de articulaciones activas
 
-(Por hacer)
+Las **articulaciones de rotación activas** se implementan mediante un **actuador** rotativo: **el motor**. El motor tiene dos partes, el **rotor**, que es móvil y el **estátor** que permanece fijo. La parte fija también la denominamos como **cuerpo del motor** en cuyo interior está el **rotor** conectado a un eje móvil
+
+(Dibujo)
+
+Para nosotros el **cuerpo del motor** será uno de los **eslabones** de la articulación, y sobre el **eje de salida** se acopla el otro eslabón. Necesitamos implementar este acoplamiento entre eslabón y eje, para que queden fijados y el eje le transmita la potencia. Lo representaremos de manera genérica así:
+
+(Dibujo)
+
+* Eje del motor
+- Eje cilíndrico
+- Eje aplanado
+- Eje estriado
+
+* Implementación de acoplamientos
+- Tapón por presión (Eje estriado. Servos) (Corona). Tope por tornillo
+- Prisionero (pieza o tapón con prisionero)
+- Acopladores (Clemas como acopladores!)
 
 * Servos
-  * Rotación continua
-  * Rango limitado
+-Acoplamiento por corona del servo
+-Mecanismos de doble eje
+
+(Por hacer)
 
 [ServoBit](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-10:-ServoBit)
 
