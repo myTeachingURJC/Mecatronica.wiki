@@ -285,7 +285,14 @@ Para nosotros el **cuerpo del motor** será uno de los **eslabones** de la artic
 
 #### Eje del motor
 
-- Eje cilíndrico
+Típicamente, los **motores eléctricos** tienen **ejes cilíndricos**. Esto **dificulta el acoplamiento** del otro eslabón, ya que no restringen su rotación (Se comportan como los ejes de las articulaciones pasivas)
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/motor-eje-1.png)
+
+Para mejorar el acople se pueden utilizar otros **tipos de ejes**. Vienen ya directamente creados por el fabricante del motor o bien los modificamos nosotros
+
+##### Ejes aplanados
+
 - Eje aplanado
 - Eje estriado
 
