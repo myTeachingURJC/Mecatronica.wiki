@@ -37,6 +37,7 @@
   * [Implementación de articulaciones activas](#implementaci%C3%B3n-de-articulaciones-activas)  
     * [Eje del motor](#eje-del-motor)  
       * [Ejes aplanados](#ejes-aplanados)  
+      * [Ejes estriados](#ejes-estriados)  
 * [Articulaciones lineales](#articulaciones-lineales)  
 * [Tiempo de Proyecto](#tiempo-de-proyecto)
 
