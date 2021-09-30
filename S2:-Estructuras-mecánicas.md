@@ -36,6 +36,7 @@
   * [El problema de la fricción](#el-problema-de-la-fricci%C3%B3n)
   * [Implementación de articulaciones activas](#implementaci%C3%B3n-de-articulaciones-activas)  
     * [Eje del motor](#eje-del-motor)  
+      * [Ejes aplanados](#ejes-aplanados)  
 * [Articulaciones lineales](#articulaciones-lineales)  
 * [Tiempo de Proyecto](#tiempo-de-proyecto)
 
