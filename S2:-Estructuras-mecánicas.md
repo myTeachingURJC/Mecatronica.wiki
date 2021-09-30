@@ -282,8 +282,8 @@ Para nosotros el **cuerpo del motor** será uno de los **eslabones** de la artic
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/motor-2.png)
 
+#### Eje del motor
 
-* Eje del motor
 - Eje cilíndrico
 - Eje aplanado
 - Eje estriado
