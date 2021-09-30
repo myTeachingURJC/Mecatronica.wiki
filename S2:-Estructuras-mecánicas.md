@@ -333,6 +333,8 @@ Llevan un **tornillo** adicional para **fijar la pieza al eje** y evitar que se 
 
 ##### Acoplamiento por prisionero o tornillo
 
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/motor-prisionero-1.png)
+
 ## TODO
 
 - Prisionero (pieza o tapón con prisionero)
