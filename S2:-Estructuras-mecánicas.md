@@ -344,15 +344,19 @@ Esta pieza nos la podemos fabricar nosotros mediante impresión 3D. Hay que aña
 
 ##### Acopladores de eje
 
-## TODO
+Los acopladores de eje nos permite **fijar otro eje** al propio eje del motor. Ambos ejes se introducen en el acoplador y se fijan mediante tornillos prisioneros. Estos acopladores se usan mucho para implementar los ejes z de las impresoras 3D, que van acoplados a un motor paso a paso
 
-- Acopladores (Clemas como acopladores!)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/motor-acopladores.png)
 
 #### Servos
 
-* Servos
 -Acoplamiento por corona del servo
 -Mecanismos de doble eje
+
+
+## TODO
+
+- Acopladores (Clemas como acopladores!)
 
 (Por hacer)
 
