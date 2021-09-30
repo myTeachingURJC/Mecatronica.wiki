@@ -43,6 +43,7 @@
       * [Coronas](#coronas)  
       * [Acoplamiento por prisionero o tornillo](#acoplamiento-por-prisionero-o-tornillo)  
       * [Acopladores de eje](#acopladores-de-eje)
+    * [Servos](#servos)
 * [Articulaciones lineales](#articulaciones-lineales)  
 * [Tiempo de Proyecto](#tiempo-de-proyecto)
 
