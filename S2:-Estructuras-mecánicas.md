@@ -278,9 +278,10 @@ Las **articulaciones de rotación activas** se implementan mediante un **actuado
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/motor-1.png)
 
-Para nosotros el **cuerpo del motor** será uno de los **eslabones** de la articulación, y sobre el **eje de salida** se acopla el otro eslabón. Necesitamos implementar este acoplamiento entre eslabón y eje, para que queden fijados y el eje le transmita la potencia. Lo representaremos de manera genérica así:
+Para nosotros el **cuerpo del motor** será uno de los **eslabones** de la articulación, y sobre el **eje de salida** se acopla el otro eslabón. Necesitamos implementar este **acoplamiento entre eslabón y eje**, para que queden fijados y el eje le transmita la potencia. Lo representaremos de manera genérica así:
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/motor-2.png)
+
 
 * Eje del motor
 - Eje cilíndrico
