@@ -310,9 +310,12 @@ Otros ejes vienen con unos surcos internos, llamados **estrías**, que permiten 
 
 #### Acoplamientos con el eje
 
+Para implementar nuestras articulaciones activas necesitamos **acoplar** uno de los eslabones al eje móvil del motor. Estos acoplamientos se pueden realizar de diferentes formas
+
+##### Tapones
+
 ## TODO
 
-* Implementación de acoplamientos
 - Tapón por presión (Eje estriado. Servos) (Corona). Tope por tornillo
 - Prisionero (pieza o tapón con prisionero)
 - Acopladores (Clemas como acopladores!)
