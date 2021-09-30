@@ -328,9 +328,7 @@ Son las **piezas de tipo** tapón que llevan los **servos**. Se ajustan mediante
 
 Llevan un **tornillo** adicional para **fijar la pieza al eje** y evitar que se salga. Este tornillo no influye en la transmisión de la potencia del eje a la corona (esa es la misión de las estrías). Es simplemente una fijación para que no se salga si hay una fuerza de tracción
 
-(Dibujo)
-
-
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/servos-coronas-2.png)
 
 ## TODO
 
