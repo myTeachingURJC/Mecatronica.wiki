@@ -357,7 +357,7 @@ Los [Servos](https://es.wikipedia.org/wiki/Servomotor_de_modelismo) son **actuad
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/servos-01.png)
 
-Se usan muchísimo en la construcción de **robots educativos**, para abrir y cerrar **pinzas**, **orientar** sensores, o **mover articulaciones**. Están formados por tres partes: **cuerpo**, **cabeza** y **cable de conexión**
+Se usan muchísimo en la construcción de **robots educativos**, para abrir y cerrar **pinzas**, **orientar** sensores, o **mover articulaciones**. Están formados por tres partes: **cuerpo**, **cabeza** (o Corona) y **cable de conexión**
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/servos-02.png)
 
