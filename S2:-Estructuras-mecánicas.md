@@ -363,7 +363,7 @@ Se usan muchísimo en la construcción de **robots educativos**, para abrir y ce
 
 El **cuerpo** es la parte más grande, que alberga en su interior el **motor**, la **electrónica** y los **engranajes**. La **cabeza** es la pieza que va atornillada al eje de salida, y que es la que gira con respecto al cuerpo. En inglés se llama **horn** (cuerno). El cable está formado por **tres hilos** de colores que terminan en un **conector hembra**
 
-Hay servos de todos los tamaños y gustos. Nosotros utilizaremos tres de los más utilizados: El servo [Futaba 3003](http://www.iearobotics.com/wiki/index.php?title=Servos_Futaba_3003) o compatible, y los micro-servos **Tower-Pro SG90** y **Emax ES08A**
+Hay servos de todos los tamaños y gustos. Estos son algunos de los servos más utilizados: El [Futaba 3003](http://www.iearobotics.com/wiki/index.php?title=Servos_Futaba_3003) o compatible, y los micro-servos **Tower-Pro SG90** y **Emax ES08A**
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/servos-03.png)
 
