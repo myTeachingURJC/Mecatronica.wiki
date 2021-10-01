@@ -353,6 +353,37 @@ Los acopladores de eje nos permite **fijar otro eje** al propio eje del motor. A
 
 La mejor manera para implementar **articulaciones de rotación** activas en los **robots educativos**, que son de pequeño tamaño, es utilizar [Servomotores de modelismo](https://es.wikipedia.org/wiki/Servomotor_de_modelismo), conocidos coloquialmente como **Servos**
 
+Los [Servos](https://es.wikipedia.org/wiki/Servomotor_de_modelismo) son **actuadores** que pueden estar de manera estable en una **posición** dentro de su rango, que típicamente es de **180 grados**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/servos-01.png)
+
+Se usan muchísimo en la construcción de **robots educativos**, para abrir y cerrar **pinzas**, **orientar** sensores, o **mover articulaciones**. Están formados por tres partes: **cuerpo**, **cabeza** y **cable de conexión**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/servos-02.png)
+
+El **cuerpo** es la parte más grande, que alberga en su interior el **motor**, la **electrónica** y los **engranajes**. La **cabeza** es la pieza que va atornillada al eje de salida, y que es la que gira con respecto al cuerpo. En inglés se llama **horn** (cuerno). El cable está formado por **tres hilos** de colores que terminan en un **conector hembra**
+
+Hay servos de todos los tamaños y gustos. Nosotros utilizaremos tres de los más utilizados: El servo [Futaba 3003](http://www.iearobotics.com/wiki/index.php?title=Servos_Futaba_3003) o compatible, y los micro-servos **Tower-Pro SG90** y **Emax ES08A**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/servos-03.png)
+
+Los **Futaba 3003** o compatibles tienen el tamaño "estándar". Son de los primeros servos que aparecieron, para aplicaciones de aeromodelismo. Los **micro-servos** son más pequeños
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/servos-04.png)
+
+Cada modelo de servo incluye un **juego de cabezas** intercambiables. Se unen al eje mediante un **tornillo**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/servos-05.jpg)
+
+El **cable de conexión** está formado por **3 hilos**, con un conector hembra negro al final. Los hilos son: **Masa** (GND), **alimentación** (+5v) y **señal de control**. Cada uno tiene un color diferente, y dependen del modelo de servo. El código típico, que tienen la mayoría de los servos se muestra en esta imagen:
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/servos-06.png)
+
+Para los microservos **Tower Pro** y **Emax**, el marrón es **GND**, el rojo la **alimentación** y el naranja la **señal de control**. En los servos **Futaba 3003** el negro es GND, el rojo Alimentacón y la señal de control es blanca 
+
+
+-----
+
 [ServoBit](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-10:-ServoBit)
 
 -Acoplamiento por corona del servo
