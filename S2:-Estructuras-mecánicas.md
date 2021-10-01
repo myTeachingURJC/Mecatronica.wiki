@@ -45,6 +45,7 @@
       * [Acopladores de eje](#acopladores-de-eje)
     * [Servos](#servos)
       * [Acoplamiento a la corona](#acoplamiento-a-la-corona)  
+      * [Mecanismo de doble eje](#mecanismo-de-doble-eje)  
 * [Articulaciones lineales](#articulaciones-lineales)  
 * [Tiempo de Proyecto](#tiempo-de-proyecto)
 
