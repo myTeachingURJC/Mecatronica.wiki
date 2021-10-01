@@ -44,6 +44,7 @@
       * [Acoplamiento por prisionero o tornillo](#acoplamiento-por-prisionero-o-tornillo)  
       * [Acopladores de eje](#acopladores-de-eje)
     * [Servos](#servos)
+      * [Acoplamiento a la corona](#acoplamiento-a-la-corona)  
 * [Articulaciones lineales](#articulaciones-lineales)  
 * [Tiempo de Proyecto](#tiempo-de-proyecto)
 
