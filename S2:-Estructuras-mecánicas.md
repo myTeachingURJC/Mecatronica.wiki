@@ -386,14 +386,15 @@ Para los microservos **Tower Pro** y **Emax**, el marrón es **GND**, el rojo la
 
 Como los servos disponen de la **corona** fijada al **eje de salida**, es **muy fácil acoplar cualquier otra pieza**. Basta con **atornillarla** directamente a la corona (los servos ya traen los tornillos para hacerlo)
 
-(Dibujo de la rueda de icebot)  
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/servos-acople-corona-1.png)
 
+##### Mecanismo de doble eje
+
+TODO
 
 -----
 
 [ServoBit](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-10:-ServoBit)
-
--Mecanismos de doble eje
 
 
 ## TODO
