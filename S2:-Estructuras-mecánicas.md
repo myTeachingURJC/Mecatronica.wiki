@@ -384,6 +384,10 @@ Para los microservos **Tower Pro** y **Emax**, el marrón es **GND**, el rojo la
 
 ##### Acoplamiento a la corona
 
+Como los servos disponen de la **corona** fijada al **eje de salida**, es **muy fácil acoplar cualquier otra pieza**. Basta con **atornillarla** directamente a la corona (los servos ya traen los tornillos para hacerlo)
+
+(Dibujo de la rueda de icebot)  
+
 
 -----
 
