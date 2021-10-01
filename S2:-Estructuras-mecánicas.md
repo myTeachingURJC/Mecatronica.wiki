@@ -389,7 +389,6 @@ Para los microservos **Tower Pro** y **Emax**, el marrón es **GND**, el rojo la
 
 [ServoBit](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-10:-ServoBit)
 
--Acoplamiento por corona del servo
 -Mecanismos de doble eje
 
 
