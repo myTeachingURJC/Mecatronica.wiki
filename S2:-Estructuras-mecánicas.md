@@ -351,6 +351,10 @@ Los acopladores de eje nos permite **fijar otro eje** al propio eje del motor. A
 
 #### Servos
 
+La mejor manera para implementar **articulaciones de rotación** activas en los **robots educativos**, que son de pequeño tamaño, es utilizar [Servomotores de modelismo](https://es.wikipedia.org/wiki/Servomotor_de_modelismo), conocidos coloquialmente como **Servos**
+
+[ServoBit](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-10:-ServoBit)
+
 -Acoplamiento por corona del servo
 -Mecanismos de doble eje
 
@@ -361,7 +365,7 @@ Los acopladores de eje nos permite **fijar otro eje** al propio eje del motor. A
 
 (Por hacer)
 
-[ServoBit](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-10:-ServoBit)
+
 
 ## Articulaciones lineales
 
