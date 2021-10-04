@@ -394,7 +394,7 @@ Como los servos disponen de la **corona** fijada al **eje de salida**, es **muy 
 TODO
 
 [Tapas para servos](http://www.iearobotics.com/wiki/index.php?title=Tapas_inferiores_para_Servos)  
-
+[Tapas servos II](http://www.iearobotics.com/wiki/index.php?title=Objeto_3D:_Tapadera_inferior_para_servos)  
 -----
 
 [ServoBit](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-10:-ServoBit)
