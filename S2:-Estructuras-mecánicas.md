@@ -397,6 +397,7 @@ TODO
 [Tapas servos II](http://www.iearobotics.com/wiki/index.php?title=Objeto_3D:_Tapadera_inferior_para_servos)  
 [Repyz](http://www.iearobotics.com/wiki/index.php?title=M%C3%B3dulos_REPYZ)   
 [Modulos Y1](http://www.iearobotics.com/wiki/index.php?title=M%C3%B3dulos_Y1)  
+[Modulos MY1](http://www.iearobotics.com/wiki/index.php?title=M%C3%B3dulos_MY)  
 -----
 
 [ServoBit](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-10:-ServoBit)
