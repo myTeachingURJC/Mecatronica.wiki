@@ -33,6 +33,7 @@
   * [Reto 1: Vistas](#reto-1-vistas)  
   * [Reto 2: Traslaciones y rotaciones](#reto-2-traslaciones-y-rotaciones)  
   * [Reto 3: Pieza de mecano](#reto-3-pieza-de-mecano)  
+  * [Reto 4: Portapendrives](#reto-4-portapendrives)  
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
 * [Conclusiones](#conclusiones)  
 * [Autores](#autores)
