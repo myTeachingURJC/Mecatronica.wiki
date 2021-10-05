@@ -142,7 +142,7 @@ Sin embargo, para aprender a modelar con la técnica de geometría descriptiva e
 
 Vemos que el cubo que sale por defecto es **muy pequeño**. Lo sabemos porque tenemos los otros objetos de referencia para comparar
 
-![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/wiki/gc-02-cubo.png)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L03/gc-02-cubo.png)
 
 * Ver las propiedades del Cubo
 * Cambiar sus dimensiones
@@ -156,7 +156,7 @@ Vemos que el cubo que sale por defecto es **muy pequeño**. Lo sabemos porque te
 * Cambiamos el radio a 1.6mm
 * Ejemplo: Lo situamos en el centro de la caja, en la posicion x=5, y=5, z=0
 
-![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/wiki/gc-03-cilindro.png)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L03/gc-03-cilindro.png)
 
 
 ## TODO
