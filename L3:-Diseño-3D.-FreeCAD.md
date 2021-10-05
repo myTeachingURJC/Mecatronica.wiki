@@ -148,11 +148,11 @@ Abre el **ejemplo del domo** y configura la pantalla de FreeCAD para mostrar 3 v
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L03/Reto-1-1-vistas.png)
 
-### Reto 2: Traslaciones
+### Reto 2: Traslaciones y rotaciones
 
 Abre el **ejemplo de los objetos de referencia**. Coloca los objetos como se muestra en esta imagen:
 
-![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/wiki/gc-tras-01.png)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L03/Reto-2-1-traslaciones-rotaciones.png)
 
 ### Reto 3: Eslabón con medidas
 
