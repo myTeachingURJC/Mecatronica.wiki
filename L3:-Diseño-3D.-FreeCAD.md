@@ -239,12 +239,6 @@ El laminador genera el fichero **.gcode**, que es el que entiende la impresora 3
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L03/gc-10-mecano-impreso.jpg)
 
 
-## TODO
-
-Taller Freecad en la Universidad de Huelva: https://github.com/Obijuan/mycourses/wiki/2017-04-21-Taller-Freecad-ETSI-OSL-UHU
-
-
-
 ## ¡A Practicar!
 
 Para practicar las diferentes técnicas de dibujo te propongo estos retos. Aprovecha además, para subirlos al repositorio **Mecatrónica-2021-2022**, e incluirlos en tu bitácora (en la wiki)
@@ -297,6 +291,7 @@ TODO
 
 # Enlaces
 
+* [Taller Freecad en la Universidad de Huelva](https://github.com/Obijuan/mycourses/wiki/2017-04-21-Taller-Freecad-ETSI-OSL-UHU)  
 * [Universidad Rey Juan Carlos de Madrid](https://www.urjc.es/)
 * [Escuela Técnica Superior de Ingeniería de Telecomunicaciones (URJC)](https://www.urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones/content/etsit-escuela-tecnica-superior-de-ingenieria-de-telecomunicacion)
 
