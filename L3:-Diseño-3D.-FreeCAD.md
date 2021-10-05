@@ -237,6 +237,7 @@ El laminador genera el fichero **.gcode**, que es el que entiende la impresora 3
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L03/gc-10-mecano-impreso.jpg)
 
+
 ## TODO
 
 Taller Freecad en la Universidad de Huelva: https://github.com/Obijuan/mycourses/wiki/2017-04-21-Taller-Freecad-ETSI-OSL-UHU
@@ -265,6 +266,11 @@ Diseñar una pieza de mecano con **5 taladros**. Usar **copy&paste** para duplic
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L03/Reto-3-1-pieza-mecano.png)
 
+### Reto 4: Portapendrives
+
+Haz este Portapendrives, usando geometría constructiva
+
+![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/wiki/gc-10-porta-pendrives.png)
 
 ## Resumen de tareas a realizar
 
