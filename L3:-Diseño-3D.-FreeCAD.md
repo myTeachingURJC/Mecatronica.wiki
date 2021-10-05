@@ -25,6 +25,7 @@
   * [Objeto primitivo "Hola mundo": Un cubo](#objeto-primitivo-hola-mundo-un-cubo)  
   * [Objeto primitivo: Cilindro](#objeto-primitivo-cilindro)  
   * [Operación de Diferencia](#operanci%C3%B3n-de-diferencia)  
+  * [Operación de unión](#operaci%C3%B3n-de-uni%C3%B3n)  
 * [¡A practicar!](#a-practicar) 
   * [Reto 1: Vistas](#reto-1-vistas)  
   * [Reto 2: Traslaciones y rotaciones](#reto-2-traslaciones-y-rotaciones)  
