@@ -113,6 +113,28 @@ En la carpeta de [Objetos genéricos](https://github.com/FreeCAD/FreeCAD-library
 
 Estos objetos están a escala real, y nos servirán como referencia, para saber de un golpe de vista las dimensiones aproximadas de nuestros diseños
 
+## Geometría Constructiva
+
+Hay varias técnicas de modelado en 3D. Una muy sencilla es la **Geometría constructiva**. Los **objetos primitivos**, como cubos, esferas, cilindros, etc se **combinan** entre sí aplicando las **operaciones booleanas**: uniones, diferencias e intersecciones. Primero se colocan los objetos primitivos (traslaciones, rotaciones) y luego se aplican estas operaciones
+
+### Traslaciones
+
+* Abrimos el fichero con los objetos de referencia: [bottle-can-euro.fcstd](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/01-intro/bottle-can-euro.fcstd)
+
+* Seleccionamos el **Escenario de trabajo Parts**
+
+* **Ejemplo 1**: Mover la moneda de Euro
+* **Ejercicio 1**: Colocar los objetos de referencia como se muestra en esta imagen:
+
+![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/wiki/gc-tras-01.png)
+
+#### Nota Avanzada
+
+En realidad, para colocar los objetos se usan las herramientas disponibles en el **escenario Draft**, que nos permiten colocar objetos exactamente donde queremos: en el extremo de una línea, en su punto medio, en el centro de una circunferencia, etc.
+
+Sin embargo, para aprender a modelar con la técnica de geometría descriptiva empezaremos haciendo **traslaciones simples**
+
+
 ## TODO
 
 Taller Freecad en la Universidad de Huelva: https://github.com/Obijuan/mycourses/wiki/2017-04-21-Taller-Freecad-ETSI-OSL-UHU
