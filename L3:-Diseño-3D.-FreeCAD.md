@@ -113,7 +113,7 @@ Para practicar las diferentes técnicas de dibujo te propongo estos retos. Aprov
 
 Abre el **ejemplo del domo** y configura la pantalla de FreeCAD para mostrar 3 vistas: plata (superior), alzado (frontal) y axonométrica
 
-![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/wiki/Freecad-Intro-05-domo-vistas.png)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L03/Reto-1-1-vistas.png)
 
 ### Reto 2: Dibuja un eslabón utilizando guías y ajustes a elementos
 
