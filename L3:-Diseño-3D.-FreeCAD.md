@@ -22,6 +22,7 @@
 * [Geometría Constructiva](#geometr%C3%ADa-constructiva)  
   * [Traslaciones y rotaciones](#traslaciones-y-rotaciones)  
     * [Nota avanzada](#nota-avanzada)  
+  * [Objeto primitivo "Hola mundo": Un cubo](#objeto-primitivo-hola-mundo-un-cubo)  
 * [¡A practicar!](#a-practicar) 
   * [Reto 1: Vistas](#reto-1-vistas)  
   * [Reto 2: Traslaciones y rotaciones](#reto-2-traslaciones-y-rotaciones)  
