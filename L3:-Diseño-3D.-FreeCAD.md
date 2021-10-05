@@ -40,6 +40,13 @@ TODO
 
 Las fuentes de FreeCAD están en el repositorio en Github. Echemos un vistazo, a ver qué se cuece
 
+### Tutoriales FreeCAD
+
+Puedes aprender sobre FreeCAD con estos **Videotutoriales**:
+
+* **FreeCAD. Temporada I** ([Wiki](http://www.iearobotics.com/wiki/index.php?title=Dise%C3%B1o_de_piezas_con_Freecad)) ([Vídeos](https://www.youtube.com/watch?v=2_DbFzFV9D4&list=PLmnz0JqIMEzWQV-3ce9tVB_LFH9a91YHf))
+
+* **FreeCAD. Temporada II** ([Wiki](http://www.iearobotics.com/wiki/index.php?title=Tutorial_Freecad._Temporada_2)) ([Vídeos](https://www.youtube.com/playlist?list=PLmnz0JqIMEzUqEM-nxqhZoDaqszVXijOb))
 
 ## TODO
 
