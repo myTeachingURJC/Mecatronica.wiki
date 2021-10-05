@@ -29,6 +29,18 @@
 
 TODO
 
+## Introducción a FreeCAD
+
+* [FreeCAD](https://www.freecadweb.org) es un programa de diseño 3D **Libre** y multiplataforma
+* La versión que usaremos en este curso es la última estable: **0.19**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L03/Intro-1-Freecad-info.png)
+
+* [FreeCAD en el github](https://github.com/FreeCAD)
+
+Las fuentes de FreeCAD están en el repositorio en Github. Echemos un vistazo, a ver qué se cuece
+
+
 ## TODO
 
 Taller Freecad en la Universidad de Huelva: https://github.com/Obijuan/mycourses/wiki/2017-04-21-Taller-Freecad-ETSI-OSL-UHU
