@@ -159,6 +159,26 @@ Vemos que el cubo que sale por defecto es **muy pequeño**. Lo sabemos porque te
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L03/gc-03-cilindro.png)
 
+### Operanción de Diferencia
+
+Realizaremos un **taladro** en la caja. Usaremos el cilindro como **broca de la taladradora** y la **operación de diferencia** para restárselo a la caja
+
+* **Desplazamos** el cilindro en el **eje z** para que **atraviese** la caja por completo
+
+![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/wiki/gc-04-taladro-1.png)
+
+* Relizamos la diferencia
+
+![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/wiki/gc-05-taladro-2.png)
+
+Al hacer la operación de diferencia, **aparece un nuevo objeto** resultado de la restar al primer objeto el segundo. En total tendremos 3 objetos. Los objetos originales están ocultos
+
+Esto nos permite poder **modificar la pieza sin tener que volver a hacer la operación**. Si modificamos el radio del cilindro, automáticamente se **recalculará** la pieza. Lo mismo con las dimensiones de la caja
+
+Al ir creando el **árbol de operaciones**, es imporante **nombrar** los diferentes objetos (documentar) para poder encontrarlos más fácilmente cuando el diseño crezca
+
+Para **eliminar el corte**, simplemente borramos el nuevo objeto creado. Los objetos originales no se borrarán
+
 
 ## TODO
 
