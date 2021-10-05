@@ -205,6 +205,15 @@ La operación de unión se puede usar también con **objetos que no se tocan**. 
 * Agrupar cilindros
 * Taladrar restando!!
 
+### Clonando objetos
+
+* En la pieza de anterior los dos taladros son iguales. ¿Qué ocurre si queremos aumentar el tamaño de los taladros? Tal y como la hemos diseñado, habría que ir uno a uno cambiándolo manualmente
+
+* La solución es usar la **operación de clonar**: Uno de los cilindros será el "máster" y los otros los clones. Al cambiar un parámetro en el master, automáticamente se cambiará en los clones
+
+![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/wiki/gc-08-cilindros-clones.png)
+
+Con esto se podría rehacer la pieza de mecano de manera que al cambiar los parámetros del taladro máster, se cambien todos los demás
 
 ## TODO
 
