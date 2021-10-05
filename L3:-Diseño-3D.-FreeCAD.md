@@ -180,6 +180,15 @@ Al ir creando el **árbol de operaciones**, es imporante **nombrar** los diferen
 
 Para **eliminar el corte**, simplemente borramos el nuevo objeto creado. Los objetos originales no se borrarán
 
+### Operación de Unión
+
+Usaremos la **operacion de unión** para **fusionar** dos cubos por sus esquinas
+
+Cada vez que se hace una operación, queremos que automáticamente **se refine el nuevo objeto creado**, para **eliminar las aristas sobrantes**. Esto hay que configurarlos en **Preferencias/Diseño** de Piezas en la pestaña de **General** hay que activar **las tres primeras opciones que aparecen**
+
+![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/wiki/gc-06-union-cubos.png)
+
+La operación de unión se puede usar también con **objetos que no se tocan**. Esto nos resultará muy útil para agrupar objetos, y poder restarlos todos de una vez
 
 ## TODO
 
