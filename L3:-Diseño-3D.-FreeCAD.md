@@ -27,6 +27,7 @@
   * [Operación de Diferencia](#operanci%C3%B3n-de-diferencia)  
   * [Operación de unión](#operaci%C3%B3n-de-uni%C3%B3n)  
   * [Ejemplo: Pieza plana con dos taladros](#ejemplo-pieza-plana-con-dos-taladros)  
+  * [Referenciando objetos](#referenciando-objetos)  
 * [¡A practicar!](#a-practicar) 
   * [Reto 1: Vistas](#reto-1-vistas)  
   * [Reto 2: Traslaciones y rotaciones](#reto-2-traslaciones-y-rotaciones)  
