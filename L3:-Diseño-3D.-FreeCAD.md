@@ -227,7 +227,12 @@ Abre el **ejemplo de los objetos de referencia**. Coloca los objetos como se mue
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L03/Reto-2-1-traslaciones-rotaciones.png)
 
-### Reto 3: Eslabón con medidas
+### Reto 3: Pieza de mecano
+
+Diseñar una pieza de mecano con **5 taladros**. Usar **copy&paste** para duplicar los cilindros de los taladros
+
+![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/wiki/gc-07-pieza-mecano.png)
+
 
 
 ## Resumen de tareas a realizar
