@@ -148,6 +148,17 @@ Vemos que el cubo que sale por defecto es **muy pequeño**. Lo sabemos porque te
 * Cambiar sus dimensiones
 * Ejemplo: Dejar las dimensiones 10x10x3mm
 
+### Objeto primitivo: cilindro
+
+* Colocamos un cilindro
+* Lo seleccionamos y lo visualizamos para que ocupe toda la pantalla (u ocultamos los objetos de referencia)
+* Vemos sus propiedades
+* Cambiamos el radio a 1.6mm
+* Ejemplo: Lo situamos en el centro de la caja, en la posicion x=5, y=5, z=0
+
+![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/wiki/gc-03-cilindro.png)
+
+
 ## TODO
 
 Taller Freecad en la Universidad de Huelva: https://github.com/Obijuan/mycourses/wiki/2017-04-21-Taller-Freecad-ETSI-OSL-UHU
