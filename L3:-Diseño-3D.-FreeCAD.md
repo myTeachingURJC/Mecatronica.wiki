@@ -50,6 +50,42 @@ Puedes aprender sobre FreeCAD con estos **Videotutoriales**. Son un poco antiguo
 
 * **FreeCAD. Temporada II** ([Wiki](http://www.iearobotics.com/wiki/index.php?title=Tutorial_Freecad._Temporada_2)) ([Vídeos](https://www.youtube.com/playlist?list=PLmnz0JqIMEzUqEM-nxqhZoDaqszVXijOb))
 
+### Navegación básica
+
+¡Empezamos con FreeCAD! Vamos a navegar por algunos **proyectos ya hechos**, para familiarizarnos con la interfaz gráfica y la navegación en 3D
+
+#### Ejemplo 1: Prusa i3
+
+Vamos a ver el **modelo 3D** de la impresora 3D **Prusa i3**. Abrimos el fichero [01-prusa-hephestos-assembly.fcstd](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/01-intro/01-prusa-hephestos-assembly.fcstd), dentro de la **carpeta 01-intro**, que contiene su ensamblaje
+
+![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/wiki/Freecad-Intro-02-Prusa.png)
+
+El fichero pesa bastante, por lo que FreeCAD **tardará unos minutos en abrirlo**. Este modelo contiene sólo el **ensamblaje de la Impresora**. Para ver cómo están modelados los diferentes elementos consultar:
+
+* [Pieza de la impresora Prusa Hephestos en Github](https://github.com/bq/prusa-i3-hephestos)
+* [Vitaminas y electrónica: En la biblioteca de piezas de FreeCAD](https://github.com/FreeCAD/FreeCAD-library)
+
+#### Notas
+* Enseñar a cambiar el estilo de la navegación
+* Configurar para navegación Blender
+* Zoom in/out: Con rueda del ratón
+* Rotación de la cámara: Apretar botón central + mover ratón
+* Desplazamiento de la cámara: Apretar botón central + mover ratón + shift
+* Ajustar el modelo 3D a la pantalla
+* Ajustar el modelo 3D seleccionado a la pantalla 
+* Vista ortográfica / perspectiva (teclas p, o)
+* Botón de vistas: axonometrica, frontal, lateral, superior
+* Botón de estilo
+* crear una vista nueva
+* Organizar las ventanas en mosaico
+* Acoplar/desacoplar ventanas (teclas d, u)
+* Quitar y poner panel (vista combinada)
+* Desacoplar panel
+* Ocultar/ver piezas (espacio)
+* Arbol de piezas
+* Vistas: Congelacion y almacenamiento
+
+
 ## TODO
 
 Taller Freecad en la Universidad de Huelva: https://github.com/Obijuan/mycourses/wiki/2017-04-21-Taller-Freecad-ETSI-OSL-UHU
