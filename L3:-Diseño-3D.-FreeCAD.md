@@ -103,10 +103,6 @@ En este ejemplo vemos una **cúpula geodésica**, formada por varillas de madera
 * Ver las piezas impresas de cerca
 * Ver la lista de materiales
 
-#### Ejercicio: Configurar la pantalla de FreeCAD para mostrar 3 vistas: plata (superior), alzado (frontal) y axonométrica
-
-![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/wiki/Freecad-Intro-05-domo-vistas.png)
-
 ## TODO
 
 Taller Freecad en la Universidad de Huelva: https://github.com/Obijuan/mycourses/wiki/2017-04-21-Taller-Freecad-ETSI-OSL-UHU
@@ -117,7 +113,11 @@ Taller Freecad en la Universidad de Huelva: https://github.com/Obijuan/mycourses
 
 Para practicar las diferentes técnicas de dibujo te propongo estos retos. Aprovecha además, para subirlos al repositorio **Mecatrónica-2021-2022**, e incluirlos en tu bitácora (en la wiki)
 
-### Reto 1: Cabeza de un robot
+### Reto 1: Vistas
+
+Abre el **ejemplo del domo** y configura la pantalla de FreeCAD para mostrar 3 vistas: plata (superior), alzado (frontal) y axonométrica
+
+![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/wiki/Freecad-Intro-05-domo-vistas.png)
 
 ### Reto 2: Dibuja un eslabón utilizando guías y ajustes a elementos
 
