@@ -271,7 +271,7 @@ Diseñar una pieza de mecano con **5 taladros**. Usar **copy&paste** para duplic
 
 Haz este Portapendrives, usando geometría constructiva
 
-![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/wiki/gc-10-porta-pendrives.png)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L03/Reto-4-1-porta-pendrives.png)
 
 ## Resumen de tareas a realizar
 
