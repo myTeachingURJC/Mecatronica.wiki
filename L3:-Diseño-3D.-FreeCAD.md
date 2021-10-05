@@ -216,6 +216,26 @@ La operación de unión se puede usar también con **objetos que no se tocan**. 
 
 Con esto se podría rehacer la pieza de mecano de manera que al cambiar los parámetros del taladro máster, se cambien todos los demás
 
+### Imprimiendo una pieza en 3D
+
+Utilizamos la pieza del reto 3: Una pieza de mecano como ejemplo para **imprimir** en una **impresora 3D**. Sigue los siguientes pasos:
+
+* **Paso 1: Exportar el objeto a formato STL**
+
+Seleccionar el objeto a imprimir y darle a la opción Archivo/Exportar. Sleccionar el formato STL mesh
+
+* **Paso 2: Abrir el fichero STL en con el laminador**
+
+Se puede usar cualquier laminador, por ejemplo Cura
+
+![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/wiki/gc-09-mecano-cura.png)
+
+* **Paso 3: Imprimir**
+
+El laminador genera el fichero .gcode, que es el que entiende la impresora 3D. Este es el resultado:
+
+![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/wiki/gc-10-mecano-impreso.jpg)
+
 ## TODO
 
 Taller Freecad en la Universidad de Huelva: https://github.com/Obijuan/mycourses/wiki/2017-04-21-Taller-Freecad-ETSI-OSL-UHU
