@@ -1,0 +1,71 @@
+![]()  
+
+# Sesión Laboratorio 3
+
+* **Tiempo**: 2h
+* **Fecha**: Martes, 5 de Oct de 2021
+* **Objetivos de la sesión**: 
+  * Introducción al diseño 3D
+  * Introducción al programa FreeCAD
+  * Primeros diseños con FreeCAD
+  * ¡Practicar!
+
+## Contenido 
+
+* [Introducción](#introducci%C3%B3n)  
+
+* [¡A practicar!](#a-practicar) 
+  * [Reto 1: Cabeza de un robot](#reto-1-cabeza-de-un-robot)  
+  * [Reto 2: Dibuja un eslabón utilizando guías y ajustes a elementos](#reto-2-dibuja-un-eslab%C3%B3n-utilizando-gu%C3%ADas-y-ajustes-a-elementos)  
+  * [Reto 3: Dibuja un eslabón con medidas](#reto-3-eslab%C3%B3n-con-medidas)  
+  * [Reto 4: Cadena cinemática](#reto-4-cadena-cinem%C3%A1tica)  
+  * [Reto 5: Calcando a Pepper](#reto-5-calcando-a-peper)  
+* [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
+* [Conclusiones](#conclusiones)  
+* [Autores](#autores)
+* [Licencia](#licencia)
+* [Enlaces](#enlaces)
+
+## Introducción
+
+TODO
+
+## ¡A Practicar!
+
+Para practicar las diferentes técnicas de dibujo te propongo estos retos. Aprovecha además, para subirlos al repositorio **Mecatrónica-2021-2022**, e incluirlos en tu bitácora (en la wiki)
+
+### Reto 1: Cabeza de un robot
+
+### Reto 2: Dibuja un eslabón utilizando guías y ajustes a elementos
+
+
+### Reto 3: Eslabón con medidas
+
+
+## Resumen de tareas a realizar
+
+TODO
+
+## Conclusiones
+
+TODO
+
+# Autores
+
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/logos-urjc-gsyc-peloto-jderobot.png)
+
+# Licencia
+
+![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/attribution-share-alike-creative-commons-license.png)
+
+# Créditos
+
+TODO
+
+# Enlaces
+
+* [Universidad Rey Juan Carlos de Madrid](https://www.urjc.es/)
+* [Escuela Técnica Superior de Ingeniería de Telecomunicaciones (URJC)](https://www.urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones/content/etsit-escuela-tecnica-superior-de-ingenieria-de-telecomunicacion)
+
