@@ -118,13 +118,13 @@ Estos objetos están a **escala real**, y nos servirán como referencia, para sa
 
 Hay varias técnicas de modelado en 3D. Una muy sencilla es la **Geometría constructiva**. Los **objetos primitivos**, como cubos, esferas, cilindros, etc se **combinan** entre sí aplicando las **operaciones booleanas**: uniones, diferencias e intersecciones. Primero se colocan los objetos primitivos (traslaciones, rotaciones) y luego se aplican estas operaciones
 
-### Traslaciones
+### Traslaciones y rotaciones
 
 * Abrimos el fichero con los objetos de referencia: [03-bottle-can-euro.fcstd](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L03/01-Intro-Freecad/03-bottle-can-euro.fcstd)
 
 * Selecciona el **Escenario de trabajo Parts**
 
-* **Ejemplo 1**: Mover la moneda de Euro
+* **Ejemplo**: Mover y rotar la moneda de Euro
 
 #### Nota Avanzada
 
