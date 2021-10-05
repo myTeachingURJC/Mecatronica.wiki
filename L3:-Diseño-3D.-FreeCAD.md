@@ -22,6 +22,7 @@
 * [Geometría Constructiva](#geometr%C3%ADa-constructiva)  
 * [¡A practicar!](#a-practicar) 
   * [Reto 1: Vistas](#reto-1-vistas)  
+  * [Reto 2: Traslaciones y rotaciones](#reto-2-traslaciones-y-rotaciones)  
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
 * [Conclusiones](#conclusiones)  
 * [Autores](#autores)
