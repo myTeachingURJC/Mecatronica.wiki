@@ -56,9 +56,9 @@ Puedes aprender sobre FreeCAD con estos **Videotutoriales**. Son un poco antiguo
 
 #### Ejemplo 1: Prusa i3
 
-Vamos a ver el **modelo 3D** de la impresora 3D **Prusa i3**. Abrimos el fichero [01-prusa-hephestos-assembly.fcstd](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/01-intro/01-prusa-hephestos-assembly.fcstd), dentro de la **carpeta 01-intro**, que contiene su ensamblaje
+Vamos a ver el **modelo 3D** de la impresora 3D **Prusa i3**. Descarga este fichero:  [01-prusa-hephestos-assembly.fcstd](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/01-intro/01-prusa-hephestos-assembly.fcstd). Lo abrimos con FreeCAD (File/Open)
 
-![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/wiki/Freecad-Intro-02-Prusa.png)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L03/Intro-2-Prusa-i3.png)
 
 El fichero pesa bastante, por lo que FreeCAD **tardará unos minutos en abrirlo**. Este modelo contiene sólo el **ensamblaje de la Impresora**. Para ver cómo están modelados los diferentes elementos consultar:
 
