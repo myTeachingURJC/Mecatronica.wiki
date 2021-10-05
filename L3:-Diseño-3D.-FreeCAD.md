@@ -273,19 +273,19 @@ Haz este Portapendrives, usando geometría constructiva
 
 ### Reto 5: Castillo
 
-![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/wiki/gc-11-castillo.png)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L03/Reto-5-1-castillo.png)
 
 ### Reto 6: Anillo osito
 
-![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/wiki/gc-12-anillo-osito.png)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L03/Reto-6-1-anillo-osito.png)
 
 ### Reto 7: Anillo de diablillo
 
-![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/wiki/gc-13-anillo-diablillo.png)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L03/Reto-7-1-anillo-diablillo.png)
 
 ### Reto 8: Pieza retro: marcianito del space invaders
 
-![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/wiki/gc-14-invaders.png)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L03/Reto-8-1-invaders.png)
 
 ## Resumen de tareas a realizar
 
