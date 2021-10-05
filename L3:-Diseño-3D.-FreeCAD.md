@@ -28,6 +28,7 @@
   * [Operación de unión](#operaci%C3%B3n-de-uni%C3%B3n)  
   * [Ejemplo: Pieza plana con dos taladros](#ejemplo-pieza-plana-con-dos-taladros)  
   * [Referenciando objetos](#referenciando-objetos)  
+  * [Imprimiendo una pieza en 3D](#imprimiendo-una-pieza-en-3d)  
 * [¡A practicar!](#a-practicar) 
   * [Reto 1: Vistas](#reto-1-vistas)  
   * [Reto 2: Traslaciones y rotaciones](#reto-2-traslaciones-y-rotaciones)  
