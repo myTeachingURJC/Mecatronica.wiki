@@ -1,4 +1,4 @@
-![]()  
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L03/Portada/Portada.png)  
 
 # Sesión Laboratorio 3
 
