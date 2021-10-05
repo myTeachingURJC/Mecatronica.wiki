@@ -21,6 +21,7 @@
     * [Ejemplo 3: Piezas de referencia](#ejemplo-3-piezas-de-referencia)  
 * [Geometría Constructiva](#geometr%C3%ADa-constructiva)  
   * [Traslaciones y rotaciones](#traslaciones-y-rotaciones)  
+    * [Nota avanzada](#nota-avanzada)  
 * [¡A practicar!](#a-practicar) 
   * [Reto 1: Vistas](#reto-1-vistas)  
   * [Reto 2: Traslaciones y rotaciones](#reto-2-traslaciones-y-rotaciones)  
