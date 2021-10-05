@@ -19,6 +19,7 @@
     * [Ejemplo 1: Prusa i3](#ejemplo-1-prusa-i3)  
     * [Ejemplo 2: Cúpula geodésica (Domo)](#ejemplo-2-c%C3%BApula-geod%C3%A9sica-domo)  
     * [Ejemplo 3: Piezas de referencia](#ejemplo-3-piezas-de-referencia)  
+* [Geometría Constructiva](#geometr%C3%ADa-constructiva)  
 * [¡A practicar!](#a-practicar) 
   * [Reto 1: Vistas](#reto-1-vistas)  
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
@@ -106,9 +107,9 @@ Hay una **biblioteca de objetos de FreeCAD**, donde la comunidad va subiendo sus
 
 En la carpeta de [Objetos genéricos](https://github.com/FreeCAD/FreeCAD-library/tree/master/Generic%20objects) hay objetos familiares, como una moneda de un euro, una botella, una lata de coca-cola... Vamos a trabajar con ellos
 
-* Abrir el fichero [bottle-can-euro.fcstd](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/01-intro/bottle-can-euro.fcstd), que contiene una copia simple de la **botella**, **lata** y **moneda de 1€**
+* Abre el fichero [bottle-can-euro.fcstd](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/01-intro/bottle-can-euro.fcstd), que contiene una copia simple de la **botella**, **lata** y **moneda de 1€**
 
-![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/wiki/Freecad-Intro-03-Bottle-can-euro.png)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L03/Intro-4-objetos.png)
 
 Estos objetos están a escala real, y nos servirán como referencia, para saber de un golpe de vista las dimensiones aproximadas de nuestros diseños
 
