@@ -228,13 +228,13 @@ Seleccionar el objeto a imprimir y darle a la opción Archivo/Exportar. Sleccion
 
 Se puede usar cualquier laminador, por ejemplo Cura
 
-![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/wiki/gc-09-mecano-cura.png)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L03/gc-09-mecano-cura.png)
 
 * **Paso 3: Imprimir**
 
-El laminador genera el fichero .gcode, que es el que entiende la impresora 3D. Este es el resultado:
+El laminador genera el fichero **.gcode**, que es el que entiende la impresora 3D. Este es el resultado:
 
-![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/wiki/gc-10-mecano-impreso.jpg)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L03/gc-10-mecano-impreso.jpg)
 
 ## TODO
 
