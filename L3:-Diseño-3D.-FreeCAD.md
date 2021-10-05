@@ -107,11 +107,11 @@ Hay una **biblioteca de objetos de FreeCAD**, donde la comunidad va subiendo sus
 
 En la carpeta de [Objetos genéricos](https://github.com/FreeCAD/FreeCAD-library/tree/master/Generic%20objects) hay objetos familiares, como una moneda de un euro, una botella, una lata de coca-cola... Vamos a trabajar con ellos
 
-* Abre el fichero [bottle-can-euro.fcstd](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/01-intro/bottle-can-euro.fcstd), que contiene una copia simple de la **botella**, **lata** y **moneda de 1€**
+* Abre el fichero [03-bottle-can-euro.fcstd](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L03/01-Intro-Freecad/03-bottle-can-euro.fcstd), que contiene una copia simple de la **botella**, **lata** y **moneda de 1€**
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L03/Intro-4-objetos.png)
 
-Estos objetos están a escala real, y nos servirán como referencia, para saber de un golpe de vista las dimensiones aproximadas de nuestros diseños
+Estos objetos están a **escala real**, y nos servirán como referencia, para saber de un golpe de vista las dimensiones aproximadas de nuestros diseños
 
 ## Geometría Constructiva
 
@@ -119,14 +119,11 @@ Hay varias técnicas de modelado en 3D. Una muy sencilla es la **Geometría cons
 
 ### Traslaciones
 
-* Abrimos el fichero con los objetos de referencia: [bottle-can-euro.fcstd](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/01-intro/bottle-can-euro.fcstd)
+* Abrimos el fichero con los objetos de referencia: [03-bottle-can-euro.fcstd](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L03/01-Intro-Freecad/03-bottle-can-euro.fcstd)
 
-* Seleccionamos el **Escenario de trabajo Parts**
+* Selecciona el **Escenario de trabajo Parts**
 
 * **Ejemplo 1**: Mover la moneda de Euro
-* **Ejercicio 1**: Colocar los objetos de referencia como se muestra en esta imagen:
-
-![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/wiki/gc-tras-01.png)
 
 #### Nota Avanzada
 
@@ -151,8 +148,11 @@ Abre el **ejemplo del domo** y configura la pantalla de FreeCAD para mostrar 3 v
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L03/Reto-1-1-vistas.png)
 
-### Reto 2: Dibuja un eslabón utilizando guías y ajustes a elementos
+### Reto 2: Traslaciones
 
+Abre el **ejemplo de los objetos de referencia**. Coloca los objetos como se muestra en esta imagen:
+
+![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/wiki/gc-tras-01.png)
 
 ### Reto 3: Eslabón con medidas
 
