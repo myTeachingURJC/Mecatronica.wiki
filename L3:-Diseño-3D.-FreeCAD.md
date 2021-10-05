@@ -194,6 +194,8 @@ La operación de unión se puede usar también con **objetos que no se tocan**. 
 
 ### Ejemplo: Pieza plana con dos taladros
 
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L03/gc-07-ejemplo-taladros.png)
+
 * Situar un cube
 * Cambiar sus dimensiones para alargarlo y aplanarlo
 * Situar un cilindro
@@ -202,7 +204,6 @@ La operación de unión se puede usar también con **objetos que no se tocan**. 
 * Agrupar cilindros
 * Taladrar restando!!
 
-Dibujo!
 
 ## TODO
 
