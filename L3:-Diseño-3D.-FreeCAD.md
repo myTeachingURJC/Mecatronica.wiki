@@ -44,7 +44,7 @@ Las fuentes de FreeCAD están en el repositorio en Github. Echemos un vistazo, a
 
 ### Tutoriales FreeCAD
 
-Puedes aprender sobre FreeCAD con estos **Videotutoriales**:
+Puedes aprender sobre FreeCAD con estos **Videotutoriales**. Son un poco antiguos, y se basan en la versión 0.13 de FreeCAD, que está obsoleta. Pero te pueden ayudar a comenzar y a familiarizarte con el diseño 3D
 
 * **FreeCAD. Temporada I** ([Wiki](http://www.iearobotics.com/wiki/index.php?title=Dise%C3%B1o_de_piezas_con_Freecad)) ([Vídeos](https://www.youtube.com/watch?v=2_DbFzFV9D4&list=PLmnz0JqIMEzWQV-3ce9tVB_LFH9a91YHf))
 
