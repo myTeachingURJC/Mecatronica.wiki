@@ -87,6 +87,24 @@ El fichero pesa bastante, por lo que FreeCAD **tardará unos minutos en abrirlo*
 * Arbol de piezas
 * Vistas: Congelacion y almacenamiento
 
+#### Ejemplo 2: Cúpula geodésica (domo)
+
+En este ejemplo vemos una **cúpula geodésica**, formada por varillas de madera y piezas impresas, de 4m de diámetro y 2m de alto
+
+![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/wiki/Freecad-Intro-04-domo.png)
+
+* Abrir el fichero: [02-domo-3D.fcstd](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/01-intro/02-domo-3D.fcstd)
+
+* [Aquí puedes encontrar más información sobre el domo y su montaje](https://github.com/TecnoLab/domocraft/wiki)
+
+#### Notas
+* Ver las diferentes carpetas del domo
+* Ver las piezas impresas de cerca
+* Ver la lista de materiales
+
+#### Ejercicio: Configurar la pantalla de FreeCAD para mostrar 3 vistas: plata (superior), alzado (frontal) y axonométrica
+
+![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/wiki/Freecad-Intro-05-domo-vistas.png)
 
 ## TODO
 
