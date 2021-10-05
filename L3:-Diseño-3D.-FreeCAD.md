@@ -37,6 +37,7 @@
   * [Reto 5: Castillo](#reto-5-castillo)  
   * [Reto 6: Anillo osito](#reto-6-anillo-osito)  
   * [Reto 7: Anillo diablillo](#reto-7-anillo-de-diablillo)  
+  * [Reto 8: Pieza retro: Marcianito del space invaders](#reto-8-pieza-retro-marcianito-del-space-invaders)  
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
 * [Conclusiones](#conclusiones)  
 * [Autores](#autores)
