@@ -99,7 +99,7 @@ En este ejemplo vemos una **cúpula geodésica**, formada por varillas de madera
 * Ver las piezas impresas de cerca
 * Ver la lista de materiales
 
-### Piezas de referencia
+### Ejemplo 3: Piezas de referencia
 
 Hay una **biblioteca de objetos de FreeCAD**, donde la comunidad va subiendo sus modelos: [FreeCAD Library](https://github.com/FreeCAD/FreeCAD-library)
 
