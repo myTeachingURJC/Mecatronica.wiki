@@ -267,13 +267,31 @@ Haz este Portapendrives, usando geometría constructiva
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L03/Reto-4-1-porta-pendrives.png)
 
+### Reto 5: Castillo
+
+![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/wiki/gc-11-castillo.png)
+
+### Reto 6: Anillo osito
+
+![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/wiki/gc-12-anillo-osito.png)
+
+### Reto 7: Anillo de diablillo
+
+![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/wiki/gc-13-anillo-diablillo.png)
+
+### Reto 8: Pieza retro: marcianito del space invaders
+
+![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/wiki/gc-14-invaders.png)
+
 ## Resumen de tareas a realizar
 
-TODO
+- [ ] Instala Freecad
+- [ ] Haz los ejemplos mostrados en esta sesión, para practicar
+- [ ] ¡Haz todos los retos que puedas!
 
 ## Conclusiones
 
-TODO
+La Geometría constructiva es muy fácil de entender y de aplicar y nos permite construir gran cantidad de objetos de una forma fácil e intutitiva
 
 # Autores
 
@@ -287,7 +305,6 @@ TODO
 
 # Créditos
 
-TODO
 
 # Enlaces
 
