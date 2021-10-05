@@ -35,6 +35,7 @@
   * [Reto 3: Pieza de mecano](#reto-3-pieza-de-mecano)  
   * [Reto 4: Portapendrives](#reto-4-portapendrives)  
   * [Reto 5: Castillo](#reto-5-castillo)  
+  * [Reto 6: Anillo osito](#reto-6-anillo-osito)  
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
 * [Conclusiones](#conclusiones)  
 * [Autores](#autores)
