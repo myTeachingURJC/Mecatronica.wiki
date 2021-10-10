@@ -231,9 +231,11 @@ Haz los dibujos de la moneda y el corazón en un **fichero SVG** (con Inkscape) 
 
 Crea una cabeza de robot como la mostrada en este dibujo, utilizando el **sketcher** y extruyendo desde **Parts**
 
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L04/Reto-2-1.png)
 
+Haz un boceto como el mostrado en esta figura (fíjate que tiene 14 grados de libertad). No hace falta que los fijes. Activa la regilla (grid) y úsala para el dibujo. Pon el tamaño de los ojos que quieras
 
-
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L04/Reto-2-2.png)
 
 ### Reto 2: 
 
