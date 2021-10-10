@@ -45,7 +45,6 @@ La operación fundamental es la **extrusión**, que consiste en **estirar** el o
 TODO
 
 * Extrusión
-  * Oblicua
   * por trayectoria
 * Vaciado
 * Revolución
