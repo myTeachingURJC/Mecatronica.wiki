@@ -61,6 +61,13 @@ Sin embargo todo eso se puede realizar **directamente**, aplicando una **operaci
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L04/extrusion-05.png)
 
+## Creando croquis
+
+Los croquis se pueden hacer de múltiples maneras
+
+### Importando ficheros SVG
+
+
 
 ## TODO
 
