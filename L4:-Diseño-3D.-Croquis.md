@@ -299,6 +299,15 @@ Haz un boceto como el mostrado en esta figura (fíjate que tiene 14 grados de li
 
 ### Reto 3: Pieza de mecano
 
+Dibujar una pieza de mecano de 5 agujeros, con el agujero central situado en el origen:
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L04/reto-3-2.png)
+
+A partir de un croquis como este:
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L04/reto-3-1.png)
+
+Utiliza las **restricciones de igualdad** para que todos los taladros sean igual. Usa también las **restricciones de simetría** para que las posiciones de los botones de la derecha sean las mismas que los de la izquierda
 
 ### Reto 4: Soporte para móvil
 
