@@ -36,6 +36,7 @@
   * [Reto 2: Cabeza de robot](#reto-2-cabeza-de-robot)  
   * [Reto 3: Pieza de mecano](#reto-3-pieza-de-mecano)  
   * [Reto 4: Soporte para móvil](#reto-4-soporte-para-m%C3%B3vil)  
+  * [Reto 5: Ficha](#reto-5-ficha)  
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
 * [Conclusiones](#conclusiones)  
 * [Autores](#autores)
