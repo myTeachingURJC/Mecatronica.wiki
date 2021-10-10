@@ -69,7 +69,7 @@ Los croquis se pueden hacer de múltiples maneras
 
 ### Importando ficheros SVG
 
-Una forma es realizar los dibujos 2D en otro programa, como por ejemplo inkscape y luego importarlo a FreeCAD
+Una forma es realizar los **dibujos 2D** en otro programa, como por ejemplo **inkscape** y luego **importarlo a FreeCAD**
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L04/croquis-01.png)
 
