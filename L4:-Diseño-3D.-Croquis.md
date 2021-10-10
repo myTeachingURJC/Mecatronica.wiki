@@ -187,9 +187,7 @@ Haremos otro objeto muy sencillo: un **rectángulo**, pero lo haremos de diferen
 
 #### Construcción mediante rectángulo
 
-#### Retoques finales
-* Centrado en origen
-* Nombrar las restricciones lx y ly
+
 
 ### Ejemplo 3: Base rectangular con taladro
 
