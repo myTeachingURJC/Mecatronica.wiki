@@ -258,21 +258,22 @@ Vamos a hacer este prisma de base triangular (triángulo isósceles), situado a 
 * **Sólido contiguo único**: Objeto creado a partir de un trozo original de material. No tiene partes fijadas con pegamento, tornillos, soldaduras, etc... (Ej. simil de la arcilla)  
 * Ejemplo: Tapón para eje (tope). Es una pieza compuesta de tres operaciones
   * Extrusión del cuerpo
-  * Extrusión de la cabeza cilíndrica
-  * Vaciado de la cabeza
+  * Extrusión de la cabeza cilíndrica con vaciado interno
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L04/part-design-01.png)
 
 * Vamos al Banco de trabajo **Part design** y creamos un objeto nuevo (body)
-* Creamos un boceto en el plano xy, y lo extruimos
+* Creamos un boceto en el plano xy, y lo extruimos 3mm
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L04/part-design-02.png)
 
+* Ahora creamos otro boceto sobre el plano xy, con dos circunferencias para hacer la parte exterior e interior de la cabeza
 
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L04/part-design-03.png)
 
+* Así queda la pieza terminada:
 
-
-## TODO
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L04/part-design-04.png)
 
 ## ¡A Practicar!
 
