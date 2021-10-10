@@ -137,6 +137,17 @@ Haremos otro objeto muy sencillo: un **rectángulo**, pero lo haremos de diferen
 
 #### Construcción a partir de líneas
 
+* Desactivar el grid: **show grids**
+* Desactivar la opción **autoconstraints**
+* Colocar una línea: 4 DOF: 2 de cada extremo. Otra forma de verlo es que es un solido no rígido. Tiene 3 DOF más la longitud de la línea
+* Colocar 3 líneas más: En total hay 16 DOF libres
+* Nuestra misión es construir el rectángulo y reducir sus DOF a 0
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L04/sketch-04.png)
+
+
+
+
 #### Construcción mediante multilíneas
 
 #### Construcción mediante rectángulo
