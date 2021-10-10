@@ -30,7 +30,7 @@
     * [Pertenencia de un punto a un segmento](#pertenencia-de-un-punto-a-un-segmento)  
   * [Ejemplo 3: Base rectangular con taladro](#ejemplo-3-base-rectangular-con-taladro)  
   * [Ejemplo 4: Prisma de base triangular](#ejemplo-4-prisma-de-base-triangular)  
-* TODO
+* [Part design: Operaciones encadenadas](#part-design-operaciones-encadenadas)  
 * [¡A practicar!](#a-practicar) 
   * [Reto 1: Moneda corazón](#reto-1-moneda-coraz%C3%B3n-svg)  
   * [Reto 2: Cabeza de robot](#reto-2-cabeza-de-robot)  
