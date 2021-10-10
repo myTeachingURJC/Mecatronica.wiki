@@ -88,7 +88,7 @@ Otras formas disponibles son: circunferencias, elipses, espirales...
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L04/croquis-04.png)
 
-## Draft: Dibujando figuras
+### Draft: Dibujando figuras
 
 El [banco de trabajo Draft](https://wiki.freecadweb.org/Draft_Workbench) permite hacer **dibujos 2D**, así como importar planos hechos en otros formados: dxf, dwg... Aunue los objetos son planos, este módulo permite trabajar dentro de un entorno 3D. Dispone de la opción para *ajustar*, por lo que se pueden seleccionar los puntos finales, puntos medios, etc...
 
