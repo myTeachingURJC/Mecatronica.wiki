@@ -146,6 +146,11 @@ Haremos otro objeto muy sencillo: un **rectángulo**, pero lo haremos de diferen
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L04/sketch-04.png)
 
+* Aplicamos **restricciones de coincidencia** para **unir** las líneas. Cada restricción elimina 2 DOF. Por tanto ahora pasamos a 8 DOF 
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L04/sketch-05.png)
+
+* Las restricciones se pueden **borrar** en cualquier momento
 
 
 
