@@ -29,7 +29,7 @@
     * [Construcción mediante rectángulo](#construcci%C3%B3n-mediante-rect%C3%A1ngulo)  
     * [Pertenencia de un punto a un segmento](#pertenencia-de-un-punto-a-un-segmento)  
   * [Ejemplo 3: Base rectangular con taladro](#ejemplo-3-base-rectangular-con-taladro)  
-  * [Ejemplo 4: Triángulo isósceles](#ejemplo-4-tri%C3%A1ngulo-is%C3%B3sceles)  
+  * [Ejemplo 4: Prisma de base triangular](#ejemplo-4-prisma-de-base-triangular)  
 * TODO
 * [¡A practicar!](#a-practicar) 
   * [Reto 1: Moneda corazón](#reto-1-moneda-coraz%C3%B3n-svg)  
