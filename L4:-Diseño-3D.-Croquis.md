@@ -226,8 +226,30 @@ Si hacemos un boceto con una **forma externa** que tiene otras **formas en su in
 
 Al extruir veremos cómo nos crea el **vaciado interior**
 
-### Ejemplo 4: Triángulo isósceles
+### Ejemplo 4: Prisma de base triangular
 
+Vamos a hacer este prisma de base triangular (triángulo isósceles), situado a lo largo del eje y
+
+(Dibujo)
+
+* Creamos un boceto nuevo en el plano zx
+* Usando la **multilínea** hacemos un triángulo cualquiera, apoyado sobre el eje horizontal y el vértice superior en el eje vertical. Todos los vertices quedarán **restringidos a los ejes**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L04/sketch-15.png)  
+
+* Aplicamos una **restriccion de simetría** a los vértices izquierdo y derecho alrededor del **eje vertical**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L04/sketch-16.png)
+
+* **Fijamos el ángulo** del segmento izquierdo con respecto a la base del triángulo: 45 grados
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L04/sketch-17.png)
+
+* Por último **fijamos la longitud de la base**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L04/sketch-18.png)
+
+* Ahora ya extruimos
 
 
 ## Part design: Operaciones encadenadas
