@@ -13,6 +13,7 @@
 * [Introducción](#introducci%C3%B3n) 
 * [Operaciones fundamentales con croquis](#operaciones-fundamentales-con-croquis)  
   * [Extrusión](#extrusi%C3%B3n)  
+  * [Revolución](#revoluci%C3%B3n)  
   * [Vaciado](#vaciado)  
 * TODO
 * [¡A practicar!](#a-practicar) 
