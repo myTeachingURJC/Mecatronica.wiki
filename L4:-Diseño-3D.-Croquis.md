@@ -111,6 +111,20 @@ Vamos a aprender a diseñar **croquis simples** usando la técnica de **Restricc
 
 ### Ejemplo 1: Ficha de casino
 
+La [Ficha de casino](http://www.iearobotics.com/wiki/index.php?title=Objeto_3D:Ficha_de_casino) es el objeto "Hola Mundo" de la impresión 3D, utilizado para comprobar el funcionamiento de una impresora 3D una vez montada
+
+* **Dimensiones**:
+  * **Diámetro**: 40mm
+  * **Altura**: 3mm
+
+Vamos a diseñarla creando un boceto al que le aplicamos una **restricción de diámetro** y otra de **coincidencia** de su centro. Así pasamos de un objeto que tiene **3 GDL** a otro con 0 GDL
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L04/sketch-01.png)
+
+Una vez terminado el boceto, lo extruimos desde el **banco de pruebas Parts**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L04/sketch-02.png)
+
 ## TODO
 
 ## ¡A Practicar!
