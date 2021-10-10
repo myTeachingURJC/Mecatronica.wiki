@@ -251,12 +251,26 @@ Vamos a hacer este prisma de base triangular (triángulo isósceles), situado a 
 
 * Ahora ya extruimos
 
-
 ## Part design: Operaciones encadenadas
 
 * Diseños complejos
-* Unidad de diseño: El cuerpo. Es un contenedor que contiene todas las operaciones a realizar
-* Sólido contiguo único: Objeto creado a partir de un trozo original de material. No tiene partes fijadas con pegamento, tornillos, soldaduras, etc... (Ej. simil de la arcilla)
+* Unidad de diseño: El **cuerpo**. Es un **contenedor** que contiene todas las operaciones a realizar  
+* **Sólido contiguo único**: Objeto creado a partir de un trozo original de material. No tiene partes fijadas con pegamento, tornillos, soldaduras, etc... (Ej. simil de la arcilla)  
+* Ejemplo: Tapón para eje (tope). Es una pieza compuesta de tres operaciones
+  * Extrusión del cuerpo
+  * Extrusión de la cabeza cilíndrica
+  * Vaciado de la cabeza
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L04/part-design-01.png)
+
+* Vamos al Banco de trabajo **Part design** y creamos un objeto nuevo (body)
+* Creamos un boceto en el plano xy, y lo extruimos
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L04/part-design-02.png)
+
+
+
+
 
 ## TODO
 
