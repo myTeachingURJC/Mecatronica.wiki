@@ -187,7 +187,9 @@ Haremos otro objeto muy sencillo: un **rectángulo**, pero lo haremos de diferen
 
 #### Construcción mediante rectángulo
 
+* Los anteriores apartados los he usado para mostrar todas las ideas que hay detrás de un rectángulo. Para crear el rectángulo la opción más rápida es usar la **herramienta de creación de rectángulos** que directamente **nos añade las restricciones anteriores** de coincidencia, verticalidad y horizontalidad. El rectángulo creado tendrá **4 DOF**
 
+#### Pertenencia de un punto a un segmento
 
 ### Ejemplo 3: Base rectangular con taladro
 
