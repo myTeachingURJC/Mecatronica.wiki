@@ -86,6 +86,8 @@ Desde el **banco de trabajo PART** de Freecad, se disponen de **formas 2D paramÃ
 
 Otras formas disponibles son: circunferencias, elipses, espirales...
 
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L04/croquis-04.png)
+
 ## TODO
 
 ## Â¡A Practicar!
