@@ -19,6 +19,7 @@
   * [Importando ficheros SVG](#importando-ficheros-svg)  
   * [Part: Formas 2D predefinidas](#part-formas-2d-predefinidas)  
   * [Draft: Dibujando figuras](#draft-dibujando-figuras)  
+  * [Sketcher: Restricciones de boceto](#sketcher-restricciones-de-boceto)  
 * TODO
 * [¡A practicar!](#a-practicar) 
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
