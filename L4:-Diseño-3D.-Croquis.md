@@ -126,6 +126,10 @@ Una vez terminado el boceto, lo extruimos desde el **banco de pruebas Parts**
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L04/sketch-02.png)
 
+* Las restricciones que incluyen medidas (radios, diámetros, cotas, distancias...) son accesibles como **propiedades**, fuera del banco de pruebas sketcher. Al cambiarlas, el objeto creado mediante extusión se **recalcula**
+
+### Ejemplo 2: Base rectangular
+
 ## TODO
 
 ## ¡A Practicar!
