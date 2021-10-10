@@ -158,11 +158,17 @@ Haremos otro objeto muy sencillo: un **rectángulo**, pero lo haremos de diferen
 * Aplicamos un **restricción de longitud horizontal** (40mm) y otra **restricción de longitud vertical** (20mm)
 * Finalmente aplicamos otra **restricción de coincidencia** entre el **punto inferior izquierdo** del rectángulo y el **origen**
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L04/sketch-07.png)
 
-
+* El boceto ahora está **totalmente restringido**. Tiene **0 DOF**, y por eso se pone de **color verde**
+* El croquis está listo para extruirse
+* Cambiar los nombres de las restricciones a lx y ly
+* Cambiar las propiedades desde part para ver cómo cambia el objeto
 
 #### Construcción mediante multilíneas
+
+* Borramos el boceto y empezamos desde cero
+
 
 #### Construcción mediante rectángulo
 
