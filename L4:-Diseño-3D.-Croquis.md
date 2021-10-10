@@ -201,6 +201,19 @@ Haremos otro objeto muy sencillo: un **rectángulo**, pero lo haremos de diferen
 
 ### Ejemplo 3: Base rectangular con taladro
 
+Si hacemos un boceto con una **forma externa** que tiene otras **formas en su interior**, al realizar la extrusión la herramienta asume que las formas interiores con vaciados. Como ejemplo vamos a hacer una **base cuadrada con un taladro en el centro**
+
+(Dibujo)
+
+* Insertamos un rectángulo: 4 GDL
+* Aplicamos una **restricción de simetría** en el origen: Se nos queda en 2 GDL
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L04/sketch-10.png) 
+
+* Como es una **base cuadrada**, aplicamos una **restricción de igualdad**, para que un segmento vertical y otro horizontal tengan las mismas dimensiones (¡OJO! Si marcamos más de 2 segmentos estaremos SOBRE-restringiendo el diseño, y dará error)
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L04/sketch-11.png)
+
 * Mostrar que se hace un vaciado automatico
 * Ejercicio: pieza de mecano
 
