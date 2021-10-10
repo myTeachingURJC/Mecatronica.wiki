@@ -59,10 +59,8 @@ El vaciado es la **eliminación de material** de un **sólido** previamente crea
 
 Sin embargo todo eso se puede realizar **directamente**, aplicando una **operación de vaciado** definida  en el propio croquis. En este ejemplo se muestra el **vaciado de un cilindro**. Se le sustrae el material definido por un croquis rectangular, mediante **extrusión normal**
 
-TODO
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L04/extrusion-05.png)
 
-* Vaciado
-* Revolución
 
 ## TODO
 
