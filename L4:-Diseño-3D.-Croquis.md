@@ -28,7 +28,7 @@
     * [Construcción mediante multilíneas y restricciones automáticas](#construcci%C3%B3n-mediante-multil%C3%ADneas-y-restricciones-autom%C3%A1ticas)  
     * [Construcción mediante rectángulo](#construcci%C3%B3n-mediante-rect%C3%A1ngulo)  
     * [Pertenencia de un punto a un segmento](#pertenencia-de-un-punto-a-un-segmento)  
-* [Ejemplo 3: Base rectangular con taladro](#ejemplo-3-base-rectangular-con-taladro)  
+  * [Ejemplo 3: Base rectangular con taladro](#ejemplo-3-base-rectangular-con-taladro)  
 * TODO
 * [¡A practicar!](#a-practicar) 
   * [Reto 1: Moneda corazón](#reto-1-moneda-coraz%C3%B3n-svg)  
