@@ -225,7 +225,7 @@ Crea una **moneda** con un **vaciado en forma de corazón**, como el mostrado en
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L04/Reto-1-1.png)
 
-Haz los dibujos de la moneda y el corazón en un fichero SVG (con Inkscape) e impórtalos en freecad. Utilizando la **operación de diferencia** haz el vaciado en forma de corazón
+Haz los dibujos de la moneda y el corazón en un **fichero SVG** (con Inkscape) e impórtalos en **freecad**. Utilizando la **operación de diferencia** haz el vaciado en forma de corazón
 
 ### Reto 2: Cabeza de robot
 
