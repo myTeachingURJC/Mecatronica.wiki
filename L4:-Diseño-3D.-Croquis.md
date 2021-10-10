@@ -80,7 +80,7 @@ Una vez importado aplicamos las **operaciones de extrusión**, como por ejemplo 
 
 ### Part: Formas 2D predefinidas
 
-Desde el banco de trabajo PART de Freecad, se disponen de formas 2D paramétricas ya creadas, que podemos usar para aplicar extrusiones. Se encuentra en la opción **Create primitives...**. En este ejemplo se ha colocado un **hexágono**, al que luego se le ha aplicado una extrusión normal. Otras formas disponibles son: circunferencias, elipses, espirales...
+Desde el **banco de trabajo PART** de Freecad, se disponen de **formas 2D paramétricas** ya creadas, que podemos usar para aplicar extrusiones. Se encuentra en la opción **Create primitives...**. En este ejemplo se ha colocado un **hexágono**, al que luego se le ha aplicado una **extrusión normal**. Otras formas disponibles son: circunferencias, elipses, espirales...
 
 (Dibujo)
 
