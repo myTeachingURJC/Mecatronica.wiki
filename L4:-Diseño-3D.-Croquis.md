@@ -97,6 +97,12 @@ Todas estas figuras se pueden **extruir** para generar objetos 3D
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L04/croquis-05.png)
 
+### Sketcher: Restricciones de boceto
+
+El [banco de trabajo Sketcher](https://wiki.freecadweb.org/Sketcher_Workbench) sirve para crear croquis, utilizando la técnica de **Restricciones de bocetos**. La veremos más en detalle en la siguiente sección. Se basa en **describir** nuestro croquis desde lo **general a lo particular**, introduciendo **restricciones** que **reducen los grados de libertad del diseño** hasta tenerlo **totalmente definido**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L04/croquis-06.png)
+
 ## TODO
 
 ## ¡A Practicar!
