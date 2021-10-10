@@ -192,6 +192,10 @@ Haremos otro objeto muy sencillo: un **rectángulo**, pero lo haremos de diferen
 
 #### Pertenencia de un punto a un segmento
 
+* Una restricción que se usa mucho es la de pertenencia de un punto a un segmento. En este caso lo vamos a usar para ajustar los segmentos inferior e izquierdo a los ejes x e y respectivamente. Esto nos deja 2 DOF
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L04/sketch-09.png)
+
 ### Ejemplo 3: Base rectangular con taladro
 
 * Mostrar que se hace un vaciado automatico
