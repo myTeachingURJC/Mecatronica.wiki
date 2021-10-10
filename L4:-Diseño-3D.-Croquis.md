@@ -314,6 +314,13 @@ Sitúa el boceto en el **plano xy**, y **extrúyelo** 3mm en **dirección normal
 
 ### Reto 4: Soporte para móvil
 
+Crea un soporte para el teléfono móvil como este:
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L04/reto-4-1.png)
+
+Coloca el boceto en el plano zy. Extrúyelo 28mm a lo largo del eje , usando el **banco de trabajo Parts**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L04/reto-4-2.png)
 
 ### Reto 5: Ficha
 
