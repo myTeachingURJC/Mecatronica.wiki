@@ -11,6 +11,7 @@
 ## Contenido 
 
 * [Introducción](#introducci%C3%B3n) 
+* [Operaciones fundamentales con croquis](#operaciones-fundamentales-con-croquis)  
 * TODO
 * [¡A practicar!](#a-practicar) 
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
