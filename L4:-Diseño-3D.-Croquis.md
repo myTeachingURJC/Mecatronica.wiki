@@ -16,6 +16,7 @@
   * [Revolución](#revoluci%C3%B3n)  
   * [Vaciado](#vaciado)  
 * [Creando croquis](#creando-croquis)  
+  * [Importando ficheros SVG](#importando-ficheros-svg)  
 * TODO
 * [¡A practicar!](#a-practicar) 
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
