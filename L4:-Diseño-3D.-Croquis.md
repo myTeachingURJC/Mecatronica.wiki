@@ -227,7 +227,7 @@ Al extruir veremos cómo nos crea el **vaciado interior**
 
 ### Ejemplo 4: Triángulo isósceles
 
-* Ejercicio: Soporte para movil
+
 
 ## Part design: Operaciones encadenadas
 
@@ -260,6 +260,13 @@ Haz un boceto como el mostrado en esta figura (fíjate que tiene 14 grados de li
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L04/Reto-2-2.png)
 
 ### Reto 3: Pieza de mecano
+
+
+### Reto 4: Soporte para móvil
+
+
+### Reto 5: Ficha
+
 
 
 ## Resumen de tareas a realizar
