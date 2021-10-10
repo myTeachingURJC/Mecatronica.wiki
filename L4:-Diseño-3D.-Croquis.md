@@ -104,6 +104,8 @@ El [banco de trabajo Sketcher](https://wiki.freecadweb.org/Sketcher_Workbench) s
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L04/croquis-06.png)
 
+## Diseñando con Restricciones de boceto
+
 ## TODO
 
 ## ¡A Practicar!
