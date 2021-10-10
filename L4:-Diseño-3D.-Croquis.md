@@ -55,6 +55,10 @@ Se define un croquis al que se le aplica **una rotación** alrededor de un **eje
 
 ### Vaciado
 
+El vaciado es la **eliminación de material** de un **sólido** previamente creado. La manera de hacerlo es **generar el sólido que se quiere eliminar** del original a partir de **croquis**, realizar una **operación de extrusión** y luego realizar la **operación booleana de sustracción**
+
+Sin embargo todo eso se puede realizar **directamente**, aplicando una **operación de vaciado** definida  en el propio croquis. En este ejemplo se muestra el **vaciado de un cilindro**. Se le sustrae el material definido por un croquis rectangular, mediante **extrusión normal**
+
 TODO
 
 * Vaciado
