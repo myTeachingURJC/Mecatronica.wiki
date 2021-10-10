@@ -325,7 +325,15 @@ Coloca el boceto en el plano zy. Extrúyelo 28mm a lo largo del eje , usando el 
 
 ### Reto 5: Ficha
 
+Construye esta ficha en 3D, para jugar a juegos de mesa:
 
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L04/reto-5-1.png)
+
+Hazlo a partir de este boceto sobre el **plano zx**, y **extrúyelo alrededor del eje z** usando el banco de pruebas Part
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L04/reto-5-2.png)
+
+### Reto 6: 
 
 ## Resumen de tareas a realizar
 
