@@ -178,7 +178,7 @@ Haremos otro objeto muy sencillo: un **rectángulo**, pero lo haremos de diferen
 * Ahora repetimos lo mismo que en el caso anterior: restricciones de **verticalidad**, **horizontalidad**, **longitud vertical**, **longitud vertical** y **coincidencia** con el origen
 * Nuestro diseño está **totalmente restringido**
 
-### Construcción mediante multilíneas y restricciones automáticas
+#### Construcción mediante multilíneas y restricciones automáticas
 
 * Borramos el boceto y partimos de uno nuevo en blanco
 * Activamos la opción de **Auto constraints**. Esta opción introduce **automáticamente** las **restricciones de verticalidad** y **horizontalidad** cuando dibujamos las líneas en esas orientaciones. Esto nos ahorra trabajo
