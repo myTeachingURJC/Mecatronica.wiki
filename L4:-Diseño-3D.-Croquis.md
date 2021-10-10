@@ -25,6 +25,7 @@
   * [Ejemplo 2: Base rectangular](#ejemplo-2-base-rectangular)  
     * [Construcción a partir de líneas](#construcci%C3%B3n-a-partir-de-l%C3%ADneas)  
     * [Construcción mediante multilíneas](#construcci%C3%B3n-mediante-multil%C3%ADneas)  
+    * [Construcción mediante multilíneas y restricciones automáticas](#construcci%C3%B3n-mediante-multil%C3%ADneas-y-restricciones-autom%C3%A1ticas)  
 * TODO
 * [¡A practicar!](#a-practicar) 
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
