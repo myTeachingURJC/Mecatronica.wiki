@@ -333,7 +333,25 @@ Hazlo a partir de este boceto sobre el **plano zx**, y **extrúyelo alrededor de
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L04/reto-5-2.png)
 
-### Reto 6: 
+### Reto 6: Tope con tornillo y tuerca
+
+Diseña este **tope de eje** con **tornillo** y **alojamiento para tuerca**, utilizando el banco de prueba **Part Design**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L04/reto-6-1.png)
+
+Está formado por la siguiente **cadena de operaciones**, definidas por sus **croquis** correspondientes:
+
+* **Extrusión del cuerpo**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L04/reto-6-2.png)
+
+* **Vaciado del hueco del tornillo**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L04/reto-6-3.png)
+
+* **Vaciado del hueco de la tuerca**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L04/reto-6-4.png)
 
 ## Resumen de tareas a realizar
 
