@@ -15,6 +15,7 @@
   * [Extrusión](#extrusi%C3%B3n)  
   * [Revolución](#revoluci%C3%B3n)  
   * [Vaciado](#vaciado)  
+* [Creando croquis](#creando-croquis  
 * TODO
 * [¡A practicar!](#a-practicar) 
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
