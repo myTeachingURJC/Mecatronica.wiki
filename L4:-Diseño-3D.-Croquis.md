@@ -49,7 +49,9 @@ La operación fundamental es la **extrusión**, que consiste en **estirar** el o
 
 ### Revolución
 
-TODO
+Se define un croquis al que se le aplica **una rotación** alrededor de un **eje de revolución**, generando el objeto sólido. Este es un ejemplo de la creación de un cono truncado
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L04/extrusion-04.png)
 
 ### Vaciado
 
