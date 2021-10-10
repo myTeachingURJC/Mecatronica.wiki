@@ -39,6 +39,7 @@ La operación fundamental es la **extrusión**, que consiste en **estirar** el o
 
 * **Extrusión oblicua**: Se utiliza otra dirección de extrusión diferente a la normal
 
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L04/extrusion-02.png)
 
 
 TODO
