@@ -34,14 +34,13 @@ La operación fundamental es la **extrusión**, que consiste en **estirar** el o
 
 * **Estrusión normal**: Tenemos nuestro croquis (un cuadrado) situado sobre el plano xy. Si le aplicamos una extrusión normal obtenemos un prisma recto, cuya base es el propio croquis
 
-![]()
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L04/extrusion-01.png)
 
 
 
 TODO
 
 * Extrusión
-  * Recta
   * Oblicua
   * por trayectoria
 * Vaciado
