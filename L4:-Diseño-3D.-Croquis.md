@@ -214,8 +214,15 @@ Si hacemos un boceto con una **forma externa** que tiene otras **formas en su in
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L04/sketch-11.png)
 
-* Mostrar que se hace un vaciado automatico
-* Ejercicio: pieza de mecano
+* Ahora ponemos una **circunferencia** en el origen y restringimos su diámetro a 10mm
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L04/sketch-12.png)
+
+* Por último restringimos la dimensión de uno de los lados (vertical u horizontal)
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L04/sketch-13.png)
+
+Al extruir veremos cómo nos crea el **vaciado interior**
 
 ### Ejemplo 4: Triángulo isósceles
 
@@ -251,7 +258,8 @@ Haz un boceto como el mostrado en esta figura (fíjate que tiene 14 grados de li
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L04/Reto-2-2.png)
 
-### Reto 2: 
+### Reto 3: Pieza de mecano
+
 
 ## Resumen de tareas a realizar
 
