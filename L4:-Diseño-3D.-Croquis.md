@@ -26,6 +26,18 @@ Además de la **geometría constructiva**, que vimos en la sesión anterior, los
 
 ## Operaciones fundamentales con croquis
 
+Una vez que disponemos de un **croquis en 2D**, apoyado sobre un plano, podemos aplicarle varias **operaciones** para convertirlo en un **objeto sólido tridimensional**
+
+### Extrusión
+
+La operación fundamental es la **extrusión**, que consiste en **estirar** el objeto en una tercera dimensión, para darle volumen. La extrusión típica es la **extrusión normal** o **extrusión recta**, en la que el croquis se estira a lo largo de un eje perpendicular al plano en el que está situado
+
+* **Estrusión normal**: Tenemos nuestro croquis (un cuadrado) situado sobre el plano xy. Si le aplicamos una extrusión normal obtenemos un prisma recto, cuya base es el propio croquis
+
+![]()
+
+
+
 TODO
 
 * Extrusión
