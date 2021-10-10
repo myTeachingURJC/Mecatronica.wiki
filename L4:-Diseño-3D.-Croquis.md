@@ -131,6 +131,35 @@ Una vez terminado el boceto, lo extruimos desde el **banco de pruebas Parts**
 
 ### Ejemplo 2: Base rectangular
 
+Haremos otro objeto muy sencillo: un **rectángulo**, pero lo haremos de diferentes maneras para aprender a manejar y entender las **restricciones**. Este es el objeto final a obtener:
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L04/sketch-03.png)
+
+#### Construcción a partir de líneas
+
+#### Construcción mediante multilíneas
+
+#### Construcción mediante rectángulo
+
+#### Retoques finales
+* Centrado en origen
+* Nombrar las restricciones lx y ly
+
+### Ejemplo 3: Base rectangular con taladro
+
+* Mostrar que se hace un vaciado automatico
+* Ejercicio: pieza de mecano
+
+### Ejemplo 4: Triángulo isósceles
+
+* Ejercicio: Soporte para movil
+
+## Part design: Operaciones encadenadas
+
+* Diseños complejos
+* Unidad de diseño: El cuerpo. Es un contenedor que contiene todas las operaciones a realizar
+* Sólido contiguo único: Objeto creado a partir de un trozo original de material. No tiene partes fijadas con pegamento, tornillos, soldaduras, etc... (Ej. simil de la arcilla)
+
 ## TODO
 
 ## ¡A Practicar!
