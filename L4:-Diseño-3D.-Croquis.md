@@ -230,7 +230,7 @@ Al extruir veremos cómo nos crea el **vaciado interior**
 
 Vamos a hacer este prisma de base triangular (triángulo isósceles), situado a lo largo del eje y
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L04/sketch-19.png)
 
 * Creamos un boceto nuevo en el plano zx
 * Usando la **multilínea** hacemos un triángulo cualquiera, apoyado sobre el eje horizontal y el vértice superior en el eje vertical. Todos los vertices quedarán **restringidos a los ejes**
