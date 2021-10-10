@@ -107,6 +107,10 @@ El [banco de trabajo Sketcher](https://wiki.freecadweb.org/Sketcher_Workbench) s
 
 ## Diseñando con Restricciones de boceto
 
+Vamos a aprender a diseñar **croquis simples** usando la técnica de **Restricciones de bocetos**. Abrimos el banco de trabajo **Sketcher**
+
+### Ejemplo 1: Ficha de casino
+
 ## TODO
 
 ## ¡A Practicar!
