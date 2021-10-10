@@ -218,7 +218,21 @@ Haremos otro objeto muy sencillo: un **rectángulo**, pero lo haremos de diferen
 
 Para practicar las diferentes técnicas de dibujo te propongo estos retos. Aprovecha además, para subirlos al repositorio **Mecatrónica-2021-2022**, e incluirlos en tu bitácora (en la wiki)
 
-### Reto 1: 
+### Reto 1: Moneda Corazón SVG
+
+Crea una **moneda** con un **vaciado en forma de corazón**, como el mostrado en este dibujo:
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L04/Reto-1-1.png)
+
+Haz los dibujos de la moneda y el corazón en un fichero SVG (con Inkscape) e impórtalos en freecad. Utilizando la **operación de diferencia** haz el vaciado en forma de corazón
+
+### Reto 2: Cabeza de robot
+
+Crea una cabeza de robot como la mostrada en este dibujo, utilizando el **sketcher** y extruyendo desde **Parts**
+
+
+
+
 
 ### Reto 2: 
 
