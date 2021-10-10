@@ -94,6 +94,8 @@ El [banco de trabajo Draft](https://wiki.freecadweb.org/Draft_Workbench) permite
 
 Todas estas figuras se pueden **extruir** para generar objetos 3D
 
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L04/croquis-05.png)
+
 ## TODO
 
 ## ¡A Practicar!
