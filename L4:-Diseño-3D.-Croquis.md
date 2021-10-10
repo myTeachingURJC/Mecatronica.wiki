@@ -41,11 +41,14 @@ La operación fundamental es la **extrusión**, que consiste en **estirar** el o
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L04/extrusion-02.png)
 
+* **Extrusión por trayectoria**: Una sección se extruye a lo largo de una trayectoria definida en otro croquis
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L04/extrusion-03.png)
+
+### Vaciado
 
 TODO
 
-* Extrusión
-  * por trayectoria
 * Vaciado
 * Revolución
 
