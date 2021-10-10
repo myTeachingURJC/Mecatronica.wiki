@@ -310,6 +310,8 @@ A partir de un croquis como este:
 
 Utiliza las **restricciones de igualdad** para que todos los taladros sean igual. Usa también las **restricciones de simetría** para que las posiciones de los botones de la derecha sean las mismas que los de la izquierda
 
+Sitúa el boceto en el **plano xy**, y **extrúyelo** 3mm en **dirección normal** usando el **banco de trabajo Part**
+
 ### Reto 4: Soporte para móvil
 
 
