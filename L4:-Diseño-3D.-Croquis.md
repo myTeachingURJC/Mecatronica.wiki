@@ -203,7 +203,7 @@ Haremos otro objeto muy sencillo: un **rectángulo**, pero lo haremos de diferen
 
 Si hacemos un boceto con una **forma externa** que tiene otras **formas en su interior**, al realizar la extrusión la herramienta asume que las formas interiores con vaciados. Como ejemplo vamos a hacer una **base cuadrada con un taladro en el centro**
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L04/sketch-14.png)
 
 * Insertamos un rectángulo: 4 GDL
 * Aplicamos una **restricción de simetría** en el origen: Se nos queda en 2 GDL
