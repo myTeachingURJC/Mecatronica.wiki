@@ -88,6 +88,10 @@ Otras formas disponibles son: circunferencias, elipses, espirales...
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L04/croquis-04.png)
 
+## Draft: Dibujando figuras
+
+
+
 ## TODO
 
 ## ¡A Practicar!
