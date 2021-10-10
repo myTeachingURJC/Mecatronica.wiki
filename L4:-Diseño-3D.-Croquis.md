@@ -24,6 +24,7 @@
   * [Ejemplo 1: Ficha de casino](#ejemplo-1-ficha-de-casino)  
   * [Ejemplo 2: Base rectangular](#ejemplo-2-base-rectangular)  
     * [Construcción a partir de líneas](#construcci%C3%B3n-a-partir-de-l%C3%ADneas)  
+    * [Construcción mediante multilíneas](#construcci%C3%B3n-mediante-multil%C3%ADneas)  
 * TODO
 * [¡A practicar!](#a-practicar) 
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
