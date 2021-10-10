@@ -169,7 +169,13 @@ Haremos otro objeto muy sencillo: un **rectángulo**, pero lo haremos de diferen
 #### Construcción mediante multilíneas
 
 * Borramos el boceto y empezamos desde cero
+* Construimos un paralelogramo usando la herramienta de **multilínea**
 
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L04/sketch-08.png)
+
+* Esta herramienta **crea automáticamente** las **restricciones de coincidencia** entre los puntos de las líneas. El esquema tiene **8 DOF**  
+* Ahora repetimos lo mismo que en el caso anterior: restricciones de **verticalidad**, **horizontalidad**, **longitud vertical**, **longitud vertical** y **coincidencia** con el origen
+* Nuestro diseño está **totalmente restringido**
 
 #### Construcción mediante rectángulo
 
