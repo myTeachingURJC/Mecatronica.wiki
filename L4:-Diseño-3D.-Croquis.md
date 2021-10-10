@@ -21,7 +21,18 @@
 
 ## Introducción
 
+Además de la **geometría constructiva**, que vimos en la sesión anterior, los **diseños 3D** se pueden realizar a partir de **dibujos 2D**, que llamamos **croquis** o **planos**. Estos esquemas definen la **forma** que tiene una parte de nuestra pieza, así como sus **dimensiones**
+
+## Operaciones fundamentales con croquis
+
 TODO
+
+* Extrusión
+  * Recta
+  * Oblicua
+  * por trayectoria
+* Vaciado
+* Revolución
 
 ## TODO
 
