@@ -21,7 +21,7 @@
   * [Draft: Dibujando figuras](#draft-dibujando-figuras)  
   * [Sketcher: Restricciones de boceto](#sketcher-restricciones-de-boceto)  
 * [Diseñando con restricciones de boceto](#dise%C3%B1ando-con-restricciones-de-boceto)  
-  * [Ejemplo 1: ](#ejemplo-1-ficha-de-casino)  
+  * [Ejemplo 1: Ficha de casino](#ejemplo-1-ficha-de-casino)  
 * TODO
 * [¡A practicar!](#a-practicar) 
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
