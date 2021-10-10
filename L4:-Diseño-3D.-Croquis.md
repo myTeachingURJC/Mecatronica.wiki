@@ -151,6 +151,14 @@ Haremos otro objeto muy sencillo: un **rectángulo**, pero lo haremos de diferen
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L04/sketch-05.png)
 
 * Las restricciones se pueden **borrar** en cualquier momento
+* Aplicamos dos **restricciones de verticalidad** y 2 de **restricciones de horizontalidad**. Nos quedan 4 DOF
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L04/sketch-06.png)
+
+* Aplicamos un **restricción de longitud horizontal** (40mm) y otra **restricción de longitud vertical** (20mm)
+* Finalmente aplicamos otra **restricción de coincidencia** entre el **punto inferior izquierdo** del rectángulo y el **origen**
+
+(Dibujo)
 
 
 
