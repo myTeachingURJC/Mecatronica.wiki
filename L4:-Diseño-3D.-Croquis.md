@@ -32,6 +32,7 @@
 * TODO
 * [¡A practicar!](#a-practicar) 
   * [Reto 1: Moneda corazón](#reto-1-moneda-coraz%C3%B3n-svg)  
+  * [Reto 2: Cabeza de robot](#reto-2-cabeza-de-robot)  
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
 * [Conclusiones](#conclusiones)  
 * [Autores](#autores)
