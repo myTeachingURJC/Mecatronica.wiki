@@ -46,6 +46,10 @@ La operación fundamental es la **extrusión**, que consiste en **estirar** el o
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L04/extrusion-03.png)
 
+### Revolución
+
+TODO
+
 ### Vaciado
 
 TODO
