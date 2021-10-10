@@ -152,7 +152,7 @@ Haremos otro objeto muy sencillo: un **rectángulo**, pero lo haremos de diferen
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L04/sketch-05.png)
 
 * Las restricciones se pueden **borrar** en cualquier momento
-* Aplicamos dos **restricciones de verticalidad** y 2 de **restricciones de horizontalidad**. Nos quedan 4 DOF
+* Aplicamos dos **restricciones de verticalidad** y 2 de **restricciones de horizontalidad**. Nos quedan 4 DOF. Estas restricciones también se pueden eliminar en cualquier momento
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L04/sketch-06.png)
 
@@ -176,6 +176,12 @@ Haremos otro objeto muy sencillo: un **rectángulo**, pero lo haremos de diferen
 * Esta herramienta **crea automáticamente** las **restricciones de coincidencia** entre los puntos de las líneas. El esquema tiene **8 DOF**  
 * Ahora repetimos lo mismo que en el caso anterior: restricciones de **verticalidad**, **horizontalidad**, **longitud vertical**, **longitud vertical** y **coincidencia** con el origen
 * Nuestro diseño está **totalmente restringido**
+
+### Construcción mediante multilíneas y restricciones automáticas
+
+* Borramos el boceto y partimos de uno nuevo en blanco
+* Activamos la opción de **Auto constraints**. Esta opción introduce **automáticamente** las **restricciones de verticalidad** y **horizontalidad** cuando dibujamos las líneas en esas orientaciones. Esto nos ahorra trabajo
+* También se introduce automáticamente la **restricción de coincidencia** con el último punto
 
 #### Construcción mediante rectángulo
 
