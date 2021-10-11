@@ -5,7 +5,9 @@
 * **Tiempo**: 2h
 * **Fecha**: Martes, 11 de Oct de 2021
 * **Objetivos de la sesión**: 
-  * TODO
+  * Entender las operaciones de extrusión
+  * Diseñar piezas sencillas mediante croquis 2D en Freecad
+  * Aprender la técnica de diseño de Restricciones de boceto
   * ¡Practicar!
 
 ## Contenido 
