@@ -70,7 +70,21 @@ En esta figura se muestra la pinza sosteniendo una **monea de un euro**, a escal
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/pinza-simple-11.png)
 
-### Análisis cinemático
+### Modelo Alámbrico
+
+Vamos a **simplificar el diseño** para quedarnos sólo con los **puntos de interes**, y unirlos mediante líneas de longitud fija (barras muy finas). El dedo fija es un eslabón en forma de L. Usamos **dos barras** que forman un **ángulo recto** y cuya base está **anclada al eje x**. En el punto de articulación tenemos 3 barras de diferentes longitudes y con un ángulo fijo de unión entre ellas
+
+Utilizamos las siguientes **restricciones**:
+
+* **Restricción de longitud** para dotar a cada barra de una **longitud fija**
+* **Restricciones de ángulo** para establecer los ángulos fijos entre las barras de cada dedo
+* **Restricciones de pertenencia a eje** para fijar el eslabón 1 (dedo pulgar) al sistema de referencia
+
+**Ocultamos las resticciones** para ver mejor el modelo alámbrico. Tiene sólo **1 GDL**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/pinza-simple-alambrico-1.png)
+
+
 
 
 ## Mecanismo del paralelogramo
