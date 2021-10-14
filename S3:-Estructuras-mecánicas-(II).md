@@ -96,6 +96,31 @@ En esta animación lo vemos en movimiento. Su comportamiento es el mismo que est
 
 ## Pinzas simples simétricas
 
+En las pinzas simples simétricas, los dos dedos se mueven **simultáneamente**. Rotan hacia el interior al cerrarse y hacia el exterior al abrirse. Cuando se cierran ambos dedos se tocan en su **eje de simetría**
+
+### Modelo alámbrico
+
+Comenzamos por su modelo alámbrico. Está formado por una **barra fijada al suelo**, por cuyo punto medio atraviesa el **eje de simetría** vertical de la pinza. Hay **dos dedos** constituidos por **dos barras iguales** (misma longitud) que están unidas al segmento base por **dos articulaciones**, que permiten sus rotaciones
+
+Las **restricciones** que aplicamos son las siguientes:
+
+* **Restricciones de longitud fija**, para cada una de las barras
+* **Restricción de igualdad** entre los dedos (ambos dedos tienen la misma longitud)
+* **Restricción de simetría** sobre el eje y para la barra fija
+* **Restricción de coincidencia** de un punto de la barra fija al eje x para fijarla (y que no se mueva)
+
+Con esto obtenemos un pinza con 2 grados de libertad. Para modelar a la pinza simétrica debemos eliminar un grado más. Hay que añadir una restricción adicional para imponer la simetría entre ambos dedos: Usamos otra **restricción de simetría**
+
+Ahora nos queda una **cadena cinemática** que tiene sólo **1 GDL**, pero tiene **2 articulaciones**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/pinza-simple-alambrico-3.png)
+
+En esta **animación** vemos su movimiento
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/pinza-simple-sim-alambrico-1.gif)
+
+### Implementación
+
 
 
 ## Mecanismo del paralelogramo
