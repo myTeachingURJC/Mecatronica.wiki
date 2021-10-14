@@ -17,6 +17,12 @@
 * [Créditos](#cr%C3%A9ditos)
 * [Enlaces](#enlaces)
 
+## Introducción
+
+TODO
+
+* Mecanismo del paralelogramo
+
 # Autor
 
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
