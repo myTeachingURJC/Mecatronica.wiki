@@ -15,6 +15,7 @@
   * [Diseño de las piezas en 2D](#dise%C3%B1o-de-las-piezas-en-2d)  
   * [Diseño 3D de una pinza simple pasiva](#dise%C3%B1o-3d-de-una-pinza-simple-pasiva)  
   * [Modelo Alámbrico](#modelo-al%C3%A1mbrico)  
+* [Pinzas simples simétricas](#pinzas-simples-sim%C3%A9trica)  
 * [Tiempo de Proyecto](#tiempo-de-proyecto)
 * [Autor](#autor)  
 * [Licencia](#licencia)
