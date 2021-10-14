@@ -9,11 +9,12 @@
 
 ## Contenido
 
-* [Introducción](#introducci%C3%B3n)  
+* [Introducción](#introducci%C3%B3n) 
+* TODO 
 * [Tiempo de Proyecto](#tiempo-de-proyecto)
 * [Autor](#autor)  
 * [Licencia](#licencia)
-* [Créditos](#)
+* [Créditos](#cr%C3%A9ditos)
 * [Enlaces](#enlaces)
 
 # Autor
