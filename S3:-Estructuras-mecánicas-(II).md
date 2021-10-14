@@ -12,6 +12,7 @@
 * [Introducción](#introducci%C3%B3n) 
 * [Pinzas mecánicas simples](#pinzas-mec%C3%A1nicas-simples)  
   * [Análisis previos](#an%C3%A1lisis-previo)  
+  * [Diseño de las piezas en 2D](#dise%C3%B1o-de-las-piezas-en-2d)  
 * [Tiempo de Proyecto](#tiempo-de-proyecto)
 * [Autor](#autor)  
 * [Licencia](#licencia)
