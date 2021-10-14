@@ -17,6 +17,7 @@
   * [Modelo Alámbrico](#modelo-al%C3%A1mbrico)  
 * [Pinzas simples simétricas](#pinzas-simples-sim%C3%A9tricas)  
   * [Modelo Alámbrico](#modelo-al%C3%A1mbrico-1)  
+  * [Implementación](#implementaci%C3%B3n)  
 * [Tiempo de Proyecto](#tiempo-de-proyecto)
 * [Autor](#autor)  
 * [Licencia](#licencia)
