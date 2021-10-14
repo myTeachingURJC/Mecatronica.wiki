@@ -123,7 +123,7 @@ En esta **animación** vemos su movimiento
 
 ### Implementación
 
-Implementaremos una **pinza simétrica pasiva+*. Necesitamos **2 articulaciones pasivas** y un **mecanismo** que nos permita **imponer la restricción de simetría**, logrando que el movimiento de un dedo **obligue** al otro a moverse en **sentido contrario** y vice-versa. ¿Cómo lo hacemos?
+Implementaremos una **pinza simétrica pasiva**. Necesitamos **2 articulaciones pasivas** y un **mecanismo** que nos permita **imponer la restricción de simetría**, logrando que el movimiento de un dedo **obligue** al otro a moverse en **sentido contrario** y vice-versa. ¿Cómo lo hacemos?
 
 ¡Exacto! ¡CON ENGRANAJES!. Los engranajes tienen la propiedad de **transmitir la potencia mecánica** delun sistema a otro y además, dos engranajes consecutivos **giran en sentidos opuestos**
 
