@@ -45,6 +45,9 @@ Ahora creamos las dos piezas, una para cada dedo, unidas por la articulación
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/pinza-simple-07.png)
 
+Tomamos medidas en la **mano real** para tener una aproximación de la distancia del dedo fijo. En mi caso son unos **60mm** aprox. **Escalamos el dibujo** para tenerlo en la escala correcta
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/pinza-simple-08.png)
 
 ## Mecanismo del paralelogramo
 
