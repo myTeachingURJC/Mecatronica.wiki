@@ -37,6 +37,12 @@ Que ahora también podemos animar, para comprobar su funcionamiento
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/pinza-simple-04.gif)
 
+Desde el **dibujo vectorial** localizamos los puntos importantes: el **centro de rotación** del dedo, los **extremos**, las **anchuras**... El centro de rotación lo podemos localizar tirando líneas rectas longitudinales por la primera falange para ambos dedos, el abierto y el cerrado. El **punto de corte** nos determina el punto de rotación. Ahí es donde estará nuestra **articulación**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/pinza-simple-06.png)
+
+
+
 ## Mecanismo del paralelogramo
 
 ### Implementación de una pinza
