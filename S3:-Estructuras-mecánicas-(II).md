@@ -19,6 +19,24 @@
 
 ## Introducción
 
+## Pinzas mecánicas simples
+
+Vamos a estudiar el **mecanismo** de una **pinza mecánica simple**. Para estudiarlo de una forma práctica, y tener intuición sobre su cinemática, usaremos el **banco de trabajo Sketcher** de Freecad, que nos permite añadir y quitar restrcciones a los diseños, para entender su cinemática
+
+Las pinzas mecánicas más simples son las formadas por **2 dedos** que se abren y cierran, permitiendo agarrar objetos por presión. Iniciamos este estudio observando una de **nuestras manos**. Apoyamos el **dedo pulgar** sobre una mesa y movemos el **dedo índice** hacia el pulgar, generando un movimiento de pinza
+
+(gif animado)
+
+
+
+## Mecanismo del paralelogramo
+
+### Implementación de una pinza
+### El robot mearm
+
+## Robots móviles
+
+
 TODO
 
 * Mecanismo del paralelogramo
