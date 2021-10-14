@@ -25,7 +25,7 @@ Vamos a estudiar el **mecanismo** de una **pinza mecánica simple**. Para estudi
 
 Las pinzas mecánicas más simples son las formadas por **2 dedos** que se abren y cierran, permitiendo agarrar objetos por presión. Iniciamos este estudio observando una de **nuestras manos**. Apoyamos el **dedo pulgar** sobre una mesa y movemos el **dedo índice** hacia el pulgar, generando un movimiento de pinza
 
-(gif animado)
+![](https://github.com/myTeachingURJC/Mecatronica)
 
 
 
