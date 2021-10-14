@@ -21,11 +21,13 @@
 
 ## Pinzas mecánicas simples
 
-Vamos a estudiar el **mecanismo** de una **pinza mecánica simple**. Para estudiarlo de una forma práctica, y tener intuición sobre su cinemática, usaremos el **banco de trabajo Sketcher** de Freecad, que nos permite añadir y quitar restrcciones a los diseños, para entender su cinemática
+Vamos a estudiar el **mecanismo** de una **pinza mecánica simple**. Para estudiarlo de una **forma práctica**, y tener **intuición** sobre su cinemática, usaremos el **banco de trabajo Sketcher** de Freecad, que nos permite añadir y quitar restricciones a los diseños, para entender su cinemática
 
 Las pinzas mecánicas más simples son las formadas por **2 dedos** que se abren y cierran, permitiendo agarrar objetos por presión. Iniciamos este estudio observando una de **nuestras manos**. Apoyamos el **dedo pulgar** sobre una mesa y movemos el **dedo índice** hacia el pulgar, generando un movimiento de pinza
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/pinza-simple-01.gif)
+
+La pinza tiene **una articulación** que hace que los dedos se mueven relativamente, cambiando su ángulo para abrise o cerrarse. En este ejemplo de mano, **uno de los dedos**, el pulgar, está **quieto**, y el que se mueve es el **índice**
 
 
 
