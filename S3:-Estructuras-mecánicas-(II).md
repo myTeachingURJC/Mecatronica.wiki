@@ -25,7 +25,7 @@
 
 TODO
 
-## Pinzas mecánicas simples
+## Pinzas simples
 
 Vamos a estudiar el **mecanismo** de una **pinza mecánica simple**. Para estudiarlo de una **forma práctica**, y tener **intuición** sobre su cinemática, usaremos el **banco de trabajo Sketcher** de Freecad, que nos permite añadir y quitar restricciones a los diseños, para entender su cinemática
 
