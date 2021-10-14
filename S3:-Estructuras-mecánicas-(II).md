@@ -10,6 +10,7 @@
 ## Contenido
 
 * [Introducción](#introducci%C3%B3n) 
+* [Pinzas mecánicas simples](#pinzas-mec%C3%A1nicas-simples)  
 * TODO 
 * [Tiempo de Proyecto](#tiempo-de-proyecto)
 * [Autor](#autor)  
