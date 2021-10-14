@@ -93,7 +93,7 @@ En esta animación lo vemos en movimiento. Su comportamiento es el mismo que est
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/Pinza-simple-alambrico-3.gif)  
 
-## Pinza simple simétrica
+## Pinzas simples simétrica
 
 
 
