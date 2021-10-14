@@ -13,6 +13,7 @@
 * [Pinzas mecánicas simples](#pinzas-mec%C3%A1nicas-simples)  
   * [Análisis previos](#an%C3%A1lisis-previo)  
   * [Diseño de las piezas en 2D](#dise%C3%B1o-de-las-piezas-en-2d)  
+  * [Diseño 3D de una pinza simple pasiva](#dise%C3%B1o-3d-de-una-pinza-simple-pasiva)  
 * [Tiempo de Proyecto](#tiempo-de-proyecto)
 * [Autor](#autor)  
 * [Licencia](#licencia)
