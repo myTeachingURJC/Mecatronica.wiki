@@ -85,6 +85,15 @@ Utilizamos las siguientes **restricciones**:
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/pinza-simple-alambrico-1.png)
 
+En realidad, dado que el eslabón móvil es un **sólido rigido**, nos da igual que esté compuesto de tres segmentos. Podemos **simplificando** usando una **única barra** que vaya desde la articulación hasta su extremo final, y longitud fija. Ocultamos el diseño de la pinza original
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/pinza-simple-alambrico-2.png)
+
+En esta animación lo vemos en movimiento. Su comportamiento es el mismo que estudiamos para las articulaciones
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/Pinza-simple-alambrico-3.gif)  
+
+## Pinza simple simétrica
 
 
 
