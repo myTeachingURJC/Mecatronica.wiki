@@ -41,6 +41,9 @@ Desde el **dibujo vectorial** localizamos los puntos importantes: el **centro de
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/pinza-simple-06.png)
 
+Ahora creamos las dos piezas, una para cada dedo, unidas por la articulación 
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/pinza-simple-07.png)
 
 
 ## Mecanismo del paralelogramo
