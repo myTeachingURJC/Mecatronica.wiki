@@ -49,6 +49,17 @@ Tomamos medidas en la **mano real** para tener una aproximación de la distancia
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/pinza-simple-08.png)
 
+Cada uno de los dedos es un **eslabón** de la cadena cinemática, y están atravesados por un **eje perpendicular** en el punto de la articulación. En este eje bien el eslabón del dedo fijo o bien el móvil se pueden poner uno encima del otro (las dos opciones son válidas)
+
+Nuestro **crosquis** hecho en Inkscape lo importamos en **Freecad**, **extruimos** las piezas para darles un **grosor**, hacemos los **taladros del eje** y los **retoques** necesarios para que sea un diseño válido en 3D. Finalmente implementamos la **articulacion pasiva** con un **tornillo M3x12** y una **tuerca autoblocante** (Pero podríamos usar cualquier de las implementaciones que vimos para las articulaciones pasivas). Como es un diseño sencillo, se ha realizado mediante **geometría constructiva**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/pinza-simple-09.png)
+
+En esta figura se muestra la pinza sosteniendo una **monea de un euro**, a escala, para apreciar su tamaño
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/pinza-simple-11.png)
+
+
 ## Mecanismo del paralelogramo
 
 ### Implementación de una pinza
