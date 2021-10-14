@@ -33,6 +33,10 @@ Sacando dos fotos de mano, una abierta y otra cerrada y utilizando la **técnica
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/pinza-simple-03.png)
 
+Que ahora también podemos animar, para comprobar su funcionamiento
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/pinza-simple-04.gif)
+
 ## Mecanismo del paralelogramo
 
 ### Implementación de una pinza
