@@ -5,7 +5,8 @@
 * **Tiempo**: 2h 
 * **Fecha**: Lunes, 18 de Octubre de 2021
 * **Objetivos de la sesión**:
-  * TODO
+  * Entender el funcionamiento de estructuras simples
+  * Aprender técnicas de implementación de estructuras
 
 ## Contenido
 
