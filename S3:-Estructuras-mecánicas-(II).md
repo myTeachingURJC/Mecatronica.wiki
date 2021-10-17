@@ -127,6 +127,17 @@ Implementaremos una **pinza simétrica pasiva**. Necesitamos **2 articulaciones 
 
 ¡Exacto! ¡CON ENGRANAJES!. Los engranajes tienen la propiedad de **transmitir la potencia mecánica** de un sistema a otro. Además, dos engranajes consecutivos **giran en sentidos opuestos**
 
+Si colocamos dos engranajes **con el mismo número de dientes** y el **mismo módulo** (Es decir, dos engranajes IGUALES), uno a continuación del otro, conseguimos un sistema de transmisión que impone esta **restrición de simetría**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/pinza-simple-sim-01.png)
+
+Si cada engranaje lo unimos a un **eslabón**, conseguimos que tengan un movimiento simétrico, de apertura y cierre, similar al del model alámbrico.
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/pinza-simple-sim-02.png)
+
+La **estructura básica** se construye a partir de los **dos eslabones engranados** (eslabones 1 y 3) que rotan alrededor de una **base fija** (eslabón 2). Se utilizan dos tornillos con tuercas autoblocantes para la implementación de las articulaciones pasivas
+
+(Dibujo)
 
 
 ## Mecanismo del paralelogramo
