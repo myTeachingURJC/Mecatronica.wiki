@@ -20,6 +20,7 @@
   * [Implementación](#implementaci%C3%B3n)  
   * [Ejemplos de pinzas simples simétricas](#ejemplos-de-pinzas-simples-sim%C3%A9tricas)  
     * [Printbot Beetle](#prinbot-beetle)  
+    * [Ultimate Gripper](#ultimate-gripper)
 * [Tiempo de Proyecto](#tiempo-de-proyecto)
 * [Autor](#autor)  
 * [Licencia](#licencia)
