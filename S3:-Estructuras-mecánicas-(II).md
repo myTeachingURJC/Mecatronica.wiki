@@ -224,9 +224,13 @@ Si ahora conectásemos una pieza a la barra superior fijada a un **ángulo de 12
 
 ### Implementación del mecanismo del paralelogramo
 
-Vamos a **construir** una estructura que implemente el último **modelo alámbrico** del paralelogramo
+Vamos a **construir** una estructura que implemente el último **modelo alámbrico** del paralelogramo. Necesitamos en total **4 piezas**. Una para la pase, dos iguales para las barras y una última para el extremo del dedo
 
-con un dedo fijo y otro móvil
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/paralelogramo-04.png)
+
+Para las **4 articulaciones** pasivas utilizamos **4 tornillos** con sus **tuercas autoblocantes**
+
+
 
 ### El robot mearm
 
