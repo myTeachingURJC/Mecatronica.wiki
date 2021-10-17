@@ -145,6 +145,9 @@ Sobre esta **estructura básica** se construye la **pinza final**, añadiendo lo
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/pinza-simple-sim-04.png)
 
+Esta es una animación del movimiento de la pinza:
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/printbot-beetle-03.gif)  
 ### Ejemplos de pinzas simples simétricas
 
 #### Prinbot Beetle
