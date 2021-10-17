@@ -190,7 +190,7 @@ El mecanismo del **paralelogramo articulado** está formado por **4 varillas rí
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/paralelogramo-01.png)
 
-
+Este mecanismo tiene **4 articulaciones**. Cuando una de las barras está fijada, el **número de grados de libertad** de esta cadena cinemática cerrada es de **1**
 
 
 ### Implementación de una pinza
