@@ -192,7 +192,7 @@ El mecanismo del **paralelogramo articulado** está formado por **4 varillas rí
 
 Este mecanismo tiene **4 articulaciones**. Cuando una de las barras está fijada, el **número de grados de libertad** de esta cadena cinemática cerrada es de **1**
 
-### Análisis cinemático
+### Modelo alámbrico
 
 ### Implementación de una pinza
 
