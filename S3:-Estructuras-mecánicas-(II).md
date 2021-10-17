@@ -135,9 +135,10 @@ Si cada engranaje lo unimos a un **eslabón**, conseguimos que tengan un movimie
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/pinza-simple-sim-02.png)
 
-La **estructura básica** se construye a partir de los **dos eslabones engranados** (eslabones 1 y 3) que rotan alrededor de una **base fija** (eslabón 2). Se utilizan dos tornillos con tuercas autoblocantes para la implementación de las articulaciones pasivas
+La **estructura básica** se construye a partir de los **dos eslabones engranados** (eslabones 1 y 3) que rotan alrededor de una **base fija** (eslabón 2). Se utilizan dos tornillos con **tuercas autoblocantes** para la implementación de las articulaciones pasivas
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/pinza-simple-sim-03.png)
+
 
 
 ## Mecanismo del paralelogramo
