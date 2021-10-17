@@ -235,6 +235,8 @@ Para las **4 articulaciones** pasivas utilizamos **4 tornillos** con sus **tuerc
 
 En la implementación las 4 barras NO están en el mismo plano, sino en **planos paralelos**
 
+## Pinza paralela
+
 ### El robot mearm
 
 ## Robots móviles
