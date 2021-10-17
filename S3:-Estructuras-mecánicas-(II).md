@@ -22,6 +22,7 @@
     * [Printbot Beetle](#prinbot-beetle)  
     * [Ultimate Gripper](#ultimate-gripper)
 * [Mecanismo del paralelogramo](#mecanismo-del-paralelogramo)  
+  * [Modelo alámbrico](#modelo-al%C3%A1mbrico-2)
 * [Tiempo de Proyecto](#tiempo-de-proyecto)
 * [Autor](#autor)  
 * [Licencia](#licencia)
