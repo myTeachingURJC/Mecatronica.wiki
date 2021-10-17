@@ -178,6 +178,10 @@ En esta **animación** se puede ver la garra en acción
 
 ![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/Tutorial-10/robots-servos-06.gif)
 
+En esta figura se muestra el **despiece**, con todos sus elementos para construirla. Tiene un sistema de **doble eje**. Utiliza **rodamientos &03** para los 3 ejes de las **articulaciones pasivas**, y 3 tuercas que actúan de topes. Los tres ejes están implementados con 3 tornillos M3x12
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/ultimate-gripper-03.png)
+
 
 ## Mecanismo del paralelogramo
 
