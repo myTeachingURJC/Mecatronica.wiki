@@ -218,8 +218,15 @@ Esto lo vemos mejor en la **animación**
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/paralelogramo-02.gif)
 
+Si ahora conectásemos una pieza a la barra superior fijada a un **ángulo de 120 grados** (30 + 90), quedará en posicion vertical SIEMPRE. **¡Tenemos un dedo de una pinza que se abre y cierra paralelamente al eje vertical!**
 
-### Implementación de una pinza
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/paralelogramo-03.gif)
+
+### Implementación del mecanismo del paralelogramo
+
+Vamos a **construir** una estructura que implemente el último **modelo alámbrico** del paralelogramo
+
+con un dedo fijo y otro móvil
 
 ### El robot mearm
 
