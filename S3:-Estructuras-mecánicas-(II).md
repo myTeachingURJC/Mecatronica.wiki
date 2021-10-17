@@ -144,10 +144,7 @@ La **estructura básica** se construye a partir de los **dos eslabones engranado
 Sobre esta **estructura básica** se construye la **pinza final**, añadiendo los forma que se quiera a cada uno de los eslabones
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/pinza-simple-sim-04.png)
-
-Esta es una animación del movimiento de la pinza:
-
-![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/printbot-beetle-03.gif)  
+  
 ### Ejemplos de pinzas simples simétricas
 
 #### Prinbot Beetle
@@ -164,6 +161,9 @@ El **servo** está amarrado al **eslabón base** (pieza naranja) mediante **dos 
 
 Al activar el servo se mueve el eslabón 3 (dedo derecho de la pinza) y este movimiento se transmite mediante el engranaje a la pinza izquierda, lográndose el **movimiento simétrico**
 
+Esta es una **animación** del movimiento de la pinza:
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/printbot-beetle-03.gif)
 
 ## Mecanismo del paralelogramo
 
