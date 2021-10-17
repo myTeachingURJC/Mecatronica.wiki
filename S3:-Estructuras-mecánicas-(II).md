@@ -21,6 +21,7 @@
   * [Ejemplos de pinzas simples simétricas](#ejemplos-de-pinzas-simples-sim%C3%A9tricas)  
     * [Printbot Beetle](#prinbot-beetle)  
     * [Ultimate Gripper](#ultimate-gripper)
+* [Mecanismo del paralelogramo](#mecanismo-del-paralelogramo)  
 * [Tiempo de Proyecto](#tiempo-de-proyecto)
 * [Autor](#autor)  
 * [Licencia](#licencia)
