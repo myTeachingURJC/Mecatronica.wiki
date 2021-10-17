@@ -212,6 +212,13 @@ Al mover una de las barras observamos que **los lados opuestos** mantienen en to
 
 Si ahora **fijamos la barra inferior** a otro ángulo, como por ejemplo **30 grados con la horizontal** (o 150 grados medido desde el otro lado), esta propiedad se seguirá cumpliendo, y **la barra superior** también **formará SIEMPRE un ángulo de -30 grados** con la horizontal
 
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/paralelogramo-03.png)
+
+Esto lo vemos mejor en la **animación**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/paralelogramo-02.gif)
+
+
 ### Implementación de una pinza
 
 ### El robot mearm
