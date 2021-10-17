@@ -195,6 +195,23 @@ Este mecanismo tiene **4 articulaciones**. Cuando una de las barras está fijada
 
 ### Modelo alámbrico
 
+Vamos a **estudiar** esta estructura desde un punto de vista **práctico**, simulándola con el **sketcher** de FreeCAD. Para construir un paralelogramo alámbrico utlizamos la herramienta de la **multilínea** para crear **4 segmentos** con **4 restricciones de coincidencia** en sus puntos. Con esto tenemos un elemento con **8 GDL**. Aplicamos las siguientes **restricciones**:
+
+* **Restricción de paralelismo** entre los segmentos opuestos
+* **Restricción de longitud** para fijar el tamaño de las barras
+* **Restricciones de pertenencia al eje x** para fijar la orientación de la barra inferior
+* **Restricción de longitud horizontal** para fijar la posición de uno de los puntos de la barra inferior
+
+Nuestra estructura tiene ahora **1 GDL**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/paralelogramo-02.png)
+
+Al mover una de las barras observamos que los lados opuestos mantienen en todo momento la propiedad de ser paralelos. Y como la barra inferior se ha fijado a la posición horizontal, la **barra superior siempre queda horizontal**. Da igual cómo lo movamos. La parte superior siempre está horizontal
+
+(Animación)
+
+
+
 ### Implementación de una pinza
 
 ### El robot mearm
