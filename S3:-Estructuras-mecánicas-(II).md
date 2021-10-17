@@ -146,6 +146,19 @@ Sobre esta **estructura básica** se construye la **pinza final**, añadiendo lo
 
 ### Ejemplos de pinzas simples simétricas
 
+#### Prinbot Beetle
+
+El [printBot Beetle](http://diwo.bq.com/montaje-del-printbot-beetle/) es un **robot educativo libre** comercializado en 2015 por la empresa BQ ([Printbot beetle en Github](https://github.com/bq/printbots/tree/master/Beetle))
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/printbot-beetle-01.png)  
+
+En su **parte frontal** tiene una **pinza simple simétrica**, con forma de insecto. Está formada por **3 piezas impresas** y un microservo Emax ES08A
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/printbot-beetle-02.png)
+
+El servo está amarrado al eslabón base (pieza naranja) mediante dos tornillos roscados en el plástico. En el interior hay una tuerca antiblocante empotrada, para usarse de tope para el eje del eslabón 1, implementado mediante un tornillo. La otra articulación es activa, movida por el servo. La corano del servo está atornillada al eslabón 3 (y al propio eje del servo)
+
+Al activar el servo se mueve el eslabón 3 (dedo derecho de la pinza) y este movimiento se transmite mediante el engranaje a la pinza izquierda, lográndose el movimiento simétrico
 
 
 ## Mecanismo del paralelogramo
