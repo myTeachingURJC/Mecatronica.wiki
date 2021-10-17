@@ -24,6 +24,7 @@
 * [Mecanismo del paralelogramo](#mecanismo-del-paralelogramo)  
   * [Modelo alámbrico](#modelo-al%C3%A1mbrico-2)
   * [Implementación del mecanismo del paralelogramo](#implementaci%C3%B3n-del-mecanismo-del-paralelogramo)  
+* [Pinza paralela](#pinza-paralela)  
 * [Tiempo de Proyecto](#tiempo-de-proyecto)
 * [Autor](#autor)  
 * [Licencia](#licencia)
