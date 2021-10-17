@@ -157,9 +157,9 @@ En su **parte frontal** tiene una **pinza simple simétrica**, con forma de inse
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/printbot-beetle-02.png)
 
-El servo está amarrado al eslabón base (pieza naranja) mediante dos tornillos roscados en el plástico. En el interior hay una tuerca antiblocante empotrada, para usarse de tope para el eje del eslabón 1, implementado mediante un tornillo. La otra articulación es activa, movida por el servo. La corano del servo está atornillada al eslabón 3 (y al propio eje del servo)
+El **servo** está amarrado al **eslabón base** (pieza naranja) mediante **dos tornillos roscados** en el plástico. En el interior hay una **tuerca antiblocante** empotrada, para usarse de **tope** para el eje del **eslabón 1**, implementado mediante un **tornillo**. La otra articulación es **activa**, movida por el servo. La **corana del servo** está atornillada al **eslabón 3** (y al propio eje del servo)
 
-Al activar el servo se mueve el eslabón 3 (dedo derecho de la pinza) y este movimiento se transmite mediante el engranaje a la pinza izquierda, lográndose el movimiento simétrico
+Al activar el servo se mueve el eslabón 3 (dedo derecho de la pinza) y este movimiento se transmite mediante el engranaje a la pinza izquierda, lográndose el **movimiento simétrico**
 
 
 ## Mecanismo del paralelogramo
