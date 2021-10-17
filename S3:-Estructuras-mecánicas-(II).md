@@ -186,7 +186,15 @@ En esta figura se muestra el **despiece**, con todos sus elementos para construi
 
 ## Mecanismo del paralelogramo
 
+El mecanismo del **paralelogramo articulado+* está formado por **4 varillas rígidas** en disposición de paralelogramo, donde las **varillas opuestas** tienen la **misma longitud**. Este mecanismo impone la **restricción** de **mantener este paralelismo** en todo momento. Esto nos permitirá construir pinzas en las que se mantiene siempre el paralelislo entre sus dedos, para **aumentar la superfice de agarre**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/paralelogramo-01.png)
+
+
+
+
 ### Implementación de una pinza
+
 ### El robot mearm
 
 ## Robots móviles
