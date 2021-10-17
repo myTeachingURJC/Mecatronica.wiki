@@ -139,6 +139,12 @@ La **estructura básica** se construye a partir de los **dos eslabones engranado
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/pinza-simple-sim-03.png)
 
+Sobre esta **estructura básica** se construye la **pinza final**, añadiendo los forma que se quiera a cada uno de los eslabones
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/pinza-simple-sim-04.png)
+
+### Ejemplos de pinzas simples simétricas
+
 
 
 ## Mecanismo del paralelogramo
