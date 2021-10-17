@@ -18,6 +18,7 @@
 * [Pinzas simples simétricas](#pinzas-simples-sim%C3%A9tricas)  
   * [Modelo Alámbrico](#modelo-al%C3%A1mbrico-1)  
   * [Implementación](#implementaci%C3%B3n)  
+  * [Ejemplos de pinzas simples simétricas](#ejemplos-de-pinzas-simples-sim%C3%A9tricas)  
 * [Tiempo de Proyecto](#tiempo-de-proyecto)
 * [Autor](#autor)  
 * [Licencia](#licencia)
