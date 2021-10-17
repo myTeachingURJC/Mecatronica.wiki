@@ -206,9 +206,9 @@ Nuestra estructura tiene ahora **1 GDL**
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/paralelogramo-02.png)
 
-Al mover una de las barras observamos que los lados opuestos mantienen en todo momento la propiedad de ser paralelos. Y como la barra inferior se ha fijado a la posición horizontal, la **barra superior siempre queda horizontal**. Da igual cómo lo movamos. La parte superior siempre está horizontal
+Al mover una de las barras observamos que los lados opuestos mantienen en todo momento la propiedad de ser paralelos. Y como la barra inferior se ha fijado a la posición horizontal, la **barra superior siempre queda horizontal**. Da igual cómo lo movamos. La parte superior siempre estará horizontal
 
-(Animación)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/paralelogramo-01.gif)
 
 
 
