@@ -165,6 +165,10 @@ Esta es una **animación** del movimiento de la pinza:
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/printbot-beetle-03.gif)
 
+### Ultimate Gripper
+
+TODO
+
 ## Mecanismo del paralelogramo
 
 ### Implementación de una pinza
