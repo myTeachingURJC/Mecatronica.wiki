@@ -27,6 +27,10 @@
 
 TODO
 
+## La placa Alhambra II, con FPGA
+
+TODO
+
 ## ¡A Practicar!
 
 TODO
