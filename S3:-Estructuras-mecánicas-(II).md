@@ -101,7 +101,7 @@ Utilizamos las siguientes **restricciones**:
 
 **Ocultamos las resticciones** para ver mejor el modelo alámbrico. Tiene sólo **1 GDL**
 
-(![Pinza-simple-sim-alambrico.FCStd](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/3D/Pinza-simple-sim-alambrico.FCStd))
+([Pinza-simple-sim-alambrico.FCStd](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/3D/Pinza-simple-sim-alambrico.FCStd))
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/pinza-simple-alambrico-1.png)  
 
 En realidad, dado que el eslabón móvil es un **sólido rigido**, nos da igual que esté compuesto de tres segmentos. Podemos **simplificando** usando una **única barra** que vaya desde la articulación hasta su extremo final, y longitud fija. Ocultamos el diseño de la pinza original
