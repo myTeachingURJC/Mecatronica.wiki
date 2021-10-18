@@ -131,6 +131,7 @@ Con esto obtenemos un pinza con 2 grados de libertad. Para modelar a la pinza si
 
 Ahora nos queda una **cadena cinemática** que tiene sólo **1 GDL**, pero tiene **2 articulaciones**
 
+([Pinza-simple-sim-alambrico.FCStd](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/3D/Pinza-simple-sim-alambrico.FCStd))
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/pinza-simple-alambrico-3.png)
 
 En esta **animación** vemos su movimiento
