@@ -18,7 +18,7 @@
 * [La placa Alhambra II, con FPGA](#la-placa-alhambra-ii-con-fpga)  
   * [Ficha técnica](#ficha-t%C3%A9cnica)
   * [Elementos de la placa](#elementos-de-la-placa)  
-* [Reparto de las placas](#reparto-de-las-placas)  
+  * [Reparto de las placas](#reparto-de-las-placas)  
 * [¡A practicar!](#a-practicar) 
   * RETOS
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
@@ -68,13 +68,11 @@ Aquí se puede ver la **conexión al PC** y la situación de los **LEDs** y **pu
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L05/Alhambra-II-03.png)
 
-## Reparto de las placas
+### Reparto de las placas
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L05/Alhambra-II-04.png)  
 
-Se dará una placa a cada grupo de trabajo, que se devolverá al finalizar el cuatrimestre (el último día de clase)
-
-TODO
+Se dará **una placa** a cada **grupo de trabajo**, que se devolverá al finalizar el cuatrimestre (el último día de clase). La placa viene sin cable. Necesitarás un cable **USB - microUSB B de datos**. ¡¡Ojo!! Algunos cables de este tipo no tienen cables de datos, sólo los de alimentación (para cargar móviles y power banks). Asegúrate que el que uses es de datos
 
 ## ¡A Practicar!
 
