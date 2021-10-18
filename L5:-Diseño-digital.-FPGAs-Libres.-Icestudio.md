@@ -15,6 +15,7 @@
 ## Contenido 
 
 * [Introducción](#introducci%C3%B3n) 
+* [La placa Alhambra II, con FPGA](#la-placa-alhambra-ii-con-fpga)  
 * [¡A practicar!](#a-practicar) 
   * RETOS
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
