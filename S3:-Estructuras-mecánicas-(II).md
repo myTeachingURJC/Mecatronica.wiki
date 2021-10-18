@@ -27,6 +27,7 @@
   * [Implementación del mecanismo del paralelogramo](#implementaci%C3%B3n-del-mecanismo-del-paralelogramo)  
 * [Pinza paralela](#pinza-paralela)  
 * [Tiempo de Proyecto](#tiempo-de-proyecto)
+* [¡A practicar!](#a-practicar)  
 * [Autor](#autor)  
 * [Licencia](#licencia)
 * [Créditos](#cr%C3%A9ditos)
