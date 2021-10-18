@@ -76,6 +76,10 @@ Se dará **una placa** a cada **grupo de trabajo**, que se devolverá al finaliz
 
 * Para usar en la tabla al entregar la placa: :heavy_check_mark:
 
+### Test de comprobación 1
+
+TODO
+
 ## ¡A Practicar!
 
 TODO
