@@ -34,7 +34,24 @@ Los experimentos de **electrónica digital** los vamos a hacer con la placa [Alh
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L05/Alhambra-II-01.jpg)
 
-TODO
+| Ficha             |            |
+|-------------------|------------|
+| **Nombre**        | [Alhambra II](https://github.com/FPGAwars/Alhambra-II-FPGA/wiki)  |
+| **Autor**         | Eladio Delgado
+| **Fabricante**    | [Mareldem Technologies](http://mareldem.com/), Pinos del valle, Granada, España  |
+| **FPGA**          | ICE40Hx4K (Que en realidad es un HX8K) |
+| **Frecuencia**    | 12Mhz      |
+| **Periféricos**   | 8 LEDs, 2 pulsadores, 4 canales A/D. Interruptor ON/OFF para conectar/desconectar periféricos externos  |
+| **Pinout**        | Compatible con Arduino UNO |
+| **Pins E/S**      | 20, de 3.3v, tolerantes a 5v. Todos los pines de E/S incluyen resistencia serie de 200 ohm para conexión directa de LEDs |
+| **Interfaz PC**   | USB vía el Chip FTDI 2232H: Programación FPGA e interfaz serie |
+| **Memoria flash** | 32 Mb (Megabits) |
+| **Proteccion**    | Pines de alimentación y de E/S protegidos contra cortocircuitos permanentes |
+| **Alimentación**  | Dos conectores USB (hasta 4.8A) |
+| **Observaciones** | Hardware libre. Compatible Arduino |
+| **Repositorio**   | [https://github.com/FPGAwars/Alhambra-II-FPGA](https://github.com/FPGAwars/Alhambra-II-FPGA)
+
+
 
 ## ¡A Practicar!
 
