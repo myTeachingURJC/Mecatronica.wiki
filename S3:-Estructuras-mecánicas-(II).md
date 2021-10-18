@@ -81,6 +81,8 @@ Cada uno de los dedos es un **eslabón** de la cadena cinemática, y están atra
 
 Nuestro **crosquis** hecho en Inkscape lo importamos en **Freecad**, **extruimos** las piezas para darles un **grosor**, hacemos los **taladros del eje** y los **retoques** necesarios para que sea un diseño válido en 3D. Finalmente implementamos la **articulacion pasiva** con un **tornillo M3x12** y una **tuerca autoblocante** (Pero podríamos usar cualquier de las implementaciones que vimos para las articulaciones pasivas). Como es un diseño sencillo, se ha realizado mediante **geometría constructiva**
 
+([Pinza-simple.FCStd](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/3D/Pinza-simple.FCStd))  
+([pinza-simple-09.svg](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/pinza-simple-09.svg))
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/pinza-simple-09.png)
 
 En esta figura se muestra la pinza sosteniendo una **monea de un euro**, a escala, para apreciar su tamaño
