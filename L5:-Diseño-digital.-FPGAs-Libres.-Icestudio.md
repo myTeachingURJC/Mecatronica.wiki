@@ -67,6 +67,10 @@ Aquí se puede ver la **conexión al PC** y la situación de los **LEDs** y **pu
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L05/Alhambra-II-03.png)
 
+## Reparto de las placas
+
+TODO
+
 ## ¡A Practicar!
 
 TODO
