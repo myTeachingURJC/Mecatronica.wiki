@@ -171,10 +171,12 @@ Sobre esta **estructura básica** se construye la **pinza final**, añadiendo lo
 
 El [printBot Beetle](http://diwo.bq.com/montaje-del-printbot-beetle/) es un **robot educativo libre** comercializado en 2015 por la empresa BQ ([Printbot beetle en Github](https://github.com/bq/printbots/tree/master/Beetle))
 
+([Printbot-Beetle.fcstd](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/3D/Printbot-Beetle.fcstd))
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/printbot-beetle-01.png)  
 
 En su **parte frontal** tiene una **pinza simple simétrica**, con forma de insecto. Está formada por **3 piezas impresas** y un microservo Emax ES08A
 
+([Pinza-simple-sim-beetle.FCStd](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/3D/Pinza-simple-sim-beetle.FCStd))
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/printbot-beetle-02.png)
 
 El **servo** está amarrado al **eslabón base** (pieza naranja) mediante **dos tornillos roscados** en el plástico. En el interior hay una **tuerca antiblocante** empotrada, para usarse de **tope** para el eje del **eslabón 1**, implementado mediante un **tornillo**. La otra articulación es **activa**, movida por el servo. La **corana del servo** está atornillada al **eslabón 3** (y al propio eje del servo)
@@ -189,6 +191,7 @@ Esta es una **animación** del movimiento de la pinza:
 
 La [Ultimage gripper](https://github.com/bqlabs/mechatronics/tree/master/grippers/ultimate_gripper) es una garra diseñada por [Javier Isabel](https://github.com/JavierIH) para usarla en **robots humanoides**
 
+([ultimate_gripper.fcstd](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/3D/ultimate_gripper.fcstd))  
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/ultimate-gripper-02.png)
 
 Es un diseño **muy compacto**. Está formado por **3 piezas**: Dedo izquierdo, dedo derecho y base. El servo que usa es un **Futaba 3003** o compatible, y utiliza 3 **rodamientos tipo 603**
@@ -221,6 +224,7 @@ Vamos a **estudiar** esta estructura desde un punto de vista **práctico**, simu
 
 Nuestra estructura tiene ahora **1 GDL**
 
+([paralelogramo-01.FCStd](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/3D/paralelogramo-01.FCStd))
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/paralelogramo-02.png)
 
 Al mover una de las barras observamos que **los lados opuestos** mantienen en todo momento la **propiedad de ser paralelos**. Y como la barra inferior se ha **fijado** al eje x (que es horizontal), la **barra superior siempre queda horizontal**. Da igual cómo lo movamos. La parte superior siempre estará horizontal
