@@ -70,6 +70,10 @@ Aquí se puede ver la **conexión al PC** y la situación de los **LEDs** y **pu
 
 ## Reparto de las placas
 
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L05/Alhambra-II-04.png)  
+
+Se dará una placa a cada grupo de trabajo, que se devolverá al finalizar el cuatrimestre (el último día de clase)
+
 TODO
 
 ## ¡A Practicar!
