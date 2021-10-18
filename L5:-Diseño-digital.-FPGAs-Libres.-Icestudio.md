@@ -34,7 +34,9 @@ Los experimentos de **electrónica digital** los vamos a hacer con la placa [Alh
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L05/Alhambra-II-01.jpg)
 
-| Ficha             |            |
+### Ficha técnica
+
+|  Alhambra II      |  Descripción          |
 |-------------------|------------|
 | **Nombre**        | [Alhambra II](https://github.com/FPGAwars/Alhambra-II-FPGA/wiki)  |
 | **Autor**         | Eladio Delgado
@@ -51,7 +53,13 @@ Los experimentos de **electrónica digital** los vamos a hacer con la placa [Alh
 | **Observaciones** | Hardware libre. Compatible Arduino |
 | **Repositorio**   | [https://github.com/FPGAwars/Alhambra-II-FPGA](https://github.com/FPGAwars/Alhambra-II-FPGA)
 
+### Elementos de la placa
 
+La placa se alimenta mediante un **conector micro-USB B**, como el que tienen muchos móviles. Tiene dos, uno **principal** para la **conexión al PC** y la **descarga** de circuitos. El segundo es para dar **potencia adicional** a los **periféricos** que conectemos
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L05/Alhambra-II-02.png)
+
+TODO
 
 ## ¡A Practicar!
 
