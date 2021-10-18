@@ -16,6 +16,7 @@
 
 * [Introducción](#introducci%C3%B3n) 
 * [La placa Alhambra II, con FPGA](#la-placa-alhambra-ii-con-fpga)  
+  * [Ficha técnica](#ficha-t%C3%A9cnica)
 * [¡A practicar!](#a-practicar) 
   * RETOS
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
@@ -33,6 +34,8 @@ TODO
 Los experimentos de **electrónica digital** los vamos a hacer con la placa [Alhambra II](https://github.com/FPGAwars/Alhambra-II-FPGA), que tiene una FPGA modelo **ICE40HX4K** de **Lattice**, y se permite realizar el **ciclo completo** de diseño digital usando **sólo herramientas libres** (Lo que nos da independencia del fabricante, entre otras ventajas)
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L05/Alhambra-II-01.jpg)
+
+El tamaño es el mismo que el de la placa **Arduino UNO**, y es pin-compatible con ella. Esto nos permite reutilizar las **shields** disponibles en la comunidad. Con Arduino los periféricos se controlan mediante programación del microprocesador. En la Alhambra II se diseñan **circuitos digitales** para acceder a ellos
 
 ### Ficha técnica
 
@@ -59,7 +62,9 @@ La placa se alimenta mediante un **conector micro-USB B**, como el que tienen mu
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L05/Alhambra-II-02.png)
 
-TODO
+Aquí se puede ver la **conexión al PC** y la situación de los **LEDs** y **pulsadores**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L05/Alhambra-II-03.png)
 
 ## ¡A Practicar!
 
