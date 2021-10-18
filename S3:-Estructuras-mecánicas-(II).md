@@ -152,7 +152,9 @@ Si colocamos dos engranajes **con el mismo número de dientes** y el **mismo mó
 
 Si cada engranaje lo unimos a un **eslabón**, conseguimos que tengan un movimiento simétrico, de apertura y cierre, similar al del model alámbrico.
 
-![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/pinza-simple-sim-02.png)
+([Pinza-simple-sim-alambrico.FCStd](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/3D/Pinza-simple-sim-alambrico.FCStd))  
+([pinza-simple-sim-02.svg](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/pinza-simple-sim-02.svg))  
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/pinza-simple-sim-02.png)  
 
 La **estructura básica** se construye a partir de los **dos eslabones engranados** (eslabones 1 y 3) que rotan alrededor de una **base fija** (eslabón 2). Se utilizan dos tornillos con **tuercas autoblocantes** para la implementación de las articulaciones pasivas
 
