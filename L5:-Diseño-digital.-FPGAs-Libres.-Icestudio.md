@@ -18,6 +18,7 @@
 * [La placa Alhambra II, con FPGA](#la-placa-alhambra-ii-con-fpga)  
   * [Ficha técnica](#ficha-t%C3%A9cnica)
   * [Elementos de la placa](#elementos-de-la-placa)  
+* [Reparto de las placas](#reparto-de-las-placas)  
 * [¡A practicar!](#a-practicar) 
   * RETOS
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
