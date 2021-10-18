@@ -146,6 +146,8 @@ Implementaremos una **pinza simétrica pasiva**. Necesitamos **2 articulaciones 
 
 Si colocamos dos engranajes **con el mismo número de dientes** y el **mismo módulo** (Es decir, dos engranajes IGUALES), uno a continuación del otro, conseguimos un sistema de transmisión que impone esta **restrición de simetría**
 
+([Pinza-simple-sim-alambrico.FCStd](([Pinza-simple-sim-alambrico.FCStd](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/3D/Pinza-simple-sim-alambrico.FCStd))))  
+([pinza-simple-sim-01.svg](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/pinza-simple-sim-01.svg))  
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/pinza-simple-sim-01.png)
 
 Si cada engranaje lo unimos a un **eslabón**, conseguimos que tengan un movimiento simétrico, de apertura y cierre, similar al del model alámbrico.
