@@ -61,9 +61,9 @@ Las clases serán semi-presenciales
 * [Daniel Granizo](https://github.com/granizo331)
 * [David Tapiador](https://github.com/tapi1300)
 
-| Material prestado |  Fecha entrega | Devuelto |
-|-------------------|----------------|----------|
-|  Alhambra II      |                |          |
+| Material prestado |  REF | Fecha   | Test 1 | Test 2 | Test 3 |Devuelto |
+|-------------------|------|---------|--------|--------|--------|---------|
+|  Alhambra II      |      |         |        |        |        |         |
 
 ## Grupo GT2
 * [Irene Bandera](https://github.com/irenebm)
