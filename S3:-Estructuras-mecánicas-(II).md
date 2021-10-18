@@ -239,14 +239,38 @@ En la implementación las 4 barras NO están en el mismo plano, sino en **planos
 
 ## Pinza paralela
 
+TODO
+
 ### El robot mearm
-
-## Robots móviles
-
 
 TODO
 
-* Mecanismo del paralelogramo
+## Robots móviles
+
+TODO
+* Estructuras para montajes de robots móviles
+
+## Tiempo de proyecto
+
+Tiempo tutelado para que sigas avanzando con tu proyecto, tu bitácora o para realizar los RETOS planteados en las sesiones
+
+## ¡A Practicar!
+
+### Reto 1: Diseña tu pinza simple pasiva
+
+Utilizando la misma metodología de diseño empleada en el apartado [Pinzas simples](#pinzas-simples), diseña tu propia pinza simple pasiva. Además de practicar tus habilidades para diseño mecánico, mejorarás manejo de las herramientas de diseño 2D (Inkscape) y 3D (FreeCAD)
+
+Sigue estos pasos:
+
+1. Haz **dos fotos** de tu mano con los dedos índice y pulgar en las posiciones de **cerrado** y **abierto**
+2. Usando la **técnica de calcar**, dibuja en formato vectorial la mano en ambas posiciones, en capas separadas
+3. Obtén los puntos principales: centro de rotación,  extremos de los dedos y límites del dibujo en general
+4. A partir de los puntos principales haz un boceto de las piezas que formarán tu pinza
+5. Elige una medida de referencia en el sisema real (mano) y aplícala en tu diseño. Haz un escalado para que el dibujo esté a tamaño real
+6. Importa las piezas (svg) en Freecad y extrúyelas para darles volúmen
+7. Usando **geometría constructiva** crea las piezas para tener el ensamblaje de la pinza real, que se pueda construir
+8. Haz un despiece para dejarlo documentado
+
 
 # Autor
 
