@@ -5,7 +5,12 @@
 * **Tiempo**: 2h
 * **Fecha**: Martes, 19 de Oct de 2021
 * **Objetivos de la sesión**: 
-  * TODO
+  * Entregar las placas de las FPGAs
+  * Comprobación de los cables USB-microusb
+  * Instalación de las toolchains en el laboratorio
+  * Instalación de Icestudio + Toolchains en los portátiles
+  * Instalación de colecciones en Icestudio
+  * Puesta en marcha del circuito ¡Hola mundo!
 
 ## Contenido 
 
