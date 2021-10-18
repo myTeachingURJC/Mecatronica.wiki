@@ -72,7 +72,7 @@ A partir de toda esta información, creamos las dos piezas, una para cada dedo, 
 
 Tomamos medidas en la **mano real** para tener una aproximación de la distancia del dedo fijo. En mi caso son unos **60mm** aprox. **Escalamos el dibujo** para tenerlo en la escala correcta
 
-(![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/pinza-simple-07.svg))  
+([](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/pinza-simple-07.svg))  
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/pinza-simple-08.png)
 
 Cada uno de los dedos es un **eslabón** de la cadena cinemática, y están atravesados por un **eje perpendicular** en el punto de la articulación. En este eje bien el eslabón del dedo fijo o bien el móvil se pueden poner uno encima del otro (las dos opciones son válidas)
