@@ -35,7 +35,7 @@
 
 ## Introducción
 
-TODO
+Veremos algunas **estructuras sencillas** que nos permitirán **implementar** nuestras **propias pinzas**. Además de entender el **funcionamiento** y los **mecanismos implicados**, haremos hincapié en las **técnicas de diseño**. ¿Qué pasos tednría que seguir para implementar mi propia pinza?
 
 ## Pinzas simples
 
