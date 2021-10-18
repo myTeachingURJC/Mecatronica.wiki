@@ -29,6 +29,9 @@ TODO
 
 ## La placa Alhambra II, con FPGA
 
+Los experimentos de **electrónica digital** los vamos a hacer con la placa [Alhambra II](https://github.com/FPGAwars/Alhambra-II-FPGA), que tiene una FPGA modelo **ICE40HX4K** de **Lattice**, y se permite realizar el **ciclo completo** de diseño digital usando **sólo herramientas libres** (Lo que no da independencia del fabricante, entre otras ventajas)
+
+
 TODO
 
 ## ¡A Practicar!
