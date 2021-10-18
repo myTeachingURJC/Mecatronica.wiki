@@ -19,6 +19,7 @@
   * [Ficha técnica](#ficha-t%C3%A9cnica)
   * [Elementos de la placa](#elementos-de-la-placa)  
   * [Reparto de las placas](#reparto-de-las-placas)  
+  * [Test de comprobación 1](#test-de-comprobaci%C3%B3n-1)  
 * [¡A practicar!](#a-practicar) 
   * RETOS
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
