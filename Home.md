@@ -69,35 +69,66 @@ Las clases serán semi-presenciales
 * [Irene Bandera](https://github.com/irenebm)
 * [Verónica tornero](https://github.com/Veronica274)	
 
+| Material prestado |  Fecha entrega | Devuelto |
+|-------------------|----------------|----------|
+|  Alhambra II      |                |          |
+
 ## Grupo GT3
 * [Carlos caminero](https://github.com/Carlosalpha1)
 * [Javier Martínez](https://github.com/jmrtzma)  
+
+| Material prestado |  Fecha entrega | Devuelto |
+|-------------------|----------------|----------|
+|  Alhambra II      |                |          |
 
 ## Grupo GT4
 * [María Marcos](https://github.com/mariamhidalgo)
 * [Paula Martínez]([paulamartinezperez](https://github.com/paulamartinezperez)
 
+| Material prestado |  Fecha entrega | Devuelto |
+|-------------------|----------------|----------|
+|  Alhambra II      |                |          |
+
 ## Grupo GT5
 * [Alejandro Sánchez](https://github.com/alexs2900)
 * [Álvaro Mariscal](https://github.com/alvaro0308)
+
+| Material prestado |  Fecha entrega | Devuelto |
+|-------------------|----------------|----------|
+|  Alhambra II      |                |          |
 
 ## Grupo GT6
 * [Roxana Nicoleta](https://github.com/amayorga27)
 * [Juan Carlos Manzanares](https://github.com/Juancams)  
 * [Marina Gil Pensado](https://github.com/marinagilpen)
 
+| Material prestado |  Fecha entrega | Devuelto |
+|-------------------|----------------|----------|
+|  Alhambra II      |                |          |
+
 ## Grupo GT7
 * [Mario Esteban](https://github.com/marioesteban11)  
 * [Daniel Parra Segovia](https://github.com/DanParSeg)
+
+| Material prestado |  Fecha entrega | Devuelto |
+|-------------------|----------------|----------|
+|  Alhambra II      |                |          |
 
 ## Grupo GT8
 * [Alejandro Mayorga](https://github.com/amayorga27)
 * [Alberto Delgado](https://github.com/Alberto-D))
 
+| Material prestado |  Fecha entrega | Devuelto |
+|-------------------|----------------|----------|
+|  Alhambra II      |                |          |
+
 ## Grupo GT9: U.R.E: Universal Robotics Education
 * [Nuria Diaz](https://github.com/Nuriadj)) 
 * [Jhon Alejandro Delgado](https://github.com/JhonDL)) 
 
+| Material prestado |  Fecha entrega | Devuelto |
+|-------------------|----------------|----------|
+|  Alhambra II      |                |          |
 
 # Autor
 
