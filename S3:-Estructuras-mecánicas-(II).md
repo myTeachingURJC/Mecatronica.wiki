@@ -157,11 +157,12 @@ Si cada engranaje lo unimos a un **eslabón**, conseguimos que tengan un movimie
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/pinza-simple-sim-02.png)  
 
 La **estructura básica** se construye a partir de los **dos eslabones engranados** (eslabones 1 y 3) que rotan alrededor de una **base fija** (eslabón 2). Se utilizan dos tornillos con **tuercas autoblocantes** para la implementación de las articulaciones pasivas
-
+  
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/pinza-simple-sim-03.png)
 
 Sobre esta **estructura básica** se construye la **pinza final**, añadiendo los forma que se quiera a cada uno de los eslabones
 
+([Pinza-simple-simetrica-ejemplo-1.FCStd](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/3D/Pinza-simple-simetrica-ejemplo-1.FCStd))  
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/pinza-simple-sim-04.png)
   
 ### Ejemplos de pinzas simples simétricas
