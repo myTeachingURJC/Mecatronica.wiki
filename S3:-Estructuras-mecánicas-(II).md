@@ -51,6 +51,8 @@ La pinza tiene **una articulación** que hace que los dedos se mueven relativame
 
 Sacando dos fotos de mano, una abierta y otra cerrada y utilizando la **técnica de calcar** con Inkscape, sacamos un dibujo en el que se ven las dos posiciones
 
+([pinza-simple-02.svg](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/pinza-simple-02.svg))  
+
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/pinza-simple-03.png)
 
 Que ahora también podemos animar, para comprobar su funcionamiento
