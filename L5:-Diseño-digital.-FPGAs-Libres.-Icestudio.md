@@ -215,6 +215,10 @@ Ya sólo nos queda por probar a **sintetizar** y **cargar** en la placa un **cir
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L05/icestudio-16.png)
 
+Esos ejemplos están creados para la placa **icezum Alhambra**, la versión anterior a la **Alhambra II**, por eso nos aparece un mensaje de aviso. Simplemente le damos a **Convertir**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L05/icestudio-17.png)
+
 
 
 ## ¡A Practicar!
