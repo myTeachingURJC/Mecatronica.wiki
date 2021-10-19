@@ -108,11 +108,9 @@ Icestudio está formado por **dos partes**: por un lado está la **interfaz grá
 
 ### Arrancando Icestudio en el Laboratorio por primera vez
 
-### Test de comprobación 2
+Icestudio **ya está instalado** en todos los [Laboratorios Linux de la ETSIT](https://labs.etsit.urjc.es/) de la URJC, pero sólo la parte gráfica. Las **Toolchain** se deben instalar **en una segunda fase**
 
-* **Objetivos**: Comprobar si el **cable es de datos**, y que las **comunicaciones serie** entre la placa y el **PC del laboratorio** funcionan correctamente
-
-Para este paso necesitamos arrancar **Icestudio** desde el **PC del Laboratorio**. Entra en tu **cuenta de Linux**, abre un **terminal** y ejecuta estos comandos:
+Para arrancar icestudio desde los PCs del laboratorio entra en tu **cuenta de Linux** abre un **terminal** y ejecuta estos comandos:
 
 ```
 cd /opt/icestudio/
@@ -129,11 +127,20 @@ En la siguiente pantalla elegimos la placa a usar por defecto. En nuestro caso e
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L05/icestudio-02.png)  
 
-Nos aparecerán las siguientes notificaciones en la parte de la derecha:
+Nos aparecerán las siguientes **notificaciones** en la parte de la derecha:
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L05/icestudio-03.png)
 
-Las roja es un error que se produce porque no está instalada la **Toolchain** todavía. Al cabo de un rato desaparecerán todas las notificaciones menos la última. De momento **NO INSTALES LA TOOLCHAIN TODAVÍA**
+Las roja es un error que se produce porque **no está instalada la Toolchain** todavía. Al cabo de un rato desaparecerán todas las notificaciones menos la última. De momento **NO INSTALES LA TOOLCHAIN**
+
+### Test de comprobación 2
+
+* **Objetivos**: Comprobar si el **cable es de datos**, y que las **comunicaciones serie** entre la placa y el **PC del laboratorio** funcionan correctamente
+
+
+
+
+
 
  ### Instalando Icestudio
 
