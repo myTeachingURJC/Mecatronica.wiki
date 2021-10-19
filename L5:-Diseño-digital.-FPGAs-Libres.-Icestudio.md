@@ -131,15 +131,23 @@ Nos aparecerán las siguientes **notificaciones** en la parte de la derecha:
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L05/icestudio-03.png)
 
-Las roja es un error que se produce porque **no está instalada la Toolchain** todavía. Al cabo de un rato desaparecerán todas las notificaciones menos la última. De momento **NO INSTALES LA TOOLCHAIN**
+La roja es un **error** que se produce porque **no está instalada la Toolchain** todavía. Al cabo de un rato desaparecerán todas las notificaciones menos la última. De momento **NO INSTALES LA TOOLCHAIN**
 
 ### Test de comprobación 2
 
 * **Objetivos**: Comprobar si el **cable es de datos**, y que las **comunicaciones serie** entre la placa y el **PC del laboratorio** funcionan correctamente
 
+En Icestudio hay un terminal serie integrado, que nos será muy útil para comunicarnos con nuestros circuitos. Vamos a usarlos para realizar las pruebas. Pinchamos en el **menú** que está en la parte **inferior izquierda**
 
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L05/icestudio-04.png)
 
+Se nos despliga un panel. Pinchamos donde pone **Terminal Serie**
 
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L05/icestudio-05.png)
+
+Se nos abre otra ventana. Conectamos la placa **Alhambra II** y pinchamos en **Reload serial device** 
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L05/icestudio-06.png)
 
 
  ### Instalando Icestudio
