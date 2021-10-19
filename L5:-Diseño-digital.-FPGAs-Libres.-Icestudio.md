@@ -172,7 +172,19 @@ Si nos ha funciona correctamente, pasamos al **modo de ECO** apretando el botón
 
 ¡¡Hemos pasado el TEST 2!!
 
-### Instalando Icestudio
+### Instalando la Toolchain
+
+Para poder **sintetizar** los diseños y **cargarlos** en la placa necesitamos un último paso: **Instalar la Toolchain**. Para ello pinchamos en la notificación de **La toolchain no está instalada. Haz click aquí para instalarlo**, o bien lo hacemos desde el menú 
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L05/icestudio-12.png)  
+
+-----
+**¡¡OJO!!**: La toolchain se descarga de los repositorios de github. Para ello Icestudio se conecta a la **API pública** de Github de forma anónima. Esto tiene el inconveniente de que los accesos a esta API **están limitados** a un cierto número por IP. Aquí en el laboratorio se accede a github con la misma IP (como si fuese un único ordenador) por lo que tras ciertas instalaciones nos aparecerá un error
+
+Habrá que esperar una hora para volver a tener más accesos disponibles (Desde tu casa esto no te ocurrirá, pero desde el laboratorio sí). Para poder instalarlo más rápidamente en el laboratorio sin tener que esperar, instalaremos las toolchains desde un **Pen drive**
+----
+
+
 
 ## ¡A Practicar!
 
