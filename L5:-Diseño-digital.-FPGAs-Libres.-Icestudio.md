@@ -25,6 +25,7 @@
   * [Test de comprobación 2](#test-de-comprobaci%C3%B3n-2)  
   * [Instalando la toolchain](#instalando-la-toolchain)  
   * [Instalando la toolchain desde Pendrive](#instalando-la-toolchain-desde-pendrive)  
+  * [Test de comprobación 3](#test-de-comprobaci%C3%B3n-3)  
 * [¡A practicar!](#a-practicar) 
   * RETOS
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
