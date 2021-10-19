@@ -207,7 +207,7 @@ rm -r .icestudio
 tar vzxf icestudio-toolchain.tgz
 ```
 
-Arranca ahora icestudio.  ¡¡Ya lo tienes listo para continuar!!
+**Arranca** ahora icestudio.  ¡¡Ya lo tienes listo para continuar!!
 
 ## ¡A Practicar!
 
