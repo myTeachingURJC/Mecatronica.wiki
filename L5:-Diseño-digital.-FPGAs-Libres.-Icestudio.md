@@ -179,14 +179,34 @@ Para poder **sintetizar** los diseños y **cargarlos** en la placa necesitamos u
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L05/icestudio-12.png)  
 
------
-**¡¡OJO!!**: La toolchain se descarga de los repositorios de github. Para ello Icestudio se conecta a la **API pública** de Github de forma anónima. Esto tiene el inconveniente de que los accesos a esta API **están limitados** a un cierto número por IP. Aquí en el laboratorio se accede a github con la misma IP (como si fuese un único ordenador) por lo que tras ciertas instalaciones nos aparecerá un error
+Nos indica que se va a instalar la **versión ESTABLE** de la toolchain. Pinchamos en **OK**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L05/icestudio-13.png)
+
+Comienza la **descarga** de la toolchain
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L05/icestudio-14.png)
+
+Al cabo de un tiempo nos aparecerá una notificación indicando que ya se ha instalado, y otra para **instalar los drivers**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L05/icestudio-15.png)
+
+Los drivers en el laboratorio ya están instalado. Así que **ignoramos** esta notificación
+
+### Instalando la toolchain desde pendrive
+
+La toolchain se descarga de los **repositorios de github**. Para ello Icestudio se conecta a la **API pública** de Github de forma **anónima**. Esto tiene el inconveniente de que los accesos a esta API **están limitados** a un cierto número por IP. Aquí en el laboratorio se accede a github con la misma IP (como si fuese un único ordenador) por lo que tras ciertas instalaciones nos aparecerá un error
 
 Habrá que esperar una hora para volver a tener más accesos disponibles (Desde tu casa esto no te ocurrirá, pero desde el laboratorio sí). Para poder instalarlo más rápidamente en el laboratorio sin tener que esperar, instalaremos las toolchains desde un **Pen drive**  
 
-----
+* **Conecta el Pendrive** y copia a tu directorio HOME el fichero `icestudio-toolchain.tgz`
+* **Abre un terminal** y ejecuta estos comandos **desde tu directorio HOME**, para descomprimir e instalar la toolchain
+```bash
+rm -r .icestudio
+tar vzxf icestudio-toolchain.tgz
+```
 
-
+Arranca ahora icestudio.  ¡¡Ya lo tienes listo para continuar!!
 
 ## ¡A Practicar!
 
