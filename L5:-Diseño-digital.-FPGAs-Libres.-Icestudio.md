@@ -24,6 +24,7 @@
   * [Arrancando Icestudio en el Laboratorio por primera vez](#arrancando-icestudio-en-el-laboratorio-por-primera-vez)
   * [Test de comprobación 2](#test-de-comprobaci%C3%B3n-2)  
   * [Instalando la toolchain](#instalando-la-toolchain)  
+  * [Instalando la toolchain desde Pendrive](#instalando-la-toolchain-desde-pendrive)  
 * [¡A practicar!](#a-practicar) 
   * RETOS
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
