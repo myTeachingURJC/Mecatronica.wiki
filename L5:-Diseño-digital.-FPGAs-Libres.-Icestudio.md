@@ -97,7 +97,13 @@ La placa Alhambra II viene con un **circuito de prueba** ya cargado, para compro
 
 * **Prueba 4**: Pulsa **SW1** dos veces para volver al modo inicial (pulsante). Cada vez que se pulsa SW1 **se cambia el modo**. En total hay **4 modos**: **Pulsante**, **Cylon**, **Hola** y **Eco**. En este TEST1 sólo probamos los dos primero 
 
-## Arrancando Icestudio en el Laboratorio por primera vez
+## Icestudio
+
+Para aprender sobre **circuitos digitales** vamos a utilizar la herramienta libre **Icestudio**, que nos permite dibujar nuestros circuitos y **Sintetizarlos en la FPGA** de una forma rápida e intuitiva
+
+Icestudio está formado por **dos partes**: por un lado está la **interfaz gráfica** que es la que usaremos, y por **detrás** (backend) están las **herramientas libres** para la síntesis en la FPGA (Lo que llamamos las Toolchains). Cuando se **instala Icestudio**, sólo se dipone de la interfaz gráfica. La **Toolchain** hay que instalarlas de forma **independiente** desde el propio Icestudio, en una segunda fase
+
+### Arrancando Icestudio en el Laboratorio por primera vez
 
 ### Test de comprobación 2
 
@@ -126,7 +132,7 @@ Nos aparecerán las siguientes notificaciones en la parte de la derecha:
 
 Las roja es un error que se produce porque no está instalada la **Toolchain** todavía. Al cabo de un rato desaparecerán todas las notificaciones menos la última. De momento **NO INSTALES LA TOOLCHAIN TODAVÍA**
 
- 
+ ### Instalando Icestudio
 
 ## ¡A Practicar!
 
