@@ -102,6 +102,8 @@ La placa Alhambra II viene con un **circuito de prueba** ya cargado, para compro
 
 Para aprender sobre **circuitos digitales** vamos a utilizar la herramienta libre [Icestudio](https://github.com/FPGAwars/icestudio/wiki), que nos permite dibujar nuestros circuitos y **Sintetizarlos en la FPGA** de una forma rápida e intuitiva
 
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L05/icestudio-01.svg)
+
 Icestudio está formado por **dos partes**: por un lado está la **interfaz gráfica** que es la que usaremos, y por **detrás** (backend) están las **herramientas libres** para la síntesis en la FPGA (Lo que llamamos las Toolchains). Cuando se **instala Icestudio**, sólo se dipone de la interfaz gráfica. La **Toolchain** hay que instalarlas de forma **independiente** desde el propio Icestudio, en una segunda fase
 
 ### Arrancando Icestudio en el Laboratorio por primera vez
