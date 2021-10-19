@@ -209,6 +209,14 @@ tar vzxf icestudio-toolchain.tgz
 
 **Arranca** ahora icestudio.  ¡¡Ya lo tienes listo para continuar!!
 
+### Test de comprobación 3
+
+Ya sólo nos queda por probar a **sintetizar** y **cargar** en la placa un **circuito "hola mundo"** para comprobar que está todo OK. Nos vamos a la opción del menú **Arhivo/Ejemplos/1.Básico/01.Un LED**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L05/icestudio-16.png)
+
+
+
 ## ¡A Practicar!
 
 TODO
