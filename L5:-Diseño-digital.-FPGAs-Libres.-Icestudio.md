@@ -83,17 +83,17 @@ Se dará **una placa** a cada **grupo de trabajo**, que se devolverá al finaliz
 
 La placa Alhambra II viene con un **circuito de prueba** ya cargado, para comprobar los LEDs, los pulsadores y las comunicaciones serie. Para realizr el **test 1** sigue estos pasos:
 
-* 1. **Conecta la placa al PC** usando el cable **USB-microusb**. Los 8 LEDs se deberán encenderán de forma **pulsante**
+* **Prueba 1**: Conecta la placa al PC usando el cable **USB-microusb**. Los 8 LEDs se deberán encenderán de forma **pulsante**
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L05/Alhambra-II-01.gif)
 
-* 2) **Aprieta el pulsador SW1**: La animación en los LEDs cambia, mostrándose el **efecto Cylon** (los leds se mueven de un lado hacia otro alternativamente)
+* **Prueba 2**: Aprieta el **pulsador SW1**: La animación en los LEDs cambia, mostrándose el **efecto Cylon** (los leds se mueven de un lado hacia otro alternativamente)
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L05/Alhambra-II-02.gif)
 
-* 3) **Deja pulsado el botón SW2**: Al apretarlo la animación se hará más rápidamente, y volverá a su velocidad inicial al soltarlo
+* **Prueba 3**: Deja pulsado el **botón SW2**: Al apretarlo la animación se hará más rápidamente, y volverá a su velocidad inicial al soltarlo
 
-* 4) **Pulsa SW1 dos veces** para volver al modo inicial (pulsante). Cada vez que se pulsa SW1 **se cambia el modo**. En total hay **4 modos**: **Pulsante**, **Cylon**, **Hola** y **Eco*. En este TEST1 sólo probamos los dos primero 
+* **Prueba 4**: Pulsa **SW1** dos veces para volver al modo inicial (pulsante). Cada vez que se pulsa SW1 **se cambia el modo**. En total hay **4 modos**: **Pulsante**, **Cylon**, **Hola** y **Eco*. En este TEST1 sólo probamos los dos primero 
 
 
 TODO
