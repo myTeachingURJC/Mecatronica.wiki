@@ -219,7 +219,25 @@ Esos ejemplos están creados para la placa **icezum Alhambra**, la versión ante
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L05/icestudio-17.png)
 
+Se nos carga el circuito. Nos aparece una notificación amarilla avisando de que nos aseguremos que la conversión es correcta, y otra **verde** indicando que el circuito se ha abierto
 
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L05/icestudio-18.png)
+
+Este es nuestro **circuito hola mundo**: Un **bit constante a 1** que está conectado al **pin de salida** del **LED0** a través de un **cable**. Más adelante veremos qué es todo esto. Ahora de momento vamos a asegurarnos que está funcionando todo correctamente
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L05/icestudio-19.png)
+
+Para **Cargar** el circuito en nuestra **FPGA** simplemente nos vamos a la opción del menú **Herramienas/Cargar**:
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L05/icestudio-20.png)
+
+En esta **animación** vemos el procesos. En unos segundos se habrá sintetizado y cargado el ejemplo en la placa
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L05/icestudio-21.gif)
+
+Veremos cómo el **LED0** está encendido (Este circuito ha sustituido al anterior)
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L05/icestudio-22.png)
 
 ## ¡A Practicar!
 
