@@ -129,8 +129,8 @@ Las clases serán semi-presenciales
 
 
 ## Grupo GT9: U.R.E: Universal Robotics Education
-* [Nuria Diaz](https://github.com/Nuriadj)) 
-* [Jhon Alejandro Delgado](https://github.com/JhonDL)) 
+* [Nuria Diaz](https://github.com/Nuriadj) 
+* [Jhon Alejandro Delgado](https://github.com/JhonDL) 
 
 | Material prestado |  REF     |  Fecha       | Test 1            | Test 2             | Test 3             |Devuelto |
 |-------------------|----------|--------------|-------------------|--------------------|--------------------|---------|
