@@ -107,6 +107,24 @@ cd /opt/icestudio/
 ./icestudio 
 ```
 
+Si es la **primera vez** que lo ejecutamos nos aparecerá esta pantalla:
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L05/icestudio-01.png)
+
+Marcamos la casilla **no mostrar** (para que esta pantalla no aparezca) y pinchamos en **Cerrar**
+
+En la siguiente pantalla elegimos la placa a usar por defecto. En nuestro caso es la **Alhambra II**. La seleccionamos y pinchamos en **OK**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L05/icestudio-02.png)  
+
+Nos aparecerán las siguientes notificaciones en la parte de la derecha:
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L05/icestudio-03.png)
+
+Las roja es un error que se produce porque no está instalada la **Toolchain** todavía. Al cabo de un rato desaparecerán todas las notificaciones menos la última. De momento **NO INSTALES LA TOOLCHAIN TODAVÍA**
+
+ 
+
 ## ¡A Practicar!
 
 TODO
