@@ -182,7 +182,8 @@ Para poder **sintetizar** los diseños y **cargarlos** en la placa necesitamos u
 -----
 **¡¡OJO!!**: La toolchain se descarga de los repositorios de github. Para ello Icestudio se conecta a la **API pública** de Github de forma anónima. Esto tiene el inconveniente de que los accesos a esta API **están limitados** a un cierto número por IP. Aquí en el laboratorio se accede a github con la misma IP (como si fuese un único ordenador) por lo que tras ciertas instalaciones nos aparecerá un error
 
-Habrá que esperar una hora para volver a tener más accesos disponibles (Desde tu casa esto no te ocurrirá, pero desde el laboratorio sí). Para poder instalarlo más rápidamente en el laboratorio sin tener que esperar, instalaremos las toolchains desde un **Pen drive**
+Habrá que esperar una hora para volver a tener más accesos disponibles (Desde tu casa esto no te ocurrirá, pero desde el laboratorio sí). Para poder instalarlo más rápidamente en el laboratorio sin tener que esperar, instalaremos las toolchains desde un **Pen drive**  
+
 ----
 
 
