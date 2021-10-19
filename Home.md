@@ -61,74 +61,81 @@ Las clases serán semi-presenciales
 * [Daniel Granizo](https://github.com/granizo331)
 * [David Tapiador](https://github.com/tapi1300)
 
-| Material prestado |  REF | Fecha   | Test 1 | Test 2 | Test 3 |Devuelto |
-|-------------------|------|---------|--------|--------|--------|---------|
-|  Alhambra II      | B07-097  | 19-oct-2021  |        |        |        |         |
+| Material prestado |  REF     | Fecha        | Test 1            | Test 2             | Test 3             |Devuelto |
+|-------------------|----------|--------------|-------------------|--------------------|--------------------|---------|
+|  Alhambra II      | B07-097  | 19-oct-2021  | :heavy_check_mark:| :heavy_check_mark: | :heavy_check_mark: |         |
 
 ## Grupo GT2
 * [Irene Bandera](https://github.com/irenebm)
 * [Verónica tornero](https://github.com/Veronica274)	
 
-| Material prestado |  REF | Fecha   | Test 1 | Test 2 | Test 3 |Devuelto |
-|-------------------|------|---------|--------|--------|--------|---------|
-|  Alhambra II      |  B7-99    |         |        |        |        |         |
+| Material prestado |  REF   | Fecha        | Test 1            | Test 2             | Test 3             |Devuelto |
+|-------------------|--------|--------------|-------------------|--------------------|--------------------|---------|
+|  Alhambra II      | B07-99 | 19-oct-2021  | :heavy_check_mark:| :heavy_check_mark: | :heavy_check_mark: |         |
+
 
 ## Grupo GT3
 * [Carlos caminero](https://github.com/Carlosalpha1)
 * [Javier Martínez](https://github.com/jmrtzma)  
 
-| Material prestado |  REF | Fecha   | Test 1 | Test 2 | Test 3 |Devuelto |
-|-------------------|------|---------|--------|--------|--------|---------|
-|  Alhambra II      |    092  |         |        |        |        |         |
+| Material prestado | REF     | Fecha        | Test 1            | Test 2             | Test 3             |Devuelto |
+|-------------------|---------|--------------|-------------------|--------------------|--------------------|---------|
+|  Alhambra II      | B07-092 | 19-oct-2021  | :heavy_check_mark:| :heavy_check_mark: | :heavy_check_mark: |         |
+
 
 ## Grupo GT4
 * [María Marcos](https://github.com/mariamhidalgo)
 * [Paula Martínez]([paulamartinezperez](https://github.com/paulamartinezperez)
 
-| Material prestado |  REF | Fecha   | Test 1 | Test 2 | Test 3 |Devuelto |
-|-------------------|------|---------|--------|--------|--------|---------|
+| Material prestado |  REF | Fecha        | Test 1            | Test 2             | Test 3             |Devuelto |
+|-------------------|------|--------------|-------------------|--------------------|--------------------|---------|
 |  Alhambra II      |      |         |        |        |        |         |
 
 ## Grupo GT5
 * [Alejandro Sánchez](https://github.com/alexs2900)
 * [Álvaro Mariscal](https://github.com/alvaro0308)
 
-| Material prestado |  REF | Fecha   | Test 1 | Test 2 | Test 3 |Devuelto |
-|-------------------|------|---------|--------|--------|--------|---------|
-|  Alhambra II      |   B07-098   |         |        |        |        |         |
+| Material prestado |  REF    | Fecha        | Test 1            | Test 2             | Test 3             |Devuelto |
+|-------------------|---------|--------------|-------------------|--------------------|--------------------|---------|
+|  Alhambra II      | B07-098 | 19-oct-2021  | :heavy_check_mark:| :heavy_check_mark: | :heavy_check_mark: |         |
+
 
 ## Grupo GT6
 * [Roxana Nicoleta](https://github.com/amayorga27)
 * [Juan Carlos Manzanares](https://github.com/Juancams)  
 * [Marina Gil Pensado](https://github.com/marinagilpen)
 
-| Material prestado |  REF | Fecha   | Test 1 | Test 2 | Test 3 |Devuelto |
-|-------------------|------|---------|--------|--------|--------|---------|
-|  Alhambra II      |  094    |         |        |        |        |         |
+| Material prestado |  REF    | Fecha        | Test 1            | Test 2             | Test 3             |Devuelto |
+|-------------------|---------|--------------|-------------------|--------------------|--------------------|---------|
+|  Alhambra II      | B07-094 | 19-oct-2021  | :heavy_check_mark:| :heavy_check_mark: | Falla toolchain en Lab |         |
+
 
 ## Grupo GT7
 * [Mario Esteban](https://github.com/marioesteban11)  
 * [Daniel Parra Segovia](https://github.com/DanParSeg)
 
-| Material prestado |  REF | Fecha   | Test 1 | Test 2 | Test 3 |Devuelto |
-|-------------------|------|---------|--------|--------|--------|---------|
-|  Alhambra II      |   096   |         |        |        |        |         |
+| Material prestado |  REF    | Fecha        | Test 1            | Test 2             | Test 3             |Devuelto |
+|-------------------|---------|--------------|-------------------|--------------------|--------------------|---------|
+|  Alhambra II      | B07-096 | 19-oct-2021  | :heavy_check_mark:| :heavy_check_mark: | :heavy_check_mark: |         |
+
 
 ## Grupo GT8
 * [Alejandro Mayorga](https://github.com/amayorga27)
 * [Alberto Delgado](https://github.com/Alberto-D))
 
-| Material prestado |  REF | Fecha   | Test 1 | Test 2 | Test 3 |Devuelto |
-|-------------------|------|---------|--------|--------|--------|---------|
-|  Alhambra II      |  095    |         |        |        |        |         |
+| Material prestado | REF     | Fecha        | Test 1            | Test 2             | Test 3             |Devuelto |
+|-------------------|---------|--------------|-------------------|--------------------|--------------------|---------|
+|  Alhambra II      | B07-095 | 19-oct-2021  | :heavy_check_mark:| :heavy_check_mark: | :heavy_check_mark: |         |
+
 
 ## Grupo GT9: U.R.E: Universal Robotics Education
 * [Nuria Diaz](https://github.com/Nuriadj)) 
 * [Jhon Alejandro Delgado](https://github.com/JhonDL)) 
 
-| Material prestado |  REF | Fecha   | Test 1 | Test 2 | Test 3 |Devuelto |
-|-------------------|------|---------|--------|--------|--------|---------|
-|  Alhambra II      |  093   |         |        |        |        |         |
+| Material prestado |  REF     |  Fecha       | Test 1            | Test 2             | Test 3             |Devuelto |
+|-------------------|----------|--------------|-------------------|--------------------|--------------------|---------|
+|  Alhambra II      |  B07-093 | 19-oct-2021  | :heavy_check_mark:| :heavy_check_mark: | Falla toolchain en Lab |     |
+
 
 # Autor
 
