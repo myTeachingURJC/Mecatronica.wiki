@@ -26,8 +26,6 @@
   * [Instalando la toolchain](#instalando-la-toolchain)  
   * [Instalando la toolchain desde Pendrive](#instalando-la-toolchain-desde-pendrive)  
   * [Test de comprobación 3](#test-de-comprobaci%C3%B3n-3)  
-* [¡A practicar!](#a-practicar) 
-  * RETOS
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
 * [Conclusiones](#conclusiones)  
 * [Autores](#autores)
@@ -240,17 +238,33 @@ Veremos cómo el **LED0** está encendido (Este circuito ha sustituido al anteri
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L05/icestudio-22.png)
 
-## ¡A Practicar!
+## Instalando colecciones de componentes
 
-TODO
-Para practicar las diferentes técnicas de dibujo te propongo estos retos. Aprovecha además, para subirlos al repositorio **Mecatrónica-2021-2022**, e incluirlos en tu bitácora (en la wiki)
+En icestudio los componentes están agrupados en **Colecciones**, que son pequeñas bibliotecas que incluyen bloques y circuitos de ejemplo. Al instalar Icestudio viene una única colección instalada: la colección **por defecto**
 
-### Reto 1: 
+* Instalar la [colección iceK](https://github.com/FPGAwars/iceK). Contiene constantes
+* Instalar la [colección iceWires](https://github.com/FPGAwars/iceWires/wiki)
+* Instalar la [colección Jedi](https://github.com/FPGAwars/Collection-Jedi)
+
+## Instala Icestudio en tu portátil
+
+* [Descarga la última versión disponible](https://downloads.icestudio.io/), para tu plataforma (Linux/Mac/Windows)
+
+Las instrucciones de instalación está aquí:
+
+* [Instalación en Linux](https://github.com/FPGAwars/icestudio/wiki/Installation)  
+* [Instalación MAC y Windows](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-2:-%C2%A1Poniendo-en-marcha-Icestudio!). Estas instrucciones son para versiones anteriores de Icestudio. Todavía sirven, pero asegúrate de instalar las últimas versiones (python 3.6 o superior)
 
 ## Resumen de tareas a realizar
 
-- [ ] TODO
-- [ ] ¡Haz todos los retos que puedas!
+- [ ] Recibir placa Alhambra II (una por grupo de trabajo)
+- [ ] Comprobar que pasa el test 1
+- [ ] Comprobar que pasa el test 2
+- [ ] Comprobar que pasa el test 3
+- [ ] Instala las colecciones iceK, iceWires y Jedi en Icestudio del Laboratorio
+- [ ] Instala Icestudio en tu portátil (programa + toolchains)
+- [ ] Comprueba que el "hola mundo" funciona
+- [ ] Instala las colecciones iceK, iceWires y Jedi en tu portátil
 
 ## Conclusiones
 
