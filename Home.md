@@ -63,7 +63,7 @@ Las clases serán semi-presenciales
 
 | Material prestado |  REF | Fecha   | Test 1 | Test 2 | Test 3 |Devuelto |
 |-------------------|------|---------|--------|--------|--------|---------|
-|  Alhambra II      |      |         |        |        |        |         |
+|  Alhambra II      | B07-097  | 19-oct-2021  |        |        |        |         |
 
 ## Grupo GT2
 * [Irene Bandera](https://github.com/irenebm)
@@ -71,7 +71,7 @@ Las clases serán semi-presenciales
 
 | Material prestado |  REF | Fecha   | Test 1 | Test 2 | Test 3 |Devuelto |
 |-------------------|------|---------|--------|--------|--------|---------|
-|  Alhambra II      |      |         |        |        |        |         |
+|  Alhambra II      |  B7-99    |         |        |        |        |         |
 
 ## Grupo GT3
 * [Carlos caminero](https://github.com/Carlosalpha1)
@@ -79,7 +79,7 @@ Las clases serán semi-presenciales
 
 | Material prestado |  REF | Fecha   | Test 1 | Test 2 | Test 3 |Devuelto |
 |-------------------|------|---------|--------|--------|--------|---------|
-|  Alhambra II      |      |         |        |        |        |         |
+|  Alhambra II      |    092  |         |        |        |        |         |
 
 ## Grupo GT4
 * [María Marcos](https://github.com/mariamhidalgo)
@@ -95,7 +95,7 @@ Las clases serán semi-presenciales
 
 | Material prestado |  REF | Fecha   | Test 1 | Test 2 | Test 3 |Devuelto |
 |-------------------|------|---------|--------|--------|--------|---------|
-|  Alhambra II      |      |         |        |        |        |         |
+|  Alhambra II      |   B07-098   |         |        |        |        |         |
 
 ## Grupo GT6
 * [Roxana Nicoleta](https://github.com/amayorga27)
@@ -104,7 +104,7 @@ Las clases serán semi-presenciales
 
 | Material prestado |  REF | Fecha   | Test 1 | Test 2 | Test 3 |Devuelto |
 |-------------------|------|---------|--------|--------|--------|---------|
-|  Alhambra II      |      |         |        |        |        |         |
+|  Alhambra II      |  094    |         |        |        |        |         |
 
 ## Grupo GT7
 * [Mario Esteban](https://github.com/marioesteban11)  
@@ -112,7 +112,7 @@ Las clases serán semi-presenciales
 
 | Material prestado |  REF | Fecha   | Test 1 | Test 2 | Test 3 |Devuelto |
 |-------------------|------|---------|--------|--------|--------|---------|
-|  Alhambra II      |      |         |        |        |        |         |
+|  Alhambra II      |   096   |         |        |        |        |         |
 
 ## Grupo GT8
 * [Alejandro Mayorga](https://github.com/amayorga27)
@@ -120,7 +120,7 @@ Las clases serán semi-presenciales
 
 | Material prestado |  REF | Fecha   | Test 1 | Test 2 | Test 3 |Devuelto |
 |-------------------|------|---------|--------|--------|--------|---------|
-|  Alhambra II      |      |         |        |        |        |         |
+|  Alhambra II      |  095    |         |        |        |        |         |
 
 ## Grupo GT9: U.R.E: Universal Robotics Education
 * [Nuria Diaz](https://github.com/Nuriadj)) 
@@ -128,7 +128,7 @@ Las clases serán semi-presenciales
 
 | Material prestado |  REF | Fecha   | Test 1 | Test 2 | Test 3 |Devuelto |
 |-------------------|------|---------|--------|--------|--------|---------|
-|  Alhambra II      |      |         |        |        |        |         |
+|  Alhambra II      |  093   |         |        |        |        |         |
 
 # Autor
 
