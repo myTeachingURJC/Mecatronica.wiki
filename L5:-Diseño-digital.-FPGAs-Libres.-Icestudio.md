@@ -34,7 +34,7 @@
 
 ## Introducción
 
-TODO
+El **objetivo** de esta sesión es tener nuestro entorno de trabajo **listo** para trabajar con las **FPGAs**. Primero haremos que todo funcione en los **ordenadores del Laboratorio**. Después, una vez que sepas cómo funciona, lo deberás instalar en tu **portátil**, y comprobar que **funciona correctamente** con la **placa Alhambra II** proporcionada
 
 ## La placa Alhambra II, con FPGA
 
