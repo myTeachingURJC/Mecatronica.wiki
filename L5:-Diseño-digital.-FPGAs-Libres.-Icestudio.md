@@ -27,6 +27,7 @@
   * [Instalando la toolchain desde Pendrive](#instalando-la-toolchain-desde-pendrive)  
   * [Test de comprobación 3](#test-de-comprobaci%C3%B3n-3)  
 * [Instalando colecciones de componentes](#instalando-colecciones-de-componentes)  
+* [Instala Icestudio en tu portátil](#instala-icestudio-en-tu-port%C3%A1til)  
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
 * [Conclusiones](#conclusiones)  
 * [Autores](#autores)
