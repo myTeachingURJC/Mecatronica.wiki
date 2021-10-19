@@ -149,6 +149,14 @@ Se nos abre otra ventana. Conectamos la placa **Alhambra II** y pinchamos en **R
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L05/icestudio-06.png)
 
+Buscamos la **Alhambra-II** disponible en el dispositivo: **/dev/ttyUSB1**  
+**¡OJO!** La Alhambra II también aparecerá asociada al dispositivo /dev/ttyUSB0. Pero ESTE NO. Debe ser el disponible en **/dev/ttyUSB1**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L05/icestudio-07.png) 
+
+Lo marcamos y pinchamos en la parte inferior en el botón de  **Connect**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L05/icestudio-08.png)
 
  ### Instalando Icestudio
 
