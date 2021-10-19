@@ -83,7 +83,7 @@ Se dará **una placa** a cada **grupo de trabajo**, que se devolverá al finaliz
 
 La placa Alhambra II viene con un **circuito de prueba** ya cargado, para comprobar los LEDs, los pulsadores y las comunicaciones serie. Para realizr el **test 1** sigue estos pasos:
 
-* 1) **Conecta la placa al PC** usando el cable **USB-microusb**. Los 8 LEDs se deberán encenderán de forma **pulsante**
+* 1. **Conecta la placa al PC** usando el cable **USB-microusb**. Los 8 LEDs se deberán encenderán de forma **pulsante**
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L05/Alhambra-II-01.gif)
 
