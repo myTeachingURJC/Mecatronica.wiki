@@ -96,6 +96,8 @@ La placa Alhambra II viene con un **circuito de prueba** ya cargado, para compro
 
 * **Prueba 4**: Pulsa **SW1** dos veces para volver al modo inicial (pulsante). Cada vez que se pulsa SW1 **se cambia el modo**. En total hay **4 modos**: **Pulsante**, **Cylon**, **Hola** y **Eco**. En este TEST1 sólo probamos los dos primero 
 
+## Arrancando Icestudio en el Laboratorio por primera vez
+
 ### Test de comprobación 2
 
 * **Objetivos**: Comprobar si el **cable es de datos**, y que las **comunicaciones serie** entre la placa y el **PC del laboratorio** funcionan correctamente
