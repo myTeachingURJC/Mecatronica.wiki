@@ -95,9 +95,6 @@ La placa Alhambra II viene con un **circuito de prueba** ya cargado, para compro
 
 * **Prueba 4**: Pulsa **SW1** dos veces para volver al modo inicial (pulsante). Cada vez que se pulsa SW1 **se cambia el modo**. En total hay **4 modos**: **Pulsante**, **Cylon**, **Hola** y **Eco**. En este TEST1 sólo probamos los dos primero 
 
-
-TODO
-
 ## ¡A Practicar!
 
 TODO
