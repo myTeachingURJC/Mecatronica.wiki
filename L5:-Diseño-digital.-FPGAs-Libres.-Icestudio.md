@@ -79,7 +79,7 @@ Se dará **una placa** a cada **grupo de trabajo**, que se devolverá al finaliz
 
 ### Test de comprobación 1
 
-***Objetivo**: Comprobar que la Alhambra II funciona correctamente: Que recibe la **alimentación** bien, que todos los **LEDs están ok** (no hay ninguno fundido) y que los **pulsadores funcionan también bien**
+**Objetivo**: Comprobar que la Alhambra II funciona correctamente: Que recibe la **alimentación** bien, que todos los **LEDs están ok** (no hay ninguno fundido) y que los **pulsadores funcionan también bien**
 
 La placa Alhambra II viene con un **circuito de prueba** ya cargado, para comprobar los LEDs, los pulsadores y las comunicaciones serie. Para realizr el **test 1** sigue estos pasos:
 
