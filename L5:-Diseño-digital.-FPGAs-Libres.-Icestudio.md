@@ -154,11 +154,23 @@ Buscamos la **Alhambra-II** disponible en el dispositivo: **/dev/ttyUSB1**
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L05/icestudio-07.png) 
 
-Lo marcamos y pinchamos en la parte inferior en el botón de  **Connect**
+Lo **marcamos** y pinchamos en la parte inferior en el botón de  **Connect**
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L05/icestudio-08.png)
 
- ### Instalando Icestudio
+Nos aparece el terminal serial. ¡Ya estamos listos para comunicarnos!
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L05/icestudio-09.png)
+
+Pulsando el botón **SW1** pasamos al modo **Hola**, que es el que está a continuación del modo Cylon. Todos los LEDs estarán apagados. Si en este modo pulsamos **SW2**, deberemos ver la cadena "**Hola! Soy tu Alhambra II**" en el terminal
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L05/icestudio-10.png)
+
+Si nos ha funciona correctamente, pasamos al **modo de ECO** apretando el botón **SW1** otra vez. Ahora todo lo que escribamos en el terminal se envía a la placa y ésta lo saca por los LEDs y nos lo devuelve (eco), viéndose en el terminal
+
+¡¡Hemos pasado el TEST 2!!
+
+### Instalando Icestudio
 
 ## ¡A Practicar!
 
