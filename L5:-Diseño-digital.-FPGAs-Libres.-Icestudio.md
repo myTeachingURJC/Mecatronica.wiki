@@ -81,8 +81,6 @@ Aquí se puede ver la **conexión al PC** y la situación de los **LEDs** y **pu
 
 Se dará **una placa** a cada **grupo de trabajo**, que se devolverá al finalizar el cuatrimestre (el último día de clase). La placa viene sin cable. Necesitarás un cable **USB - microUSB B de datos**. ¡¡Ojo!! Algunos cables de este tipo no tienen cables de datos, sólo los de alimentación (para cargar móviles y power banks). Asegúrate que el que uses es de datos
 
-* Para usar en la tabla al entregar la placa: :heavy_check_mark:
-
 ### Test de comprobación 1
 
 **Objetivo**: Comprobar que la Alhambra II funciona correctamente: Que recibe la **alimentación** bien, que todos los **LEDs están ok** (no hay ninguno fundido) y que los **pulsadores funcionan también bien**
