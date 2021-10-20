@@ -285,6 +285,9 @@ TODO
 # Créditos
 
 TODO
+* Carlos Venegas (Charli)
+* Jesus Arroyo
+* Claire Wolf
 
 # Enlaces
  
