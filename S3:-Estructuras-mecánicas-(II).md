@@ -283,9 +283,16 @@ En esta **animación** vemos el funcionamiento. Los **segmentos azules** están 
 
 Por tanto, al mover los dedos, la verticalid se mantiene, y esto permite que siempre haya una **superficie de agarre** para cualquier pieza rectangular
 
+En este modelo vemos que la pinza paralela tiene **8 articulaciones** y **1 GDL**
+
 ### Implementación
 
-TODO
+Los mecanismos de los paralelogramos los implementamos igual que en la sección anterior. Pero ahora una de las barras de cada dedo contiene un **engranaje** para transmitir el movimiento al otro dedo e **imponer la restricción de simetría**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/pinza-paralela-04.png)
+
+### Pinza porta-acreditaciones
+
 
 ### El robot mearm
 
