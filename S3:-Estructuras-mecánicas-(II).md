@@ -28,6 +28,7 @@
 * [Pinza paralela](#pinza-paralela)  
   * [Modelo alámbrico](#modelo-al%C3%A1mbrico-3)
   * [Implementación](#implementaci%C3%B3n-1)  
+  * [Pinza porta-acreditaciones](#pinza-porta-acreditaciones)  
 * [Tiempo de Proyecto](#tiempo-de-proyecto)
 * [¡A practicar!](#a-practicar)  
 * [Autor](#autor)  
