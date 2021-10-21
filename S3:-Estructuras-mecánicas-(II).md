@@ -282,6 +282,7 @@ En esta **animación** vemos el funcionamiento. Los **segmentos azules** están 
 
 Por tanto, al mover los dedos, la verticalid se mantiene, y esto permite que siempre haya una **superficie de agarre** para cualquier pieza rectangular
 
+### Implementación
 
 TODO
 
