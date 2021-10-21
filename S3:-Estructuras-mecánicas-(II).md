@@ -274,8 +274,13 @@ Esto lo solucionamos utilizando una **pinza paralela**
 
 La pinza paralela se compone de **dos mecanismos de paralelogramo**, uno para cada dedo, a los que se les impone la **restricción de simetría**
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/pinza-paralela-03.png)
 
+En esta **animación** vemos el funcionamiento. Los **segmentos azules** están siempre en posición vertical, porque forman un **ángulo fijo** con el segmento superior del dedo. Este segmento es paralelo a su opuesto, que está fijado a la base
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/pinza-paralela-04.gif)
+
+Por tanto, al mover los dedos, la verticalid se mantiene, y esto permite que siempre haya una **superficie de agarre** para cualquier pieza rectangular
 
 
 TODO
