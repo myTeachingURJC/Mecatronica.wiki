@@ -292,8 +292,16 @@ Los mecanismos de los paralelogramos los implementamos igual que en la sección 
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/pinza-paralela-04.png)
 
+### Ejemplos de pinzas paralelas
+
+Veremos dos ejemplos de pinzas paralelas, una **pasiva** y otra **activa** (con un servo)
+
 ### Pinza porta-acreditaciones
 
+https://github.com/Obijuan/3D-parts/wiki/Pinza-rob%C3%B3tica-porta-acreditaciones
+
+### Pinza paralela con Servo
+TODO
 
 ### El robot mearm
 
