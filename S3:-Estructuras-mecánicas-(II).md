@@ -263,9 +263,13 @@ Las pinzas simples sólo tienen **dos puntos** de contacto con los objetos, lo q
 
 Aunque se cambie el tamaño del objeto, sigue habiendo dos puntos de agarre. La manera de **mejorar el agarre** es logrando que haya una **superficie de contacto**, en vez de dos puntos. Esto lo podríamos lograr acoplando a la pinza una **pieza** que permita arragar un **objeto específico**, pero si ahora intentamos agarrar otro de diferente tamaño, seguiremos teniendo **sólo dos puntos de contacto**
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/pinza-paralela-02.png)
 
+El **objeto 1** se agarra correctamente, mediante una superficie de contacto, porque la pieza se ha hecho para agarrar objetos de ese tamaño, pero si lo intentamos con objetos los objetos 2 y 3 sólo habrá dos puntos de contacto
 
+Esto lo solucionamos utilizando una **pinza paralela**
+
+### Modelo alámbrico
 
 TODO
 
