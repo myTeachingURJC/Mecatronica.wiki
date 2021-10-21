@@ -271,6 +271,12 @@ Esto lo solucionamos utilizando una **pinza paralela**
 
 ### Modelo alámbrico
 
+La pinza paralela se compone de **dos mecanismos de paralelogramo**, uno para cada dedo, a los que se les impone la **restricción de simetría**
+
+(Dibujo)
+
+
+
 TODO
 
 ### El robot mearm
