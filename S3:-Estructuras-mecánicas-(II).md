@@ -253,9 +253,15 @@ Para las **4 articulaciones** pasivas utilizamos **4 tornillos** con sus **tuerc
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/paralelogramo-05.png)
 
-En la implementación las 4 barras NO están en el mismo plano, sino en **planos paralelos**
+En las implementaciones, las 4 barras NO están en el mismo plano, sino en **planos paralelos**
 
 ## Pinza paralela
+
+Las pinzas simples sólo tienen **dos puntos** de contacto con los objetos, lo que dificulta su agarre. Esto lo vemos en el modelo alámbrico. En esta figura se muestra el modelo de una **pinza simple simétrica** agarrando dos objetos
+
+(Dibujo)
+
+
 
 TODO
 
