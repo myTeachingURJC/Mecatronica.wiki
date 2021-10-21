@@ -259,6 +259,10 @@ En las implementaciones, las 4 barras NO están en el mismo plano, sino en **pla
 
 Las pinzas simples sólo tienen **dos puntos** de contacto con los objetos, lo que dificulta su agarre. Esto lo vemos en el modelo alámbrico. En esta figura se muestra el modelo de una **pinza simple simétrica** agarrando dos objetos
 
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/pinza-paralela-01.png)
+
+Aunque se cambie el tamaño del objeto, sigue habiendo dos puntos de agarre. La manera de **mejorar el agarre** es logrando que haya una **superficie de contacto**, en vez de dos puntos. Esto lo podríamos lograr acoplando a la pinza una **pieza** que permita arragar un **objeto específico**, pero si ahora intentamos agarrar otro de diferente tamaño, seguiremos teniendo **sólo dos puntos de contacto**
+
 (Dibujo)
 
 
