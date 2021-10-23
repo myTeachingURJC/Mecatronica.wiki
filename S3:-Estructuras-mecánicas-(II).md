@@ -317,9 +317,12 @@ En la figura de la derecha se muestran las piezas que hay que imprimir para la *
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/pinza-paralela-08.png)
 
 ### Pinza paralela con Servo
-TODO
 
-http://www.iearobotics.com/wiki/index.php?title=Freecad:_Pinza_mecanica
+Esta es una [Pinza paralela](http://www.iearobotics.com/wiki/index.php?title=Freecad:_Pinza_mecanica) similar a la anterior, pero que se ha modificado para incluir un **servo** que controla el **agarre**
+
+(Dibujos)
+
+TODO
 
 ### El robot mearm
 
