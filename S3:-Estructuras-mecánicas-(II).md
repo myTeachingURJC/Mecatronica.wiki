@@ -311,6 +311,10 @@ La **acreditación** se sostiene mediante **presión**. En la parte posterior ha
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/pinza-paralela-07.png)
 
+En la figura de la derecha se muestran las piezas que hay que imprimir para la **construcción de la pieza**, y en la derecha hay una foto con **todos los componentes necesarios**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/pinza-paralela-07.png)
+
 ### Pinza paralela con Servo
 TODO
 
