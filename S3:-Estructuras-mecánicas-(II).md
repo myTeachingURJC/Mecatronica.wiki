@@ -324,7 +324,7 @@ Esta es una [Pinza paralela](http://www.iearobotics.com/wiki/index.php?title=Fre
 
 En esta **animación** se muestra su funcionamiento
 
-(Animación garra)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/pinza-paralela-servo-02.gif)
 
 (Dibujo despieza con el servo) y ensamblaje
 
