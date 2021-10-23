@@ -299,7 +299,11 @@ Veremos dos ejemplos de pinzas paralelas, una **pasiva** y otra **activa** (con 
 
 ### Pinza porta-acreditaciones
 
-https://github.com/Obijuan/3D-parts/wiki/Pinza-rob%C3%B3tica-porta-acreditaciones
+Esta es una **pinza paralela pasiva** que diseñe para llevar **acreditaciones**: [Pinza porta-acreditaciones](https://github.com/Obijuan/3D-parts/wiki/Pinza-rob%C3%B3tica-porta-acreditaciones)
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/pinza-paralela-05.png)
+
+
 
 ### Pinza paralela con Servo
 TODO
