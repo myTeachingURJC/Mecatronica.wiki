@@ -330,7 +330,7 @@ En esta figura se puede ver la pinza ensamblada y el despiece (sólo la parte re
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/pinza-paralela-servo-02.png)
 
-### El robot mearm
+## El robot Mearm
 
 TODO
 
