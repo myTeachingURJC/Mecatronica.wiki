@@ -335,6 +335,10 @@ En esta figura se puede ver la pinza ensamblada y el despiece (sólo la parte re
 
 El [Robot MeArm](https://www.thingiverse.com/thing:360108) en un **brazo robotizado** educativo, que tiene una **pinza simple** como **manipulador**
 
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/mearm-01.png)
+
+
+
 TODO
 
 ## Robots móviles
