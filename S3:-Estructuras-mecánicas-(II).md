@@ -340,6 +340,11 @@ El [Robot MeArm](https://www.thingiverse.com/thing:360108) en un **brazo robotiz
 
 
 TODO
+* Llevar los pesos al origen
+* Mecanismo balancín
+* Balancín con paralelogramo: conseguimos que servo en la base, en vez de en la punta. Movimiento subir bajar
+* Mecanismo paralelogramo adicional para inclinar el balancín anterior adelante-atrás
+
 
 ## Robots móviles
 
