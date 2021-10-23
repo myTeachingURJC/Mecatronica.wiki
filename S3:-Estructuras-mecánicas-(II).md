@@ -326,9 +326,9 @@ En esta **animación** se muestra su funcionamiento
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/pinza-paralela-servo-02.gif)
 
-(Dibujo despieza con el servo) y ensamblaje
+En esta figura se puede ver la pinza ensamblada y el despiece (sólo la parte relacionada con el servo)
 
-TODO
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/pinza-paralela-servo-02.png)
 
 ### El robot mearm
 
