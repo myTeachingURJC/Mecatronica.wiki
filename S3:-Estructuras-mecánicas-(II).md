@@ -31,7 +31,7 @@
   * [Ejemplos de pinzas paralelas](#ejemplos-de-pinzas-paralelas)  
     * [Pinza porta-acreditaciones](#pinza-porta-acreditaciones)  
     * [Pinza paralela con servo](#pinza-paralela-con-servo)  
-* [El robot Mearm](#el-robot-mearm)  
+* [El robot MeArm](#el-robot-mearm)  
 * [Tiempo de Proyecto](#tiempo-de-proyecto)
 * [¡A practicar!](#a-practicar)  
 * [Autor](#autor)  
