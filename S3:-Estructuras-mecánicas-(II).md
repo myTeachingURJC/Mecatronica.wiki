@@ -307,7 +307,9 @@ Es una pinza **imprimible** en 3D. Las piezas azules son imprimibles. Los dos pa
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/pinza-paralela-06.png)
 
+La **acreditación** se sostiene mediante **presión**. En la parte posterior hay dos enganches para una **goma**, que es la que ejerce fuerza para sostener la tarjeta identificativa. En la base de la pinza hay una endidura por la que se pone la cuerda para colgar la pinza al cuello
 
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/pinza-paralela-07.png)
 
 ### Pinza paralela con Servo
 TODO
