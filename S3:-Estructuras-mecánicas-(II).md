@@ -303,6 +303,10 @@ Esta es una **pinza paralela pasiva** que diseñe para llevar **acreditaciones**
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/pinza-paralela-05.png)
 
+Es una pinza **imprimible** en 3D. Las piezas azules son imprimibles. Los dos paralelogramos de los dedos están sobre la base de la pinza. En esta figura se muestra el **despiece** y el **ensamblaje**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/pinza-paralela-06.png)
+
 
 
 ### Pinza paralela con Servo
