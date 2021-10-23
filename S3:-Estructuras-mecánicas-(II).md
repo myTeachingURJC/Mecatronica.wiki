@@ -319,6 +319,8 @@ En la figura de la derecha se muestran las piezas que hay que imprimir para la *
 ### Pinza paralela con Servo
 TODO
 
+http://www.iearobotics.com/wiki/index.php?title=Freecad:_Pinza_mecanica
+
 ### El robot mearm
 
 TODO
