@@ -404,6 +404,10 @@ En esta **animación** lo vemos en funcionamiento
 
 ### Paralelogramo 2: Inclinación del brazo
 
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/mearm-08.png)
+
+
+
 ### Paralelogramo 3: Antebrazo
 
 ## Tiempo de proyecto
