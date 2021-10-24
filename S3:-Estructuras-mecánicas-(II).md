@@ -341,6 +341,10 @@ Tiene un total de **4 GDL**: rotación en plano xy, hombro adelante/atrás, ante
 
 [![Click to see the youtube video](http://img.youtube.com/vi/iipCZD50jjI/0.jpg)](https://www.youtube.com/watch?v=iipCZD50jjI)
 
+Esta es la versión creada por [Antonio Gómez](https://github.com/agomezgar), en **FreeCAD** (usando geometría constructiva). Toda la información está disponible en su [repositorio de github](https://github.com/agomezgar/BrazoRobot)
+
+(Dibujo)
+
 ### Principios de diseño
 
 
