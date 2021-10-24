@@ -476,6 +476,15 @@ Sigue estos pasos:
 7. Usando **geometría constructiva** crea las piezas para tener el ensamblaje de la pinza real, que se pueda construir
 8. Haz un despiece para dejarlo documentado
 
+### Reto 2: Diseña la estructura de 3 paralelogramos pasiva, del MeArm
+
+Este es un **reto complicado**, que si consigues superar, sin duda demostrará que tienes un **nivel alto** en el manejo de las **herramientas de diseño** y en la habilidad para entender y diseñar estructuras mecánicas
+
+1. Parte del modelo alámbrico del robot MeArm
+2. Dibuja en 2D las piezas necesarias para su implementación
+3. Pása las piezas a 3D y añade las modificaciones necesarias para que funcione el mecanismo
+4. Haz un ensamblaje en 3D para ver el diseño final
+5. Haz un despiece para mostrar cómo se construye y qué piezas se necesitan
 
 # Autor
 
