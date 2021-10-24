@@ -414,6 +414,14 @@ Lo que se consigue con esta estructura es que el **brazo** se pueda **inclinar**
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/mearm-08.gif)
 
+Como la barra superior **siempre tiene la misma orientacion**, podemos conectar otras barras con ángulos fijos y estas tampoco variarán su orientación al moverse. Esto nos permitiría añadir una **pinza** que **siempre se mantiene paralela al suelo**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/mearm-09.png)
+
+En esta **animación** vemos el funcionamiento:
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/mearm-09.gif)
+
 ### Paralelogramo 3: Antebrazo
 
 ## Tiempo de proyecto
