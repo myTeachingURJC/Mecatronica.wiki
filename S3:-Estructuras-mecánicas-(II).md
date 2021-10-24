@@ -395,7 +395,11 @@ Esta es una estructura de **balancín**, que tiene un grado de libertad
 
 Queremos que el actuador esté situado en la base (en el origen). Utilizamos un **paralelogramo** con barras de longitudes **L1** y **L2**. Ahora es el ángulo del segmento corto inferior (de longitud L2) el que determina la orientación del antebrazo
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/mearm-06.png)
+
+En esta **animación** lo vemos en funcionamiento
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/mearm-07.gif)
 
 ### Paralelogramo 2: Inclinación del brazo
 
