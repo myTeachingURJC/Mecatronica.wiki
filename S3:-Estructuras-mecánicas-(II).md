@@ -337,6 +337,12 @@ El [Robot MeArm](https://www.thingiverse.com/thing:360108) en un **brazo robotiz
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/mearm-01.png)
 
+Tiene un total de **4 GDL**: rotación en plano xy, hombro adelante/atrás, antebrazo arriba/abajo y pinza simple (abrir/cerrar). Hay muchas empresas que fabrican su propia versión de este robot. En este **vídeo** se muestra el kit de Keyestudio en movimiento:
+
+[![Click to see the youtube video](http://img.youtube.com/vi/iipCZD50jjI/0.jpg)](https://www.youtube.com/watch?v=iipCZD50jjI)
+
+### Principios de diseño
+
 
 
 TODO
