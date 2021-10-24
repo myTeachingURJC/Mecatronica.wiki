@@ -33,6 +33,7 @@
     * [Pinza paralela con servo](#pinza-paralela-con-servo)  
 * [El robot MeArm](#el-robot-mearm)  
   * [Principios de diseño](#principios-de-dise%C3%B1o)  
+  * [Modelo Alámbrico](#modelo-al%C3%A1mbrico-4)  
 * [Tiempo de Proyecto](#tiempo-de-proyecto)
 * [¡A practicar!](#a-practicar)  
 * [Autor](#autor)  
