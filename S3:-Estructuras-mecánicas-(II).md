@@ -32,6 +32,7 @@
     * [Pinza porta-acreditaciones](#pinza-porta-acreditaciones)  
     * [Pinza paralela con servo](#pinza-paralela-con-servo)  
 * [El robot MeArm](#el-robot-mearm)  
+  * [Principios de diseño](#principios-de-dise%C3%B1o)  
 * [Tiempo de Proyecto](#tiempo-de-proyecto)
 * [¡A practicar!](#a-practicar)  
 * [Autor](#autor)  
