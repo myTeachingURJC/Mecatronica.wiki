@@ -343,11 +343,13 @@ Tiene un total de **4 GDL**: rotación en plano xy, hombro adelante/atrás, ante
 
 Esta es la versión creada por [Antonio Gómez](https://github.com/agomezgar), en **FreeCAD** (usando geometría constructiva). Toda la información está disponible en su [repositorio de github](https://github.com/agomezgar/BrazoRobot)
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/mearm-02.png)
 
 ### Principios de diseño
 
+En las **estrucutras típicas** de brazos robotizados la **articulación del codo** es **activa**. Esto implica que el actuador está situado en el propio codo. El **servo del hombro** tiene que soportar el peso del elemento agarrado por el extremo final, así como el del propio codo
 
+(Dibujo)
 
 TODO
 * Llevar los pesos al origen
