@@ -35,6 +35,7 @@
   * [Principios de diseño](#principios-de-dise%C3%B1o)  
   * [Modelo Alámbrico](#modelo-al%C3%A1mbrico-4)  
     * [Paralelogramo 1: Balancín del codo](#paralelogramo-1-balanc%C3%ADn-del-codo)  
+    * [Paralelogramo 2: Inclinación del brazo](#paralelogramo-2-inclinaci%C3%B3n-del-brazo)  
 * [Tiempo de Proyecto](#tiempo-de-proyecto)
 * [¡A practicar!](#a-practicar)  
 * [Autor](#autor)  
