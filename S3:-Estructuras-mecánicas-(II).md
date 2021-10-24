@@ -406,9 +406,13 @@ En esta **animación** lo vemos en funcionamiento
 
 Utilizamos un **segundo paralelogramo** para mover el brazo. Partimos de una **barra fija de longitud L1** (el brazo), pero ahora esta barra es **móvil** y se puede inclinar hacia adelante y hacia atrás
 
+En la base situamos una **barra de longitud L3**, fijada a un determinado ángulo con respecto al eje x (no se mueve). A partir de estas dos barra de longitudes L1 y L3 costruimos el paralelogramo
+
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/mearm-08.png)
 
+Lo que se consigue con esta estructura es que el **brazo** se pueda **inclinar**, y que la **barra superior** se mueva **manteniendo siempre la misma orientación**. Esta orientación es la que está fijada por la **barra inferior** de **longitud L3**
 
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/mearm-08.gif)
 
 ### Paralelogramo 3: Antebrazo
 
