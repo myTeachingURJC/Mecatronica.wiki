@@ -425,7 +425,15 @@ En esta **animación** vemos el funcionamiento:
 
 ### Paralelogramo 3: Antebrazo
 
-Ahora mezclamos los dos paralelogramos anteriores en diferentes planos. El primero se encarga de **articular el codo** (subir y bajarlo) y el segundo **mueve el brazo** adelante y atrás
+La misión del paralelogramo 3 es llevar la pinza al extremo del robot (la muñeca), en vez de estar en el codo. A patir del ejemplo anterior, añadimos un segundo paralelogramo (en azul en la figura) y al final colocamos la pinza. Este sistema tiene dos grados de libertad
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/mearm-10.png)
+
+Si ahora movemos la pinza comprobamos que lo hace manteniendo siempre la misma orientación, pero ahora está situada en el extremo
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/mearm-11.png)
+
+
 
 ## Tiempo de proyecto
 
