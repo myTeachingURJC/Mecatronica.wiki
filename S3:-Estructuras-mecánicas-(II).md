@@ -385,6 +385,8 @@ En este **mecanismos** vemos que hay en total **3 palalelogramos**:
 
 ### Paralelogramo 1: Balancín del codo
 
+Para entender el funcionamiento de esta estructura mecánica vamos a ir recontroyendo uno a uno todos sus mecanismos. Partimos de una **barra fija** de longitud **L1** que hace las veces de brazo, y que está inclinada un cierto ángulo sobre el eje z
+
 ### Paralelogramo 2: Inclinación del brazo
 
 ### Paralelogramo 3: Antebrazo
