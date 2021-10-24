@@ -439,9 +439,21 @@ Por las propiedades del **paralelogramo 3**, el **segmento D** siempre es parale
 
 ### Composición final
 
-La **estructura final** se obtiene mediante la **superposición** de estos **tres paralelogramos**, cada uno en **un plano paralelo**. Primero superponemos los dos primeros
+La **estructura final** se obtiene mediante la **superposición** de estos **tres paralelogramos**, cada uno en **un plano paralelo**. Primero superponemos los dos primeros. Los dos **servos** están en el origen, en planos paralelos. El paralelogramo 1 se ha dibujado en azul. Es el que mueve el antebrazo arriba y abajo. El  paralelogramo 2 es el blanco, y es el que mueve el brazo adelante/atrás
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/mearm-11.png)
+
+En esta **animación** vemos los **dos movimientos** independientes:
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/mearm-11.gif)
+
+Ahora añadimos el **paralelogramo 3** que permite colocar la pinza en el extermo haciendo se siempre esté paralela al suelo
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/mearm-12.png)
+
+En esta **animación** se muestra el funcionamiento
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/mearm-12.gif)
 
 ## Tiempo de proyecto
 
