@@ -40,7 +40,7 @@
 * [Tiempo de Proyecto](#tiempo-de-proyecto)
 * [¡A practicar!](#a-practicar)  
   * [Reto 1: Diseña tu pinza pasiva](#reto-1-dise%C3%B1a-tu-pinza-simple-pasiva)  
-  * [Reto 2: ]()
+  * [Reto 2: Diseña la estructura de 3 paralelogramos pasiva del MeArm](#reto-2-dise%C3%B1a-la-estructura-de-3-paralelogramos-pasiva-del-mearm)
 * [Autor](#autor)  
 * [Licencia](#licencia)
 * [Créditos](#cr%C3%A9ditos)
