@@ -404,6 +404,8 @@ En esta **animación** lo vemos en funcionamiento
 
 ### Paralelogramo 2: Inclinación del brazo
 
+Utilizamos un **segundo paralelogramo** para mover el brazo. Partimos de una **barra fija de longitud L1** (el brazo), pero ahora esta barra es **móvil** y se puede inclinar hacia adelante y hacia atrás
+
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/mearm-08.png)
 
 
