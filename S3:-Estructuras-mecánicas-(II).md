@@ -387,6 +387,8 @@ En este **mecanismos** vemos que hay en total **3 palalelogramos**:
 
 Para entender el funcionamiento de esta estructura mecánica vamos a ir recontroyendo uno a uno todos sus mecanismos. Partimos de una **barra fija** de longitud **L1** que hace las veces de brazo, y que está inclinada un cierto ángulo sobre el eje z
 
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/mearm-06.png)
+
 ### Paralelogramo 2: Inclinación del brazo
 
 ### Paralelogramo 3: Antebrazo
