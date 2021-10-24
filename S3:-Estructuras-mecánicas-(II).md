@@ -363,16 +363,24 @@ El otro **principio de diseño** es el de **mantener la pinza paralela** en todo
 * **Principio de diseño 1**: Servo del codo en la base, para reducir peso
 * **Principio de diseño 2**: Pinza paralela al suelo
 
-Para lograrlo hay que utilizar **dos mecanismos de paralelogramo**
+Para lograrlo hay que utilizar **tres mecanismos de paralelogramo**, que estudiaremos a continuación
 
-En esta **animación** del **modelo alámbrico** se muestra el **movimiento del robot** en el **plano ZX**. La pinza siempre está paralela al suelo y hay sólo dos articulaciones activas situadas en la **base**
+### Modelo Alámbrico
+
+El modelo alámbrico completo se muestra en esta animación
+
+En esta **animación** del **modelo alámbrico** se muestra el **movimiento del robot** en el **plano ZX**
+
+([MeArm.FCStd](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/3D/MeArm.FCStd))
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/mearm-05.gif)  
 
-## Robots móviles
+La pinza siempre está **paralela** al suelo y hay sólo **dos articulaciones activas** situadas en la **base**, en planos paralelos al zx. El número de **grados de libertad** es de **dos**
 
-TODO
-* Estructuras para montajes de robots móviles
+En este **mecanismos** vemos que hay en total **3 palalelogramos**:
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/mearm-05.png)
+
 
 ## Tiempo de proyecto
 
