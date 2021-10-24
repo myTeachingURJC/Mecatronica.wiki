@@ -353,11 +353,9 @@ En las **estrucutras típicas** de brazos robotizados la **articulación del cod
 
 Un **principio de diseño** de este robot es utilizar **micro-servos**, que son muy baratos y permiten que el brazo sea de un tamaño pequeño. Pero tiene como inconveniente que tienen **poco par**. Para solucionarlo y reducir el peso, el **servo que actúa el codo** se ha **trasladado** a **la base**. El movimiento de la articulación de la base se transmite al codo a través de un **mecanismo de paralelogramo**
 
-TODO
-* Llevar los pesos al origen
-* Mecanismo balancín
-* Balancín con paralelogramo: conseguimos que servo en la base, en vez de en la punta. Movimiento subir bajar
-* Mecanismo paralelogramo adicional para inclinar el balancín anterior adelante-atrás
+El otro **principio de diseño** es el de **mantener la pinza paralela** en todo momento al **plano xy** (suelo). Esto **facilita** mucho el **agarra de objetos** situados en el **suelo**, para transladarlos de un lugar a otro
+
+(Dibujo)
 
 
 ## Robots móviles
