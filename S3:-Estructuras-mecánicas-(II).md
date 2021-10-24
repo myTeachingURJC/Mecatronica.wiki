@@ -355,7 +355,12 @@ Un **principio de diseño** de este robot es utilizar **micro-servos**, que son 
 
 El otro **principio de diseño** es el de **mantener la pinza paralela** en todo momento al **plano xy** (suelo). Esto **facilita** mucho el **agarra de objetos** situados en el **suelo**, para transladarlos de un lugar a otro
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/mearm-04.png)
+
+**Resumiento**: el brazo robotizado debe cumplir lo siguiente:
+
+* **Principio de diseño 1**: Servo del codo en la base, para reducir peso
+* **Principio de diseño 2**: Pinza paralela al suelo
 
 
 ## Robots móviles
