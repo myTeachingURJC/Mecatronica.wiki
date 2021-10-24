@@ -429,11 +429,13 @@ La misión del paralelogramo 3 es llevar la pinza al extremo del robot (la muñe
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/mearm-10.png)
 
-Si ahora movemos la pinza comprobamos que lo hace manteniendo siempre la misma orientación, pero ahora está situada en el extremo
+Si ahora **movemos la pinza** comprobamos que lo hace **manteniendo** siempre **la misma orientación**, pero ahora está situada en el extremo
 
-![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/mearm-11.png)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/mearm-10.png)
 
+El motivo por el que la pinza (segmento E) está siempre paralelo al suelo es el siguiente. Partimos del **segmento A** (de longitud L3). Este segmento está fijado, por lo que su orientación siempre es la misma. Por las propiedades del paralelogramo 2, el **segmento B** tiene siempre una orientación fija.  El **segmento C** está acoplado al **B**, con un **ángulo fijo**. Por tanto, el segmento C siempre mantiene su misma orientación al moverse
 
+Por las propiedades del **paralelogramo 3**, el **segmento D** siempre es paralelo al segmento C, por tanto, su orientación tampoco cambiar. El **segmento E** tiene un ángulo fijo con el D, manteniendo también siempre su orientación 
 
 ## Tiempo de proyecto
 
