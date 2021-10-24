@@ -425,6 +425,8 @@ En esta **animación** vemos el funcionamiento:
 
 ### Paralelogramo 3: Antebrazo
 
+Ahora mezclamos los dos paralelogramos anteriores en diferentes planos. El primero se encarga de **articular el codo** (subir y bajarlo) y el segundo **mueve el brazo** adelante y atrás
+
 ## Tiempo de proyecto
 
 Tiempo tutelado para que sigas avanzando con tu proyecto, tu bitácora o para realizar los RETOS planteados en las sesiones
