@@ -385,9 +385,15 @@ En este **mecanismos** vemos que hay en total **3 palalelogramos**:
 
 ### Paralelogramo 1: Balancín del codo
 
-Para entender el funcionamiento de esta estructura mecánica vamos a ir recontroyendo uno a uno todos sus mecanismos. Partimos de una **barra fija** de longitud **L1** que hace las veces de brazo, y que está inclinada un cierto ángulo sobre el eje z
+Para entender el funcionamiento de esta estructura mecánica vamos a ir recontroyendo uno a uno todos sus mecanismos. Partimos de una **barra fija** de longitud **L1** que hace las veces de brazo, y que está inclinada un cierto ángulo sobre el eje z. Sobre esta barra situamos otra, de longitud fija, que está apoyada sobre el extremo de la primera. La **distancia** entre su punto izquierdo y el punto de apoyo es **L2**
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/mearm-06.png)
+
+Esta es una estructura de **balancín**, que tiene un grado de libertad
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/mearm-06.gif)
+
+El segmento L2
 
 ### Paralelogramo 2: Inclinación del brazo
 
