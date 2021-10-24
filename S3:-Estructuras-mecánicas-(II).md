@@ -437,6 +437,12 @@ El motivo por el que la pinza (segmento E) está siempre paralelo al suelo es el
 
 Por las propiedades del **paralelogramo 3**, el **segmento D** siempre es paralelo al segmento C, por tanto, su orientación tampoco cambiar. El **segmento E** tiene un ángulo fijo con el D, manteniendo también siempre su orientación 
 
+### Composición final
+
+La **estructura final** se obtiene mediante la **superposición** de estos **tres paralelogramos**, cada uno en **un plano paralelo**. Primero superponemos los dos primeros
+
+(Dibujo)
+
 ## Tiempo de proyecto
 
 Tiempo tutelado para que sigas avanzando con tu proyecto, tu bitácora o para realizar los RETOS planteados en las sesiones
