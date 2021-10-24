@@ -349,7 +349,9 @@ Esta es la versión creada por [Antonio Gómez](https://github.com/agomezgar), e
 
 En las **estrucutras típicas** de brazos robotizados la **articulación del codo** es **activa**. Esto implica que el actuador está situado en el propio codo. El **servo del hombro** tiene que soportar el peso del elemento agarrado por el extremo final, así como el del propio codo
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/mearm-03.png)
+
+Un **principio de diseño** de este robot es utilizar **micro-servos**, que son muy baratos y permiten que el brazo sea de un tamaño pequeño. Pero tiene como inconveniente que tienen **poco par**. Para solucionarlo y reducir el peso, el **servo que actúa el codo** se ha **trasladado** a **la base**. El movimiento de la articulación de la base se transmite al codo a través de un **mecanismo de paralelogramo**
 
 TODO
 * Llevar los pesos al origen
