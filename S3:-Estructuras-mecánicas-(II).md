@@ -381,6 +381,11 @@ En este **mecanismos** vemos que hay en total **3 palalelogramos**:
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/mearm-05.png)
 
+### Paralelogramo 1: Balancín del codo
+
+### Paralelogramo 2: Inclinación del brazo
+
+### Paralelogramo 3: Antebrazo
 
 ## Tiempo de proyecto
 
