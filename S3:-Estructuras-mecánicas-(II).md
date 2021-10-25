@@ -331,6 +331,7 @@ En la figura de la derecha se muestran las piezas que hay que imprimir para la *
 
 Esta es una [Pinza paralela](http://www.iearobotics.com/wiki/index.php?title=Freecad:_Pinza_mecanica) similar a la anterior, pero que se ha modificado para incluir un **servo** que controla el **agarre**
 
+([pinza-paralela-servo.fcstd](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/3D/pinza-paralela-servo.fcstd))
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/pinza-paralela-servo-01.png)
 
 En esta **animación** se muestra su funcionamiento
