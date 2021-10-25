@@ -354,6 +354,7 @@ Tiene un total de **4 GDL**: rotación en plano xy, hombro adelante/atrás, ante
 
 Esta es la versión creada por [Antonio Gómez](https://github.com/agomezgar), en **FreeCAD** (usando geometría constructiva). Toda la información está disponible en su [repositorio de github](https://github.com/agomezgar/BrazoRobot)
 
+([MeArm.FCStd](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/3D/MeArm.FCStd))  
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/mearm-02.png)
 
 ### Principios de diseño
