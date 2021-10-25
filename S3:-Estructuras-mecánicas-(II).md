@@ -286,6 +286,7 @@ Esto lo solucionamos utilizando una **pinza paralela**
 
 La pinza paralela se compone de **dos mecanismos de paralelogramo**, uno para cada dedo, a los que se les impone la **restricción de simetría**
 
+([pinza-paralela-01.FCStd](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/3D/pinza-paralela-01.FCStd))  
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/pinza-paralela-03.png)
 
 En esta **animación** vemos el funcionamiento. Los **segmentos azules** están siempre en posición vertical, porque forman un **ángulo fijo** con el segmento superior del dedo. Este segmento es paralelo a su opuesto, que está fijado a la base
