@@ -312,6 +312,7 @@ Veremos dos ejemplos de pinzas paralelas, una **pasiva** y otra **activa** (con 
 
 Esta es una **pinza paralela pasiva** que diseñe para llevar **acreditaciones**: [Pinza porta-acreditaciones](https://github.com/Obijuan/3D-parts/wiki/Pinza-rob%C3%B3tica-porta-acreditaciones)
 
+([Pinza-portaacreditaciones.FCStd](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/3D/Pinza-portaacreditaciones.FCStd))  
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/pinza-paralela-05.png)
 
 Es una pinza **imprimible** en 3D. Las piezas azules son imprimibles. Los dos paralelogramos de los dedos están sobre la base de la pinza. En esta figura se muestra el **despiece** y el **ensamblaje**
