@@ -352,6 +352,10 @@ Tiene un total de **4 GDL**: rotación en plano xy, hombro adelante/atrás, ante
 
 [![Click to see the youtube video](http://img.youtube.com/vi/iipCZD50jjI/0.jpg)](https://www.youtube.com/watch?v=iipCZD50jjI)
 
+Este es **otro vídeo** de otra empresa que comercializa otra versión del MeArm:
+
+[![Click to see the youtube video](http://img.youtube.com/vi/bYcbU8aQ2Js/0.jpg)](https://www.youtube.com/watch?v=bYcbU8aQ2Js)
+
 Esta es la versión creada por [Antonio Gómez](https://github.com/agomezgar), en **FreeCAD** (usando geometría constructiva). Toda la información está disponible en su [repositorio de github](https://github.com/agomezgar/BrazoRobot)
 
 ([MeArm.FCStd](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/3D/MeArm.FCStd))  
