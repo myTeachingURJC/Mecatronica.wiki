@@ -301,6 +301,7 @@ En este modelo vemos que la pinza paralela tiene **8 articulaciones** y **1 GDL*
 
 Los mecanismos de los paralelogramos los implementamos igual que en la sección anterior. Pero ahora una de las barras de cada dedo contiene un **engranaje** para transmitir el movimiento al otro dedo e **imponer la restricción de simetría**
 
+([pinza-paralela-01.FCStd](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/3D/pinza-paralela-01.FCStd))  
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/pinza-paralela-04.png)
 
 ### Ejemplos de pinzas paralelas
