@@ -1,1 +1,57 @@
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/Portada/Portada.png)
+
+# Sesión Laboratorio 6
+
+* **Tiempo**: 2h
+* **Fecha**: Martes, 26 de Oct de 2021
+* **Objetivos de la sesión**: 
+  * TODO
+
+## Contenido 
+
+* [Introducción](#introducci%C3%B3n) 
+* [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
+* [Conclusiones](#conclusiones)  
+* [Autores](#autores)
+* [Licencia](#licencia)
+* [Enlaces](#enlaces)
+
+## Introducción
+
 TODO
+
+## Resumen de tareas a realizar
+
+TODO
+
+## Conclusiones
+
+TODO
+
+# Autores
+
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/logos-urjc-gsyc-peloto-jderobot.png)
+
+# Licencia
+
+![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/attribution-share-alike-creative-commons-license.png)
+
+# Créditos
+
+TODO
+* Carlos Venegas (Charli)
+* Jesus Arroyo
+* Claire Wolf
+
+# Enlaces
+ 
+* [Placa Alhambra II: En github](https://github.com/FPGAwars/Alhambra-II-FPGA)  
+* [Videoblog. Capítulo 27: FPGA: La placa Alhambra-II](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-27:-FPGA:-La-placa-Alhambra-II)  
+* [I taller de FPGAs Libres. ETSIT-URJC](https://github.com/myTeachingURJC/2019-I-Taller-FPGAs-Libres-ETSIT-URJC/wiki)  
+* [Universidad Rey Juan Carlos de Madrid](https://www.urjc.es/)
+* [Escuela Técnica Superior de Ingeniería de Telecomunicaciones (URJC)](https://www.urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones/content/etsit-escuela-tecnica-superior-de-ingenieria-de-telecomunicacion)
+
+
+
