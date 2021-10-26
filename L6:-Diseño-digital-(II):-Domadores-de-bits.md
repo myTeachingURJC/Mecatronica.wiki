@@ -61,8 +61,6 @@ El **flujo de trabajo** es el siguiente. Partimos de un **diseño fuente** de nu
 
 Una herramienta, conocida con el nombre de **sintetizador**, procesa el circuito y genera los **bits de configuración** necesarios para establecer las **conexiones** en la FPGA y obtener nuestro circuito original. Estos bits reciben el nombre de **Bitstream**. Son los que se envían a la FPGA para establecer su configuración
 
-TODO
-
 ### FPGAs libres
 
 TODO
