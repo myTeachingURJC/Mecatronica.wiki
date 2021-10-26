@@ -39,6 +39,18 @@ Eso será lo que haremos: bajaremos hasta el **nivel de los bits** para tener in
 
 ¿Cómo vamos a hacer nuestros circuitos digitales? Utilizando **FPGAs**
 
+Cualquier **circuito digital**, por muy complicado que sea, está formado a nivel de electrónica digital sólo por **3 elementos**:
+
+* **Cables**  : Transportar los bits de un sitio a otro
+* **Puertas lógicas**: Combinar y transformar bits
+* **Biestables**: Almacenar bits
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/FPGA-01.png)
+
+Las **FPGAs** son un chips que contienen todos estos elmentos, pero están **SIN CONECTAR**. Y estas conexiones son **configurables**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/FPGA-02.png)  
+
 TODO
 
 ### FPGAs libres
