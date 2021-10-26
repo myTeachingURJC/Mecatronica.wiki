@@ -18,7 +18,9 @@
 
 ## Introducción
 
+Recordamos nuestro modelo de robot. Hay un elemento, **el procesador** que es el realiza todo el procesamiento de la información: a patir de la información de **entrada** recibida por los **sensores** se genera una nuev información de **salida** para los **actuadores**
 
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/intro-01.png)
 
 TODO
 
