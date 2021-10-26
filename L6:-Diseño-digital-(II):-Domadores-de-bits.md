@@ -20,6 +20,12 @@
 
 TODO
 
+* FPGAs Libres
+  * Symbiflow
+* Nivel de electronica digital
+  * Dibujo: Icestudio: dentro del chip!!!
+
+
 ## Resumen de tareas a realizar
 
 TODO
