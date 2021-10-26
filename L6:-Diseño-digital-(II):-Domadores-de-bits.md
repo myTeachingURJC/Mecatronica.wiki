@@ -78,6 +78,11 @@ A partir de ahí, la comunidad empezó a **documentar** las FPGAs. El nuevo ecos
 
 Actualmente, el proyecto de documentación y mantenimiento de las herramienta para FPGAs libres es [Symbiflow](https://symbiflow.github.io/)
 
+### Icestudio
+
+TODO
+
+## gg
 
 ## Resumen de tareas a realizar
 
