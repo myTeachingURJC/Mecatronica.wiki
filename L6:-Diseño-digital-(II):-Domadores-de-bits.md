@@ -12,6 +12,7 @@
 * [Introducción](#introducci%C3%B3n) 
   * [FPGAs](#fpgas)  
   * [FPGAs Libres](#fpgas-libres)  
+* [Colecciones de componentes](#colecciones-de-componentes)  
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
 * [Conclusiones](#conclusiones)  
 * [Autores](#autores)
