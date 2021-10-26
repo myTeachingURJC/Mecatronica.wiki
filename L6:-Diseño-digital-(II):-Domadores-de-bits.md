@@ -168,6 +168,107 @@ TODO
 * Circuito **sin memoria**: el estado del LED depende del presente
 * ¿Cómo se programaría esto en arduino?. Pensamiento secuencial
 
+### Reto 5: Dos pulsadores controlando un LED cada uno
+
+* Copy & paste del circuito
+* ¡Dos circuitos en paralelo! ¡Independientes!
+
+#### Ejercicios
+* **Ejercicio 5-1**: Conectar un pulsador a los LEDs pares (con la etiqueta Boton1). Conectar el otro pulsador a los LEDs impares (con la etiqueta Boton2)
+
+## Modificando un Bit: NOT
+
+Nuestra primera manipulación de bits: Puerta NOT. Un 1 se convierte en 0. Un 0 se convierte en 1
+
+### Reto 6: Pulsador invertido
+* Comportamiento inverso: LED encendido. Al apretar el pulsador se apaga
+* La puerta NOT tiene 1 bit de entrada y 1 bit de salida
+
+#### Ejercicios
+
+* **Ejercicio 6-1**: Conecta el otro pulsador a otro LED, sin NOT, para comparar
+
+### Reto 7: Dos LEDs en oposición de fase
+
+* Circuito de un pulsador conectado a dos LEDs. Los LEDs siempre están en estados diferentes: cuando uno encendido, el otro apagado, y vice-versa
+
+### Ejercicios
+
+* **Ejercicio 7-1**: Con un único pulsador hacer que se enciendan los LEDs pares al apretarlo, y los impares al soltarlo
+
+## Buses
+
+### Reto 8: Dos leds y dos pulsadores en buses
+
+* Bus de 2 pulsadores de entrada: Boton[1:0]
+* Bus de 2 LEDs de salida: LED[1:0]
+* Tirar el bus para conectar
+
+### Reto 9: Etiquetas y buses
+
+* Los buses se manejan igual que un cable: Conectar el bus de botones a dos grupos de 2 leds
+* Conectar a un bloque usando etiquetas y en el otro cables
+
+### Reto 10: Mostrando un número en los 8 LEDs
+
+* Constante de 8 bits
+* Nueva entrada: parámetro
+* Conectar la constante a un bus de 8 LEDs
+* Ejemplo de número: 225
+* Ejemplo de numero en binario: 'b11001010
+* Ejemplo de número en hexadecimal: 
+
+### Reto 11: Separando y juntando buses
+
+* Separar la constante de 8 bits en 2 de 4
+* Volver a juntarla con Join
+* Mostrar resultado en 8 leds
+
+## Animaciones en los LEDs
+
+Para practicar y aprender más del pensamiento hardware, vamos a **mover LEDs**, como si fuesen elementos de un videojuego retro, pero hecho exclusivamente con Hardware
+
+En los **videojuegos** tenemos una pantalla con muchos píxeles. Nosotros usaremos una que tiene sólo **8 píxles** (Los 8 LEDs)
+
+
+### V1: Encendiendo un pixel
+
+* Pintando un pixel, especificando su número: Demultiplexor 1-8
+* Necesitamos 3 bits para indicar el número de pixel
+* Con un demultiplexor 1-8 enviamos el "1" (pixel encendido) al LED correspondiente
+* Sólo se enciende 1 LED. Los demás permanencen apagados
+
+### V2: Pixel móvil manual
+
+* Vamos a mover el pixel manualmente
+* Ponemos bloque botón: Dos salidas: Estado del pulsador y "tic"
+* Reloj del sistema: Vamos a 12Mhz
+* Contador de 3 bits, con incremento manual
+
+### V3: Pixel movil
+
+* Queremos que el pixel se mueva sólo, con movimiento rectilineo uniforme
+* Añadimos un corazón (divisor)
+* Divisor: 120_000_000: Frecuencia de 1Hz
+
+### V4: Construye tu propio contador
+
+* Cambiar frecuencia a 6Hz (Divisor: 2_000_000)
+* El contador de 3 bits lo re-hacemos desde 0, a partir de un registro de 3 bits y un sumador de 3 bits
+* El sistema de visualizacion lo separamos
+* Si cambiamos la velocidad a -1 el led se mueve hacia atrás
+
+### V5: Contralando el movimiento con un pulsador
+
+* Al apretar el pulsador SW1, el pixel se mueve hacia atrás. Al soltarlo hacia adelante
+* Hay que sumar 1 ó -1 según si se ha apretado el pulsador o no
+
+### V6: Movimiento adelante/atrás con teclas
+
+* Con SW1 el pixel se mueve a la siguiente posicion
+* Con SW2 se mueve a la anterior
+* Hay sumar 3 valores: 0, -1 ó 1 según lo que tenga que hacer el pixel
+* Usamos multiplexores encadenados
 
 ## Resumen de tareas a realizar
 
