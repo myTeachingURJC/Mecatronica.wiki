@@ -18,8 +18,11 @@
 
 ## Introducción
 
+
+
 TODO
 
+* Esquema de nuesrto robot....
 * FPGAs Libres
   * Symbiflow
 * Nivel de electronica digital
