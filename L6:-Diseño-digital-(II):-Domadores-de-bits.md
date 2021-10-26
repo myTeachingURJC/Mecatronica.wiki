@@ -13,6 +13,7 @@
   * [FPGAs](#fpgas)  
   * [FPGAs Libres](#fpgas-libres)  
 * [Colecciones de componentes](#colecciones-de-componentes)  
+* [Cables y LEDs](#cables-y-leds)  
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
 * [Conclusiones](#conclusiones)  
 * [Autores](#autores)
