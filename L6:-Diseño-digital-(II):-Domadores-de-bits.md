@@ -36,6 +36,10 @@ Eso será lo que haremos: bajaremos hasta el **nivel de los bits** para tener in
 
 ### FPGAs
 
+¿Cómo vamos a hacer nuestros circuitos digitales? Utilizando **FPGAs**
+
+TODO
+
 ### FPGAs libres
 
 TODO
