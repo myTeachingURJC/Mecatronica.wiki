@@ -70,12 +70,13 @@ Las FPGAs aparecieron en los años 80, sin embargo, la información sobre el **f
 
 Esto es algo particular del universo de las FPGAs, porque en otros ámbitos, como por ejemplo los procesadores, sí que estaba disponible la información sobre el formato de las instrucciones y su codificación en código máquina. Esto propición, desde sus orígenes, que apareciesen muchos compiladores y herramientas independientes, generándose un ecosistema muy rico, y dando lugar más adelante al ecosistema del software libre
 
-TODO
+Afortunadamente, en el 2015, la situación cambió, y gracias a la **Ingeniera Austriaca Claire Wolf** apareció el **primer sintetizador libre** de la historia. Esto fue un hito importantísimo, similar a la aparición del **GCC**, el primer compilador libre
 
-* FPGAs Libres
-  * Symbiflow
-* Nivel de electronica digital
-  * Dibujo: Icestudio: dentro del chip!!!
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/FPGA-06.png)
+
+A partir de ahí, la comunidad empezó a **documentar** las FPGAs. El nuevo ecosistema creado, para diferenciarlo del anterior, lo llamamos ecosistema de **FPGAs libres**. Y las FPGAs que están totalmente documentadas, las denominamos como **FPGAs Libres**
+
+Actualmente, el proyecto de documentación y mantenimiento de las herramienta para FPGAs libres es [Symbiflow](https://symbiflow.github.io/)
 
 
 ## Resumen de tareas a realizar
