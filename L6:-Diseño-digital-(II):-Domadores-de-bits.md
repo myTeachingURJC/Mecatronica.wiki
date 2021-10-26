@@ -64,6 +64,12 @@ Una herramienta, conocida con el nombre de **sintetizador**, procesa el circuito
 
 ### FPGAs libres
 
+Las FPGAs aparecieron en los años 80, sin embargo, la información sobre el **formato del bitstream** y la organización interna de los elementos en su interior **NO estaban disponibles**. Los fabricantes **no dan acceso** a esta información. Para usar las FPGAs **sólo lo puedes hacer con sus Herramientas**. No puedes crearte las tuyas propias por no tener acceso a esta información
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/FPGA-05.png)
+
+Esto es algo particular del universo de las FPGAs, porque en otros ámbitos, como por ejemplo los procesadores, sí que estaba disponible la información sobre el formato de las instrucciones y su codificación en código máquina. Esto propición, desde sus orígenes, que apareciesen muchos compiladores y herramientas independientes, generándose un ecosistema muy rico, y dando lugar más adelante al ecosistema del software libre
+
 TODO
 
 * FPGAs Libres
