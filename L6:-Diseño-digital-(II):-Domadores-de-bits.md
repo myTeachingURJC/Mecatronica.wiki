@@ -82,7 +82,56 @@ Actualmente, el proyecto de documentación y mantenimiento de las herramienta pa
 
 TODO
 
+## Colecciones de componentes
+
+* [iceK](https://github.com/FPGAwars/iceK): Constantes
+* [iceWires](https://github.com/FPGAwars/iceWires): Cables y buses  
+* [iceInputs](https://github.com/FPGAwars/iceInputs): Pulsadores y bits de entrada
+* [iceSignals](https://github.com/FPGAwars/iceSignals): Gestión de sales de 1 bit
+* [iceCounter](https://github.com/FPGAwars/iceCounter): Contadores
+* [iceMux](https://github.com/FPGAwars/iceMux): Multiplexores y demultiplexores  
+* [iceHearts](https://github.com/FPGAwars/iceHeart): Bombeo de bits (divisores)
+* [iceFF](https://github.com/FPGAwars/iceFF): Biestables (Flip-flops)
+* [iceArith](https://github.com/FPGAwars/iceArith): Operaciones aritméticas
+* [iceComp](https://github.com/FPGAwars/iceComp): Comparadores
+* [iceRok](https://github.com/FPGAwars/iceRok): Mediciones y visualización el PulseView
+* [iceMachines](https://github.com/FPGAwars/iceMachines): Máquinas
+* [iceRegs](https://github.com/FPGAwars/iceRegs): Registros
+* [iceSerial](https://github.com/FPGAwars/iceSerial): Comunicaciones serie
+* [iceGates](https://github.com/FPGAwars/iceGates): Puertas lógicas
+* [iceMem](https://github.com/FPGAwars/iceMem): Memorias
+* [iceMeassure](https://github.com/FPGAwars/iceMeasure): Mediciones  
+
+## Cables y LEDs
+
+### Reto 1: Encender un LED
+
+* Bit constante
+* Pin de salida
+* Síntesis del circuito 
+* Cambiar pin de salida para ir hacia otro LED
+* Cambiar pin de salida para ir hacia otra salida de la placa (D0, GP1...)
+
+#### Explorando el ejemplo
+
+* Añadir comentarios: Markdown
+* Entrar en el bloque Bit 1
+* código Verilog
+* Pin de salida del bloque (verde)
+* Edición del bloque
+
+#### Navegación en Icestudio
+* Zoom in/ Zoom-out
+* Desplazamiento
+* Selección de bloques
+* Centrado del circuito: ctr-p1
+* Pantallazo: ctrl-P
+
+
+
 ## gg
+
+
 
 ## Resumen de tareas a realizar
 
