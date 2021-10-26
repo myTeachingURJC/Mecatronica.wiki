@@ -24,6 +24,10 @@ Recordamos nuestro modelo de robot. Hay un elemento, **el procesador** que es el
 
 Este procesamiento se puede realizar de diferentes formas. Típicamente se hace mediante **software**, usando un **computador**. En la **memoria** está almacenado el **software**, y la **CPU** va ejecutando las instrucciones
 
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/intro-02.png)
+
+
+
 TODO
 
 * Esquema de nuesrto robot....
