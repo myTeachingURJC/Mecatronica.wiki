@@ -14,6 +14,7 @@
   * [FPGAs Libres](#fpgas-libres)  
 * [Colecciones de componentes](#colecciones-de-componentes)  
 * [Cables y LEDs](#cables-y-leds)  
+* [Entradas y pulsadores](#entradas-y-pulsadores)  
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
 * [Conclusiones](#conclusiones)  
 * [Autores](#autores)
