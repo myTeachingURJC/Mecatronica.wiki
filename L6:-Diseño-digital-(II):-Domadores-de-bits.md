@@ -10,6 +10,7 @@
 ## Contenido 
 
 * [Introducción](#introducci%C3%B3n) 
+  * [FPGAs](#fpgas)  
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
 * [Conclusiones](#conclusiones)  
 * [Autores](#autores)
