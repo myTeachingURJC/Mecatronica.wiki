@@ -49,7 +49,17 @@ Cualquier **circuito digital**, por muy complicado que sea, está formado a nive
 
 Las **FPGAs** son un chips que contienen todos estos elmentos, pero están **SIN CONECTAR**. Y estas conexiones son **configurables**
 
-![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/FPGA-02.png)  
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/FPGA-02.png)
+
+Hay unos bits, que se llaman **bits de configuración** que establecen estas uniones. Un bit a 1 hace que dos cables se conecten. Un bit a 0 hace que estén desconectados. Estableciendo las configuraciones correctas **generamos** nuestros circuitos  
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/FPGA-03.png)
+
+El **flujo de trabajo** es el siguiente. Partimos de un **diseño fuente** de nuestro circuito, que puede ser bien un **esquema gráfico** o bien estar descrito utilizando un **lenguaje de descripción hardware** (Como VHDL o Verilog)
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/FPGA-04.png)
+
+Una herramienta, conocida con el nombre de **sintetizador**, procesa el circuito y genera los **bits de configuración** necesarios para establecer las **conexiones** en la FPGA y obtener nuestro circuito original. Estos bits reciben el nombre de **Bitstream**. Son los que se envían a la FPGA para establecer su configuración
 
 TODO
 
