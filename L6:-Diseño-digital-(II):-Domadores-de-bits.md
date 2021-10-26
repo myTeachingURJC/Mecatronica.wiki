@@ -26,9 +26,17 @@ Este procesamiento se puede realizar de diferentes formas. Típicamente se hace 
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/intro-02.png)
 
-Es decir, que estamos a **Nivel de Software**. Sin embargo, también se puede realizar este procesamiento desde **niveles más bajos**: utilizando **circuitos digitales**. Eso será lo que haremos: bajaremos hasta el **nivel de los bits** para tener intuición de lo que está ocurriendo ahí
+Es decir, que estamos a **Nivel de Software**. Sin embargo, también se puede realizar este procesamiento desde **niveles más bajos**: utilizando **circuitos digitales**
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/intro-03.png)
+
+Eso será lo que haremos: bajaremos hasta el **nivel de los bits** para tener intuición de lo que está ocurriendo ahí. A partir de ahora, resetea tu mente. Ólvídate del pensamiento software. ¡Vamos a pensar en Hardware!
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/intro-04.png)
+
+### FPGAs
+
+### FPGAs libres
 
 TODO
 
