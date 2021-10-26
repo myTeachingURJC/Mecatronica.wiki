@@ -126,7 +126,7 @@ TODO
 * Zoom in/ Zoom-out
 * Desplazamiento
 * Selección de bloques
-* Centrado del circuito: ctr-p1
+* Centrado del circuito: ctr-1
 * Pantallazo: ctrl-P
 
 
