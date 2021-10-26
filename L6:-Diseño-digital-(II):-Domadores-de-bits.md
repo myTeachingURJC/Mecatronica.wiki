@@ -28,11 +28,10 @@ Este procesamiento se puede realizar de diferentes formas. Típicamente se hace 
 
 Es decir, que estamos a **Nivel de Software**. Sin embargo, también se puede realizar este procesamiento desde **niveles más bajos**: utilizando **circuitos digitales**. Eso será lo que haremos: bajaremos hasta el **nivel de los bits** para tener intuición de lo que está ocurriendo ahí
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/intro-03.png)
 
 TODO
 
-* Esquema de nuesrto robot....
 * FPGAs Libres
   * Symbiflow
 * Nivel de electronica digital
