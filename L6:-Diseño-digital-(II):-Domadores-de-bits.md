@@ -230,9 +230,9 @@ Nuestra primera manipulación de bits: Puerta NOT. Un 1 se convierte en 0. Un 0 
 
 ## Animaciones en los LEDs
 
-Para practicar y aprender más del pensamiento hardware, vamos a **mover LEDs**, como si fuesen elementos de un videojuego retro, pero hecho exclusivamente con Hardware
+Para practicar y aprender más del **pensamiento hardware**, vamos a **mover LEDs**, como si fuesen elementos de un **videojuego retro**, pero hecho exclusivamente con Hardware
 
-En los **videojuegos** tenemos una pantalla con muchos píxeles. Nosotros usaremos una que tiene sólo **8 píxles** (Los 8 LEDs)
+En los **videojuegos** tenemos una pantalla con muchos píxeles. Nosotros usaremos una que tiene sólo **8 píxeles** (Los 8 LEDs)
 
 
 ### V1: Encendiendo un pixel
