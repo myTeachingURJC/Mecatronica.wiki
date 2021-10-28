@@ -18,7 +18,7 @@
 * [Modificando un bit: NOT](#modificando-un-bit-not)  
 * [Buses](#buses)  
 * [Animaciones en los LEDs](#animaciones-en-los-leds)  
-  * [V1: Encendiendo un Pixel](#v1-encendiendo-un-pixel)  
+  * [Encendiendo un Pixel](#encendiendo-un-pixel)  
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
 * [Conclusiones](#conclusiones)  
 * [Autores](#autores)
@@ -235,7 +235,7 @@ Para practicar y aprender más del **pensamiento hardware**, vamos a **mover LED
 
 En los **videojuegos** tenemos una pantalla con muchos píxeles. Nosotros usaremos una que tiene sólo **8 píxeles** (Los 8 LEDs). Uno de esos píxeles será nuestro **personaje**, que se moverá  por este universo de 8 pixeles
 
-### V1: Encendiendo un pixel
+### Encendiendo un pixel
 
 Empezamos **encendiendo un único pixel**, correspondiente a **nuestro personaje**. En nuestro universo, de momento, sólo puede estar nuestro personaje, que tiene el **tamaño de 1 pixel**
 
@@ -245,11 +245,12 @@ El componente que usamos para mostrar al personaje en la **pantalla** es un **De
 
 Como queremos que el personaje esté siempre encendido, ponemos un **bit constante a 1** en la entrada. Para indicar el pixel donde queremos que se dibuje usamos una constante de 3 bits. Cambiando el parámetro **pixel** modificamos su posición. Este es el circuito:
 
+([videojuego-01-pixel-constante.ice](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/Ejemplos/videojuego-01-pixel-constante.ice))  
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/pixel-02.png)
 
-Al sintetizar el circuito y probarlo en la placa, veremos como sólo se enciende el **LED0+* (El personaje está en el pixel 0). Si cambiamos el parámetro y cargas el circuito, veremos cómo cambia a la nueva posición
+Al sintetizar el circuito y probarlo en la placa, veremos como sólo se enciende el **LED0** (El personaje está en el pixel 0). Si cambiamos el parámetro y cargas el circuito, veremos cómo cambia a la nueva posición
 
-### V2: Pixel móvil manual
+### Moviendo el pixel con el pulsador
 
 * Vamos a mover el pixel manualmente
 * Ponemos bloque botón: Dos salidas: Estado del pulsador y "tic"
