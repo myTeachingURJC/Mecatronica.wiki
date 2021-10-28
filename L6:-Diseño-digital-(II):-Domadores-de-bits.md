@@ -19,6 +19,7 @@
 * [Buses](#buses)  
 * [Animaciones en los LEDs](#animaciones-en-los-leds)  
   * [Encendiendo un Pixel](#encendiendo-un-pixel)  
+  * [Moviendo el pixel con el pulsador](#moviendo-el-pixel-con-el-pulsador)  
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
 * [Conclusiones](#conclusiones)  
 * [Autores](#autores)
