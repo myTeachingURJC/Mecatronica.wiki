@@ -262,7 +262,7 @@ Ya tenemos a nuestro personaje en una posición fija. ¿Cómo hacemos ahora que 
 
 **Inicialmente** el contador **vale 0**, por lo que nuestro personaje está en el **Pixel 0**. Al apretar le botón, se genera un **pulso** (tic) que hace que el **contador se incremente en una unidad**, pasando a valer **1**. Esto hace que se encienda el **pixel 1** y que se mantengan apagados el resto. Con cada pulsación el personaje pasará el siguiente pixel. Cuando llega al último (7) volverá al del principio (0). En esta animación vemos el funcionamiento:
 
-(Animación)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/pixel-05.gif)  
 
 ### V3: Pixel movil
 
