@@ -238,17 +238,15 @@ En los **videojuegos** tenemos una pantalla con muchos píxeles. Nosotros usarem
 
 Empezamos **encendiendo un único pixel**, correspondiente a **nuestro personaje**. En nuestro universo, de momento, sólo puede estar nuestro personaje, que tiene el **tamaño de 1 pixel**
 
-El componente que usamos para mostrar al personaje en la **pantalla** es un **Demultiplexor de 1 a 8**. Tiene una **entrada de datos de 1 bit** por donde introducimos el bit a mostrar en los LEDs. Tiene una **entrada de selección de 3 bits**, donde indicamos el **canal de salida** del dato (7-0). Si lo sacamos por el canal 0, se encenderá el pixel 0. Si lo sacamos por el canal 7, se encenderá el pixel 7
+El componente que usamos para mostrar al personaje en la **pantalla** es un **Demultiplexor de 1 a 8**. Tiene una **entrada de datos de 1 bit** por donde introducimos el bit a mostrar en los LEDs. Tiene una **entrada de selección de 3 bits**, donde indicamos el **canal de salida** del dato (7-0). Si lo sacamos por el canal 0, se encenderá el pixel 0. Si lo sacamos por el canal 7, se encenderá el pixel 7. El resto de salidas permanecen a 0. Esto nos garantiza que únicamente hay un pixel encendido
 
-(Dibujo Demux)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/pixel-01.png)
 
+Como queremos que el personaje esté siempre encendido, ponemos un **bit constante a 1** en la entrada. Para indicar el pixel donde queremos que se dibuje usamos una constante de 3 bits. Cambiando el parámetro **pixel** modificamos su posición. Este es el circuito:
 
-Como queremos que el personaje esté siempre encendido, ponemos un **bit constante a 1**. 
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/pixel-02.png)
 
-* Pintando un pixel, especificando su número: Demultiplexor 1-8
-* Necesitamos 3 bits para indicar el número de pixel
-* Con un demultiplexor 1-8 enviamos el "1" (pixel encendido) al LED correspondiente
-* Sólo se enciende 1 LED. Los demás permanencen apagados
+Al sintetizar el circuito y probarlo en la placa, veremos como sólo se enciende el **LED0+* (El personaje está en el pixel 0). Si cambiamos el parámetro y cargas el circuito, veremos cómo cambia a la nueva posición
 
 ### V2: Pixel móvil manual
 
