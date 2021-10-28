@@ -254,10 +254,13 @@ Al sintetizar el circuito y probarlo en la placa, veremos como sólo se enciende
 
 ### Moviendo el pixel con el pulsador
 
-* Vamos a mover el pixel manualmente
-* Ponemos bloque botón: Dos salidas: Estado del pulsador y "tic"
-* Reloj del sistema: Vamos a 12Mhz
-* Contador de 3 bits, con incremento manual
+Ya tenemos a nuestro personaje en una posición fija. ¿Cómo hacemos ahora que se mueva a otras posiciones? Tenemos que modificar su posición y hacer que se muestre en la "pantalla". Utilizaremos un **contador de 3 bits** que se incremente manualmente cada vez que **apretamos** el **botón SW1**
+
+(Circuito)  
+
+**Inicialmente** el contador **vale 0**, por lo que nuestro personaje está en el **Pixel 0**. Al apretar le botón, se genera un **pulso** (tic) que hace que el **contador se incremente en una unidad**, pasando a valer **1**. Esto hace que se encienda el **pixel 1** y que se mantengan apagados el resto. Con cada pulsación el personaje pasará el siguiente pixel. Cuando llega al último (7) volverá al del principio (0). En esta animación vemos el funcionamiento:
+
+(Animación)
 
 ### V3: Pixel movil
 
