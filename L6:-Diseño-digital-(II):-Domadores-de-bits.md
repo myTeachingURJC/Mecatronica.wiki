@@ -257,7 +257,8 @@ Al sintetizar el circuito y probarlo en la placa, veremos como sólo se enciende
 
 Ya tenemos a nuestro personaje en una posición fija. ¿Cómo hacemos ahora que se mueva a otras posiciones? Tenemos que modificar su posición y hacer que se muestre en la "pantalla". Utilizaremos un **contador de 3 bits** que se incremente manualmente cada vez que **apretamos** el **botón SW1**
 
-(Circuito)  
+([videojuego-02-pixel-movil-boton.ice](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/Ejemplos/videojuego-02-pixel-movil-boton.ice))  
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/pixel-04.png)
 
 **Inicialmente** el contador **vale 0**, por lo que nuestro personaje está en el **Pixel 0**. Al apretar le botón, se genera un **pulso** (tic) que hace que el **contador se incremente en una unidad**, pasando a valer **1**. Esto hace que se encienda el **pixel 1** y que se mantengan apagados el resto. Con cada pulsación el personaje pasará el siguiente pixel. Cuando llega al último (7) volverá al del principio (0). En esta animación vemos el funcionamiento:
 
