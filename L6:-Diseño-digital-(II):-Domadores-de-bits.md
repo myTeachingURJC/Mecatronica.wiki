@@ -232,10 +232,18 @@ Nuestra primera manipulación de bits: Puerta NOT. Un 1 se convierte en 0. Un 0 
 
 Para practicar y aprender más del **pensamiento hardware**, vamos a **mover LEDs**, como si fuesen elementos de un **videojuego retro**, pero hecho exclusivamente con Hardware
 
-En los **videojuegos** tenemos una pantalla con muchos píxeles. Nosotros usaremos una que tiene sólo **8 píxeles** (Los 8 LEDs)
-
+En los **videojuegos** tenemos una pantalla con muchos píxeles. Nosotros usaremos una que tiene sólo **8 píxeles** (Los 8 LEDs). Uno de esos píxeles será nuestro **personaje**, que se moverá  por este universo de 8 pixeles
 
 ### V1: Encendiendo un pixel
+
+Empezamos **encendiendo un único pixel**, correspondiente a **nuestro personaje**. En nuestro universo, de momento, sólo puede estar nuestro personaje, que tiene el **tamaño de 1 pixel**
+
+El componente que usamos para mostrar al personaje en la **pantalla** es un **Demultiplexor de 1 a 8**. Tiene una **entrada de datos de 1 bit** por donde introducimos el bit a mostrar en los LEDs. Tiene una **entrada de selección de 3 bits**, donde indicamos el **canal de salida** del dato (7-0). Si lo sacamos por el canal 0, se encenderá el pixel 0. Si lo sacamos por el canal 7, se encenderá el pixel 7
+
+(Dibujo Demux)
+
+
+Como queremos que el personaje esté siempre encendido, ponemos un **bit constante a 1**. 
 
 * Pintando un pixel, especificando su número: Demultiplexor 1-8
 * Necesitamos 3 bits para indicar el número de pixel
