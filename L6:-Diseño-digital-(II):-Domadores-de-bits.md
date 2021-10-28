@@ -250,6 +250,8 @@ Como queremos que el personaje esté siempre encendido, ponemos un **bit constan
 
 Al sintetizar el circuito y probarlo en la placa, veremos como sólo se enciende el **LED0** (El personaje está en el pixel 0). Si cambiamos el parámetro y cargas el circuito, veremos cómo cambia a la nueva posición
 
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/pixel-03.jpg)
+
 ### Moviendo el pixel con el pulsador
 
 * Vamos a mover el pixel manualmente
