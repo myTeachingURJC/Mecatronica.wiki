@@ -44,6 +44,17 @@ El reloj del sistema nos divide el tiempo de **unidades discretas** que llamamos
 
 ## Pulsos y tiempo
 
+Definimos un **pulso** como **una señal** que **está activa durante un tiempo**, y luego se **desactiva**. Es decir, que inicialmente está en reposo (0), luego se activa (1), permanece activada durante un tiempo y finalmente se vuelve a desactivar, volviendo al estado inicial de reposo
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L07/Pulso-1.png)
+
+Los pulsos tienen un **flanco de subida inicial** y un **flanco de bajada final**
+
+El **pulso más pequeño** posible es el que tiene una **anchura de 1 ciclo**, y lo denominamos **tic**. Es la señal que usamos para comunicar que ha ocurrido un **evento**: pulsación de un botón, cambio en un sensor, comienzo de un periodo...
+
+(Dibujo tic)
+
+
 TODO
 
 ## Contadores
