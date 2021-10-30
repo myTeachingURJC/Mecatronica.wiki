@@ -37,6 +37,18 @@ El **reloj del sistema** es un **pin** más de entrada de nuestra **FPGA**, y **
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L07/Reloj-sistema-03.png)
 
+El reloj del sistema nos divide el tiempo de **unidades discretas** que llamamos **ciclos**. Un ciclo es el tiempo que hay desde un flanco de subida al siguiente. Para el caso de la placa Alhambra II los ciclos son de **83.3ns**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L07/Reloj-sistema-04.png)
+
+## Pulsos y tiempo
+
+TODO
+
+## Contadores
+
+Los contadores son circuitos digitales que incrementan su valor cuando ocurre un **evento**
+
 
 
 TODO
