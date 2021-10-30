@@ -11,6 +11,7 @@
 
 * [Introducción](#introducci%C3%B3n) 
 * [Reloj del sistema](#reloj-del-sistema)  
+* [Pulsos y tiempo](#pulsos-y-tiempo)  
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
 * [Conclusiones](#conclusiones)  
 * [Autores](#autores)
