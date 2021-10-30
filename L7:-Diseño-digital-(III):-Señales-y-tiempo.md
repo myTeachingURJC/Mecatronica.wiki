@@ -28,6 +28,10 @@ En la placa **Alhambra II** el reloj del sistema es de **12Mhz** (Periodo de **8
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L07/Reloj-sistema-01.png)
 
+En icestudio, todos los componentes que tienen una entrada de reloj, **se conectan automáticamente** a este reloj del sistema. Esto se indica mediante un **cuadrado amarillo** conectado a su entrada de reloj
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L07/Reloj-sistema-02.png)
+
 TODO
 * Reloj del sistema
 * Contadores con entrada cnt
