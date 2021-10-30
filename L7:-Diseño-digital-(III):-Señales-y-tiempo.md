@@ -33,8 +33,14 @@ En icestudio, todos los componentes que tienen una entrada de reloj, **se conect
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L07/Reloj-sistema-02.png)
 
+El **reloj del sistema** es un **pin** más de entrada de nuestra **FPGA**, y **lo podemos usar** como cualquier otro. También lo podemos **conectar manualmente** a las entradas de reloj de los componentes. Estos dos circuitos son equivalentes:
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L07/Reloj-sistema-03.png)
+
+
+
 TODO
-* Reloj del sistema
+
 * Contadores con entrada cnt
 * Contador del sistema de 3 bits
   * Se incrementa en cada ciclo de reloj
@@ -42,6 +48,8 @@ TODO
   * ¿Cómo podemos comprobar que funciona ok?
   * Si lo conectamos a los LEDs se ve todo encendido
 * LEDoscope-> Permite ver lo que ocurre en los primeros 8 ciclos de reloj. ¿Cuánto tiempo es? 0.7µs (700 ns)
+
+
 
 ## Resumen de tareas a realizar
 
