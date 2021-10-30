@@ -1,0 +1,75 @@
+![]()
+
+# Sesión Laboratorio 7
+
+* **Tiempo**: 2h
+* **Fecha**: Martes, 2 de Nov de 2021
+* **Objetivos de la sesión**: 
+  * TODO
+
+## Contenido 
+
+* [Introducción](#introducci%C3%B3n) 
+* [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
+* [Conclusiones](#conclusiones)  
+* [Autores](#autores)
+* [Licencia](#licencia)
+* [Enlaces](#enlaces)
+
+## Introducción
+
+TODO
+
+## Reloj del sistema
+
+  Los **circuitos digitales** funcionan a ritmo de un **reloj**, conocido como **reloj del sistema**. Es el que define la **velocidad máxima** a la que ocurren las cosas dentro del circuito. También nos permite **medir el tiempo**. 
+
+En la placa **Alhambra II** el reloj del sistema es de **12Mhz**. Se encuentra situado **fuera de la FPGA** y la señal de reloj se introduce en ella por uno de sus pines, denominado **CLK**, al que tenemos acceso desde **Icestudio**, como una entrada más
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L07/Reloj-sistema-01.png)
+
+TODO
+* Reloj del sistema
+* Contadores con entrada cnt
+* Contador del sistema de 3 bits
+  * Se incrementa en cada ciclo de reloj
+  * Al llegar al último comienza
+  * ¿Cómo podemos comprobar que funciona ok?
+  * Si lo conectamos a los LEDs se ve todo encendido
+* LEDoscope-> Permite ver lo que ocurre en los primeros 8 ciclos de reloj. ¿Cuánto tiempo es? 0.7µs (700 ns)
+
+## Resumen de tareas a realizar
+
+TODO
+
+## Conclusiones
+
+
+## Conclusiones
+
+TODO
+
+# Autores
+
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/logos-urjc-gsyc-peloto-jderobot.png)
+
+# Licencia
+
+![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/attribution-share-alike-creative-commons-license.png)
+
+# Créditos
+
+TODO
+
+# Enlaces
+ 
+* [Placa Alhambra II: En github](https://github.com/FPGAwars/Alhambra-II-FPGA)  
+* [Videoblog. Capítulo 27: FPGA: La placa Alhambra-II](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-27:-FPGA:-La-placa-Alhambra-II)  
+* [I taller de FPGAs Libres. ETSIT-URJC](https://github.com/myTeachingURJC/2019-I-Taller-FPGAs-Libres-ETSIT-URJC/wiki)  
+* [Universidad Rey Juan Carlos de Madrid](https://www.urjc.es/)
+* [Escuela Técnica Superior de Ingeniería de Telecomunicaciones (URJC)](https://www.urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones/content/etsit-escuela-tecnica-superior-de-ingenieria-de-telecomunicacion)
+
+
+
