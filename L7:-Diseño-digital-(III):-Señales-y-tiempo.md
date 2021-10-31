@@ -15,7 +15,7 @@
 * [Contadores](#contadores)  
   * [Contadores de eventos](#contadores-de-eventos)  
     * [Ejemplo 1: Contador manual de 2 bits](#ejemplo-1-contador-manual-de-2-bits)  
-    * [Contadores módulo N](#contadores-m%C3%B3dulo-n)  
+    * [Contadores módulo M](#contadores-m%C3%B3dulo-m)  
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
 * [Conclusiones](#conclusiones)  
 * [Autores](#autores)
@@ -79,7 +79,15 @@ El **pulsador SW1** está conectado a la **entrada**. Cada vez que se aprieta el
 ([01-contador-2bits-LEDs.ice](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L07/Examples/01-contador-2bits-LEDs.ice))  
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L07/counter-02.png)
 
-#### Contadores módulo N
+#### Contadores módulo M
+
+Un contador de **n-bits** pasa por un total de **2 elevado a N estados**. Así, un contador de 2 bits produce 4 valores de salida, desde el 0 hasta el 3 (Nos permite contar hasta 4 eventos). Un contador de 3 bits produce 8 valores, desde el 0 hasta el 7... En general un contador de n bits cuenta desde el 0 hasta el número **2 elevado a n, menos 1**
+
+Un **contador módulo M** es el que **cuenta** desde **0** hasta **M-1** y vuelve a comenzar. Por ejemplo, un contador módulo 5 realiza la cuenta: 0,1,2,3,4,0,1,2,3,4,0...
+
+Los contadores **módulo M** tienen una entrada denominada **max** por donde se introduce el **valor máximo** que puede alcanzar el contador. Si introducimos el valor 5, se trata de un contador módulo 6 (cuenta desde 0 hasta 5, un total de 6 valores)
+
+
 
 * Ejemplo de uso: Contador módulo 5, de tres bits
 
