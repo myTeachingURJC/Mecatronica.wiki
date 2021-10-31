@@ -54,6 +54,9 @@ El **pulso más pequeño** posible es el que tiene una **anchura de 1 ciclo**, y
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L07/Tic-01.png)
 
+Muchos componentes **generan** a su salida un **tic**. Esto se indica mediante el símbolo de un **pulso** dentro de un círculo. Por ejemplo el componente **Button-tic** de la colección **iceInputs**. Por su salida **press** se emite un tic cada vez que se aprieta el pulsador
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L07/Tic-02.png)
 
 TODO
 
