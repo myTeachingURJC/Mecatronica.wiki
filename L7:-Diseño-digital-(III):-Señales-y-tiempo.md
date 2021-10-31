@@ -61,7 +61,13 @@ Muchos componentes **generan** a su salida un **tic**. Esto se indica mediante e
 
 ## Contadores
 
-Los contadores son circuitos digitales que incrementan su valor cuando ocurre un **evento**
+Los contadores son circuitos digitales que incrementan su valor cuando ocurre un **evento**. Los utilizamos para contar eventos, como por ejemplo las veces que se ha apretado un pulsador, o los pulsos recibidos de un **encoder**, y también para **medir el tiempo** transcurrido o la **duración de un pulso**
+
+### Contadores de eventos
+
+TODO
+
+### Contadores del sistema 
 
 
 
