@@ -52,7 +52,7 @@ Los pulsos tienen un **flanco de subida inicial** y un **flanco de bajada final*
 
 El **pulso más pequeño** posible es el que tiene una **anchura de 1 ciclo**, y lo denominamos **tic**. Es la señal que usamos para comunicar que ha ocurrido un **evento**: pulsación de un botón, cambio en un sensor, comienzo de un periodo...
 
-(Dibujo tic)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L07/Tic-01.png)
 
 
 TODO
