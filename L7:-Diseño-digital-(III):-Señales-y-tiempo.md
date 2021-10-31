@@ -14,6 +14,7 @@
 * [Pulsos y tiempo](#pulsos-y-tiempo)  
 * [Contadores](#contadores)  
   * [Contadores de eventos](#contadores-de-eventos)  
+  * [Ejemplo 1: Contador manual de 2 bits](#ejemplo-1-contador-manual-de-2-bits)  
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
 * [Conclusiones](#conclusiones)  
 * [Autores](#autores)
