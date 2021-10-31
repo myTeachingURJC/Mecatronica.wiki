@@ -13,6 +13,7 @@
 * [Reloj del sistema](#reloj-del-sistema)  
 * [Pulsos y tiempo](#pulsos-y-tiempo)  
 * [Contadores](#contadores)  
+  * [Contadores de eventos](#contadores-de-eventos)  
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
 * [Conclusiones](#conclusiones)  
 * [Autores](#autores)
