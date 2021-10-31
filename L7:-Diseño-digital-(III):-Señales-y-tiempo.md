@@ -92,7 +92,11 @@ Los contadores **módulo M** tienen una entrada denominada **max** por donde se 
 
 #### Ejemplo 2: Contador manual módulo 3
 
-TODO
+Este es un ejemplo de un contador mánual que cuenta hasta 2 y vuelve a empezar: 0,1,2,0,1,2,0...  Se introduce la constante 2 por su entrada **max** para establecer el valor máximo del contador
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L07/counter-04.png)
+
+Cuando el contador alcanza el valor máximo 2, se enciende el LED 7
 
 #### Contadores con Reset
 
