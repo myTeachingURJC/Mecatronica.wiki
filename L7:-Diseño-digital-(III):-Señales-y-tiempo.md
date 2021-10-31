@@ -66,11 +66,16 @@ Los contadores son circuitos digitales que incrementan su valor cuando ocurre un
 
 ### Contadores de eventos
 
-Estos contadores tienen una entrada **cnt** por la que llega un **tic**. Cada vez que se recibe un **tic** se incrementa el contador en una unidad. La salida **max** se pone a 1 cuando se ha alcanzado su **valor máximo**, y  al recibir el siguiente tic volverá a **comenzar desde 0**
+Estos contadores tienen una entrada **cnt** por la que llega un **tic**. Cada vez que se recibe un **tic** se incrementa el contador en una unidad. La salida **max** se pone a 1 cuando se ha alcanzado su **valor máximo**, y al recibir el siguiente tic volverá a **comenzar desde 0**
 
-(Dibujo contador)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L07/counter-01.png)
 
-*Ejemplo de uso 1: Contador de 2 bits
+#### Ejemplo 1: Contador manual de 2 bits
+
+El **pulsador SW1** está conectado a la **entrada**. Cada vez que se aprieta el pulsador el **contador se incrementa**. La salida de **2 bits** está conectada a los **LEDs 0** y **1**. Y la salida **max** está conectada al **LED7**
+
+([01-contador-2bits-LEDs.ice](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L07/Examples/01-contador-2bits-LEDs.ice))  
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L07/counter-02.png)
 
 * Variantes: Entrada de rst. Entrada de módulo: valor máximo de la cuenta
 
