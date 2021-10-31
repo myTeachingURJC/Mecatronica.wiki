@@ -18,7 +18,7 @@
     * [Contadores módulo M](#contadores-m%C3%B3dulo-m)  
     * [Ejemplo 2: Contador manual módulo 3](#ejemplo-2-contador-manual-m%C3%B3dulo-3)  
     * [Contadores con Reset](#contadores-con-reset)  
-    * [Ejemplo 3: Contador módulo 5 con reset](#ejemplo-3-contador-m%C3%B3dulo-5-con-reset)  
+    * [Ejemplo 3: Contador módulo 6 con reset](#ejemplo-3-contador-m%C3%B3dulo-6-con-reset)  
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
 * [Conclusiones](#conclusiones)  
 * [Autores](#autores)
@@ -106,7 +106,7 @@ Los contadores también tiene una **entrada de reset** opcional, que cuando se p
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L07/counter-05.png)
 
-#### Ejemplo 3: Contador módulo 5 con reset
+#### Ejemplo 3: Contador módulo 6 con reset
 
 
 
