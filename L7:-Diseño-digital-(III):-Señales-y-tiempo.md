@@ -85,11 +85,11 @@ Un contador de **n-bits** pasa por un total de **2 elevado a N estados**. Así, 
 
 Un **contador módulo M** es el que **cuenta** desde **0** hasta **M-1** y vuelve a comenzar. Por ejemplo, un contador módulo 5 realiza la cuenta: 0,1,2,3,4,0,1,2,3,4,0...
 
-Los contadores **módulo M** tienen una entrada denominada **max** por donde se introduce el **valor máximo** que puede alcanzar el contador. Si introducimos el valor 5, se trata de un contador módulo 6 (cuenta desde 0 hasta 5, un total de 6 valores)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L07/counter-03.png)
 
+Los contadores **módulo M** tienen una entrada denominada **max** por donde se introduce el **valor máximo** que puede alcanzar el contador. Por ejemplo, si introducimos el **valor 5**, se trata de un contador **módulo 6** (cuenta desde 0 hasta 5, un total de 6 valores)
 
-
-* Ejemplo de uso: Contador módulo 5, de tres bits
+#### Ejemplo 2: Contador módulo 3
 
 #### Contadores con Reset
 
