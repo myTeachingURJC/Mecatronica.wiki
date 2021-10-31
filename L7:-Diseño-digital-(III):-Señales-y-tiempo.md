@@ -108,10 +108,10 @@ Los contadores también tiene una **entrada de reset** opcional, que cuando se p
 
 #### Ejemplo 3: Contador módulo 6 con reset
 
-
-
-
 TODO
+
+([03-contador-Modulo-6-rst.ice](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L07/Examples/03-contador-Modulo-6-rst.ice))  
+
 
 ### Contadores del sistema 
 
