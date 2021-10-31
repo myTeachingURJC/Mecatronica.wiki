@@ -78,9 +78,15 @@ El **pulsador SW1** está conectado a la **entrada**. Cada vez que se aprieta el
 ([01-contador-2bits-LEDs.ice](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L07/Examples/01-contador-2bits-LEDs.ice))  
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L07/counter-02.png)
 
-* Variantes: Entrada de rst. Entrada de módulo: valor máximo de la cuenta
+#### Contadores módulo N
 
 * Ejemplo de uso: Contador módulo 5, de tres bits
+
+#### Contadores con Reset
+
+* Variantes: Entrada de rst. Entrada de módulo: valor máximo de la cuenta
+
+
 
 
 TODO
