@@ -15,6 +15,7 @@
 * [Contadores](#contadores)  
   * [Contadores de eventos](#contadores-de-eventos)  
     * [Ejemplo 1: Contador manual de 2 bits](#ejemplo-1-contador-manual-de-2-bits)  
+    * [Contadores módulo N](#contadores-m%C3%B3dulo-n)  
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
 * [Conclusiones](#conclusiones)  
 * [Autores](#autores)
