@@ -101,7 +101,11 @@ Cuando el contador alcanza el valor máximo 2, se enciende el LED 7
 
 #### Contadores con Reset
 
-* Variantes: Entrada de rst. Entrada de módulo: valor máximo de la cuenta
+Los contadores también tiene una **entrada de reset** opcional, que cuando se pone a **1** hace que el contador se **inicialice** a **0**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L07/counter-05.png)
+
+#### Ejemplo 3: Contador módulo 5 con reset
 
 
 
