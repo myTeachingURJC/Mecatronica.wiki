@@ -58,8 +58,6 @@ Muchos componentes **generan** a su salida un **tic**. Esto se indica mediante e
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L07/Tic-02.png)
 
-TODO
-
 ## Contadores
 
 Los contadores son circuitos digitales que incrementan su valor cuando ocurre un **evento**
