@@ -66,6 +66,17 @@ Los contadores son circuitos digitales que incrementan su valor cuando ocurre un
 
 ### Contadores de eventos
 
+Estos contadores tienen una entrada **cnt** por la que llega un **tic**. Cada vez que se recibe un **tic** se incrementa el contador en una unidad. La salida **max** se pone a 1 cuando se ha alcanzado su **valor máximo**, y  al recibir el siguiente tic volverá a **comenzar desde 0**
+
+(Dibujo contador)
+
+*Ejemplo de uso 1: Contador de 2 bits
+
+* Variantes: Entrada de rst. Entrada de módulo: valor máximo de la cuenta
+
+* Ejemplo de uso: Contador módulo 5, de tres bits
+
+
 TODO
 
 ### Contadores del sistema 
