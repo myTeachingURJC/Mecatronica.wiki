@@ -21,6 +21,7 @@
     * [Ejemplo 3: Contador módulo 6 con reset](#ejemplo-3-contador-m%C3%B3dulo-6-con-reset)  
   * [Contadores del sistema](#contadores-del-sistema)  
     * [Ejemplo 4: Contador del sistema de 3 bits conectado a los LEDs](#ejemplo-4-contador-del-sistema-de-3-bits-conectado-a-los-leds)  
+    * [Señales del contador](#se%C3%B1ales-del-contador)  
     * [Observando las señales](#observando-las-se%C3%B1ales)  
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
 * [Conclusiones](#conclusiones)  
