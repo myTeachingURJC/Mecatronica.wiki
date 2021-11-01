@@ -108,10 +108,11 @@ Los contadores también tiene una **entrada de reset** opcional, que cuando se p
 
 #### Ejemplo 3: Contador módulo 6 con reset
 
-TODO
+Este es un contador que va desde 0 hasta 5 y vuelve a comenzar, contando cada pulsación del botón. Al apretar el pulsador SW2 (reset), se inicializa a 0
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L07/counter-06.png)
 
 ([03-contador-Modulo-6-rst.ice](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L07/Examples/03-contador-Modulo-6-rst.ice))  
-
 
 ### Contadores del sistema 
 
@@ -119,7 +120,6 @@ TODO
 
 TODO
 
-* Contadores con entrada cnt
 * Contador del sistema de 3 bits
   * Se incrementa en cada ciclo de reloj
   * Al llegar al último comienza
