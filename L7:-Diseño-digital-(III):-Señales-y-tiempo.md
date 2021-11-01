@@ -180,6 +180,12 @@ Sin embargo, no es necesario disponer de un analizador lógico externo para medi
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L07/syscounter-07.png)
 
+Cada uno de los LEDs muestra el **estado de la señal** en su ciclo correspondiente: el LED0 es el ciclo 0, el LED1 el ciclo 1... y el LED7 el ciclo 7
+
+### Ejemplo 6: Midiendo el contador del sistema
+
+Para **medir el contador del sistema** basta con elegir la señal, como por ejemplo `C0`, introducirla por la entrada del LEDOscopio y ver el resultado en los LEDs
+
 TODO
   
   * Si lo conectamos a los LEDs se ve todo encendido
