@@ -191,14 +191,9 @@ Para **medir el contador del sistema** basta con elegir la señal, como por ejem
 
 Esto es lo que obtenemos en los LEDs: el patrón `01010101` que se corresponde con la señal `C0`
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L07/syscounter-09.png)
 
 TODO
-  
-  * Si lo conectamos a los LEDs se ve todo encendido
-* LEDoscope-> Permite ver lo que ocurre en los primeros 8 ciclos de reloj. ¿Cuánto tiempo es? 0.7µs (700 ns)
-
-
 
 ## Resumen de tareas a realizar
 
