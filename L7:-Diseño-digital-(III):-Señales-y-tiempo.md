@@ -24,6 +24,7 @@
     * [Señales del contador](#se%C3%B1ales-del-contador)  
     * [Observando las señales](#observando-las-se%C3%B1ales)  
 * [LEDoscopio](#ledoscopio)  
+  * [Ejemplo 6: Midiendo el contador del sistema](#ejemplo-6-midiendo-el-contador-del-sistema)  
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
 * [Conclusiones](#conclusiones)  
 * [Autores](#autores)
