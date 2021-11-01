@@ -187,6 +187,12 @@ Cada uno de los LEDs muestra el **estado de la señal** en su ciclo correspondie
 
 Para **medir el contador del sistema** basta con elegir la señal, como por ejemplo `C0`, introducirla por la entrada del LEDOscopio y ver el resultado en los LEDs
 
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L07/syscounter-08.png)
+
+Esto es lo que obtenemos en los LEDs: el patrón `01010101` que se corresponde con la señal `C0`
+
+(Dibujo)
+
 TODO
   
   * Si lo conectamos a los LEDs se ve todo encendido
