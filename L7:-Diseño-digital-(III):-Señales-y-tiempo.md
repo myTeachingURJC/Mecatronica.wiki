@@ -147,7 +147,7 @@ Se trata de un **contador de 3 bits**, que sigue la siguiente **tabla de verdad*
 | 1  |  1 | 0  | 0   |
 | 1  |  1 | 1  | 1   |
 
-Si representamos la señales, siguen los siguientes patrones, que se repiten periódicmaente **cada 8 ciclos** de reloj
+Si representamos la señales, siguen los siguientes patrones, que se repiten periódicamente **cada 8 ciclos** de reloj
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L07/syscounter-03.png)
 
