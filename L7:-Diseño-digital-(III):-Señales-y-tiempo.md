@@ -117,18 +117,14 @@ Este es un contador que va desde 0 hasta 5 y vuelve a comenzar, contando cada pu
 
 ### Contadores del sistema 
 
-Los contadores más básicos son los **contadores del sistema**. No tienen entrada de **cnt**, sino que se **incrementan** con cada **ciclo de reloj** del sistema. Pueden tener también opcionalmente la entrada de reset
+Los contadores más básicos son los **contadores del sistema**. No tienen entrada de **cnt**, sino que se **incrementan** con cada **ciclo de reloj** del sistema. Al llegar al valor más alto vuelven a comenzar desde 0. Pueden tener también opcionalmente la entrada de reset
 
-(Dibujo contadores del sistema: sin reset)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L07/syscounter-01.png)
 
 ¿Qué ocurre si conectamos un contador del sistema directamente a los LEDs?
 
 TODO
-
-* Contador del sistema de 3 bits
-  * Se incrementa en cada ciclo de reloj
-  * Al llegar al último comienza
-  * ¿Cómo podemos comprobar que funciona ok?
+  
   * Si lo conectamos a los LEDs se ve todo encendido
 * LEDoscope-> Permite ver lo que ocurre en los primeros 8 ciclos de reloj. ¿Cuánto tiempo es? 0.7µs (700 ns)
 
