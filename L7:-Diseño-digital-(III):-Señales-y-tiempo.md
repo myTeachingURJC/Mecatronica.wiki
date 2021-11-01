@@ -208,6 +208,10 @@ En los LEDs vemos las 4 señales
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L07/syscounter-11.png)
 
+## Señales PWM
+
+## Generando señales de una Frecuencia determinada
+
 ## Resumen de tareas a realizar
 
 TODO
