@@ -126,7 +126,9 @@ Los contadores más básicos son los **contadores del sistema**. No tienen entra
 
 #### Ejemplo 4: Contador del sistema de 3 bits conectado a los LEDs
 
-TODO
+Los LEDs 0, 1 y 2 están encendidos, aunque con una intensidad menor que cuando se encienden directamente con la constante 1. El LED7 está también encendido pero con una intensidad menor. La señal max se enciende con menor intensidad (porque su ciclo de trabajo es 1/8, frente a 1/2 del resto de LEDs)
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L07/syscounter-02.png)
 
 #### Observando las señales
 
