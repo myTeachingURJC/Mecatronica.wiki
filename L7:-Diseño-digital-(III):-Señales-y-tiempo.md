@@ -161,7 +161,10 @@ El **ciclo de trabajo** nos indica la cantidad de potencia por periodo que se tr
 
 ¿Cómo podemos saber que el contador del sistema está funcionando correctamente? Tenemos que **observar** las señales. En general, esto lo hacemos sacando las señales del contador por pines externos y realizando mediciones con un **analizador lógico**
 
-(TODO: mostrar un escenario con analizador lógico)
+Modificamos los pines del ejemplo 4 para sacar las señales del contador por los pines D0-D2,y la señal Max por D3:
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L07/syscounter-05.png)
+
 
 Sin embargo, podemos crear **nuestros propios circuitos de medición** dentro de la FPGA. Uno de ellos es el **LEDoscopio**: un mini-analizador lógico de un canal que muestra el estado de la señal durante los **8 primeros ciclos** de reloj
 
