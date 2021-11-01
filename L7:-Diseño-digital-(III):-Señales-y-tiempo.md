@@ -20,6 +20,7 @@
     * [Contadores con Reset](#contadores-con-reset)  
     * [Ejemplo 3: Contador módulo 6 con reset](#ejemplo-3-contador-m%C3%B3dulo-6-con-reset)  
   * [Contadores del sistema](#contadores-del-sistema)  
+    * [Ejemplo 4: Contador del sistema de 3 bits conectado a los LEDs](#ejemplo-4-contador-del-sistema-de-3-bits-conectado-a-los-leds)  
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
 * [Conclusiones](#conclusiones)  
 * [Autores](#autores)
