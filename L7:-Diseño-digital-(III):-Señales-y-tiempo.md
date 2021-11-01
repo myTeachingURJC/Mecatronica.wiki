@@ -178,6 +178,8 @@ Y esta es la **medición** realizada. Vemos que efectivamente las señales tiene
 
 Sin embargo, no es necesario disponer de un analizador lógico externo para medir nuestro contador. Podemos crear **nuestros propios circuitos de medición** dentro de la FPGA. Uno de ellos es el **LEDoscopio**: un mini-analizador lógico de un canal que muestra el estado de la señal durante los **8 primeros ciclos** de reloj
 
+(Dibujo LEDoscopio)
+
 TODO
   
   * Si lo conectamos a los LEDs se ve todo encendido
