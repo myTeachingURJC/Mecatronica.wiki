@@ -117,7 +117,7 @@ Este es un contador que va desde 0 hasta 5 y vuelve a comenzar, contando cada pu
 
 ### Contadores del sistema 
 
-
+Los contadores más básicos son los **contadores del sistema**. No tienen entrada de **cnt**, sino que se **incrementan** con cada **ciclo de reloj** del sistema
 
 TODO
 
