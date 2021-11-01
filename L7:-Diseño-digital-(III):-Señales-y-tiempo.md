@@ -195,6 +195,16 @@ Esto es lo que obtenemos en los LEDs: el patrón `01010101` que se corresponde c
 
 Conectando la etiqueta **ch** a las otras señales podemos comprobar que se comportan como las teóricas
 
+### Ejemplo 7: Midiendo varios canales
+
+Si queremos medir **varios canales a la vez** podemos colocar los LEDOscopios en **paralelo**. Como sólo tenemos 8 LEDs para visualizar un canal, usamos un **multiplexor de 8 bits** y un **pulsador** para seleccionar los canales
+
+En este ejemplo medimos las **4 señales del contador del sistema** de 3 bits. Con el **pulsador SW1** seleccionamos el canal a visualizar
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L07/syscounter-10.png)
+
+
+
 ## Resumen de tareas a realizar
 
 TODO
