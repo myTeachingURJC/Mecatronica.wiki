@@ -193,7 +193,7 @@ Esto es lo que obtenemos en los LEDs: el patrón `01010101` que se corresponde c
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L07/syscounter-09.png)
 
-TODO
+Conectando la etiqueta **ch** a las otras señales podemos comprobar que se comportan como las teóricas
 
 ## Resumen de tareas a realizar
 
