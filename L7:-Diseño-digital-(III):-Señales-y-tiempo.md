@@ -19,6 +19,7 @@
     * [Ejemplo 2: Contador manual módulo 3](#ejemplo-2-contador-manual-m%C3%B3dulo-3)  
     * [Contadores con Reset](#contadores-con-reset)  
     * [Ejemplo 3: Contador módulo 6 con reset](#ejemplo-3-contador-m%C3%B3dulo-6-con-reset)  
+  * [Contadores del sistema](#contadores-del-sistema)  
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
 * [Conclusiones](#conclusiones)  
 * [Autores](#autores)
