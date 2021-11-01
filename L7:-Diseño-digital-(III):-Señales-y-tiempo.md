@@ -23,6 +23,7 @@
     * [Ejemplo 4: Contador del sistema de 3 bits conectado a los LEDs](#ejemplo-4-contador-del-sistema-de-3-bits-conectado-a-los-leds)  
     * [Señales del contador](#se%C3%B1ales-del-contador)  
     * [Observando las señales](#observando-las-se%C3%B1ales)  
+* [LEDoscopio](#ledoscopio)  
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
 * [Conclusiones](#conclusiones)  
 * [Autores](#autores)
