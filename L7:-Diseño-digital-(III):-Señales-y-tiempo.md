@@ -121,7 +121,17 @@ Los contadores más básicos son los **contadores del sistema**. No tienen entra
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L07/syscounter-01.png)
 
-¿Qué ocurre si conectamos un contador del sistema directamente a los LEDs?
+¿Qué ocurre si conectamos un **contador del sistema** directamente a los **LEDs**? El contador va tan rápido que no lo vemos parpadear. Simplemente veremos los LEDs encendidos
+
+#### Ejemplo 4: Contador del sistema de 3 bits conectado a los LEDs
+
+TODO
+
+#### Observando las señales
+
+TODO
+
+## LEDoscope
 
 TODO
   
