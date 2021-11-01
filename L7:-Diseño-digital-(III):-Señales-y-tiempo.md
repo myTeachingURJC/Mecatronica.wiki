@@ -167,7 +167,7 @@ Modificamos los pines del ejemplo 4 para sacar las señales del contador por los
 
 Y ahora conectamos esos pines a los **4 canales** de un **analizador lógico**. Este es el **escenario**
 
-![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L07/syscounter-04.png)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L07/syscounter-06.png)
 
 Sin embargo, podemos crear **nuestros propios circuitos de medición** dentro de la FPGA. Uno de ellos es el **LEDoscopio**: un mini-analizador lógico de un canal que muestra el estado de la señal durante los **8 primeros ciclos** de reloj
 
