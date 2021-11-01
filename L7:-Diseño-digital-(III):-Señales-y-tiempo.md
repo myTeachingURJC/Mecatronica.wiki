@@ -204,7 +204,7 @@ En este ejemplo medimos las **4 señales del contador del sistema** de 3 bits. C
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L07/syscounter-10.png)
 
-TODO
+En los LEDs vemos las 4 señales
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L07/syscounter-11.png)
 
