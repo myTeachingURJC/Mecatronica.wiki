@@ -169,15 +169,13 @@ Y ahora conectamos esos pines a los **4 canales** de un **analizador lógico**. 
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L07/syscounter-06.png)
 
-Y esta es la **medición** realizada. Vemos que efectivamente las señales tienen la forma que deberían tener. La recuencia de la señal del bit bajo del contador (D0) es de 6Mhz
+Y esta es la **medición** realizada. Vemos que efectivamente las señales tienen la forma que deberían tener. La frecuencia de la señal del bit bajo del contador (D0) es de **6Mhz**
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L07/syscounter-04.png)
 
-Sin embargo, podemos crear **nuestros propios circuitos de medición** dentro de la FPGA. Uno de ellos es el **LEDoscopio**: un mini-analizador lógico de un canal que muestra el estado de la señal durante los **8 primeros ciclos** de reloj
-
 ## LEDoscopio
 
-
+Sin embargo, podemos crear **nuestros propios circuitos de medición** dentro de la FPGA. Uno de ellos es el **LEDoscopio**: un mini-analizador lógico de un canal que muestra el estado de la señal durante los **8 primeros ciclos** de reloj
 
 TODO
   
