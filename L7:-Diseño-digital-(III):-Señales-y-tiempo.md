@@ -151,7 +151,11 @@ Si representamos la señales, siguen los siguientes patrones, que se repiten per
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L07/syscounter-03.png)
 
+Las señales del contador `C0`, `C1` y `C3` tienen frecuencias que son **divisores** de las frecuencia del reloj del sistema: **F/2**, **F/4** y **F/8** respectivamente
 
+Se define el **ciclo de trabajo** de una señal periódica como el tiempo que la señal está activa dividido entre el periodo. Las señales C0, C1 y C2 tiene ciclos de trabajo de **1/2**, mientras que la señal MAX lo tiene de **1/8**
+
+El **ciclo de trabajo** nos indica la cantidad de potencia por periodo que se transmite, o lo que es lo mismo, la **potencia media** que transporta. Por eso la señal MAX se ve más tenue en los LEDs, mientras que C0, C1 y C2 se ven todas iguales
 
 #### Observando las señales
 
