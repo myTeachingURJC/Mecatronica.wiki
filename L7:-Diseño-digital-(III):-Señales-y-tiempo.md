@@ -131,6 +131,27 @@ Los LEDs 0, 1 y 2 están encendidos, aunque con una intensidad menor que cuando 
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L07/syscounter-02.png)
 
+#### Señales del contador
+
+Se trata de un **contador de 3 bits**, que sigue la siguiente **tabla de verdad**:
+
+| C2 | C1 | C0 | Max |
+|----|----|----|-----|
+| 0  |  0 | 0  | 0   |
+| 0  |  0 | 1  | 0   |
+| 0  |  1 | 0  | 0   |
+| 0  |  1 | 1  | 0   |
+| 1  |  0 | 0  | 0   |
+| 1  |  0 | 1  | 0   |
+| 1  |  1 | 0  | 0   |
+| 1  |  1 | 1  | 1   |
+
+Si representamos la señales, siguen los siguientes patrones:
+
+(Dibujo de las señales)
+
+
+
 #### Observando las señales
 
 TODO
