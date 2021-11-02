@@ -232,6 +232,8 @@ Si **normalizamos** las señales de la figura anterior, obtenemos la misma seña
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L07/signal-02.png)
 
+La frecuencia también es la misma con independencia de la **posición del tic** (fase de la señal). El tic puede estar al comienzo, al final, o en cualquier otra parte. No afecta al periodo de la señal
+
 ### Estructura del generador de frecuencia
 
 Un **generador de frecuencia F** se implementa usando un **contador módulo M del sistema**, utilizando la **salida max** para obtener la señal. El módulo del contador (M) es el **divisor**. La señal de salida tiene una frecuencia dada por Fs = F/M, donde F es la frecuencia del reloj del sistema y M el módulo del 
