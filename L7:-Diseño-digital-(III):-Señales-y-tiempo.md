@@ -240,7 +240,7 @@ Un **generador de frecuencia F** se implementa usando un **contador módulo M de
 
 El **valor máximo** de entrada siempre es el módulo - 1: `max = M - 1`
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L07/signal-03.png)
 
 La mayoría de las veces es más fácil **pensar en periodos** que en frecuencia. Visto de esta forma, el **periodo de la señal de salida** es igual al módulo multiplicado por T:  `Ts = T*M`. Es decir, que **el módulo M es el PERIODO EN CICLOS**
 
