@@ -28,6 +28,7 @@
   * [Ejemplo 7: Midiendo varios canales](#ejemplo-7-midiendo-varios-canales)  
 * [Generador de frecuencia F](#generador-de-frecuencia-f)    
   * [Señales normalizadas](#se%C3%B1ales-normalizadas)  
+  * [Estructura del generador de frecuencia](#estructura-del-generador-de-frecuencia)  
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
 * [Conclusiones](#conclusiones)  
 * [Autores](#autores)
