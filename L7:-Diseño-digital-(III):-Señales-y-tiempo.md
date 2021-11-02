@@ -210,9 +210,9 @@ En los LEDs vemos las 4 señales
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L07/syscounter-11.png)
 
-## Generando señales de una Frecuencia determinada
+## Generador de frecuencia F
 
-Para controlar nuestros circuitos es fundamental tener componentes que nos permitan obtener una **señal digital de una frecuencia determinada**. Algunas de las aplicaciones son:
+Para controlar nuestros circuitos es fundamental tener componentes que nos permitan obtener una **señal digital de una frecuencia determinada**. Los denominamos **generadores de frecuencia**. Algunas de las aplicaciones son:
 
 * **Teporizaciones**: Medir cuánto dura una acción o la implementación de relojes, alarmas o cronómetros
 * **Señales de refresco**: Ciertos dispositivos necesitan que se realice una acción a una frecuencia determinada, como por ejemplo la sincronización de los **monitores** para visualizar la información, o el refresco de los **servos**
@@ -231,7 +231,7 @@ Si **normalizamos** las señales de la figura anterior, obtenemos la misma seña
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L07/signal-02.png)
 
-### Estructura general
+### Estructura del generador de frecuencia
 
 Un **generador de frecuencia F** se implementa usando un **contador módulo M del sistema**, utilizando la **salida max** para obtener la señal. El módulo del contador (M) es el **divisor**. La señal de salida tiene una frecuencia dada por Fs = F/M, donde F es la frecuencia del reloj del sistema y M el módulo del 
 
