@@ -311,7 +311,17 @@ Si queremos generar, por ejemplo, una señal de refresco de 50Hz, ¿Cómo lo hac
 
 ## Señales PWM
 
+## ¡A practicar!
 
+### Reto 1: Generar notas musicales
+
+Haz los cálculos necesarios para implementar 8 generadores de las frecuencias correspondientes a las notas do-re-mi-fa. Prueba los generadores de manera independiente
+
+### Reto 2: Tocas la escala musical
+
+¿Serías capaz de hacer un circuito que toque las 4 notas musicales anteriores una a continuación de la otra? Cada nota debe durar 1 segundo y luego pasar a la siguiente.
+
+Pista: Pon los 4 generadores en paralelo y usa un multiplexor de 4 a 1 para seleccionar entre ellos
 
 ## Resumen de tareas a realizar
 
