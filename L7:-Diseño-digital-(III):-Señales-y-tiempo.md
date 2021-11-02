@@ -208,9 +208,35 @@ En los LEDs vemos las 4 señales
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L07/syscounter-11.png)
 
+## Generando señales de una Frecuencia determinada
+
+Para controlar nuestros circuitos es fundamental tener componentes que nos permitan obtener una **señal digital de una frecuencia determinada**. Algunas de las aplicaciones son:
+
+* **Teporizaciones**: Medir cuánto dura una acción o la implementación de relojes, alarmas o cronómetros
+* **Señales de refresco**: Ciertos dispositivos necesitan que se realice una acción a una frecuencia determinada, como por ejemplo la sincronización de los **monitores** para visualizar la información, o el refresco de los **servos**
+* **Transisión de datos**: Las transmisiones se realizan a velocidades específicas: 9600 baudios, 115200 bps, 1Mbps... Para realizarlas hay que generar señales a esas frecuencias
+* **Tonos audibles**: Por ejemplo para generar tonos de las notas musicales (para sintetizar música digital)
+
+### Señales normalizadas
+
+Cuando hablamos de frecuencia de una señal nos estamos refiriendo a su **frecuencia fundamental**. Se trata de una señal que se **repite con periodo T**. En nuestro caso estamos trabajando con **señales de 1 bit**, por lo que serán siepre **señales cuadradas**. La **anchura** de los pulsos **NO INFLUYE** en la frecuencia fundamental. Así, las siguientes señales tienen todas **la misma frecuencia** (el mismo periodo T de repetición), aunque los pulsos tengan diferentes anchuras:
+
+(Dibujo)
+
+Dado que las anchuras pueden ser cualesquiera, en nuestros componenes utilizaremos **señales normalizadas** en las que **los pulsos son tics**. Es decir, son **pulsos** de longitud **1 ciclo**
+
+Si normalizamos las señales de la figura anterior, obtenemos la misma señal que contiene la **esencia** de la temporización
+
+(Dibujo anterior pero con pulsos)
+
+
+TODO
+Si queremos generar, por ejemplo, una señal de refresco de 50Hz, ¿Cómo lo hacemos?
+ 
+
 ## Señales PWM
 
-## Generando señales de una Frecuencia determinada
+
 
 ## Resumen de tareas a realizar
 
