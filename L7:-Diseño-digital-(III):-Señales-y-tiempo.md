@@ -29,6 +29,7 @@
 * [Generador de frecuencia](#generador-de-frecuencia)    
   * [Señales normalizadas](#se%C3%B1ales-normalizadas)  
   * [Estructura del generador de frecuencia](#estructura-del-generador-de-frecuencia)  
+  * [Cálculos a realizar](#c%C3%A1lculos-a-realizar)  
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
 * [Conclusiones](#conclusiones)  
 * [Autores](#autores)
