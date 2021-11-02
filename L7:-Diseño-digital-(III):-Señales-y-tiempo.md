@@ -227,9 +227,9 @@ Cuando hablamos de frecuencia de una señal nos estamos refiriendo a su **frecue
 
 Dado que las anchuras pueden ser cualesquiera, en nuestros componenes utilizaremos **señales normalizadas** en las que **los pulsos son tics**. Es decir, son **pulsos** de longitud **1 ciclo**
 
-Si **normalizamos** las señales de la figura anterior, obtenemos la misma señal que contiene la **esencia** de la temporización
+Si **normalizamos** las señales de la figura anterior, obtenemos la misma señal que contiene la **esencia** de la temporización. Su periodo es el mismo: Ts, pero ahora los pulsos son **tics**
 
-(Dibujo anterior pero con pulsos)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L07/signal-02.png)
 
 
 TODO
