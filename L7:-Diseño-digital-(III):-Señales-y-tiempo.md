@@ -231,6 +231,11 @@ Si **normalizamos** las señales de la figura anterior, obtenemos la misma seña
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L07/signal-02.png)
 
+### Estructura general
+
+Un **generador de frecuencia F** se implementa usando un **contador módulo M del sistema**, utilizando la **salida max** para obtener la señal
+
+
 
 TODO
 Si queremos generar, por ejemplo, una señal de refresco de 50Hz, ¿Cómo lo hacemos?
