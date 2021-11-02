@@ -26,7 +26,7 @@
 * [LEDoscopio](#ledoscopio)  
   * [Ejemplo 6: Midiendo el contador del sistema](#ejemplo-6-midiendo-el-contador-del-sistema)  
   * [Ejemplo 7: Midiendo varios canales](#ejemplo-7-midiendo-varios-canales)  
-* [Generador de frecuencia F](#generador-de-frecuencia-f)    
+* [Generador de frecuencia](#generador-de-frecuencia)    
   * [Señales normalizadas](#se%C3%B1ales-normalizadas)  
   * [Estructura del generador de frecuencia](#estructura-del-generador-de-frecuencia)  
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
@@ -211,7 +211,7 @@ En los LEDs vemos las 4 señales
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L07/syscounter-11.png)
 
-## Generador de frecuencia F
+## Generador de frecuencia
 
 Para controlar nuestros circuitos es fundamental tener componentes que nos permitan obtener una **señal digital de una frecuencia determinada**. Los denominamos **generadores de frecuencia**. Algunas de las aplicaciones son:
 
