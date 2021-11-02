@@ -31,6 +31,7 @@
   * [Estructura del generador de frecuencia](#estructura-del-generador-de-frecuencia)  
   * [Cálculos a realizar](#c%C3%A1lculos-a-realizar)  
   * [Ejemplo 8: Señal de 3Mhz](#ejemplo-8-se%C3%B1al-de-3mhz)  
+  * [Ejemplo 9: Señal de 50Hz](#ejemplo-9-se%C3%B1al-de-50hz)  
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
 * [Conclusiones](#conclusiones)  
 * [Autores](#autores)
