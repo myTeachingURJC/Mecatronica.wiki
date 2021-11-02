@@ -246,6 +246,8 @@ La mayoría de las veces es más fácil **pensar en periodos** que en frecuencia
 
 La señal de salida siempre será una **señal normalizada** que tiene un **periodo de M ciclos**
 
+Si por ejemplo utilizamos un **contador módulo 3**, obtenemos una señal de salida de frecuencia Fs = 12/3 = **4Mhz**
+
 ### Cálculos a realizar
 TODO
 
