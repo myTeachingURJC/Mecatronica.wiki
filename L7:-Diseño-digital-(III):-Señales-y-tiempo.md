@@ -27,6 +27,7 @@
   * [Ejemplo 6: Midiendo el contador del sistema](#ejemplo-6-midiendo-el-contador-del-sistema)  
   * [Ejemplo 7: Midiendo varios canales](#ejemplo-7-midiendo-varios-canales)  
 * [Generando señales de una frecuencia determinada](#generando-se%C3%B1ales-de-una-frecuencia-determinada)  
+  * [Señales normalizadas](#se%C3%B1ales-normalizadas)  
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
 * [Conclusiones](#conclusiones)  
 * [Autores](#autores)
