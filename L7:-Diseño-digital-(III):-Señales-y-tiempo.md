@@ -30,6 +30,7 @@
   * [Señales normalizadas](#se%C3%B1ales-normalizadas)  
   * [Estructura del generador de frecuencia](#estructura-del-generador-de-frecuencia)  
   * [Cálculos a realizar](#c%C3%A1lculos-a-realizar)  
+  * [Ejemplo 8: Señal de 3Mhz](#ejemplo-8-se%C3%B1al-de-3mhz)  
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
 * [Conclusiones](#conclusiones)  
 * [Autores](#autores)
