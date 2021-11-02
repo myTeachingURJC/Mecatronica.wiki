@@ -223,11 +223,11 @@ Para controlar nuestros circuitos es fundamental tener componentes que nos permi
 
 Cuando hablamos de frecuencia de una señal nos estamos refiriendo a su **frecuencia fundamental**. Se trata de una señal que se **repite con periodo T**. En nuestro caso estamos trabajando con **señales de 1 bit**, por lo que serán siepre **señales cuadradas**. La **anchura** de los pulsos **NO INFLUYE** en la frecuencia fundamental. Así, las siguientes señales tienen todas **la misma frecuencia** (el mismo periodo T de repetición), aunque los pulsos tengan diferentes anchuras:
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L07/signal-01.png)
 
 Dado que las anchuras pueden ser cualesquiera, en nuestros componenes utilizaremos **señales normalizadas** en las que **los pulsos son tics**. Es decir, son **pulsos** de longitud **1 ciclo**
 
-Si normalizamos las señales de la figura anterior, obtenemos la misma señal que contiene la **esencia** de la temporización
+Si **normalizamos** las señales de la figura anterior, obtenemos la misma señal que contiene la **esencia** de la temporización
 
 (Dibujo anterior pero con pulsos)
 
