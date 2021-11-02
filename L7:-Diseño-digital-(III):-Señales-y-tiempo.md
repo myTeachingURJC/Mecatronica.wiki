@@ -250,11 +250,58 @@ La señal de salida siempre será una **señal normalizada** que tiene un **peri
 Si por ejemplo utilizamos un **contador módulo 3**, obtenemos una señal de salida de frecuencia Fs = 12/3 = **4Mhz**
 
 ### Cálculos a realizar
-TODO
 
-### Ejemplo: Señal de 3Mhz
+Si queremos construir un **generador de frecuencia dada Fs**, necesitamos determinar sus **dos parámetros**:
 
-### Ejemplo: Señal de 50Hz
+* El **módulo del contador** (M)
+* El **número de bits** del contador (N)
+
+Los pasos a seguir son los siguientes:
+
+1. A partir de Fs **obtenemos M** mediante la ecuación: `Fs = F/M`, donde F es la frecuencia del sistema (12Mhz en nuestro caso). Despejando M tenemos que `M =  12000000/Fs` (Donde Fs está dada en Hz). El módulo M ES UN NUMERO ENTERO. Por lo que es necesario RENDONDEAR la operación. Esto introducirá errores (es decir, que no podremos generar siempre las señales de una frecuencia exacta)
+
+2. **Obtener el valor máximo del contador**: Siempre será M-1
+
+3. **Obtener el número de bits del cotnador** (N):  Es el número de bits necesarios para poder almacenar el valor máximo. Esto se puede calcular por aproximación o bien utilizando la fórmula: `N = ceil(log2(M-1))`. Donde `ceil` es la función que devuelve el número entero mayor a la cantidad dada. (Ej. ceil(3.4)=4)
+
+A partir de **M** y **N** ya podemos hacer nuestro circuito. Por la **salida max** del contador tendremos nuestra **señal de frecuencia Fs**
+
+### Ejemplo 8: Señal de 3Mhz
+
+Diseñar un generador de señal de 3Mhz. Hacemos los cálculos:
+
+* M = 12/3 = 4.  **Módulo del contador**: 4
+* **Valor máximo**: M-1 = 3
+* **Número de bits** para representar el número 3: 2 bits
+
+Necesitamos un contador del sistema **módulo 4**, de **2 bits**,inicializado con el **valor máximo 3**:
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L07/signal-04.png)
+
+Para comprobar el resultado usamos el **LEDoscopio**
+
+### Ejemplo 9: Señal de 50Hz
+
+Diseñar un generador de señal de 50Hz. Hacemos los cálculos:
+
+* M = 12000000 / 50 = 240000. Nuestra señal tiene un perido exacto de 240000 ciclos. Como nos ha salido que M es un número exacto, el cálculo será exacto y generaremos una señal exactamente de 50Hz
+
+* El valor máximo es de 240000 - 1 = 239999
+
+* Para Representar el número 239999 necesitamos: **18 bits**. Desde python lo podemos calcular así:
+
+```python
+import math
+math.ceil(math.log2(239999))
+```
+
+Para nuestro circuito necesitamos un **contador del sistema** de **18 bits** inicializado con un **valor máximo** de **239999**
+
+Este es el circuito:
+
+(Dibujo)
+
+### Ejemplo 10: Señal de 440Hz
 
 TODO
 Si queremos generar, por ejemplo, una señal de refresco de 50Hz, ¿Cómo lo hacemos?
