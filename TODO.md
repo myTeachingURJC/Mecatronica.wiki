@@ -6,12 +6,6 @@
 * Servos de rotación continua:  https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/VIDEO-15:-Servos-de-rotaci%C3%B3n-continua
 * Robots reactivos: https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/VIDEO-16:-Sensores-de-Infrarrojos-(IR)
 
-------------------------
-* Un paseo por github (PNE/LTAW)
-* Repositorio de objetos-2D (svg) (Duda)
-* Deben crear el repo de trabajo (pensar)
-* Manejo de la wiki (Markdown)
-* [LTAW](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/L1:-Practica-0)
 
 ## Estructura mecánica
 
@@ -25,17 +19,27 @@ http://thor.angel-lm.com/
 
 https://www.thingiverse.com/thing:248009
 
-* MeArm
+## Actuadores
+* Servos
+* Servos rot continua
+* MOtores de CC
+* MOtores Paso a paso
+* Relés
 
-https://www.thingiverse.com/thing:360108
+## Control digital de actuadores
+* Activacióno o no de un relé: circuitos digitales: Intermitente de doche, apagado temporizado....
+* Ventilador: control ON/OFF
+* Ventilador: Control por PWM: Velocidad
+* Posicionamiento de servos
 
-http://learn.mearm.com/docs/building-the-mearm-v3/
+## Comportamientos básicos en un robot móvil
+* Seguimiento de linea
+* movimientos temporizados
+* Comportamientos reactivos
 
-https://es.slideshare.net/tomtem/equipping-the-mearm-open-source-robot-arm-with-mobile-sensory-and-enhanced-motor-capabilities-to-simulate-the-reception-transport-and-release-of-packages-in-a-warehouse
+## Movimientos con osciladores hw
 
-
-## Githubs
-* De Antonio Gómez: https://github.com/agomezgar
+## Nivel de CPU: Riscv en la FPGA
 
 ## URLS
 * My 3D parts: https://github.com/Obijuan/3D-parts/wiki
