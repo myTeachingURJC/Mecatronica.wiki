@@ -25,14 +25,45 @@
 TODO
 
 ## TODO
+* Efectores para el desplazamiento
+  * ruedas
+  * Whegs
+  * Ruedas limitadas!
+  * Orugas
+* Configuraciones de robots con ruedas
+  * Estaticamente estables:
+    * Ruedas motrices y dirección: Coches
+    * Orugas: Tanges. Diferencial
+    * Omnidireccional: 3,4 ruedas
+    * Ruedas diferenciales + rueda loca 
+  * Dinamicamente estables
+    * Dos ruedas
+    * Una rueda
+* Actuadores
+  * Servos de rotación continua!!
+  * Motores con reductora
+  * Motores Paso a Paso
+* Robots diferenciales
+  * Acople de las ruedas al eje del motor
+  * Acople del motor al chásis
+  * Chasis básico: alojamiento motores + rueda loca
+  * Servos: Propio chásis
+
+* Ejemplos de robots
+  * Icebot: robot mínimo. Diferencial + rueda local
+  * Miniskybot
+  * Tritt
+  * Skybot
+  * Escornabot
+  
 
 ## ¡A Practicar!
 
-### Reto 1: 
+### Reto 1: Diseña tu propia rueda para conectar a un servo
 
 
 
-### Reto 2:
+### Reto 2: Diseña tu chásis básico para un robot diferencial
 
 
 
