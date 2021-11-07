@@ -11,6 +11,7 @@
 
 * [Introducción](#introducci%C3%B3n) 
 * [Tipos de ruedas](#tipos-de-ruedas)  
+  * [Rueda estándar](#rueda-est%C3%A1ndar)  
 * TODO
 * [Tiempo de Proyecto](#tiempo-de-proyecto)
 * [¡A practicar!](#a-practicar)  
