@@ -63,6 +63,7 @@ Son como las ruedas estándares, pero tienen unos **rodillos locos** que hacen q
 
 Se pueden mover también en ambas direcciones: adelante-atrás y adelante-atrás. No necesitan un eje para establecer la dirección de movimeinto (igual que las omnidireccionales). Pueden ser activas o pasivas, pero típicamente se usan **pasivas** para tener un tercer punto de apoyo
 
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S04/rueda-esferica-01.png)
 
 
 ## TODO
