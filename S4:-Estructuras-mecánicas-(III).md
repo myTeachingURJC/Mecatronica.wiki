@@ -45,6 +45,10 @@ La ruda está formada por **3 partes**:
 
 Ambos grados de libertar pueden estar **actuados** o no, así como restringidos o no.
 
+### Rueda Loca
+
+(TODO)
+
 ## TODO
 * Tipos de ruedas: Rueda estándar, Rueca loca, rueda omnidireccional
 * Configuraciones de robots con ruedas
