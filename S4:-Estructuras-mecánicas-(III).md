@@ -47,7 +47,13 @@ Ambos grados de libertar pueden estar **actuados** o no, así como restringidos 
 
 ### Rueda Loca
 
-(TODO)
+Las ruedas locas tiene **2 grados de libertad**. Son muy parecidas a las ruedas estándares, pero el **eje del segundo grado de libertad** no pasa por el centro de la rueda, sino que está desplazado una distancia
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S04/rueda-loca-01.png)
+
+Esta rueda típicamente se usa sin actuar sus grados de libertad, para tener un tercer punto de apoyo en los robots. Son las ruedas típicas que encontramos en las sillas de oficina con ruedas, los carritos de la compra, etc...
+
+### Ruedas omnidireccionales
 
 ## TODO
 * Tipos de ruedas: Rueda estándar, Rueca loca, rueda omnidireccional
