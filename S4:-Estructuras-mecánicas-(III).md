@@ -12,7 +12,7 @@
 * [Introducción](#introducci%C3%B3n) 
 * [Tipos de ruedas](#tipos-de-ruedas)  
   * [Rueda estándar](#rueda-est%C3%A1ndar)  
-* TODO
+  * [Rueda Loca](#rueda-loca)
 * [Tiempo de Proyecto](#tiempo-de-proyecto)
 * [¡A practicar!](#a-practicar)  
   * [Reto 1: Diseña tu pinza pasiva](#reto-1-dise%C3%B1a-tu-pinza-simple-pasiva)  
