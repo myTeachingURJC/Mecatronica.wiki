@@ -127,6 +127,14 @@ LA tercera configuración está formada por **4 ruedas omnidireccionales** actua
 
 ## Configuración de tracción diferencial de 3 ruedas
 
+Los robots que tienen una configuración de **tracción diferencial** se llaman **robots de tipo diferencial**. La configuración diferencial mínima (estáticamente estable) es la que tiene **dos ruedas motrices** y una **rueda local** (o esférica) pasiva. En la mayoría de robots educativos las **ruedas motrices** están en **la parte delante** y la **rueda loca** en la **trasera**
+
+Estos robots tiene una **maniobrabilidad** muy buena y el control es **muy sencillo**. El robot se mueve en línea recta (adelante o hacia atrás) si las velocidades angulares de las ruedas motrices son iguales. Si una rueda tiene una velocidad menor que la otra, el robot realiza **un arco** hacia la rueda de menor velocidad
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S04/diferencial-01.png)
+
+En el caso extremo, cuando las **velocidades anguales son iguales** pero de **signo contrario**, el robot rota sobre sí mismo, cambiando su orientación (pero sin desplazarse)
+
 ## TODO
 
 * Actuadores
