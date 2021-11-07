@@ -13,6 +13,7 @@
 * [Tipos de ruedas](#tipos-de-ruedas)  
   * [Rueda estándar](#rueda-est%C3%A1ndar)  
   * [Rueda Loca](#rueda-loca)
+  * [Ruedas Omnidireccionales](#ruedas-omnidireccionales)  
 * [Tiempo de Proyecto](#tiempo-de-proyecto)
 * [¡A practicar!](#a-practicar)  
   * [Reto 1: Diseña tu pinza pasiva](#reto-1-dise%C3%B1a-tu-pinza-simple-pasiva)  
