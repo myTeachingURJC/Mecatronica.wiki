@@ -106,6 +106,8 @@ Esta rueda típicamente se usa sin actuar sus grados de libertad, para tener un 
 
 # Créditos
 
+* [Rueda omnidireccional](https://github.com/gsegura96/FreeCAD-Omniwheel) en Freecad. Por Gustavo Segura
+
 * TODO
 
 # Enlaces
