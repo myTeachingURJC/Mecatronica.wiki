@@ -116,20 +116,18 @@ La cuerta configuración está formada por 3 ruedas omnidireccionales colocadas 
 
 ### Configuraciones de 4 ruedas
 
-TODO
+La primera configuración es la utilizada en los coches: dos ruedas motrices unidas por un eje y dos ruedas de dirección, también unidas por un eje. El eje de unión tiene que tener un **diferencial** para evitar que las ruedas derrapen (ya que en las curvas la rueda exterior tiene que poder girar más rápidamente que la interior)
 
-## Configuración diferencial
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S04/config-4-ruedas-01.png)
+
+La configuración dos se corresponde con un robot de **tracción diferencial** pero más estable que el de 3 ruedas: Dispone de **2 ruedas esféricas** o **locas pasivas** para tener 4 puntos de contacto con el suelo
+
+LA tercera configuración está formada por **4 ruedas omnidireccionales** actuadas, que permiten al robot moverse en cualquier dirección y con cualquier orientación
+
+## Configuración de tracción diferencial de 3 ruedas
 
 ## TODO
-* Configuraciones de robots con ruedas
-  * Estaticamente estables:
-    * Ruedas motrices y dirección: Coches
-    * Orugas: Tanges. Diferencial
-    * Omnidireccional: 3,4 ruedas
-    * Ruedas diferenciales + rueda loca 
-  * Dinamicamente estables
-    * Dos ruedas
-    * Una rueda
+
 * Actuadores
   * Servos de rotación continua!!
   * Motores con reductora
