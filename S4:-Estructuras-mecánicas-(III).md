@@ -24,8 +24,18 @@
 
 TODO
 
+## Tipos de ruedas
+
+Las **ruedas** se clasifican en **4 tipos** básicos
+
+(Dibujo)
+
+### Rueda estándar
+
+
+
 ## TODO
-* Tipos de ruedas: Rueda estándar, Rueca loca, 
+* Tipos de ruedas: Rueda estándar, Rueca loca, rueda omnidireccional
 * Configuraciones de robots con ruedas
   * Estaticamente estables:
     * Ruedas motrices y dirección: Coches
