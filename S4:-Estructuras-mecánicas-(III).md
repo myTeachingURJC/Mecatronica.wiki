@@ -135,6 +135,8 @@ Estos robots tiene una **maniobrabilidad** muy buena y el control es **muy senci
 
 En el caso extremo, cuando las **velocidades anguales son iguales** pero de **signo contrario**, el robot rota sobre sí mismo, cambiando su orientación (pero sin desplazarse)
 
+Es la diferencia de las velocidades de las ruedas lo que determina la trayectoria que sigue el robot en un instante. Por eso se denominan **robots diferenciales**
+
 ## TODO
 
 * Actuadores
