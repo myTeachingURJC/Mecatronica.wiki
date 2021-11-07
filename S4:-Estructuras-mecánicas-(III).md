@@ -146,6 +146,14 @@ La mayoría de **robots educativos** son de tipo diferencial porque son muy fác
 * **Una rueda loca** o **esférica** pasiva, que sirve de punto de apoyo para mantener la estabilidad
 * **Un chásis**, donde se sitúan los dos motores,  la rueda loca, la electrónica y las baterías
 
+En esta figura se muestra el ensamblaje y despiece de un robot diferencial genérico
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S04/diferencial-02.png)
+
+El chásis es una pieza plana cortada, con vaciados y taladros. Al ser plana se puede fabricar por impresora 3D o mediante corte láser. Como los motores son cilíndricos, se han hecho **dos alojamientos rectangulares** para colocar los motores, que luego se fijan mediante **bridas**. Las ruedas se acoplan a los ejes de los motores por presión (aunque podría ser también con prisioneros)
+
+En la parte trasera está atornillada la **rueda esférica**
+
 ## TODO
 
 * Actuadores
@@ -153,9 +161,6 @@ La mayoría de **robots educativos** son de tipo diferencial porque son muy fác
   * Motores con reductora
   * Motores Paso a Paso
 * Robots diferenciales
-  * Acople de las ruedas al eje del motor
-  * Acople del motor al chásis
-  * Chasis básico: alojamiento motores + rueda loca
   * Servos: Propio chásis
 
 * Ejemplos de robots
