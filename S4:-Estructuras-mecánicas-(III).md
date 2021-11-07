@@ -21,6 +21,7 @@
   * [Configuraciones de 3 ruedeas](#configuraciones-de-3-ruedas)  
   * [Configuraciones de 4 ruedas](#configuraciones-de-4-ruedas)  
 * [Robots de tipo diferencial](#robots-de-tipo-diferencial)  
+  * [Construcción de robots diferenciales](#construcci%C3%B3n-de-robots-diferenciales)  
 * [Tiempo de Proyecto](#tiempo-de-proyecto)
 * [¡A practicar!](#a-practicar)  
   * [Reto 1: Diseña tu pinza pasiva](#reto-1-dise%C3%B1a-tu-pinza-simple-pasiva)  
