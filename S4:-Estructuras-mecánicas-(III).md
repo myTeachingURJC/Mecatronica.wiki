@@ -25,11 +25,7 @@
 TODO
 
 ## TODO
-* Efectores para el desplazamiento
-  * ruedas
-  * Whegs
-  * Ruedas limitadas!
-  * Orugas
+* Tipos de ruedas: Rueda estándar, Rueca loca, 
 * Configuraciones de robots con ruedas
   * Estaticamente estables:
     * Ruedas motrices y dirección: Coches
