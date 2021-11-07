@@ -103,13 +103,19 @@ Otra configuración es utilizar dos ruedas motrices en paralelo. Variando las ve
 
 ### Configuraciones de 3 ruedas
 
+Todas las configuraciones de 3 ruedas son **Estáticamente estables**. La configuración más importante es la primera: formada por dos ruedas estándares de tracción (Tracción diferencial) y un tercer punto de apoyo para tener la estabilidad: una rueda loca o esférica pasivas
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S04/config-3-ruedas-01.png)
+
+La segunda configuración está formada por dos ruedas motrices que giran a la misma velocidad porque están unidas por un eje. La rueda delantera es la que se usa de dirección (aunque NO es motriz)
+
+La tercera configuracińo es muy parecida, pero ahora tanto la tracción como la dirección se encuentra en la rueda delantera. Las dos ruedas traseras son pasivas
+
+La cuerta configuración está formada por 3 ruedas omnidireccionales colocadas formando **ángulos de 120** grados entre ellas. Esta configuración permite que el robot se puede mover en **cualquier dirección**, y con **cualquier orientación**
+
 ### Configuraciones de 4 ruedas
 
 TODO
-
-Podemos tener robots con **1** y **2 ruedas**, pero son **dinámicamente estables**, por lo que hay que implementar un sistema de control adicional para garantizar la estabilidad
-
-El robot **estáticamente estable** con menor número de ruedas es de 3. Necesitamos **al menos 3 ruedas** para mantenerlo en **posición estable**
 
 ## Configuración diferencial
 
