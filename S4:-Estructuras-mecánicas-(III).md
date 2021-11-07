@@ -55,6 +55,16 @@ Esta rueda típicamente se usa sin actuar sus grados de libertad, para tener un 
 
 ### Ruedas omnidireccionales
 
+Son como las ruedas estándares, pero tienen unos **rodillos locos** que hacen que la **fricción** en el sentido lateral sea muy bajo, por lo que se pueden **desplazar lateralmente** además de hacia adelante y atrás
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S04/rueda-omni-01.png)
+
+### Ruedas esféricas
+
+Se pueden mover también en ambas direcciones: adelante-atrás y adelante-atrás. No necesitan un eje para establecer la dirección de movimeinto (igual que las omnidireccionales). Pueden ser activas o pasivas, pero típicamente se usan **pasivas** para tener un tercer punto de apoyo
+
+
+
 ## TODO
 * Tipos de ruedas: Rueda estándar, Rueca loca, rueda omnidireccional
 * Configuraciones de robots con ruedas
