@@ -20,6 +20,7 @@
   * [Configuraciones de 2 ruedas](#configuraciones-de-2-ruedas)  
   * [Configuraciones de 3 ruedeas](#configuraciones-de-3-ruedas)  
   * [Configuraciones de 4 ruedas](#configuraciones-de-4-ruedas)  
+* [Configuración de tracción diferencial de 3 ruedas](#configuraci%C3%B3n-de-tracci%C3%B3n-diferencial-de-3-ruedas)  
 * [Tiempo de Proyecto](#tiempo-de-proyecto)
 * [¡A practicar!](#a-practicar)  
   * [Reto 1: Diseña tu pinza pasiva](#reto-1-dise%C3%B1a-tu-pinza-simple-pasiva)  
