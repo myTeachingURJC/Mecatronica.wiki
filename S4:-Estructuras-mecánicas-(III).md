@@ -94,6 +94,10 @@ Otra posibilidad sería usando una **rueda esférica activa**, en la que podemos
 
 ### Configuraciones de 2 ruedas
 
+Las configuraciones de 2 ruedas **NO son dinámicamente estables** [^1]. 
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S04/config-2-ruedas-01.png)
+
 ### Configuraciones de 3 ruedas
 
 ### Configuraciones de 4 ruedas
@@ -164,3 +168,5 @@ El robot **estáticamente estable** con menor número de ruedas es de 3. Necesit
 
 * [Universidad Rey Juan Carlos de Madrid](https://www.urjc.es/)
 * [Escuela Técnica Superior de Ingeniería de Telecomunicaciones (URJC)](https://www.urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones/content/etsit-escuela-tecnica-superior-de-ingenieria-de-telecomunicacion)
+
+[^1]: Si el centro de gravedad está situado por debajo del eje de las ruedas, entonces sí sería estáticamente estable
