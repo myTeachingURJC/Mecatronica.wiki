@@ -94,9 +94,11 @@ Otra posibilidad sería usando una **rueda esférica activa**, en la que podemos
 
 ### Configuraciones de 2 ruedas
 
-Las configuraciones de 2 ruedas **NO son dinámicamente estables** [^1]. 
+Las configuraciones de 2 ruedas **NO** son dinámicamente estables. Una muy típica es la usada en los Patines o bicis. La rueda trasera es la que realiza la **tracción** mientras que la rueda delantera es la de **dirección** 
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S04/config-2-ruedas-01.png)
+
+Otra configuración es utilizar dos ruedas motrices en paralelo. Variando las velocidades de estas ruedas logramos que el robot cambie su dirección. Este tipo de tracción se denomina **tracción diferencial**, y se utiliza muchísimo en robótica
 
 ### Configuraciones de 3 ruedas
 
