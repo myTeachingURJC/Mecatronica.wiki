@@ -32,7 +32,18 @@ Las **ruedas** se clasifican en **4 tipos** básicos
 
 ### Rueda estándar
 
+La rueda estándar tiene **dos grados** de libertad. Uno es el principal: La rotación alrededor de su eje de giro. El otro es **pivotaje** de la rueda sobre el **punto de contacto** con el suelo. Es el grado de libertad que **permite orientar la rueda** hacia otra **direccion** para que los vehículos puedan girar. Piensa en la rueda estándar como la rueda delantera de las bicicletas o patines: puede rodar, y la puedes cambiar de orientación con el manillar 
 
+Este es un dibujo **genérico** de una rueda estándar
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S04/rueda-estandar-01.png)
+
+La ruda está formada por **3 partes**:
+* **Chásis de la rued**: es toda la parte circular
+* **El eje de la rueda**: Eje que atraviesa el chásis, aldedor del cual la rueda rota
+* **Soporte del eje**: Pieza donde está situado el eje principal, y que lo mantiene en su sitio 
+
+Ambos grados de libertar pueden estar **actuados** o no, así como restringidos o no.
 
 ## TODO
 * Tipos de ruedas: Rueda estándar, Rueca loca, rueda omnidireccional
