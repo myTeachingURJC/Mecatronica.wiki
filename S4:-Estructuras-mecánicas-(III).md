@@ -137,6 +137,14 @@ En el caso extremo, cuando las **velocidades anguales son iguales** pero de **si
 
 Es la **diferencia de las velocidades** de las ruedas lo que **determina la trayectoria** que sigue el robot en un instante. Por eso se denominan **robots diferenciales**
 
+### Construcción de robots diferenciales
+
+La mayoría de **robots educativos** son de tipo diferencial porque son muy fáciles de construir y de controlar. Los elementos necesarios para su diseño y construcción son:
+
+* **Dos ruedas estándares motrices**, que van acopladas directamente a los motores
+* **Una rueda loca** o **esférica** pasiva, que sirve de punto de apoyo para mantener la estabilidad
+* **Un chásis**, donde se sitúan los dos motores,  la rueda loca, la electrónica y las baterías
+
 ## TODO
 
 * Actuadores
