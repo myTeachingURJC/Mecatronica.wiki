@@ -83,6 +83,14 @@ Según la **estabilidad** los robots los clasificamos en dos categorías:
 
 ### Configuraciones de 1 rueda
 
+Los robots con 1 rueda **NO son estáticamente estables**: si quitamos la alimentación, se caerán, ya que sólo tienen un punto de apoyo. Para lograr que no se caigan tienen que tener un sistema de contrl para guardar el equilibrio. Son **dinámicamente estables**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S04/config-1-rueda-01.png)
+
+Una configución posible sería utilizar una **rueda estándar motriz**, a la que se le añade un motor para convertirla también en rueda de dirección. Un motor hace que avance adelante/atrás, y el otro cambia la dirección de la rueda. Esto debe funcionar superpuesto al sistema de equilibrio
+
+Otra posibilidad sería usando una **rueda esférica activa**, en la que podemos establecer el movimiento adelante/atras, izquierda/derecha, así como cualquier de sus combinaciones para que se mueve en cualquier dirección. Esta configuración también es **dinámicamente estable**
+
 ### Configuraciones de 2 ruedas
 
 ### Configuraciones de 3 ruedas
