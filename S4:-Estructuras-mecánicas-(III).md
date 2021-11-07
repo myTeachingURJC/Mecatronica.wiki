@@ -28,7 +28,7 @@ TODO
 
 Las **ruedas** se clasifican en **4 tipos** básicos
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S04/ruedas-01.png)
 
 ### Rueda estándar
 
