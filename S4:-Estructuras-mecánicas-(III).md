@@ -77,13 +77,21 @@ Según la **estabilidad** los robots los clasificamos en dos categorías:
 
 * **Robots estáticamente estables**: Su **centro de gravedad** recae siempre dentro de la **proyección del polígono de apoyo** en el suelo, por lo que aunque no tengan alimentación no se caen. Estos robots son más sencillos de controlar
 
-* **Robots dinámicamente estables**: El **centro de gravedad** no está dentro de la proyección del polígono de apoyo, y por tanto hay que forzarlo aplicando fuerzas externas. Hay que utilizar un sistema de control para "guardar el equilibrio"
+* **Robots dinámicamente estables**: El **centro de gravedad** no está dentro de la proyección del polígono de apoyo, y por tanto hay que forzarlo aplicando **fuerzas externas**. Hay que utilizar un sistema de control para "guardar el equilibrio"
+
+### Configuraciones de 1 rueda
+
+### Configuraciones de 2 ruedas
+
+### Configuraciones de 3 ruedas
+
+### Configuraciones de 4 ruedas
+
+TODO
 
 Podemos tener robots con **1** y **2 ruedas**, pero son **dinámicamente estables**, por lo que hay que implementar un sistema de control adicional para garantizar la estabilidad
 
 El robot **estáticamente estable** con menor número de ruedas es de 3. Necesitamos **al menos 3 ruedas** para mantenerlo en **posición estable**
-
-### Robots con una rueda
 
 ## Configuración diferencial
 
