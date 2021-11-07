@@ -69,9 +69,25 @@ Se pueden mover también en ambas direcciones: adelante-atrás y adelante-atrás
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S04/rueda-esferica-01.png)
 
+## Configuraciones de robots con ruedas
+
+Para diseñar un robot móvil una primera decisión a tomer es el **número de ruedas** a usar y de **qué tipo**. Esto lo obtenemos según el tipo de **estabilidad** requerida, la **maniobrabilidad** y la **controlabilidad**
+
+Según la **estabilidad** los robots los clasificamos en dos categorías:
+
+* **Robots estáticamente estables**: Su **centro de gravedad** recae siempre dentro de la **proyección del polígono de apoyo** en el suelo, por lo que aunque no tengan alimentación no se caen. Estos robots son más sencillos de controlar
+
+* **Robots dinámicamente estables**: El **centro de gravedad** no está dentro de la proyección del polígono de apoyo, y por tanto hay que forzarlo aplicando fuerzas externas. Hay que utilizar un sistema de control para "guardar el equilibrio"
+
+Podemos tener robots con **1** y **2 ruedas**, pero son **dinámicamente estables**, por lo que hay que implementar un sistema de control adicional para garantizar la estabilidad
+
+El robot **estáticamente estable** con menor número de ruedas es de 3. Necesitamos **al menos 3 ruedas** para mantenerlo en **posición estable**
+
+### Robots con una rueda
+
+## Configuración diferencial
 
 ## TODO
-* Tipos de ruedas: Rueda estándar, Rueca loca, rueda omnidireccional
 * Configuraciones de robots con ruedas
   * Estaticamente estables:
     * Ruedas motrices y dirección: Coches
