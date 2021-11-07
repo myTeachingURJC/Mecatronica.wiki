@@ -201,5 +201,3 @@ En la parte trasera está atornillada la **rueda esférica**
 
 * [Universidad Rey Juan Carlos de Madrid](https://www.urjc.es/)
 * [Escuela Técnica Superior de Ingeniería de Telecomunicaciones (URJC)](https://www.urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones/content/etsit-escuela-tecnica-superior-de-ingenieria-de-telecomunicacion)
-
-[^1]: Si el centro de gravedad está situado por debajo del eje de las ruedas, entonces sí sería estáticamente estable
