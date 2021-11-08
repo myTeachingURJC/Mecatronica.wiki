@@ -308,8 +308,16 @@ Este es el circuito:
 TODO
 Si queremos generar, por ejemplo, una señal de refresco de 50Hz, ¿Cómo lo hacemos?
  
+## TODO
 
-## Señales PWM
+* Biestables T para tener CT del 50%
+* Generador de frecuencia variable. Ej: Del orden de los Hz. Ej2. Del orden de los Khz (notas musicales)
+
+* Sesión L8: Control digital de motores
+  * Señales PWM en LEDs
+  * Señales PWM en motores de CC
+  * Señales PWM en servos
+  * Motores Paso a paso
 
 ## ¡A practicar!
 
