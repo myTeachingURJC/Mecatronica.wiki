@@ -379,7 +379,7 @@ Para las pruebas utilizaremos un ciclo de trabajo del 50% y generaremos una nota
 
 Así, para generar una **nota de frecuencia Fn**, usaremos un **generador de frecuencia 2*Fn** y su salida la pasaremos por un **biestable T**, para obtener un tono de frecuencia 2*Fn/2 con ciclo de trabajo del 50%. Esa es la señal que luego enviamos al **zumbador**
 
-### Ejemplo 14: Señal de 440Hz audible (LA)
+### Ejemplo 14: Señal audible de 440Hz (LA)
 
 TODO 
 ## TODO
