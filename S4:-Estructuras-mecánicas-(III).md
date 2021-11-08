@@ -237,7 +237,12 @@ Puedes encontrar más diseños en la página índice de la [Biblioteca de piezas
 ![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/Tutorial-15/Evolution.jpg)   
 
 * [Escornabot](https://escornabot.com/es/index). Motores Paso a paso
+
+![](https://escornabot.com/img/home/escornabot.png)  
+
 * [Mclon](https://tecnoloxia.org/mclon/)  
+
+![](https://raw.githubusercontent.com/maynej/mClon-Stemfie/main/Imatges/mClon-Stemfie.png)
 
 
 ## ¡A Practicar!
