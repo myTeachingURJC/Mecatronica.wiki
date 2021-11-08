@@ -172,6 +172,22 @@ El chásis tiene **vaciados** y **taladros**, para acoplar los motores y la rued
 
 En la parte trasera está atornillada la **rueda esférica**
 
+#### Chásis en 3D
+
+Para acoplar de manera **más robusta** los motores o servos se utilizan **alojamientos específicos** en 3D, con la huella del componente
+
+Ej. Robot Beetle, Renacuajo, Miniskybot
+
+#### Servos como chásis
+
+Los **servos de rotación continua** nos permiten hacer **robots pequeños** y **muy compactos** por dos motivos:
+
+* Los servos son compactos y se acoplan muy bien al resto de elementos  
+* Los propios servos se pueden unir **formando ellos mismos el chásis**
+
+Esta es la estructura utilizada en los Robots Miniskybot 0.1 y Icebot 1.0
+
+
 ## TODO
 
 * Actuadores
