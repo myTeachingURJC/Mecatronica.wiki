@@ -313,25 +313,27 @@ Vemos que sí que hay señal de 50Hz (En realidad es de 20.002ms/49.995Hz, hay u
 
 Los biestables de tipo T (Toggle) **cambian su estado** con cada **evento recibido**. Tenemos de dos tipos:
 
+(Dibujo)  
+
 * **Biestables T del sistema**: Cambian con cada **ciclo del reloj del sistema** (son muy rápidos). En realidad se comportan como **contadores del sistema de 1 bit**. Su salida es el bit bajo del contador (sólo hay uno) y por tanto su frecuencia de salida es de Fsys/2, siendo Fsys la frecuencia del sistema
 
-Su funcionamiento se puede ver en el **Ejemplo 11**. Al conectarse a un LEDOscopio vemos el patrón característico: 010101... un ciclo apagado, uno encencido, uno apagado, uno encendido...
+Su funcionamiento se puede ver en el **Ejemplo 10**. Al conectarse a un LEDOscopio vemos el patrón característico: 010101... un ciclo apagado, uno encencido, uno apagado, uno encendido...
 
-* **Biestable T de eventos**: Cambian su valor cuando se recibe un **tic** (evento) por su entrada. Nos permiten usarlos a baja velocidad. El uso típico se muestra en el **Ejemplo 12**: Se cambia el estado del LED cada vez que se aprieta el pulsador
+* **Biestable T de eventos**: Cambian su valor cuando se recibe un **tic** (evento) por su entrada. Nos permiten usarlos a baja velocidad. El uso típico se muestra en el **Ejemplo 11**: Se cambia el estado del LED cada vez que se aprieta el pulsador
 
-### Ejemplo 11: Funcionamiento del Biestable T del sistema
-
-TODO
-
-### Ejemplo 12: Funcionamiento del biestable T de eventos
+### Ejemplo 10: Funcionamiento del Biestable T del sistema
 
 TODO
 
-### Ejemplo 11: Señal de 50Hz "visible" en el LED0
+### Ejemplo 11: Funcionamiento del biestable T de eventos
+
+TODO
+
+### Ejemplo 12: Señal de 50Hz "visible" en el LED0
 
 Para que nuestra señal de 50Hz la podamos ver en un LED hay que aumentar su anchura, para transmitir más potencia durante el ciclo. Una forma rápida de hacerlo es utilizando un **Biestable T** 
 
-### Ejemplo 10: Señal de 440Hz
+### Ejemplo 13: Señal de 440Hz
 
 TODO
 Si queremos generar, por ejemplo, una señal de refresco de 50Hz, ¿Cómo lo hacemos?
