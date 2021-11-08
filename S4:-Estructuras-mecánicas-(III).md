@@ -194,35 +194,45 @@ Esta es la estructura utilizada en los Robots Miniskybot 0.1 y Icebot 1.0
 
 #### Ruedas motrices
 
-TODO
+Una manera muy buena de construir las ruedas es mediante **Impresión 3D**. El diseño básico es un cilindro aplanado, en el que se hace un hueco para el alojamiento de la corona del servo, que se atornilla directamente. La rueda se encaja directamente en el eje del servo
 
+La parte del neumático se implementa con una **junta tórica** de goma. Se imprime la rueda y luego se coloca la junta, quedando una rueda muy compácta, barata y fácil de usar
 
-## TODO
+Esta es la rueda utilizada en el robot [Renacuajo](https://github.com/bq/printbots/tree/master/Renacuajo)
 
-* Actuadores
-  * Servos de rotación continua!!
-  * Motores con reductora
-  * Motores Paso a Paso
-* Robots diferenciales
-  * Servos: Propio chásis
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S04/diferencial-03.png)
 
-* Ejemplos de robots
-  * Icebot: robot mínimo. Diferencial + rueda local
-  * Miniskybot
-  * Tritt
-  * Skybot
-  * Escornabot
-  
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S04/diferencial-04.jpg)  
+
+Puedes encontrar más diseños en la página índice de la [Biblioteca de piezas para Printbots](http://www.iearobotics.com/wiki/index.php?title=Biblioteca_printbots)  
+
+### Ejemplos de Robots diferenciales
+
+* [Icebot](https://github.com/Obijuan/icebot/wiki). Printbot mínimo. Objetivo de diseño inicial: no usar tornillos para que sea fácil de montar para niños. Estructura super simplificada para entender los principios básicos de los robots diferenciales. Es el robot utilizado en 
+[Los tutoriales de FPGAs libres para Makers](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/VIDEO-15:-Servos-de-rotaci%C3%B3n-continua)  
+* [Miniskybot](http://www.iearobotics.com/wiki/index.php?title=Mini-Skybot). Primer Printbot del mundo. Fabricado con impresora 3D libre y que permitió su Telecopia
+* [Renacuajo](https://github.com/bq/printbots/tree/master/Renacuajo)  
+* [Beetle](https://github.com/bq/printbots/tree/master/Beetle)  
+* [Evolution](https://github.com/bq/printbots/tree/master/Evolution)  
+* [Escornabot](https://escornabot.com/es/index). Motores Paso a paso
+* [Mclon](https://tecnoloxia.org/mclon/)  
 
 ## ¡A Practicar!
 
 ### Reto 1: Diseña tu propia rueda para conectar a un servo
 
-
+* Diseña tu propia rueda para utilizarla con un servo de rotacion continua o algún motor en concreto
+* Guías de diseño:
+  * La rueda es un **Cuerpo**. Diséñala usando el banco de trabajo **Part design**
+  * Para generar el hueco para la junta tórica diseña un sketch con la sección de revolución de la rueda
+  * Al elemento base generado mediante revolución añade los vaciados, taladros y huecos necesarios
 
 ### Reto 2: Diseña tu chásis básico para un robot diferencial
 
-
+* Diseña tu propio chásis básico, para practicar
+* Guías de diseño:
+  * Empieza haciendo un **chásis plano**. Sobre ella sitúa los alojamientos para los motores y la rueda loca
+  * Si usas servos, crea algunas piezas de acople en L que vayan amarradas al propio chais y al servo
 
 # Autor
 
