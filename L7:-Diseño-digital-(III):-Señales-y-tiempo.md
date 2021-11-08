@@ -38,6 +38,7 @@
   * [Ciclo de trabajo del 50% con Biestables T](#ciclo-de-trabajo-del-50-con-biestables-t)  
     * [Ejemplo 12: Secuencia de 50Hz a la entrada de un Biestable T](#ejemplo-12-se%C3%B1al-de-50hz-a-la-entrada-de-un-biestable-t)  
     * [Ejemplo 13: Secuencia de 50Hz visible en el LED0](#ejemplo-13-se%C3%B1al-de-50hz-visible-en-el-led0)  
+* [Generando tonos audibles](#generando-tonos-audibles)  
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
 * [Conclusiones](#conclusiones)  
 * [Autores](#autores)
