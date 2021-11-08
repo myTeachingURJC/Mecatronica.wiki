@@ -26,7 +26,7 @@
 * [LEDoscopio](#ledoscopio)  
   * [Ejemplo 6: Midiendo el contador del sistema](#ejemplo-6-midiendo-el-contador-del-sistema)  
   * [Ejemplo 7: Midiendo varios canales](#ejemplo-7-midiendo-varios-canales)  
-* [Generador de frecuencia](#generador-de-frecuencia)    
+* [Generador de frecuencia fija](#generador-de-frecuencia-fija)    
   * [Señales normalizadas](#se%C3%B1ales-normalizadas)  
   * [Estructura del generador de frecuencia](#estructura-del-generador-de-frecuencia)  
   * [Cálculos a realizar](#c%C3%A1lculos-a-realizar)  
