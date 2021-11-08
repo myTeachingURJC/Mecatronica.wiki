@@ -331,7 +331,9 @@ Para comprobar el funcionamiento colocamos un **Biestable T del sistema** y lo c
 
 ### Ejemplo 11: Funcionamiento del biestable T de eventos
 
-TODO
+En este **circuito de ejemplo** conectamos el pulsador SW1 a un biestable T. Al apretar el pulsador se genera un evento (tic) que hace que el biestable T cambie de estado y lo haga a su vez el LED7 al que está conectado. La primera que lo apretamos se enciende el LED (y se mantiene encendido). La segunda vez lo apaga (y lo mantiene apagado). Este ciclo se repite
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L07/Biestable-T-03.png)
 
 ### Ejemplo 12: Señal de 50Hz "visible" en el LED0
 
