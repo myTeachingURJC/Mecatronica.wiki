@@ -359,20 +359,21 @@ El parpadeo es apreciable porque es de una señal menor a 50Hz
 
 #### Ejemplo 13: Señal de 50Hz "visible" en el LED0
 
-¿Y cómo podemos hacer para generar una señal de 50Hz (Y no 25HZ) que sea visible en los LEDS?. Basta con utilizar una **señal de entrada de 100Hz** y pasarla por un biestable T. Obtendremos una señal de 50Hz a la salida (100/2) con un ciclo de trabajo del 50%
+¿Y cómo podemos hacer para generar una señal de 50Hz (Y no 25HZ) que sea visible en los LEDS?. Basta con utilizar una **señal de entrada de 100Hz** y pasarla por un biestable T. Obtendremos una señal de 50Hz a la salida (100/2) con un **ciclo de trabajo** del **50%**
 
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L07/Biestable-T-06.png)
 
-(Circuito)
+Estas son las mediciones en el Analizador. Efectivamente ahora la señal ya cumple con los requisitos: Es de 50Hz y tiene un ciclo de trabajo alto. La señal la vemos en el LED7
 
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L07/Biestable-T-07.png)
+
+El LED7 sí que lo vemos, pero está todo el rato encendido. NO HAY PARPADEO. Es debido a que al ser una frecuencia de 50Hz, nuestro ojo no es capaz de percibirlo
 
 ### Ejemplo 13: Señal de 440Hz
 
-TODO
-Si queremos generar, por ejemplo, una señal de refresco de 50Hz, ¿Cómo lo hacemos?
- 
+TODO 
 ## TODO
 
-* Biestables T para tener CT del 50%
 * Generador de frecuencia variable. Ej: Del orden de los Hz. Ej2. Del orden de los Khz (notas musicales)
 
 * Sesión L8: Control digital de motores
