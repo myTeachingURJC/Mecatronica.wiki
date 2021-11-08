@@ -164,11 +164,11 @@ La mayoría de **robots educativos** son de tipo diferencial porque son muy fác
 
 #### Chásis plano
 
-En esta figura se muestra el ensamblaje y despiece de un robot diferencial genérico
+Un diseño muy sencillo es el de los robots diferenciales con **chásis plano**. Permite su construcción cortando el chasis directamente sobre el material: Madera, metacrilato o incluso cartón. El corte se puede hacer manualmente o con **cortadora láser**. También se fabrican muy bien con **impresoras 3D**
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S04/diferencial-02.png)
 
-El chásis es una pieza plana cortada, con vaciados y taladros. Al ser plana se puede fabricar por impresora 3D o mediante corte láser. Como los motores son cilíndricos, se han hecho **dos alojamientos rectangulares** para colocar los motores, que luego se fijan mediante **bridas**. Las ruedas se acoplan a los ejes de los motores por presión (aunque podría ser también con prisioneros)
+El chásis tiene **vaciados** y **taladros**, para acoplar los motores y la rueda loca.  En este ejemplo se han usado motores CC, que normalmente son cilíndricos. Se han hecho **dos alojamientos rectangulares** para colocar los motores, que luego se fijan mediante **bridas**. Las ruedas se acoplan a los ejes de los motores por presión (aunque podría ser también con prisioneros)
 
 En la parte trasera está atornillada la **rueda esférica**
 
