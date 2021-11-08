@@ -35,7 +35,7 @@
 
 ## Introducción
 
-TODO
+Dentro de los **robots móviles terrestres** distinguimos entre los **robots bioinspirados**, que utilizan efectores que emulan a los de los animales (Ej. Patas) y **Robots móviles con Ruedas**
 
 ## Tipos de ruedas
 
