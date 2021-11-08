@@ -367,9 +367,17 @@ Estas son las mediciones en el Analizador. Efectivamente ahora la señal ya cump
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L07/Biestable-T-07.png)
 
-El LED7 sí que lo vemos, pero está todo el rato encendido. NO HAY PARPADEO. Es debido a que al ser una frecuencia de 50Hz, nuestro ojo no es capaz de percibirlo
+El LED7 sí que lo vemos, pero está todo el rato encendido. NO HAY PARPADEO. Es debido a que al ser una frecuencia de 50Hz, nuestro ojo no es capaz de percibirlo. PERO sí que es una frecuencia AUDIBLE. Si conectamos un zumbador la escucharemos
 
-### Ejemplo 13: Señal de 440Hz
+## Generando tonos audibles
+
+Los **tonos audibles** están en el **rango de frecuencias 20Hz-20Khz**. Para poder escucharlo en un zumbador hay que generar la frecuencia correspondiente con un **ciclo de trabajo suficientemente alto** como para que se transita la potencia necesaria para escucharlo. Si lo conectamos directamente a las señales de tics, no se escuchará nada, aunque la frecuencia sea audible
+
+Para las pruebas utilizaremos un ciclo de trabajo del 50% y generaremos una nota con el doble de frecuencia, para que al atravesar el Biestable T se divida y se obtenga la frecuencia correcta
+
+Así, para generar una **nota de frecuencia Fn**, usaremos un **generador de frecuencia 2*Fn** y su salida la pasaremos por un **biestable T**, para obtener un tono de frecuencia 2*Fn/2 con ciclo de trabajo del 50%. Esa es la señal que luego enviamos al **zumbador**
+
+### Ejemplo 14: Señal de 440Hz audible (LA)
 
 TODO 
 ## TODO
