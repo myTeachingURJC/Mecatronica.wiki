@@ -356,7 +356,7 @@ Este es el resultado que obtenemos en el analizador. Vemos la señal de 50Hz, co
 
 El parpadeo es apreciable porque es de una señal menor a 50Hz
 
-### Ejemplo 12: Señal de 50Hz "visible" en el LED0
+#### Ejemplo 13: Señal de 50Hz "visible" en el LED0
 
 ¿Y cómo podemos hacer para generar una señal de 50Hz (Y no 25HZ) que sea visible en los LEDS?. Basta con utilizar una **señal de entrada de 100Hz** y pasarla por un biestable T. Obtendremos una señal de 50Hz a la salida (100/2) con un ciclo de trabajo del 50%
 
