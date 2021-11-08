@@ -33,6 +33,7 @@
   * [Ejemplo 8: Señal de 3Mhz](#ejemplo-8-se%C3%B1al-de-3mhz)  
   * [Ejemplo 9: Señal de 50Hz](#ejemplo-9-se%C3%B1al-de-50hz)  
 * [Biestables T](#biestables-t)  
+  * [Ejemplo 10: Funcionamiento del Biestable T del sistema](#ejemplo-10-funcionamiento-del-biestable-t-del-sistema)  
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
 * [Conclusiones](#conclusiones)  
 * [Autores](#autores)
