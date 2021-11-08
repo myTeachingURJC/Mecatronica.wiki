@@ -297,15 +297,39 @@ import math
 math.ceil(math.log2(239999))
 ```
 
-Para nuestro circuito necesitamos un **contador del sistema** de **18 bits** inicializado con un **valor máximo** de **239999**
+Para nuestro circuito necesitamos un **contador del sistema** de al menos **18 bits** inicializado con un **valor máximo** de **239999**. En nuestro circuito hemos usado uno de 20 bits (Tiene que tener 18 ó más bits)
 
 Este es el circuito:
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L07/signal-05.png)
 
-Para comprobar su funcionamiento utilizamos un **analizador lógico externo**:
+Al probarlo vemos que **NO SE ENCIENDE EL LED0**. Tal vez esté mal el circuito.... Lo medimos con el **Analizador Lógico** externo:
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L07/signal-06.png)
+
+Vemos que sí que hay señal de 50Hz (En realidad es de 20.002ms/49.995Hz, hay un error de 2ns. Es un error del 0.002%). También vemos que la señal **apenas** se ve. ¡Claro!. Es una **señal de tics**. La **anchura del pulso** es de **1 ciclo**. NO le estamos comunicando sufiente energía para encender el LED. 
+
+### Biestables T
+
+Los biestables de tipo T (Toggle) **cambian su estado** con cada **evento recibido**. Tenemos de dos tipos:
+
+* **Biestables T del sistema**: Cambian con cada **ciclo del reloj del sistema** (son muy rápidos). En realidad se comportan como **contadores del sistema de 1 bit**. Su salida es el bit bajo del contador (sólo hay uno) y por tanto su frecuencia de salida es de Fsys/2, siendo Fsys la frecuencia del sistema
+
+Su funcionamiento se puede ver en el **Ejemplo 11**. Al conectarse a un LEDOscopio vemos el patrón característico: 010101... un ciclo apagado, uno encencido, uno apagado, uno encendido...
+
+* **Biestable T de eventos**: Cambian su valor cuando se recibe un **tic** (evento) por su entrada. Nos permiten usarlos a baja velocidad. El uso típico se muestra en el **Ejemplo 12**: Se cambia el estado del LED cada vez que se aprieta el pulsador
+
+### Ejemplo 11: Funcionamiento del Biestable T del sistema
+
+TODO
+
+### Ejemplo 12: Funcionamiento del biestable T de eventos
+
+TODO
+
+### Ejemplo 11: Señal de 50Hz "visible" en el LED0
+
+Para que nuestra señal de 50Hz la podamos ver en un LED hay que aumentar su anchura, para transmitir más potencia durante el ciclo. Una forma rápida de hacerlo es utilizando un **Biestable T** 
 
 ### Ejemplo 10: Señal de 440Hz
 
