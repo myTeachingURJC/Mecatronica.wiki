@@ -209,9 +209,20 @@ Puedes encontrar más diseños en la página índice de la [Biblioteca de piezas
 
 ### Ejemplos de Robots diferenciales
 
+* [Microbot Tritt](http://www.iearobotics.com/proyectos/tritt/tritt.html) (Año 1996). Uno de los primeros robots móviles educativos en España. Servos trucados
+
+![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/Tutorial-15/tritt.jpg)
+
+* [Skybot](http://www.iearobotics.com/wiki/index.php?title=Skybot) (2004). Piezas cortadas por láser. **Servos Trucados**
+
+![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/Tutorial-15/Skybot-v1.0-foto1.jpg)
+
+* [Miniskybot](http://www.iearobotics.com/wiki/index.php?title=Mini-Skybot)) (2010). El primer **printbot** móvil (Robot imprimible) del mundo. Fabricado con impresora 3D libre y que permitió su Telecopia. Servos Trucados
+
+![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/Tutorial-15/Miniskybot-v1.0-red-r1.jpg)
+
 * [Icebot](https://github.com/Obijuan/icebot/wiki). Printbot mínimo. Objetivo de diseño inicial: no usar tornillos para que sea fácil de montar para niños. Estructura super simplificada para entender los principios básicos de los robots diferenciales. Es el robot utilizado en 
 [Los tutoriales de FPGAs libres para Makers](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/VIDEO-15:-Servos-de-rotaci%C3%B3n-continua)  
-* [Miniskybot](http://www.iearobotics.com/wiki/index.php?title=Mini-Skybot). Primer Printbot del mundo. Fabricado con impresora 3D libre y que permitió su Telecopia
 * [Renacuajo](https://github.com/bq/printbots/tree/master/Renacuajo)  
 * [Beetle](https://github.com/bq/printbots/tree/master/Beetle)  
 * [Evolution](https://github.com/bq/printbots/tree/master/Evolution)  
