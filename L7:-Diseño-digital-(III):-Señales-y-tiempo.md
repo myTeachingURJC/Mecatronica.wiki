@@ -303,6 +303,10 @@ Este es el circuito:
 
 (Dibujo)
 
+Para comprobar su funcionamiento utilizamos un **analizador lógico externo**:
+
+(Dibujo)
+
 ### Ejemplo 10: Señal de 440Hz
 
 TODO
