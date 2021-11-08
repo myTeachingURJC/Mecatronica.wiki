@@ -5,7 +5,9 @@
 * **Tiempo**: 2h 
 * **Fecha**: Lunes, 08 de Noviembre de 2021
 * **Objetivos de la sesión**:
-  * TODO
+  * Entender el funcionamiento de las 4 ruedas básicas
+  * Estudiar el movimiento de los robots de tipo diferencial
+  * Consteucción de robots diferenciales de 3 ruedas
 
 ## Contenido
 
