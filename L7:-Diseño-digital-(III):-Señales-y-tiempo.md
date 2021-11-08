@@ -314,7 +314,7 @@ Vemos que sí que hay señal de 50Hz (En realidad es de 20.002ms/49.995Hz, hay u
 
 Los biestables de tipo T (Toggle), también llamados, **biestables de cambio**,  **cambian su estado** con cada **evento recibido**. Tenemos de dos tipos:
 
-(Dibujo)  
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L07/Biestable-T-01.png)
 
 * **Biestables T del sistema**: Cambian con cada **ciclo del reloj del sistema** (son muy rápidos). En realidad se comportan como **contadores del sistema de 1 bit**. Su salida es el bit bajo del contador (sólo hay uno) y por tanto su frecuencia de salida es de Fsys/2, siendo Fsys la frecuencia del sistema
 
