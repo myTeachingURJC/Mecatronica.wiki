@@ -187,6 +187,10 @@ Los **servos de rotación continua** nos permiten hacer **robots pequeños** y *
 
 Esta es la estructura utilizada en los Robots Miniskybot 0.1 y Icebot 1.0
 
+#### Ruedas motrices
+
+TODO
+
 
 ## TODO
 
