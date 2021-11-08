@@ -337,9 +337,31 @@ En este **circuito de ejemplo** conectamos el pulsador SW1 a un biestable T. Al 
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L07/Biestable-T-03.png)
 
+### Ciclo de trabajo del 50% con Biestables T
+
+El **biestable T es un divisor de frecuencia**, o lo que es lo mismo, un **multiplicador** del periodo por 2. Como cambia de estado con cada tic, lo podemos usar para generar una señal de frecuencia mitad PERO con pulsos más grandes. En concreto con **pulsos del 50%**: la mitad de periodo está la señal a 0 y la otra mitad está a 1
+
+Si por su entrada introducimos una señal de frecuencia 50Hz (cuyos pulsos son de 1 ciclo), por la salida obtenemos una **señal CUADRADA** de 25Hz. Esta señal, al tener un ciclo de trabajo del 50%, tiene suficiente energía para verse en los LEDs. Esto se muestra en el ejemplo 12
+
+#### Ejemplo 12: Señal de 50Hz a la entrada de un biestable T
+
+En este circuito usamos el **generador de 50Hz del ejemplo 9** para introducirlo por un **Biestable T** y medir su señal de salida. Por un lado se envía al LED7 para comprobar si se ve o no, y por otro lado se lleva al analizador. La señal de 50Hz se lleva al canal 0 (C0) del analizador, y la salida al canal 1 (C1)
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L07/Biestable-T-04.png)
+ 
+Este es el resultado que obtenemos en el analizador. Vemos la señal de 50Hz, con pulsos de 1 ciclo y cómo a la salida se obteiene la señal de 25Hz pero con pulsos de 20ms. Estos pulsos tiene mucha energía, por lo que vemos el LED7 parpadeando muy rápido
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L07/Biestable-T-05.png)
+
+El parpadeo es apreciable porque es de una señal menor a 50Hz
+
 ### Ejemplo 12: Señal de 50Hz "visible" en el LED0
 
-Para que nuestra señal de 50Hz la podamos ver en un LED hay que aumentar su anchura, para transmitir más potencia durante el ciclo. Una forma rápida de hacerlo es utilizando un **Biestable T** 
+¿Y cómo podemos hacer para generar una señal de 50Hz (Y no 25HZ) que sea visible en los LEDS?. Basta con utilizar una **señal de entrada de 100Hz** y pasarla por un biestable T. Obtendremos una señal de 50Hz a la salida (100/2) con un ciclo de trabajo del 50%
+
+
+(Circuito)
+
 
 ### Ejemplo 13: Señal de 440Hz
 
