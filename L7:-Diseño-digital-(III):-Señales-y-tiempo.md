@@ -35,6 +35,7 @@
 * [Biestables T](#biestables-t)  
   * [Ejemplo 10: Funcionamiento del Biestable T del sistema](#ejemplo-10-funcionamiento-del-biestable-t-del-sistema)  
   * [Ejemplo 11: Funcionamiento del biestable T de eventos](#ejemplo-11-funcionamiento-del-biestable-t-de-eventos)  
+  * [Ejemplo 12: Secuencia de 50Hz visible en el LED0](#ejemplo-12-se%C3%B1al-de-50hz-visible-en-el-led0)  
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
 * [Conclusiones](#conclusiones)  
 * [Autores](#autores)
