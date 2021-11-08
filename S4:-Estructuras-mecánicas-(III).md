@@ -37,9 +37,15 @@
 
 Dentro de los **robots móviles terrestres** distinguimos entre los **robots bioinspirados**, que utilizan efectores que emulan a los de los animales (Ej. Patas) y **Robots móviles con Ruedas**
 
+Las ruedas son un invento humano y NO se encuentran en la naturaleza. Ofrecen un **rendimiento altísimo** cuando el terreno es **plano** y **duro**. Por eso utilizamos **carreteras** asfaltadas para los coches y **railes** para los trenes
+
+Las ruedas se usan en prácticamente todos los robots que tienen que realizar sus funciones en **interiores** (Casas, hospitales, museos...)
+
+En esta sesión estudiaremos las **ruedas** y las **configuraciones** típicas que se suelen usar. Nos centraremos específicamente en los **robots diferenciles**, por su **fácil construcción** y **gran maniobrabilidad**
+
 ## Tipos de ruedas
 
-Las **ruedas** se clasifican en **4 tipos** básicos
+Las **ruedas** se clasifican en **4 tipos** principales
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S04/ruedas-01.png)
 
