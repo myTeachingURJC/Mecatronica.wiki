@@ -154,6 +154,16 @@ La mayoría de **robots educativos** son de tipo diferencial porque son muy fác
 * **Una rueda loca** o **esférica** pasiva, que sirve de punto de apoyo para mantener la estabilidad
 * **Un chásis**, donde se sitúan los dos motores,  la rueda loca, la electrónica y las baterías
 
+#### Motores
+
+* **Servos de Rotación continua**. Muy compactos, fáciles de montar en el chásis y de acoplar a las ruedas. Control por velocidad (PWM específico del servo)
+
+* **Motores paso a paso**. Control por posición. Permiten un control muy fino de la posición y orientación del robot, usando controladores sencillos en bucle abierto
+
+* **Motores de CC con Reductora**. Control por velocidad (PWM)
+
+#### Chásis plano
+
 En esta figura se muestra el ensamblaje y despiece de un robot diferencial genérico
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S04/diferencial-02.png)
