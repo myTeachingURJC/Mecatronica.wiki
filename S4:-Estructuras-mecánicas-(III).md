@@ -27,6 +27,7 @@
     * [Motores](#motores)  
     * [Chásis plano](#ch%C3%A1sis-plano)  
     * [Chásis en 3D](#ch%C3%A1sis-en-3d)  
+    * [Servos como chásis](#servos-como-ch%C3%A1sis)  
 * [Tiempo de Proyecto](#tiempo-de-proyecto)
 * [¡A practicar!](#a-practicar)  
   * [Reto 1: Diseña tu pinza pasiva](#reto-1-dise%C3%B1a-tu-pinza-simple-pasiva)  
