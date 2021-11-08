@@ -325,6 +325,8 @@ Su funcionamiento se puede ver en el **Ejemplo 10**. Al conectarse a un LEDOscop
 
 ### Ejemplo 10: Funcionamiento del Biestable T del sistema
 
+Para comprobar el funcionamiento colocamos un **Biestable T del sistema** y lo conectamos a un **LEDOscopio**. En los LEDs veremos la secuencia característica: 01010101...
+
 TODO
 
 ### Ejemplo 11: Funcionamiento del biestable T de eventos
