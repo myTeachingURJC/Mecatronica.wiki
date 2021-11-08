@@ -307,11 +307,11 @@ Al probarlo vemos que **NO SE ENCIENDE EL LED0**. Tal vez esté mal el circuito.
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L07/signal-06.png)
 
-Vemos que sí que hay señal de 50Hz (En realidad es de 20.002ms/49.995Hz, hay un error de 2ns. Es un error del 0.002%). También vemos que la señal **apenas** se ve. ¡Claro!. Es una **señal de tics**. La **anchura del pulso** es de **1 ciclo**. NO le estamos comunicando sufiente energía para encender el LED. 
+Vemos que sí que hay señal de 50Hz (En realidad es de 20.002ms/49.995Hz, hay un error de 2ns. Es un error del 0.002%). También vemos que la señal **apenas** se ve. ¡Claro!. Es una **señal de tics**. La **anchura del pulso** es de **1 ciclo**. NO le estamos comunicando sufiente energía para encender el LED. Esto lo solucionamos utilizando **Biestables T** (De cambio)
 
-### Biestables T
+## Biestables T
 
-Los biestables de tipo T (Toggle) **cambian su estado** con cada **evento recibido**. Tenemos de dos tipos:
+Los biestables de tipo T (Toggle), también llamados, **biestables de cambio**,  **cambian su estado** con cada **evento recibido**. Tenemos de dos tipos:
 
 (Dibujo)  
 
