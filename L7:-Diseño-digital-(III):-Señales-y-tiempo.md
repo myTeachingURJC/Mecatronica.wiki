@@ -381,7 +381,12 @@ Así, para generar una **nota de frecuencia Fn**, usaremos un **generador de fre
 
 ### Ejemplo 14: Señal audible de 440Hz (LA)
 
-TODO 
+Es el mismo circuito de los circuitos anteriores, pero con los cálculos rehechos para obtener la señal de 440Hz. Hay que conectar un **zumbador** (o altavoz) al **pin D0**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L07/Biestable-T-08.png)
+
+## Generadores de frecuencia variable
+
 ## TODO
 
 * Generador de frecuencia variable. Ej: Del orden de los Hz. Ej2. Del orden de los Khz (notas musicales)
