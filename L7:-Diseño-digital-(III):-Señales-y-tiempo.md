@@ -220,7 +220,7 @@ En los LEDs vemos las 4 señales
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L07/syscounter-11.png)
 
-## Generador de frecuencia
+## Generador de frecuencia fija
 
 Para controlar nuestros circuitos es fundamental tener componentes que nos permitan obtener una **señal digital de una frecuencia determinada**. Los denominamos **generadores de frecuencia**. Algunas de las aplicaciones son:
 
