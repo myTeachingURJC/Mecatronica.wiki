@@ -40,6 +40,7 @@
     * [Ejemplo 13: Secuencia de 50Hz visible en el LED0](#ejemplo-13-se%C3%B1al-de-50hz-visible-en-el-led0)  
 * [Generando tonos audibles](#generando-tonos-audibles)  
    * [Ejemplo 14: Señal audible de 440Hz (LA)](#ejemplo-14-se%C3%B1al-audible-de-440hz-la)  
+* [Geeradores de frecuencia variable](#generadores-de-frecuencia-variable)  
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
 * [Conclusiones](#conclusiones)  
 * [Autores](#autores)
