@@ -224,10 +224,18 @@ Puedes encontrar más diseños en la página índice de la [Biblioteca de piezas
 * [Icebot](https://github.com/Obijuan/icebot/wiki). Printbot mínimo. Objetivo de diseño inicial: no usar tornillos para que sea fácil de montar para niños. Estructura super simplificada para entender los principios básicos de los robots diferenciales. Es el robot utilizado en 
 [Los tutoriales de FPGAs libres para Makers](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/VIDEO-15:-Servos-de-rotaci%C3%B3n-continua)  
 * [Renacuajo](https://github.com/bq/printbots/tree/master/Renacuajo)  
+![](![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/Tutorial-15/renacuajo-0.png) )
+
 * [Beetle](https://github.com/bq/printbots/tree/master/Beetle)  
+![](![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/Tutorial-15/beetle-image-1-v1_2.png))
+
 * [Evolution](https://github.com/bq/printbots/tree/master/Evolution)  
 * [Escornabot](https://escornabot.com/es/index). Motores Paso a paso
 * [Mclon](https://tecnoloxia.org/mclon/)  
+
+|   |  | 
+|---|----|
+| **Beetle**  | **Renacuajo**   |
 
 ## ¡A Practicar!
 
