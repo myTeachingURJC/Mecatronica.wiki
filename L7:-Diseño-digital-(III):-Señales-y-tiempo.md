@@ -388,15 +388,21 @@ Es el mismo circuito de los circuitos anteriores, pero con los cálculos rehecho
 
 ## Generadores de frecuencia variable
 
+Ya sabemos cómo generar señales con un periodo determinado, calculado en **ciclos del sistema**. No hay más que utilizar un **contador del sistema módulo M** e introducir por su entrada el número que nos determina por cuánto hay que dividir el reloj del sistema, como hemos hecho en los apartados anteriores
+
+Por tanto, para tener un generador capaz de sacar **varias frecuencias** a su salida, sólo hay que tener **precalculados** estos valores de los divisores e introducirlos por la entrada **max** del contador
+
+## Ejemplo 15: Contador a dos frecuencias
+
+En este ejemplo se tiene un contador que funciona a dos velocidades diferentes (dos frecuencias) precalculadas a priori. Se **conmuta** entre ellas apretando el **pulsador SW1**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L07/gen_variable-01.png)
+
+## Usando tablas para almacenar los divisores
+
 ## TODO
 
 * Generador de frecuencia variable. Ej: Del orden de los Hz. Ej2. Del orden de los Khz (notas musicales)
-
-* Sesión L8: Control digital de motores
-  * Señales PWM en LEDs
-  * Señales PWM en motores de CC
-  * Señales PWM en servos
-  * Motores Paso a paso
 
 ## ¡A practicar!
 
