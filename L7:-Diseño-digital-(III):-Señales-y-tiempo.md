@@ -406,11 +406,7 @@ Si se necesitan utilizar más frecuencias, es más cómodo colocar los valores d
 
 En este ejemplo se utilizan 8 frecuencias: desde 1 hasta 8Hz. Los valores de los divisores se han precalculado y están guardados en la tabla. Con el pulsador seleccionamos la siguiente frecuencia
 
-
-
-## TODO
-
-* Generador de frecuencia variable. Ej: Del orden de los Hz. Ej2. Del orden de los Khz (notas musicales)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L07/gen_variable-02.png)
 
 ## ¡A practicar!
 
