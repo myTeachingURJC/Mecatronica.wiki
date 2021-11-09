@@ -20,6 +20,11 @@
 
 TODO
 
+* Señales PWM en LEDs
+* Señales PWM en motores de CC
+* Señales PWM en servos
+* Motores Paso a paso
+
 ## ¡A practicar!
 
 ### Reto 1: Generar notas musicales
