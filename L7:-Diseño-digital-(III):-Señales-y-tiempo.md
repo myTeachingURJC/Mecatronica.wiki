@@ -420,17 +420,6 @@ Haz los cálculos necesarios para implementar 8 generadores de las frecuencias c
 
 Pista: Pon los 4 generadores en paralelo y usa un multiplexor de 4 a 1 para seleccionar entre ellos
 
-## Resumen de tareas a realizar
-
-TODO
-
-## Conclusiones
-
-
-## Conclusiones
-
-TODO
-
 # Autores
 
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
