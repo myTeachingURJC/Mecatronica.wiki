@@ -400,7 +400,7 @@ En este ejemplo se tiene un contador que funciona a dos velocidades diferentes (
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L07/gen_variable-01.png)
 
-### Ejempl 16: Usando tablas para almacenar los divisores
+### Ejemplo 16: Usando tablas para almacenar los divisores
 
 Si se necesitan utilizar más frecuencias, es más cómodo colocar los valores de los divisores en una tabla. Usamos un contador para indicar la fila de la tabla que contiene el divisor a usar
 
