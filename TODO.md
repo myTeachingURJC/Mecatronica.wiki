@@ -41,6 +41,16 @@ https://www.thingiverse.com/thing:248009
 
 ## Nivel de CPU: Riscv en la FPGA
 
+## Otros
+* Lunes 15-Nov: Pulsadores/Sensores
+* Martes: 16 Motores paso a paso. Ventilador. ¿Comportamientos hardware?
+
+* Comunicaciones serie
+* Comunicaciones SPI con Arduino
+* Osciladores?
+* RISC-V
+
+
 ## URLS
 * My 3D parts: https://github.com/Obijuan/3D-parts/wiki
 
