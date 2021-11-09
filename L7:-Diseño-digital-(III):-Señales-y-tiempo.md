@@ -44,6 +44,8 @@
   * [Ejemplo 15: Contador a dos frecuencias](#ejemplo-15-contador-a-dos-frecuencias)  
   * [Ejemplo 16: Usando tablas para almacenar los divisores](#ejemplo-16-usando-tablas-para-almacenar-los-divisores)  
 * [¡A practicar!](#a-practicar)   
+  * [Reto 1: Generar notas musicales](#reto-1-generar-notas-musicales)  
+
 * [Conclusiones](#conclusiones)  
 * [Autores](#autores)
 * [Licencia](#licencia)
