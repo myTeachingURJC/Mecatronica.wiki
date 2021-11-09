@@ -42,7 +42,7 @@
    * [Ejemplo 14: Señal audible de 440Hz (LA)](#ejemplo-14-se%C3%B1al-audible-de-440hz-la)  
 * [Geeradores de frecuencia variable](#generadores-de-frecuencia-variable)  
   * [Ejemplo 15: Contador a dos frecuencias](#ejemplo-15-contador-a-dos-frecuencias)  
-  * [Usando tablas para almacenar los divisores](#usando-tablas-para-almacenar-los-divisores)
+  * [Ejemplo 16: Usando tablas para almacenar los divisores](#ejemplo-16-usando-tablas-para-almacenar-los-divisores)  
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
 * [Conclusiones](#conclusiones)  
 * [Autores](#autores)
