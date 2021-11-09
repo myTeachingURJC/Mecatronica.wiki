@@ -43,6 +43,13 @@ Esto es lo que obtenemos en el **analizador lógico**
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L08/pwm-02.png)
 
+### Ejemplo 2: LEDs dos intensidades
+
+### Ejemplo 3: LEDs a 8 intensidades con tabla
+
+## Control de Servos
+
+* Servo a dos posiciones
 
 
 TODO
