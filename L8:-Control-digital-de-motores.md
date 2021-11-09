@@ -41,7 +41,7 @@ Se genera una señal PWM de 50Hz y ciclo de trabajo del 10%. La señal se envía
 
 Esto es lo que obtenemos en el **analizador lógico**
 
-![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L08/pwm-01.png)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L08/pwm-02.png)
 
 
 
