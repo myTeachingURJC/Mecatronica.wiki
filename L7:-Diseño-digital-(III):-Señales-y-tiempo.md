@@ -43,7 +43,7 @@
 * [Geeradores de frecuencia variable](#generadores-de-frecuencia-variable)  
   * [Ejemplo 15: Contador a dos frecuencias](#ejemplo-15-contador-a-dos-frecuencias)  
   * [Ejemplo 16: Usando tablas para almacenar los divisores](#ejemplo-16-usando-tablas-para-almacenar-los-divisores)  
-* [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
+* [¡A practicar!](#a-practicar)   
 * [Conclusiones](#conclusiones)  
 * [Autores](#autores)
 * [Licencia](#licencia)
