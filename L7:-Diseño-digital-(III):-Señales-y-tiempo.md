@@ -45,7 +45,7 @@
   * [Ejemplo 16: Usando tablas para almacenar los divisores](#ejemplo-16-usando-tablas-para-almacenar-los-divisores)  
 * [¡A practicar!](#a-practicar)   
   * [Reto 1: Generar notas musicales](#reto-1-generar-notas-musicales)  
-
+  * [Reto 2: Tocar la escala musical](#reto-2-tocar-la-escala-musical)  
 * [Conclusiones](#conclusiones)  
 * [Autores](#autores)
 * [Licencia](#licencia)
