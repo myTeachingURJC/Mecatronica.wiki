@@ -28,7 +28,24 @@ Por ejemplo, si queremos controlar la **intensidad de luz** emitida por un LED, 
 
 ## Generador de señales PWM
 
+La **estructura general** de un generador de señales PWM está compuesta por dos elementos:
 
+* **Contador del sistema Módulo M**: El parámetro M determina la frecuencia de la señal pwm
+* **Un comparador**: Genera la señal binaria de salida comparando el **valor de la anchura** que queremos para el pulso (en ciclos) con el valor actual del contador
+
+### Ejemplo 1: Señal PWM de 50Hz y ciclo del 10%
+
+Se genera una señal PWM de 50Hz y ciclo de trabajo del 10%. La señal se envía al LED0 y se lleva también al analizador lógico para comprobar su funcionamiento
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L08/pwm-01.png)
+
+Esto es lo que obtenemos en el **analizador lógico**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L08/pwm-01.png)
+
+
+
+TODO
 * Señales PWM en LEDs
 * Señales PWM en motores de CC
 * Señales PWM en servos
