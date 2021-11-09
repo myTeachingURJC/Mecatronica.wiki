@@ -392,13 +392,13 @@ Ya sabemos cómo generar señales con un periodo determinado, calculado en **cic
 
 Por tanto, para tener un generador capaz de sacar **varias frecuencias** a su salida, sólo hay que tener **precalculados** estos valores de los divisores e introducirlos por la entrada **max** del contador
 
-## Ejemplo 15: Contador a dos frecuencias
+### Ejemplo 15: Contador a dos frecuencias
 
 En este ejemplo se tiene un contador que funciona a dos velocidades diferentes (dos frecuencias) precalculadas a priori. Se **conmuta** entre ellas apretando el **pulsador SW1**
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L07/gen_variable-01.png)
 
-## Usando tablas para almacenar los divisores
+### Usando tablas para almacenar los divisores
 
 ## TODO
 
