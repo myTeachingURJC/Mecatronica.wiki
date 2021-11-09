@@ -416,7 +416,7 @@ En este ejemplo se utilizan 8 frecuencias: desde 1 hasta 8Hz. Los valores de los
 
 Haz los cálculos necesarios para implementar 8 generadores de las frecuencias correspondientes a las notas do-re-mi-fa. Prueba los generadores de manera independiente
 
-### Reto 2: Tocas la escala musical
+### Reto 2: Tocar la escala musical
 
 ¿Serías capaz de hacer un circuito que toque las 4 notas musicales anteriores una a continuación de la otra? Cada nota debe durar 1 segundo y luego pasar a la siguiente.
 
