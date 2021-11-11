@@ -3,11 +3,9 @@
 # Sesión 4: Estructuras mecánicas (III)
 
 * **Tiempo**: 2h 
-* **Fecha**: Lunes, 08 de Noviembre de 2021
+* **Fecha**: Lunes, 15 de Noviembre de 2021
 * **Objetivos de la sesión**:
-  * Entender el funcionamiento de las 4 ruedas básicas
-  * Estudiar el movimiento de los robots de tipo diferencial
-  * Consteucción de robots diferenciales de 3 ruedas
+  * TODO
 
 ## Contenido
 
@@ -45,7 +43,7 @@ TODO
 
 # Créditos
 
-* [Rueda omnidireccional](https://github.com/gsegura96/FreeCAD-Omniwheel) en Freecad. Por Gustavo Segura
+
 
 # Enlaces
 
