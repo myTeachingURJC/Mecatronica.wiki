@@ -65,6 +65,7 @@ Para que nuestro viaje sea más **concreto**, utilizaremos como ejemplo un senso
 
 # Enlaces
 
+* [FPGAs Libres. Cuaderno técnico 10: Entradas y pulsadores](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.10:-Entradas-y-pulsadores)
 * [Biblioteca PrintBots](http://www.iearobotics.com/wiki/index.php?title=Biblioteca_printbots)  
 * [Universidad Rey Juan Carlos de Madrid](https://www.urjc.es/)
 * [Escuela Técnica Superior de Ingeniería de Telecomunicaciones (URJC)](https://www.urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones/content/etsit-escuela-tecnica-superior-de-ingenieria-de-telecomunicacion)
