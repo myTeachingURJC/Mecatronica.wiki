@@ -43,7 +43,16 @@ Para que nuestro viaje sea más **concreto**, utilizaremos como ejemplo un senso
 
 ## Ejemplos de sensores binarios
 
+Algunos **ejemplos de sensores binarios** son:
 
+### Pulsadores
+
+* **Estado**: Pulsado/no pulsado
+* **Principio de funcionamiento**: Contacto entre dos partes conductoras (metales). Los electrones pasan de una parte a otra cuando se aplica un campo eléctrico, si las partes están en conexión. Es un sensor **mecánico**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S05/sensores-01.png)
+
+Este principio de funcionamiento se utiliza en muchos otros sensores binarios
 
 
 
