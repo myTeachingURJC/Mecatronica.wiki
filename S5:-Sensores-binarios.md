@@ -66,9 +66,9 @@ Hay varios **tipos de interruptores** según las posiciones estables que tienen 
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S05/sensores-02.png)
 
+La forma y tamaño de los interruptores varía mucho. En esta foto se muestran 3 tipos diferentes de **micro-interruptores**
 
-
-TODO
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S05/interruptor-6.png)
 
 ## Etapas de procesamiento
 
