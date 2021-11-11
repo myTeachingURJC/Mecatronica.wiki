@@ -41,6 +41,10 @@ Para que nuestro viaje sea más **concreto**, utilizaremos como ejemplo un senso
 
 ## Etapas de procesamiento
 
+En esta **animación** se muestra el **funcionamiento** simplificado del **sensor binario** que usaremos de ejemplo: Un pulsador. Tras el procesamiento preliminar se obtiene su **señal de estado**: **0** para indicar **pulsador no apretado**, y **1** si **está pulsado**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S05/Intro-02.gif)
+
 TODO
 
 ## ¡A Practicar!
