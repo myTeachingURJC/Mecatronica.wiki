@@ -37,7 +37,11 @@ Algunos **ejemplos de sensores binarios** son:
 
 Haremos **un viaje** desde la **generación de la información** en la **etapa física** del sensor hasta la obtención de **la señal de estado**. Una señal digital pura y perfecta, que nos indica en qué estado se encuentra el sensor binario
 
-Para que nuestro viaje sea más **concreto**, utilizaremos como ejemplo un sensor muy básico: **El pulsador**. Muchos de los sensores binarios se basan en el **mismo principio de funcionamiento** que el pulsador, y por tanto sus se aplica el mismo procesamiento
+Para que nuestro viaje sea más **concreto**, utilizaremos como ejemplo un sensor muy básico: **El pulsador**. Muchos de los sensores binarios se basan en el **mismo principio de funcionamiento** que el pulsador, y por tanto se aplica el mismo procesamiento
+
+## Etapas de procesamiento
+
+TODO
 
 ## ¡A Practicar!
 
