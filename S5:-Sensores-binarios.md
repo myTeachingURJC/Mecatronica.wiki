@@ -14,6 +14,7 @@
 * [Ejemplos de sensores binarios](#ejemplos-de-sensores-binarios)  
   * [Pulsadores](#pulsadores)  
   * [Interruptores](#interruptores)  
+  * [Finales de carrera](#finales-de-carrera)  
 * [Tiempo de Proyecto](#tiempo-de-proyecto)
 * [¡A practicar!](#a-practicar)  
 * [Autor](#autor)  
