@@ -46,11 +46,13 @@ En esta **animación** se muestra el **funcionamiento** simplificado del **senso
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S05/Intro-02.gif)
 
-La **señal del pulsador** se procesa en diferentes **etapas** o fases, que iremos viendo. Hay un **procesado exterior**, realizado con electrónica externa a la FPGA, y un **procesado interno**, dentro de la FPGA. Como resultado, obtenemos al final una **señal estable** que llamaremos **señal de estado,** que indica cómo se encuentra el pulsador. La señal de estado tiene **lógica positiva**: Un 1 indica pulsado y un 0 no pulsado. En las etapas de procesado se añade opcionalmente una **puerta NOT** para lograr que la señal de estado sea de lógica positiva
+La **señal del pulsador** se procesa en diferentes **etapas** o fases, que iremos viendo. Hay un **procesado exterior**, realizado con electrónica externa a la FPGA, y un **procesado interno**, dentro de la FPGA. 
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/senal-estado-01.png)
 
+Como resultado, obtenemos al final una **señal estable** que llamaremos **señal de estado,** que indica cómo se encuentra el pulsador. La señal de estado tiene **lógica positiva**: Un 1 indica pulsado y un 0 no pulsado. En las etapas de procesado se añade opcionalmente una **puerta NOT** para lograr que la señal de estado sea de lógica positiva
 
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S05/senal-estado-02.png)
 
 TODO
 
