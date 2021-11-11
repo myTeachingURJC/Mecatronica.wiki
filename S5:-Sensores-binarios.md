@@ -54,7 +54,11 @@ Como resultado, obtenemos al final una **señal estable** que llamaremos **seña
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S05/senal-estado-02.png)
 
-TODO
+En esta **tabla** se resumen todas las **etapas previas** a la obtención de la **señal de estado**. En los siguientes apartados las veremos con más detalle
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S05/etapas-previas.png)
+
+## TODO
 
 ## ¡A Practicar!
 
