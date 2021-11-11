@@ -1,6 +1,6 @@
-![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S04/Portada/Portada.png)  
+![]()  
 
-# Sesión 4: Estructuras mecánicas (III)
+# Sesión 5: Sensores binarios
 
 * **Tiempo**: 2h 
 * **Fecha**: Lunes, 15 de Noviembre de 2021
