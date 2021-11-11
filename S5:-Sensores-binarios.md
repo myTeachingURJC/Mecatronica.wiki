@@ -25,20 +25,13 @@ TODO
 
 ## ¡A Practicar!
 
-### Reto 1: Diseña tu propia rueda para conectar a un servo
+### Reto 1: 
 
-* Diseña tu propia rueda para utilizarla con un servo de rotacion continua o algún motor en concreto
-* Guías de diseño:
-  * La rueda es un **Cuerpo**. Diséñala usando el banco de trabajo **Part design**
-  * Para generar el hueco para la junta tórica diseña un sketch con la sección de revolución de la rueda
-  * Al elemento base generado mediante revolución añade los vaciados, taladros y huecos necesarios
 
-### Reto 2: Diseña tu chásis básico para un robot diferencial
 
-* Diseña tu propio chásis básico, para practicar
-* Guías de diseño:
-  * Empieza haciendo un **chásis plano**. Sobre ella sitúa los alojamientos para los motores y la rueda loca
-  * Si usas servos, crea algunas piezas de acople en L que vayan amarradas al propio chais y al servo
+### Reto 2: 
+
+
 
 # Autor
 
