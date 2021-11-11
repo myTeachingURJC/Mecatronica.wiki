@@ -19,7 +19,11 @@
 
 ## Introducción
 
-TODO
+Los robots obtienen  **información del entorno** a través de **los sensores**. Estas señales llegan a la **unidad de procesamiento** y se usan para generar unas **respuestas** en los **actuadores**, lo que provoca la aparición de un **comportamiento** en el robot
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S05/Intro-01.png)
+
+Empezaremos con el estudio de los sensores más básicos: Los **sensores binarios**. Sólo pueden estar en dos estados diferentes, y nos aportan **1 bit de información**: pulsado/no pulsado, detectado/no detectado, activado/no activado, ON/OFF...
 
 ## ¡A Practicar!
 
