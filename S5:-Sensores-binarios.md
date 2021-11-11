@@ -13,6 +13,7 @@
 * [Etapas de procesamiento](#etapas-de-procesamiento)  
 * [Ejemplos de sensores binarios](#ejemplos-de-sensores-binarios)  
   * [Pulsadores](#pulsadores)  
+  * [Interruptores](#interruptores)  
 * [Tiempo de Proyecto](#tiempo-de-proyecto)
 * [¡A practicar!](#a-practicar)  
 * [Autor](#autor)  
