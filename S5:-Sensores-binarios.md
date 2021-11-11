@@ -70,6 +70,10 @@ La forma y tamaño de los interruptores varía mucho. En esta foto se muestran 3
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S05/interruptor-6.png)
 
+### Finales de carrera
+
+TODO
+
 ## Etapas de procesamiento
 
 En esta **animación** se muestra el **funcionamiento** simplificado del **sensor binario** que usaremos de ejemplo: Un pulsador. Tras el procesamiento preliminar se obtiene su **señal de estado**: **0** para indicar **pulsador no apretado**, y **1** si **está pulsado**
