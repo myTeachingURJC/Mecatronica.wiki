@@ -77,7 +77,11 @@ Los [Finales de carrera](https://es.wikipedia.org/wiki/Sensor_final_de_carrera) 
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S05/sensores-03.png)
 
-Los finales de carrera los podemos encontrar como **elementos aislados** o bien integrados en una **placa de circuito impreso** (PCB)
+Los finales de carrera los podemos encontrar como **elementos aislados** o bien integrados en una **placa de circuito impreso** (PCB). En los robots móviles se suelen colocar en el perímetro del robot para detectar cuándo se ha contactado con un objeto exterior
+
+### Sensor de choque
+
+TODO
 
 ## Etapas de procesamiento
 
