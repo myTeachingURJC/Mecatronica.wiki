@@ -82,7 +82,13 @@ Los finales de carrera los podemos encontrar como **elementos aislados** o bien 
 
 ### Sensor de choque
 
-TODO
+Los **sensores de choque** se activan cuando se recibe un **impacto** o una **vibración**. Consisten en un **muelle metálico** en cuyo interior hay un **hilo conductor** que en condiciones normales no toca el muelle. El conjunto muello-hilo se encuentra dentro de una **carcasa protectora**. Cuando hay un **golpe** o una vibración, el **muelle** entra en contacto con el **hilo central**, y las dos patas del sensor entra en **contacto eléctrico** 
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S05/sensores-05.png)
+
+Dentro del [kit de 37 sensores para Arduino](https://tienda.bricogeek.com/kits-arduino/832-kit-de-37-sensores-compatible-arduino-1247563871496.html) está el **KY02**, que es un **sensor de choque** (Shock sensor)
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S05/sensores-05.png)
 
 ## Etapas de procesamiento
 
