@@ -11,6 +11,7 @@
 
 * [Introducción](#introducci%C3%B3n) 
 * [Etapas de procesamiento](#etapas-de-procesamiento)  
+* [Ejemplos de sensores binarios](#ejemplos-de-sensores-binarios)  
 * [Tiempo de Proyecto](#tiempo-de-proyecto)
 * [¡A practicar!](#a-practicar)  
 * [Autor](#autor)  
@@ -41,6 +42,10 @@ Haremos **un viaje** desde la **generación de la información** en la **etapa f
 Para que nuestro viaje sea más **concreto**, utilizaremos como ejemplo un sensor muy básico: **El pulsador**. Muchos de los sensores binarios se basan en el **mismo principio de funcionamiento** que el pulsador, y por tanto se aplica el mismo procesamiento
 
 ## Ejemplos de sensores binarios
+
+
+
+
 
 TODO
 
