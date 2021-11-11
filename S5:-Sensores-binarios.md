@@ -73,7 +73,11 @@ La forma y tamaño de los interruptores varía mucho. En esta foto se muestran 3
 
 ### Finales de carrera
 
-TODO
+Los [Finales de carrera](https://es.wikipedia.org/wiki/Sensor_final_de_carrera) se usan como **sensores de contacto**. Funcionan como un **pulsador**, en el que sólo la posición de reposo es estable. Tienen una **pestaña** más larga que es la que abre o cierra el contacto cuando un elemento lo empuja. Una aplicación muy típica de estos sensores es en las **impresoras 3D**, para detectar cuándo el cabezal ha llegado a su posición de origen
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S05/sensores-03.png)
+
+Los finales de carrera los podemos encontrar como **elementos aislados** o bien integrados en una **placa de circuito impreso** (PCB)
 
 ## Etapas de procesamiento
 
@@ -92,6 +96,8 @@ Como resultado, obtenemos al final una **señal estable** que llamaremos **seña
 En esta **tabla** se resumen todas las **etapas previas** a la obtención de la **señal de estado**. En los siguientes apartados las veremos con más detalle
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S05/etapas-previas.png)
+
+
 
 ## Generación de eventos
 
