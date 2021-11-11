@@ -64,7 +64,9 @@ Los **interruptores** son similares a los pulsadores: conectan o no partes condu
 
 Hay varios **tipos de interruptores** según las posiciones estables que tienen y las partes conductoras que conectan. Los típicos son los que tiene **3 patas** y dos posiciones estables:
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S05/sensores-02.png)
+
+
 
 TODO
 
