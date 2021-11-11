@@ -40,6 +40,10 @@ Haremos **un viaje** desde la **generación de la información** en la **etapa f
 
 Para que nuestro viaje sea más **concreto**, utilizaremos como ejemplo un sensor muy básico: **El pulsador**. Muchos de los sensores binarios se basan en el **mismo principio de funcionamiento** que el pulsador, y por tanto se aplica el mismo procesamiento
 
+## Ejemplos de sensores binarios
+
+TODO
+
 ## Etapas de procesamiento
 
 En esta **animación** se muestra el **funcionamiento** simplificado del **sensor binario** que usaremos de ejemplo: Un pulsador. Tras el procesamiento preliminar se obtiene su **señal de estado**: **0** para indicar **pulsador no apretado**, y **1** si **está pulsado**
@@ -57,6 +61,10 @@ Como resultado, obtenemos al final una **señal estable** que llamaremos **seña
 En esta **tabla** se resumen todas las **etapas previas** a la obtención de la **señal de estado**. En los siguientes apartados las veremos con más detalle
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S05/etapas-previas.png)
+
+## Generación de eventos
+
+TODO
 
 ## TODO
 
