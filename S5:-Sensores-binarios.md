@@ -55,7 +55,15 @@ Algunos **ejemplos de sensores binarios** son:
 
 Este principio de funcionamiento se utiliza en muchos otros sensores binarios
 
+### Interruptores
 
+Los **interruptores** son similares a los pulsadores: conectan o no partes conductoras. Sin embargo, en el caso de los interruptores ambas posiciones son **estables**. Para pasar de una posición a otra hay que aplicar una **fuerza**. En el caso de los pulsadores hay una posición estable y otra que sólo dura mientras se aplica la fuerza de presión
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/interruptor-05.gif)
+
+Hay varios **tipos de interruptores** según las posiciones estables que tienen y las partes conductoras que conectan. Los típicos son los que tiene **3 patas** y dos posiciones estables:
+
+(Dibujo)
 
 TODO
 
