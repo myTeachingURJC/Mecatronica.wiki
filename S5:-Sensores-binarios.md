@@ -116,6 +116,20 @@ Dentro del [kit de 37 sensores para Arduino](https://tienda.bricogeek.com/kits-a
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/sensores-09.png)
 
+### Sensor de Infrarrojos
+
+Los **sensores de infrarrojos** tienen dos partes: un emisor y un receptor. El emisor es un LED que emite luz infraroja en vez de visible. El detector es el que da la salida del sensor: se recibe infrarrojos o no. En el [tutorial 16 de Electrónica digital para makers](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/VIDEO-16:-Sensores-de-Infrarrojos-(IR)) utilizamos estos sensores para diferenciar del color blanco/negro así como detectar objetos cercanos
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S05/sensor-ir-03.png)
+
+En otros sensores el **emisor** enfoca directamente al **receptor** y si hay un objeto entre medias se deja de recibir el IR y se detecta. Es el sensor usado para los encoders o para detectar una tarjeta de crédito por ejemplo:
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S05/sensores-10.png)
+
+El **sensor KY010** del [kit de 37 sensores para Arduino](https://tienda.bricogeek.com/kits-arduino/832-kit-de-37-sensores-compatible-arduino-1247563871496.html) es de este tipo
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S05/sensores-11.png)
+
 ### TODO
 
 ## Etapas de procesamiento
