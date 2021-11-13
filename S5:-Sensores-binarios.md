@@ -177,6 +177,17 @@ O bien soldar sobre circuitos impresos (PCBs). Comerciales o construidos por nos
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S05/fisica-02.png)
 
+Los **pulsadores para Circuito impreso** los podemos situar sobre nuestros propios soportes hechos con **impresora 3D**. En el [repositorio PCBPrints](https://github.com/PCBPrints/PCbPrints) puedes encontrar diferentes diseños de PCBPrints: para leds, pulsadores, interruptores, etc. En el [Tutorial 12: Interruptores y pulsadores externos](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/Video-12:-Interruptores-y-pulsadores-externos) utilizamos el [PCBPrint Alhambra Button](https://github.com/PCBPrints/Alhambra-button/wiki). En el enlace están las **instrucciones de montaje**
+
+El PCBPrint Alhambra Button se puede montar **con** o **sin resistencia** de **pull-down**  
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-7.png)
+
+En este cuaderno técnico utilizaremos la vesión que **NO** lleva resistencia, lo que nos permite **conectar el pulsador directamente** a la placa **Alhambra II** usando sólo **dos cables**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/pulsador-8.png)
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S05/fisica-03.png)
 
 ## TODO
 
