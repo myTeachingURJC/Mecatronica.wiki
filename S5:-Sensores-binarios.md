@@ -131,8 +131,6 @@ El **sensor KY010** del [kit de 37 sensores para Arduino](https://tienda.bricoge
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S05/sensores-11.png)
 
-### TODO
-
 ## Etapas de procesamiento
 
 En esta **animación** se muestra el **funcionamiento** simplificado del **sensor binario** que usaremos de ejemplo: Un pulsador. Tras el procesamiento preliminar se obtiene su **señal de estado**: **0** para indicar **pulsador no apretado**, y **1** si **está pulsado**
