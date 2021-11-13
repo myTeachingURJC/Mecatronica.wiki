@@ -90,6 +90,20 @@ Dentro del [kit de 37 sensores para Arduino](https://tienda.bricogeek.com/kits-a
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S05/sensores-04.png)
 
+### Sensor de inclinación
+
+Los **sensores de inclinación** de un bit se activan cuando se alcanza un **determinado ángulo**. Si la inclinación supera o iguala ese ángulo, se activa. De lo contrario permanece a 0. Este tipo de sensores se construye situando **dos elementos metálicos fijos** dentro de una carcasa, junto a otro **elemento móvil** que se mueve con la inclinación. En una posición el elemento móvil conecta los otros dos elementos metálicos. En la otra posición NO
+
+Como elementos móviles se utilizan **esferas metálicas** o de **mercurio**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S05/sensores-06.png)
+
+Dentro del [kit de 37 sensores para Arduino](https://tienda.bricogeek.com/kits-arduino/832-kit-de-37-sensores-compatible-arduino-1247563871496.html) está el **KY017**, que es un **sensor de inclinación** (Tilt sensor) de mercurio
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S05/sensores-07.png)
+
+### TODO
+
 ## Etapas de procesamiento
 
 En esta **animación** se muestra el **funcionamiento** simplificado del **sensor binario** que usaremos de ejemplo: Un pulsador. Tras el procesamiento preliminar se obtiene su **señal de estado**: **0** para indicar **pulsador no apretado**, y **1** si **está pulsado**
