@@ -177,7 +177,14 @@ O bien soldar sobre circuitos impresos (PCBs). Comerciales o construidos por nos
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S05/fisica-02.png)
 
+
 ## TODO
+
+* PCBPrint
+* Capuchones
+* Teclas
+* Teclas impresas
+* Pulsador casero
 
 ## ¡A Practicar!
 
