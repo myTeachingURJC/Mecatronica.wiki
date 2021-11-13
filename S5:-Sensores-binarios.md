@@ -16,6 +16,7 @@
   * [Interruptores](#interruptores)  
   * [Finales de carrera](#finales-de-carrera)  
   * [Sensor de choque](#sensor-de-choque)  
+  * [Sensor de inclinación](#sensor-de-inclinaci%C3%B3n)  
 * [Tiempo de Proyecto](#tiempo-de-proyecto)
 * [¡A practicar!](#a-practicar)  
 * [Autor](#autor)  
