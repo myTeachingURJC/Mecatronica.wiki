@@ -185,7 +185,6 @@ Los **pulsadores para Circuito impreso** los podemos situar sobre nuestros propi
 
 ## TODO
 
-* PCBPrint
 * Capuchones
 * Teclas
 * Teclas impresas
