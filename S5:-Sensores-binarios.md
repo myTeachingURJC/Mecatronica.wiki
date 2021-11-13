@@ -114,7 +114,7 @@ Los [sensores magnéticos de lengüeta](https://es.wikipedia.org/wiki/Reed_switc
 
 Dentro del [kit de 37 sensores para Arduino](https://tienda.bricogeek.com/kits-arduino/832-kit-de-37-sensores-compatible-arduino-1247563871496.html) está el **KY021**, que es un **sensor magnético de lengüeta** (reed sensor)
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/sensores-09.png)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S05/sensores-09.png)
 
 ### Sensor de Infrarrojos
 
