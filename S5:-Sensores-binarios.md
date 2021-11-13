@@ -1,4 +1,4 @@
-![]()  
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S05/Portada/Portada.png)  
 
 # Sesión 5: Sensores binarios
 
