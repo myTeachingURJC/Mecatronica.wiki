@@ -154,6 +154,14 @@ En esta **tabla** se resumen todas las **etapas previas** a la obtención de la 
 
 Las señales de estados contienen la **información del sensor**. A partir de ellas generamos los **eventos** que nos indican que ha ocurrido algo: cambio del sensor de 0 a 1 (Flanco de subida), cambio del sensor de 1 a 0 (Flanco de bajada), activacion del sensor superior a un cierto umbral de tiempo, etc...
 
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S05/eventos-01.png)
+
+Estos circuitos de generación de eventos ya **no dependen del sensor** en cuestión. La señal de estado condensa la información del sensor, y hace abstraccion de todos sus detalles. Por ello, estos circuitos de procesamiento nos valen para **cualquier sensor binario** o cualquier otra señal binaria
+
+Las dos **circuitos de procesamiento** más básicos son los de **detección de los flancos**, que se encuentran en la [coleccion icesignal](https://github.com/FPGAwars/iceSignals)
+
+(Dibujo)
+
 TODO
 
 ## TODO
