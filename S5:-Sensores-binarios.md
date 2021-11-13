@@ -18,6 +18,7 @@
   * [Sensor de choque](#sensor-de-choque)  
   * [Sensor de inclinación](#sensor-de-inclinaci%C3%B3n)  
   * [Sensor magnético](#sensor-magn%C3%A9tico)  
+  * [Sensor de Infrarrojos](#sensor-de-infrarrojos)  
 * [Tiempo de Proyecto](#tiempo-de-proyecto)
 * [¡A practicar!](#a-practicar)  
 * [Autor](#autor)  
