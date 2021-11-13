@@ -165,9 +165,15 @@ Las dos **circuitos de procesamiento** más básicos son los de **detección de 
 
 ## Etapa 0 (física)
 
-Comenzamos nuestro viaje desde el principio: por la etapa física. Utilizaremos como ejemplo **un pulsador**. Como ya habíamos visto, los pulsadores están formados por **dos partes metálicas** que entran en contacto. La **parte móvil** es sobre la que ejercemos la fuerza y dispone de un **muelle** para volver a su posición original una vez dejamos de apretarlo, separando los contactos
+Comenzamos **nuestro viaje** desde el principio: por la etapa física. Utilizaremos como ejemplo **un pulsador**. Como ya habíamos visto, los pulsadores están formados por **dos partes metálicas** que entran en contacto. La **parte móvil** es sobre la que ejercemos la fuerza y dispone de un **muelle** para volver a su posición original una vez dejamos de apretarlo, separando los contactos
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S05/pulsador-1.png)
+
+Los pulsadores más básicos son los **microinterruptores**, que los podemos colocar sobre una **protoboard** o bien soldar sobre circuitos impresos (PCBs)
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S05/fisica-01.png)
+
+
 
 ## TODO
 
