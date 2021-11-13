@@ -160,9 +160,7 @@ Estos circuitos de generación de eventos ya **no dependen del sensor** en cuest
 
 Las dos **circuitos de procesamiento** más básicos son los de **detección de los flancos**, que se encuentran en la [coleccion icesignal](https://github.com/FPGAwars/iceSignals)
 
-(Dibujo)
-
-TODO
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S05/eventos-02.png)
 
 ## TODO
 
