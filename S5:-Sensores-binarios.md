@@ -150,9 +150,9 @@ En esta **tabla** se resumen todas las **etapas previas** a la obtención de la 
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S05/etapas-previas.png)
 
-
-
 ## Generación de eventos
+
+Las señales de estados contienen la **información del sensor**. A partir de ellas generamos los **eventos** que nos indican que ha ocurrido algo: cambio del sensor de 0 a 1 (Flanco de subida), cambio del sensor de 1 a 0 (Flanco de bajada), activacion del sensor superior a un cierto umbral de tiempo, etc...
 
 TODO
 
