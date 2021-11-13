@@ -10,7 +10,6 @@
 ## Contenido
 
 * [Introducción](#introducci%C3%B3n) 
-* [Etapas de procesamiento](#etapas-de-procesamiento)  
 * [Ejemplos de sensores binarios](#ejemplos-de-sensores-binarios)  
   * [Pulsadores](#pulsadores)  
   * [Interruptores](#interruptores)  
@@ -19,6 +18,7 @@
   * [Sensor de inclinación](#sensor-de-inclinaci%C3%B3n)  
   * [Sensor magnético](#sensor-magn%C3%A9tico)  
   * [Sensor de Infrarrojos](#sensor-de-infrarrojos)  
+* [Etapas de procesamiento](#etapas-de-procesamiento)  
 * [Tiempo de Proyecto](#tiempo-de-proyecto)
 * [¡A practicar!](#a-practicar)  
 * [Autor](#autor)  
