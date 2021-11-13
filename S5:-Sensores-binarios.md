@@ -17,6 +17,7 @@
   * [Finales de carrera](#finales-de-carrera)  
   * [Sensor de choque](#sensor-de-choque)  
   * [Sensor de inclinación](#sensor-de-inclinaci%C3%B3n)  
+  * [Sensor magnético](#sensor-magn%C3%A9tico)  
 * [Tiempo de Proyecto](#tiempo-de-proyecto)
 * [¡A practicar!](#a-practicar)  
 * [Autor](#autor)  
