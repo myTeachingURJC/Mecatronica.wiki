@@ -296,6 +296,20 @@ Al colocar la resistencia de pull-down el pulsador se comporta con **lógica pos
 
 Los **dos pulsadores** de la placa **Alhambra II**, el **SW1** y el **SW2**, utilizan resistencias de **pull-down**. Por eso los podemos leer directamente desde nuestros circuitos, y con lógica positiva
 
+## Etapa 2: Pull-up interno
+
+Para facilitar la conexión de pulsadores e interruptores, muchas FPGAs incluyen **resistencias de pull-up configurables** en los bloques de **Entrada/Salida**.  En el [Cuaderno técnico 3](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.3:-Pines-de-Entrada-Salida) vimos los bloques de Entrada/Salida (IO) de las FPGAs de la **familia ICE40** (las FPGAs que usa la placa Alhambra II). Estos bloques son **configurables** y nos permiten determinar si el pin es de entrada, salida o entrada/salida
+
+Estos bloques nos permiten también **configurar** si queremos utilizar una **resistencia de pull-up interna** o no, asociada a ese pin de la FPGA. **Por defecto están desactivadas**
+
+Para configurar el estado del **pull-up interno** de un pin de la FPGA utilizamos el **componente pull-up-x01** que se encuentra en el **menú Pull-up** de la colección [iceInputs](https://github.com/FPGAwars/iceInputs). El aspecto de este bloque es el siguiente:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-2-01-pull-up-x01.png)
+
+Tiene un **parámetro de entrada**, on, que determina si el pull-up está activo o no. Por defecto, si no indicamos ningún valor al parámetro on, estará activado. Con un valor **0** lo **desactivamos**, y con un 1 queda activo
+
+Como se trata de un **bloque especial de configuración**, sólo puede estar conectado a un **pin de entrada de la FPGA**. Por ello, su **entrada pin** NO se puede conectar a otro elemento que no sea una entrada. En caso de hacerlo se obtendrá un **mensaje de error**
+
 ## TODO
 
 
