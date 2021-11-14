@@ -32,6 +32,7 @@
   * [Circuitos síncronos](#circuitos-s%C3%ADncronos)  
   * [Señales estables](#se%C3%B1ales-estables)  
   * [Señal de reloj](#se%C3%B1al-de-reloj)  
+  * [Metaestabilidad](#metaestabilidad-captura-de-se%C3%B1ales-transitorias)  
 * [Tiempo de Proyecto](#tiempo-de-proyecto)
 * [¡A practicar!](#a-practicar)  
 * [Autor](#autor)  
