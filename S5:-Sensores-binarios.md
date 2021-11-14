@@ -31,6 +31,7 @@
 * [Etapa 3: Sincronización](#etapa-3-sincronizaci%C3%B3n)
   * [Circuitos síncronos](#circuitos-s%C3%ADncronos)  
   * [Señales estables](#se%C3%B1ales-estables)  
+  * [Señal de reloj](#se%C3%B1al-de-reloj)  
 * [Tiempo de Proyecto](#tiempo-de-proyecto)
 * [¡A practicar!](#a-practicar)  
 * [Autor](#autor)  
