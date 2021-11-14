@@ -216,10 +216,10 @@ Los pulsadores Cherry-mx se pueden **soldar** en un **circuito impreso**, o bien
 
 Los **capuchones** pueden ser bien los originales de las teclas o una versión **impresa en 3D**
 
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S05/fisica-11.png)  
+
 ## TODO
 
-* Teclas
-* Teclas impresas
 * Pulsador casero
 
 ## ¡A Practicar!
