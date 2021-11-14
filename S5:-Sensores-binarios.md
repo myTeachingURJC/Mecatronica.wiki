@@ -5,7 +5,8 @@
 * **Tiempo**: 2h 
 * **Fecha**: Lunes, 15 de Noviembre de 2021
 * **Objetivos de la sesión**:
-  * TODO
+  * Entender todo lo que ocurre desde que se aprieta un pulsador hasta que se obtiene una señal estable
+  * Utilizar los sensores de IR
 
 ## Contenido
 
