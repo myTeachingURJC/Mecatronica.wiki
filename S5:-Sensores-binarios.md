@@ -34,6 +34,7 @@
   * [Señal de reloj](#se%C3%B1al-de-reloj)  
   * [Metaestabilidad](#metaestabilidad-captura-de-se%C3%B1ales-transitorias)  
   * [Solución: Biestables encadenados](#soluci%C3%B3n-biestables-encadenados)  
+  * [El bloque Sync](#el-bloque-sync)  
 * [Tiempo de Proyecto](#tiempo-de-proyecto)
 * [¡A practicar!](#a-practicar)  
 * [Autor](#autor)  
