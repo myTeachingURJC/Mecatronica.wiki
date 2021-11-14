@@ -519,15 +519,6 @@ Los **pulsadores de la Alhambra II** tiene **resistencias de pull-down externas*
 
 El **escenario** está compuesto sólo por la placa Alhambra II. Al apretar **SW1** se **enciende** el LED0 y al soltarlo **se apaga**
 
-### Ejemplo 18: Conexión de los dos pulsadores de la Alhambra II
-
-Para conectar los **dos pulsadores de la Alhambra II** a dos **LEDs**, usamos el bloque **Button-x02**. Se puede hacer lo mismo colocando dos bloques Button-x01 en paralelo, pero así el circuito es más compacto
-
-([18-button-x2-Alhambra-II.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/Examples/18-button-x2-Alhambra-II.ice))  
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/botones-gen-06.png)
-
-Al apretar SW1 se enciende el LED0 y al apretar SW2 el LED1. Al soltar los pulsadores los LEDs se apagan. El **escenario** está compuesto sólo por la placa Alhambra II
-
 ### Ejemplo 19: Conexión directa de un pulsador
 
 Para configurar un **pulsador** que está **conectado directamente** a la FPGA, **sin circuitos externos**, basta con **activar** la resistencia de **pull-up interna** (pup = 1) y activar también la **NOT** (not = 1) para que la señal de estado sea de **lógica positiva**
