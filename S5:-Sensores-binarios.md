@@ -187,6 +187,30 @@ El [PiGrrl Gamepad PCB](https://tienda.bricogeek.com/varios/1065-pigrrl-gamepad-
 
 ### Teclas
 
+Las **teclas de los ordenadores** son **pulsadores**. Hay varias implementaciones. La más típica es utilizando **membranas de silicona**
+
+Cada **tecla** es un simple **contacto** que se cierra al **presionar** sobre él. Está implementado mediante **4 capas**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S05/fisica-07.png)
+
+Empezando por la parte inferior, las **capas** son:
+
+* **Capa 1**: PCB flexible, transparente. Contiene el contacto inferior (Determina el número de columna)
+* **Capa 2**: Acetato. Capa no conductora, que tiene agujeros en las zonas de los contactos
+* **Capa 3**: PCB Flexible, transparente. Contiene el contacto inferior (Número de fila)
+* **Capa 4**: Silicona flexible. Tiene partes planas y partes salientes en las zonas de los contactos. Estos tetones flexibles están huecos en el interior, y se deforman al pulsarse. Luego recuperan la forma original
+* **Capa 5**: Es el chásis del teclado, de plástico rígido
+* **Capa 6**: Teclas móviles, que pueden subir y bajar. Estan apoyadas sobre la silicona flexible
+
+En este dibujo se muestra la sección cuando la **tecla no está pulsada**, y lo que ocurre cuándo se pulsa: El tetón de silicona se **deforma** y ejerce **presión** sobre el **contacto superior** del PCB flexible empujándolo a traváes del agujero del acetato hasta tocar con el **contacto inferior**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S05/fisica-08.png)
+
+Los **teclados más avanzados**, como los de los gamers, son **mecánicos**. Utilizan pulsadores especializados implementados con muelles. Sobre ese pulsador se conecta un **capuchón**: la tecla visible. Un modelo muy popular son los [Cherry-mx](https://www.cherrymx.de/en/mx-original/mx-black.html)
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S05/fisica-09.png)
+
+
 ## TODO
 
 * Teclas
@@ -219,6 +243,7 @@ El [PiGrrl Gamepad PCB](https://tienda.bricogeek.com/varios/1065-pigrrl-gamepad-
 
 # Enlaces
 
+* [Ingeniería inversa de un teclado de PC](https://github.com/Obijuan/FPGA-keyboard/wiki)
 * [FPGAs Libres. Cuaderno técnico 10: Entradas y pulsadores](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.10:-Entradas-y-pulsadores)
 * [Biblioteca PrintBots](http://www.iearobotics.com/wiki/index.php?title=Biblioteca_printbots)  
 * [Universidad Rey Juan Carlos de Madrid](https://www.urjc.es/)
