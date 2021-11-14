@@ -23,6 +23,7 @@
 * [Etapa 0: Física](#etapa-0-f%C3%ADsica)  
   * [Micropulsadores](#micro-pulsadores)  
   * [Teclas](#teclas)  
+  * [Pulsador casero](#pulsador-casero)  
 * [Tiempo de Proyecto](#tiempo-de-proyecto)
 * [¡A practicar!](#a-practicar)  
 * [Autor](#autor)  
