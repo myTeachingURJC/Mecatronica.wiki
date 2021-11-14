@@ -277,11 +277,11 @@ Al colocar la resistencia de pull-up el pulsador se comporta con **lógica negat
 
 En este **dibujo** se muestra la conexión de un pulsador a la **Alhambra II** a través de una **resistencia de pull-up**
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-1-05.png)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S05/etapa-1-05.png)
 
 Y este es el **montaje real**. El pulsador está conectado al **pin D0**. Se ha utilizado una resistencia de pull-up de **4K7**
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-1-06.png)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S05/etapa-1-06.png)
 
 ### Resistencia de pull-down
 
