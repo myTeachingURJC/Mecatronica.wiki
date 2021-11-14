@@ -482,8 +482,6 @@ En la parte superior está la señal con los rebotes. En la inferior la señal s
 
 Para **utilizar** los interruptores y pulsadores fácilmente en nuestros circuitos usamos los bloques **button** que ya tienen incorporadas todas las **etapas de procesamiento**. A la salida nos devuelven la señal de estado
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/src/button-blocks.svg)
-
 El **bloque button** nos permite configurar un **pulsador**. Tiene **dos parámetros**:
 
 * **pup**: Activar o no el pull-up interno
