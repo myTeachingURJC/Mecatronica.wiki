@@ -471,7 +471,7 @@ El bloque **Debouncer-x01** se encuentra en el **menú Debouncer**. Por la entra
 
 Para **comprobar** que efectivamente **los rebotes han desaparecido**, usamos el circuito del [Ejemplo 13](#ejemplo-13-circuito-detector-de-rebotes), pero añadiendo el **antirrebotes**. Además, por los **pines D0** y **D1** se sacan respectivamente la señal sin procesar (con rebotes) y la **señal de estado** (sin rebotes), para compararlas
 
-([15-debouncer-counter-2.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/Examples/15-debouncer-counter-2.ice))  
+([02-debouncer-counter-2.ice](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S05/Examples/02-debouncer-counter-2.ice))  
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S05/etapa-5-02-debouncer-x1-04.png)
 
 ### Midiendo la señal de estado
@@ -516,7 +516,7 @@ La **implementación** del **bloque Button de 1 bit** se hace mediante la **cone
 
 Los **pulsadores de la Alhambra II** tiene **resistencias de pull-down externas** por lo que su **lógica es positiva**. Para configurarlos hay que **desactivar el pull-up interno** y **no activar la not**. Es decir, **ambos parámetros a 0**. Dado que este es el valor por defecto, basta con colocar **directamente** el bloque Button-x1
 
-([17-button-x1-Alhambra-II.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/Examples/17-button-x1-Alhambra-II.ice))  
+([03-button-x1-Alhambra-II.ice](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S05/Examples/03-button-x1-Alhambra-II.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/botones-gen-05.png)
 
 El **escenario** está compuesto sólo por la placa Alhambra II. Al apretar **SW1** se **enciende** el LED0 y al soltarlo **se apaga**
@@ -527,7 +527,7 @@ Para configurar un **pulsador** que está **conectado directamente** a la FPGA, 
 
 En este ejemplo se conecta directamente un pulsador al **pin D0** y su estado se muestra por el LED0, de manera que al apretarlo se enciende el LED0 y al soltarlo se apaga
 
-([19-button-x1-direct.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/Examples/19-button-x1-direct.ice))  
+([04-button-x1-direct.ice](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S05/Examples/04-button-x1-direct.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/botones-gen-07.png)
 
 ## ¡A Practicar!
