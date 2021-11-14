@@ -458,7 +458,7 @@ Estas mediciones las repetimos varias veces, y el patrón del rebote cambia, per
 
 El bloque **Debouncer-x01** se encuentra en el **menú Debouncer**. Por la entrada llega el bit de la etapa 4. Tiene que recibir una señal normalizada (en lógica positiva). Por su salida se obtine la **señal de estado**, lista para usarse por las etapas siguientes. Es una señal totalmente limpia
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/src/etapa-5-02-debouncerx1-01.svg)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S05/etapa-5-02-debouncerx1-01.svg)
 
 ### Ejemplo 15: Prueba con el circuito detector de rebotes
 
