@@ -231,7 +231,23 @@ El pulsador es **más cómodo de usar** si en el extremo de uno de los cables co
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S05/pulsador-casero-3.png)
 
+Este es otro tipo de pulsador casero: Utilizaremos **papel** para construir un **pulsador muy sencillo**, que es capaz de **volver** a su **posición original**. Como elementos metálicos utilizamos tiras de cobre, que se cortan muy fácilmente (como si fuesen papel). Además usaremos **dos cables macho-hembra**, para conectar fácilmente con la FPGA
 
+El pulsador está formado por **dos partes**: la **base** y la propia **tecla**. La base es una superficie plana, como otro papel, un cartón, etc... y permanece **inmóvil**. La tecla está formada por una **tira de papel** con **varios pliegues**, y es la **párte móvil**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S05/pulsador-casero-4.png)
+
+Este es un **esquema del funcionamiento**. Cuando el pulsador se aprieta, los pliegues laterales de papel se doblan y las **tiras de cobre** entran en contacto con el **trozo de cobre superior**, cerrándose el circuito. Al dejar de apretar, el pulsador de papel se **endereza** y **deja de haber contacto eléctrico**. Aunque la parte superior se queda ligeramente curvada
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S05/pulsador-casero-5.png)  
+
+En esta foto se muestra un **botón de papel** construido de esta manera. A las **tiras de cobre** inferiores se le han soldado **dos cables**. Uno se conecta a **GND** y el otro es el que lleva la **señal del pulsador**, como cualquiera de los pulsadores que ya hemos visto
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S05/pulsador-casero-6.png)
+
+En estas imágenes se muestran el **pulsador de papel** en sus dos estados: **apretado** y **no apretado**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S05/pulsador-casero-7.png)
 
 ## TODO
 
