@@ -342,6 +342,12 @@ Los **circuitos síncronos** se diseñan de forma que los **flanco de subida** d
 
 Si el flanco de subida llega durante la transición de una señal, se capturaría un **valor INDEFINIDO**. Esto se quiere evitar a toda costa
 
+### Señal de reloj
+
+La **señal de reloj** hace que se capturen los datos en sus flancos de subida. Sin embargo, para que **las capturas sean correctas**, hay un tiempo durante la transición del reloj en el que **las señales a capturar deben permanecer estables**. Los circuitos síncronos se diseñan para que esta regla se cumpla siempre. O lo que es lo mismo, la señal de reloj tiene unas **zonas prohibidas** donde **NO PUEDEN HABER CAMBIOS EN LAS SEÑALES**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S05/etapa-3-03-reloj.png)
+
 ## TODO
 
 
