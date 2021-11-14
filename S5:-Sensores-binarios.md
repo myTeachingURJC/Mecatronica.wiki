@@ -369,7 +369,7 @@ En este dibujo se muestran **tres flancos de subida de reloj**, y tres instantes
 
 Sin embargo, durante el **tercer flanco** también se produce un **cambio en la entrada**. Se captura un valor que está entre 0 y 1, lo que provoca el **problema de la metaestabilidad**. El biestable D entra un estado metaestable: **no es ni 0 ni 1**.
 
-## Solución: Biestables encadenados
+### Solución: Biestables encadenados
 
 Cuando el **biestable** ha entrado en **metaestabilidad**, su salida tendrá un valor a un **nivel intermedio**, que no se sabe si es 0 ó 1. Este valor **convergerá aleatoriamente** a **0** ó a **1** al cabo de un tiempo (tmet)
 
@@ -378,6 +378,19 @@ Cuando el **biestable** ha entrado en **metaestabilidad**, su salida tendrá un 
 Una forma de solucionarlo es añadir un **segundo biestable D** que **capture el valor estable**. Esto garantizará que saldrá un valor estable que ya se puede conectar al resto de elementos de nuestro circuito. El **precio a pagar** es que la señal tendrá un **retardo**. Y que este retardo puede ser de **2** ó **3 ciclos**, según que el **bit metaestable** converga a un valor distinto del original o el mismo
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S05/etapa-3-04-meta-4.png)
+
+### El bloque Sync
+
+El **bloque Sync** está disponible en el **menú Sync/Sync-x01** de la colección IceInput. Por su entrada se debe conectar bien el **pin de entrada** o bien la **salida del bloque pull-up**. Como este bloque se usa para resolver el **problema de la metaestabilidad**, siempre debe ser **el primer elemento** (sin contar el pull-up interno). Este es el aspecto que tiene:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-3-05-sync-01.png)
+
+Por su salida obtenemos una **señal sincronizada con el reloj del sistema**, sin problemas de metaestabilidad, y lista para usarse en las siguientes etapas
+
+El **bloque de sincronización** de un pin se implementa mediante la unión en **serie** de **dos biestables** de **tipo D**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-3-05-sync-02.png)
+
 
 
 ## TODO
