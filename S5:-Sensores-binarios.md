@@ -221,6 +221,16 @@ Los **capuchones** pueden ser bien los originales de las teclas o una versión *
 
 ### Pulsador casero
 
+Para crear nuestros **pulsadores caseros** sólo hay que encontrar la manera de que **dos elementos metálicos se unan** y se **separen**. Se puede hacer de inifitas formas
+
+Por ejemplo utilizando como elementos metálicos **dos cables** que unimos y separamos **manualmente**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S05/pulsador-casero-1.png)  
+
+El pulsador es **más cómodo de usar** si en el extremo de uno de los cables colocamos una **chincheta metálica**. Ahora para activar el pulsador sólo hay que tocar con el macho de un cable sobre la cabeza de la chincheta. También es posible utilizar **clips** o cualquier otro elemento metálico (tiras de cobre, papel de aluminio, etc...) para falicitar el uso del pulsador (Imaginación al poder)
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S05/pulsador-casero-3.png)
+
 
 
 ## TODO
