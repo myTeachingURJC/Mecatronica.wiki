@@ -28,6 +28,7 @@
   * [Resistencia de pull-up](#resistencia-de-pull-up)  
   * [Resistencia de pull-down](#resistencia-de-pull-down)  
 * [Etapa 2: Pull-up interno](#etapa-2-pull-up-interno)  
+* [Etapa 3: Sincronización](#etapa-3-sincronizaci%C3%B3n)  
 * [Tiempo de Proyecto](#tiempo-de-proyecto)
 * [¡A practicar!](#a-practicar)  
 * [Autor](#autor)  
