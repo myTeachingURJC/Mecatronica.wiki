@@ -47,6 +47,7 @@
   * [Ejemplo: Conexión directa de un pulsador](#ejemplo-conexi%C3%B3n-directa-de-un-pulsador)  
 * [Tiempo de Proyecto](#tiempo-de-proyecto)
 * [¡A practicar!](#a-practicar)  
+  * [Reto 1: Detector IR sonoro](#reto-1-detector-ir-sonoro)  
 * [Autor](#autor)  
 * [Licencia](#licencia)
 * [Créditos](#cr%C3%A9ditos)
