@@ -528,18 +528,17 @@ En este ejemplo se conecta directamente un pulsador al **pin D0** y su estado se
 ([19-button-x1-direct.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/Examples/19-button-x1-direct.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/botones-gen-07.png)
 
-
-## TODO
-
-
 ## ¡A Practicar!
 
-### Reto 1: 
+### Reto 1: Detector IR sonoro
 
+Diseña un circuito que emita un pitido cuando el sensor IR detecte el color negro, y que se apague cuando detecte blanco
 
+### Reto 2: Encoder con IR
 
-### Reto 2: 
+Diseña un circuito que cuente el número de veces que se interrumpte el haz de infrarrojos. Haz que cada vez que se interrumpa se emita un pitido en el zumbador
 
+Una vez que tengas el circuito funciona prueba a usar un spiner para interrumpir el haz, y que funcione como un enconder
 
 
 # Autor
