@@ -184,7 +184,7 @@ El [PiGrrl Gamepad PCB](https://tienda.bricogeek.com/varios/1065-pigrrl-gamepad-
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S05/fisica-06.png)
 
-
+### Teclas
 
 ## TODO
 
