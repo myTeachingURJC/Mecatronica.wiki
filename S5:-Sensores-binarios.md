@@ -473,7 +473,7 @@ Para **comprobar** que efectivamente **los rebotes han desaparecido**, usamos el
 
 Con el circuito del [ejemplo 15](#ejemplo-15-prueba-con-el-circuito-detector-de-rebotes) realizamos las **mediciones** de la señal a la entrada y la salida del **bloque antirrebotes**. Los resultados se muestran en esta imagen
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-5-02-debouncer-x1-05.png)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S05/etapa-5-02-debouncer-x1-05.png)
 
 En la parte superior está la señal con los rebotes. En la inferior la señal sin rebotes. Podemos apreciar que efectivamente la señal de salida (input1) es una **señal cuadrada perfecta**, sin rebotes. El precio a pagar es que la señal está **retrasada** con respecto a la original un tiempo de **5.5ms + tr**, donde **tr** es lo que tardan los **rebotes**
 
