@@ -258,7 +258,7 @@ El **pin de salida** del pulsador, interruptor o sensor que llega hasta nuestro 
 
 En el caso de un **pulsador**, una de sus patas la conectamos a GND (0), pero la otra queda "al aire". Si apretamos el botón, la señal de salida será **0**, pero cuando **NO** está apretado **NO HAY SEÑAL**. El pin **NO** está conectado a nada, **está al aire**. Esto **NO es válido** cuando se trabaja en electrónica digital. Sólo son posibles los valores 0 ó 1
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/sensores-18.png)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S05/etapa-1-01.png)
 
 Cuando el elemento de entrada es **activo** (consume energía por lo que necesita alimentación), como por ejemplo un sensor de IR, su señal de salida ya es digital (0/1) y **NO** necesita procesamiento adicional, por lo que esta etapa es innecesaria. El sensor se conecta directamente a nuestro circuito de la FPGA
 
