@@ -210,6 +210,11 @@ Los **teclados más avanzados**, como los de los gamers, son **mecánicos**. Uti
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S05/fisica-09.png)
 
+Los pulsadores Cherry-mx se pueden **soldar** en un **circuito impreso**, o bien montarlos sobre algún **soporte casero**. Por ejemplo en un soporte **impreso en 3D**. En esta foto vemos [el PCBPrint Cherry-mx](https://github.com/Obijuan/3D-parts/wiki/PCBPrint-para-Pulsadores-Cherry-mx)
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S05/fisica-10.png)
+
+Los **capuchones** pueden ser bien los originales de las teclas o una versión **impresa en 3D**
 
 ## TODO
 
