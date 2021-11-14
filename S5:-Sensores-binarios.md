@@ -414,7 +414,7 @@ Dado que por una de las entradas de la XOR llega el **parámetro**, que siempre 
 
 Cuando **apretamos** un **pulsador**, nos gustaría obtener una **señal digital perfecta**, como la mostrada en la siguiente figura: Mientras el pulsador está en **reposo**, su salida es **0**. Al **apretar** el pulsador pasa a **1** y al **soltarlo** cambia a **0** 
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/src/etapa-5-01-intro-1.svg)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S05/etapa-5-01-intro-1.svg)
 
 Sin embargo, en la realidad **NO es así**. Al apretar el pulsador aparece un **transitorio** en el que la **señal cambia** de 0 a 1 y de 1 a cero, hasta que se **estabiliza** (régimen estable). Permanece en este estado hasta que se suelta el botón, y aparece otro **régimen transitorio** similar, hasta que finalmente se alcanza el **régimen estable** donde la salida tiene el **valor 0**
 
