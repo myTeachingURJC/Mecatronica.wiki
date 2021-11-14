@@ -218,6 +218,10 @@ Los **capuchones** pueden ser bien los originales de las teclas o una versión *
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S05/fisica-11.png)  
 
+### Pulsador casero
+
+
+
 ## TODO
 
 * Pulsador casero
