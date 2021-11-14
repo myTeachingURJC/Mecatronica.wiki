@@ -305,7 +305,7 @@ Estos bloques nos permiten también **configurar** si queremos utilizar una **re
 
 Para configurar el estado del **pull-up interno** de un pin de la FPGA utilizamos el **componente pull-up-x01** que se encuentra en el **menú Pull-up** de la colección [iceInputs](https://github.com/FPGAwars/iceInputs). El aspecto de este bloque es el siguiente:
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-2-01-pull-up-x01.png)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S05/etapa-2-09-pull-up-x02.png)
 
 Tiene un **parámetro de entrada**, on, que determina si el pull-up está activo o no. Por defecto, si no indicamos ningún valor al parámetro on, estará activado. Con un valor **0** lo **desactivamos**, y con un 1 queda activo
 
