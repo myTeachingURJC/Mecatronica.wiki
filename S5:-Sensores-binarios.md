@@ -503,14 +503,12 @@ En la siguiente **tabla** se resumen los valores de sus parámetros para la cone
 | Pull-up externo   | 0    | 1    |                               |
 | Conexión directa  | 1    | 1    | Conexión del pulsador directamente, sin circuitos externos |
 
-### Implementación
-
 La **implementación** del **bloque Button de 1 bit** se hace mediante la **conexión en serie** de los bloques de las **4 etapas**: pull-up interno, sincronización, normalización y antirrebotes. El **parámetro pup** es el que controla la etapa del pull-up interno y el **parámetro not** la etapa de normalización
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/botones-gen-03.png)
 
 
-### Ejemplo 17: Pulsador de la Alhambra II
+### Ejemplo: Pulsador de la Alhambra II
 
 Los **pulsadores de la Alhambra II** tiene **resistencias de pull-down externas** por lo que su **lógica es positiva**. Para configurarlos hay que **desactivar el pull-up interno** y **no activar la not**. Es decir, **ambos parámetros a 0**. Dado que este es el valor por defecto, basta con colocar **directamente** el bloque Button-x1
 
@@ -519,7 +517,7 @@ Los **pulsadores de la Alhambra II** tiene **resistencias de pull-down externas*
 
 El **escenario** está compuesto sólo por la placa Alhambra II. Al apretar **SW1** se **enciende** el LED0 y al soltarlo **se apaga**
 
-### Ejemplo 19: Conexión directa de un pulsador
+### Ejemplo: Conexión directa de un pulsador
 
 Para configurar un **pulsador** que está **conectado directamente** a la FPGA, **sin circuitos externos**, basta con **activar** la resistencia de **pull-up interna** (pup = 1) y activar también la **NOT** (not = 1) para que la señal de estado sea de **lógica positiva**
 
@@ -528,7 +526,6 @@ En este ejemplo se conecta directamente un pulsador al **pin D0** y su estado se
 ([19-button-x1-direct.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/Examples/19-button-x1-direct.ice))  
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/botones-gen-07.png)
 
-El **escenario** es exactamente el mismo que el del [ejemplo 10](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.10:-Entradas-y-pulsadores#ejemplo-10-probando-el-bloque-not-wire-x1), así como el **vídeo** de funcionamiento
 
 ## TODO
 
