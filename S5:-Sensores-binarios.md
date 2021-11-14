@@ -173,9 +173,12 @@ Los **pulsadores para Circuito impreso** los podemos situar sobre nuestros propi
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S05/fisica-04.png)
 
+A los micropulsadores se les puede acoplar un **capuchón** para hacer más fácil la pulsación del botón. Este es el [PCB OBPushButton](https://www.elecfreaks.com/octopus-digital-pushbutton-brick-obpushbutton-blue.html) de ElecFreaks
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S05/fisica-05.png)
+
 ## TODO
 
-* Capuchones
 * Teclas
 * Teclas impresas
 * Pulsador casero
