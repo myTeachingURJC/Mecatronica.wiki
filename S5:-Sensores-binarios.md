@@ -509,9 +509,6 @@ La **implementación** del **bloque Button de 1 bit** se hace mediante la **cone
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/botones-gen-03.png)
 
-Las **versiones de buses** se implementan **conectando en paralelo** varios bloques **button-x1**. En esta figura se muestra la implementación del bloque **button-x2**:
-
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/botones-gen-04.png)
 
 ### Ejemplo 17: Pulsador de la Alhambra II
 
