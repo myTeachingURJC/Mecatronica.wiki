@@ -24,6 +24,7 @@
   * [Micropulsadores](#micro-pulsadores)  
   * [Teclas](#teclas)  
   * [Pulsador casero](#pulsador-casero)  
+* [Etapa 1: Procesamiento externo](#etapa-1-procesamiento-externo)  
 * [Tiempo de Proyecto](#tiempo-de-proyecto)
 * [¡A practicar!](#a-practicar)  
 * [Autor](#autor)  
