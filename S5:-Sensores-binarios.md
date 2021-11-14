@@ -409,6 +409,18 @@ Sin embargo, cuando el parámetro es **1**, el efecto de la XOR es que **niega**
 
 Dado que por una de las entradas de la XOR llega el **parámetro**, que siempre **es constante**, el **sintetizador** puede realizar las **simplificaciones** oportunas. Así, cuando **no queremos la NOT**, el parámetro vale **0**, y al simplicarlo **elimina también la XOR** (porque el circuito equivalente es un cable). Y cuando el parámetro **vale 1**, el sintetizador **deja sólo una puerta NOT**. El resultado es que **no se consumen recursos adicionales por tener el bloque Not-wire**
 
+## Etapa 5: Antirrebotes
+
+Cuando **apretamos** un **pulsador**, nos gustaría obtener una **señal digital perfecta**, como la mostrada en la siguiente figura: Mientras el pulsador está en **reposo**, su salida es **0**. Al **apretar** el pulsador pasa a **1** y al **soltarlo** cambia a **0** 
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/src/etapa-5-01-intro-1.svg)
+
+Sin embargo, en la realidad **NO es así**. Al apretar el pulsador aparece un **transitorio** en el que la **señal cambia** de 0 a 1 y de 1 a cero, hasta que se **estabiliza** (régimen estable). Permanece en este estado hasta que se suelta el botón, y aparece otro **régimen transitorio** similar, hasta que finalmente se alcanza el **régimen estable** donde la salida tiene el **valor 0**
+
+Estas oscilaciones se denominan **rebotes** y se producen en los **pulsadores mecánicos**, donde dos metales entran en contacto. La **duración** de este transitorio dependen del tipo de pulsador. Típicamente dura menos de 5ms
+
+La **etapa de antirrebotes** se encarga de limpiar estas oscilaciones y obtener a su salida una **señal digital perfecta**, con el **estado del pulsador**
+
 ## TODO
 
 
