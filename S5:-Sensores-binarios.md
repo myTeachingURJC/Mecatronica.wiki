@@ -384,13 +384,13 @@ Una forma de solucionarlo es añadir un **segundo biestable D** que **capture el
 
 El **bloque Sync** está disponible en el **menú Sync/Sync-x01** de la colección IceInput. Por su entrada se debe conectar bien el **pin de entrada** o bien la **salida del bloque pull-up**. Como este bloque se usa para resolver el **problema de la metaestabilidad**, siempre debe ser **el primer elemento** (sin contar el pull-up interno). Este es el aspecto que tiene:
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-3-05-sync-01.png)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S05/etapa-3-05-sync-01.png)
 
 Por su salida obtenemos una **señal sincronizada con el reloj del sistema**, sin problemas de metaestabilidad, y lista para usarse en las siguientes etapas
 
 El **bloque de sincronización** de un pin se implementa mediante la unión en **serie** de **dos biestables** de **tipo D**
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-3-05-sync-02.png)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S05/etapa-3-05-sync-02.png)
 
 
 
