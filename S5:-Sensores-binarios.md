@@ -39,6 +39,7 @@
 * [Etapa 5: Antirrebotes](#etapa-5-antirrebotes)  
   * [Circuito detector de rebotes](#circuito-detector-de-rebotes)  
   * [Midiendo los rebotes](#midiendo-los-rebotes)  
+  * [El bloque debouncer](#el-bloque-debouncer)  
 * [Tiempo de Proyecto](#tiempo-de-proyecto)
 * [¡A practicar!](#a-practicar)  
 * [Autor](#autor)  
