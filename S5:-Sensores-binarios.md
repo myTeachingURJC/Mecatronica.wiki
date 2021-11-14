@@ -301,6 +301,8 @@ Los **dos pulsadores** de la placa **Alhambra II**, el **SW1** y el **SW2**, uti
 
 Para facilitar la conexión de pulsadores e interruptores, muchas FPGAs incluyen **resistencias de pull-up configurables** en los bloques de **Entrada/Salida**.  En el [Cuaderno técnico 3](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.3:-Pines-de-Entrada-Salida) vimos los bloques de Entrada/Salida (IO) de las FPGAs de la **familia ICE40** (las FPGAs que usa la placa Alhambra II). Estos bloques son **configurables** y nos permiten determinar si el pin es de entrada, salida o entrada/salida
 
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S05/pines-io-05.png)
+
 Estos bloques nos permiten también **configurar** si queremos utilizar una **resistencia de pull-up interna** o no, asociada a ese pin de la FPGA. **Por defecto están desactivadas**
 
 Para configurar el estado del **pull-up interno** de un pin de la FPGA utilizamos el **componente pull-up-x01** que se encuentra en el **menú Pull-up** de la colección [iceInputs](https://github.com/FPGAwars/iceInputs). El aspecto de este bloque es el siguiente:
