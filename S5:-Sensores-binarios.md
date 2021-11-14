@@ -36,6 +36,7 @@
   * [Solución: Biestables encadenados](#soluci%C3%B3n-biestables-encadenados)  
   * [El bloque Sync](#el-bloque-sync)  
 * [Etapa 4: Normalización: Lógica positiva](#etapa-4-normalizaci%C3%B3n-l%C3%B3gica-positiva)  
+* [Etapa 5: Antirrebotes](#etapa-5-antirrebotes)  
 * [Tiempo de Proyecto](#tiempo-de-proyecto)
 * [¡A practicar!](#a-practicar)  
 * [Autor](#autor)  
