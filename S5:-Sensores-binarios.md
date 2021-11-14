@@ -27,6 +27,7 @@
 * [Etapa 1: Procesamiento externo](#etapa-1-procesamiento-externo) 
   * [Resistencia de pull-up](#resistencia-de-pull-up)  
   * [Resistencia de pull-down](#resistencia-de-pull-down)  
+* [Etapa 2: Pull-up interno](#etapa-2-pull-up-interno)  
 * [Tiempo de Proyecto](#tiempo-de-proyecto)
 * [¡A practicar!](#a-practicar)  
 * [Autor](#autor)  
