@@ -466,15 +466,7 @@ El bloque **Debouncer-x01** se encuentra en el **menú Debouncer**. Por la entra
 Para **comprobar** que efectivamente **los rebotes han desaparecido**, usamos el circuito del [Ejemplo 13](#ejemplo-13-circuito-detector-de-rebotes), pero añadiendo el **antirrebotes**. Además, por los **pines D0** y **D1** se sacan respectivamente la señal sin procesar (con rebotes) y la **señal de estado** (sin rebotes), para compararlas
 
 ([15-debouncer-counter-2.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/Examples/15-debouncer-counter-2.ice))  
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-5-02-debouncer-x1-04.png)
-
-El **escenario** es similar al del [Ejemplo 13](#ejemplo-13-circuito-detector-de-rebotes), pero ahora están conectados los **canales 0** y **1** del analizador
-
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-5-02-debouncer-x1-06.png)
-
-En este **vídeo** se muestra su funcionamiento. Ahora el contador **SÓLO se incrementa** de **uno en uno**. Sólo llega un flanco de subida por cada pulsación. Nuestro **antirrebotes funciona correctamente**
-
-[![Click to see the youtube video](http://img.youtube.com/vi/7mPc7PpQVWQ/0.jpg)](https://www.youtube.com/watch?v=7mPc7PpQVWQ)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S05/etapa-5-02-debouncer-x1-04.png)
 
 ### Midiendo la señal de estado
 
