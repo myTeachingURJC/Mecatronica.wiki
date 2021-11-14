@@ -477,6 +477,76 @@ Con el circuito del [ejemplo 15](#ejemplo-15-prueba-con-el-circuito-detector-de-
 
 En la parte superior está la señal con los rebotes. En la inferior la señal sin rebotes. Podemos apreciar que efectivamente la señal de salida (input1) es una **señal cuadrada perfecta**, sin rebotes. El precio a pagar es que la señal está **retrasada** con respecto a la original un tiempo de **5.5ms + tr**, donde **tr** es lo que tardan los **rebotes**
 
+## Bloques para pulsadores
+
+Para **utilizar** los interruptores y pulsadores fácilmente en nuestros circuitos usamos los bloques **button** que ya tienen incorporadas todas las **etapas de procesamiento**. A la salida nos devuelven la señal de estado
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/src/button-blocks.svg)
+
+El **bloque button** nos permite configurar un **pulsador**. Tiene **dos parámetros**:
+
+* **pup**: Activar o no el pull-up interno
+* **not**: Añadir o no un inverso a la salida
+
+Por **defecto** ambos parámetros están a **0**
+
+El bloque se encuentra situado en la **colección iceinput**, en el **menú Buttons**. Este es el aspecto que tiene:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/src/button-gen-01.svg)
+
+La **entrada pin** se debe conectar directamente a un **pin de la FPGA**. Por la salida se obtiene la **señal de estado** del pulsador (que es el resultado de pasar por las etapas de pull-up, sincronización, normalización y antirrebotes)
+
+En la siguiente **tabla** se resumen los valores de sus parámetros para la conexión de los **tres tipos** de pulsadores: **pulsadores directos** o pulsadores que tienen **circuitos de adaptación externos** (pull-up o pull-down)
+
+| Tipo de pulsador  | Pup  | NOT  | Descripción                   |
+|-------------------|------|------|-------------------------------|
+| Pull-down externo | 0    | 0    | Ej. Pulsadores de la Alhambra |
+| Pull-up externo   | 0    | 1    |                               |
+| Conexión directa  | 1    | 1    | Conexión del pulsador directamente, sin circuitos externos |
+
+También está la versión de BUS, pensada para conectar varios pulsadores fácilmente. En esta figura se muestra la versión de **bus de 8 bits**. Es especialmente útil para conectar arrays de switches
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/src/button-gen-02.svg)
+
+### Implementación
+
+La **implementación** del **bloque Button de 1 bit** se hace mediante la **conexión en serie** de los bloques de las **4 etapas**: pull-up interno, sincronización, normalización y antirrebotes. El **parámetro pup** es el que controla la etapa del pull-up interno y el **parámetro not** la etapa de normalización
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/botones-gen-03.png)
+
+Las **versiones de buses** se implementan **conectando en paralelo** varios bloques **button-x1**. En esta figura se muestra la implementación del bloque **button-x2**:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/botones-gen-04.png)
+
+### Ejemplo 17: Pulsador de la Alhambra II
+
+Los **pulsadores de la Alhambra II** tiene **resistencias de pull-down externas** por lo que su **lógica es positiva**. Para configurarlos hay que **desactivar el pull-up interno** y **no activar la not**. Es decir, **ambos parámetros a 0**. Dado que este es el valor por defecto, basta con colocar **directamente** el bloque Button-x1
+
+([17-button-x1-Alhambra-II.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/Examples/17-button-x1-Alhambra-II.ice))  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/botones-gen-05.png)
+
+El **escenario** está compuesto sólo por la placa Alhambra II. Al apretar **SW1** se **enciende** el LED0 y al soltarlo **se apaga**
+
+### Ejemplo 18: Conexión de los dos pulsadores de la Alhambra II
+
+Para conectar los **dos pulsadores de la Alhambra II** a dos **LEDs**, usamos el bloque **Button-x02**. Se puede hacer lo mismo colocando dos bloques Button-x01 en paralelo, pero así el circuito es más compacto
+
+([18-button-x2-Alhambra-II.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/Examples/18-button-x2-Alhambra-II.ice))  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/botones-gen-06.png)
+
+Al apretar SW1 se enciende el LED0 y al apretar SW2 el LED1. Al soltar los pulsadores los LEDs se apagan. El **escenario** está compuesto sólo por la placa Alhambra II
+
+### Ejemplo 19: Conexión directa de un pulsador
+
+Para configurar un **pulsador** que está **conectado directamente** a la FPGA, **sin circuitos externos**, basta con **activar** la resistencia de **pull-up interna** (pup = 1) y activar también la **NOT** (not = 1) para que la señal de estado sea de **lógica positiva**
+
+En este ejemplo se conecta directamente un pulsador al **pin D0** y su estado se muestra por el LED0, de manera que al apretarlo se enciende el LED0 y al soltarlo se apaga
+
+([19-button-x1-direct.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/Examples/19-button-x1-direct.ice))  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/botones-gen-07.png)
+
+El **escenario** es exactamente el mismo que el del [ejemplo 10](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.10:-Entradas-y-pulsadores#ejemplo-10-probando-el-bloque-not-wire-x1), así como el **vídeo** de funcionamiento
+
 ## TODO
 
 
