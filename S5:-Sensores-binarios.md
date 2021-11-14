@@ -503,10 +503,6 @@ En la siguiente **tabla** se resumen los valores de sus parámetros para la cone
 | Pull-up externo   | 0    | 1    |                               |
 | Conexión directa  | 1    | 1    | Conexión del pulsador directamente, sin circuitos externos |
 
-También está la versión de BUS, pensada para conectar varios pulsadores fácilmente. En esta figura se muestra la versión de **bus de 8 bits**. Es especialmente útil para conectar arrays de switches
-
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/src/button-gen-02.svg)
-
 ### Implementación
 
 La **implementación** del **bloque Button de 1 bit** se hace mediante la **conexión en serie** de los bloques de las **4 etapas**: pull-up interno, sincronización, normalización y antirrebotes. El **parámetro pup** es el que controla la etapa del pull-up interno y el **parámetro not** la etapa de normalización
