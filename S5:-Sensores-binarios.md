@@ -42,6 +42,7 @@
   * [El bloque debouncer](#el-bloque-debouncer)  
   * [Prueba con el circuito detector de rebotes](#prueba-con-el-circuito-detector-de-rebotes)  
   * [Midiendo la señal de estado](#midiendo-la-se%C3%B1al-de-estado)  
+* [Bloques para pulsadores](#bloques-para-pulsadores)  
 * [Tiempo de Proyecto](#tiempo-de-proyecto)
 * [¡A practicar!](#a-practicar)  
 * [Autor](#autor)  
