@@ -22,6 +22,7 @@
 * [Generación de eventos](#generaci%C3%B3n-de-eventos)  
 * [Etapa 0: Física](#etapa-0-f%C3%ADsica)  
   * [Micropulsadores](#micro-pulsadores)  
+  * [Teclas](#teclas)  
 * [Tiempo de Proyecto](#tiempo-de-proyecto)
 * [¡A practicar!](#a-practicar)  
 * [Autor](#autor)  
