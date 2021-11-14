@@ -397,15 +397,9 @@ El **bloque de sincronización** de un pin se implementa mediante la unión en *
 
 La etapa 4 es de **normalización**. Hace que a su salida se obtenga una señal en **lógica positiva**: 0 en reposo y 1 cuando se ha pulsado el botón o activado el sensor. Lo único que hay que hacer es añadir un **puerta NOT si es necesaria**
 
-Utilizamos el **bloque not-wire** que permite activar la NOT con un parámetro. Cuando está desactivada el componente se comporta como un **cable**
-
-## Bloque Not-wire de 1 bit
-
-El bloque **Not-wire-x01** se encuentra en el **menú Not-wire**. Tiene un parámetro para indicar si la puerta NOT se activa o no: Si está a **1**, la NOT está conectada. Si está a **0** se comporta como un cable
+Utilizamos el **bloque not-wire** que permite activar la NOT con un parámetro. Cuando está desactivada el componente se comporta como un **cable**. Se encuentra en el **menú Not-wire**. Tiene un parámetro para indicar si la puerta NOT se activa o no: Si está a **1**, la NOT está conectada. Si está a **0** se comporta como un cable
 
 ![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-4-01-not-wire-x01.png)
-
-### Implementación
 
 La puerta NOT opcional se implementan con una **puerta XOR**. Por una de sus entradas se introduce el **valor del parámetro k** (0/1). Y por la otra la **entrada** al bloque Not-wire. Cuando el parámetro es **0**, por la salida de la XOR se obtendrá lo mismo que por la otra entrada, es decir, el mismo valor que entra al componente Not-wire. La puerta XOR se comporta como **un cable**
 
