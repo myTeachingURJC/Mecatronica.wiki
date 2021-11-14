@@ -328,7 +328,7 @@ Los circuitos que estamos diseñando en la FPGA son **síncronos**. Estos circui
 
 Los **circuitos síncronos** están gobernados por **una única señal de reloj**, que llega a **todos los biestables a la vez**, de forma que los datos **se capturan a la vez** en todos los lugares, y los bits de información se desplazan por todo el circuito al compás de este reloj 
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-3-01-reloj.png)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S05/etapa-3-02-senales-estables.png)
 
 Asumiemos que las capturas se realizan siempre en **Flanco de subida del reloj**
 
@@ -336,7 +336,7 @@ Asumiemos que las capturas se realizan siempre en **Flanco de subida del reloj**
 
 Las señales digitales **no cambian** de valor **instantaneamente** sino que tardan un tiempo. Durante este tiempo las tensiones van desde la del estado inicial hasta la del estdo final. Mientras la señal tiene estos **valores intermedios** se trata de una **señal INDEFINIDA**. El hardware no sabe si es un 0 ó un 1. Sólo al cabo de un determinado tiempo la señal pasa a tener un **valor ESTABLE**
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-3-02-senales-estables.png)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S05/etapa-3-02-senales-estables.png)
 
 Los **circuitos síncronos** se diseñan de forma que los **flanco de subida** del reloj **NUNCA ocurran** cuando haya alguna transición en las señales. O lo que es lo mismo: **Un circuito síncrono está bien diseñado si el flanco de subida del reloj llega cuando TODAS las señales son estables**, y tiene por tanto un valor definido
 
