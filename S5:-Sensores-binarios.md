@@ -36,16 +36,6 @@ Los robots obtienen  **información del entorno** a través de **los sensores**.
 
 Empezaremos con el estudio de los sensores más básicos: Los **sensores binarios**. Sólo pueden estar en dos estados diferentes, y nos aportan **1 bit de información**: pulsado/no pulsado, detectado/no detectado, activado/no activado, ON/OFF, 0/1...
 
-Algunos **ejemplos de sensores binarios** son:
-
-* **Pulsadores**, **teclas**, **botones**, **interruptores**. Su estado es pulsado/no pulsado
-* **Sensores IR**. Detección de presencia: Presente/no presente. Usados típicamente para hacer robots que detecten marcas en el suelo
-* **Inclinación**. Ángulo crítico alcanzado/No alcanzado. Por ejemplo para saber si un robot que sube una rampe puede llegar a volcar
-* **Contacto**. Detección de obstáculos por contacto: contacto/no contacto. Por ejemplo los sensores final de carrera para detectar si el elemento móvil ha llegado al origen
-* **Campo magnético**. Detección de campos magnéticos. Por ejemplo para accionar interruptores a distancia mediante imanes
-* **Choque**. Detección de golpes fuertes/vibraciones
-(Ejemplos de sensores binarios)
-
 Haremos **un viaje** desde la **generación de la información** en la **etapa física** del sensor hasta la obtención de **la señal de estado**. Una señal digital pura y perfecta, que nos indica en qué estado se encuentra el sensor binario
 
 Para que nuestro viaje sea más **concreto**, utilizaremos como ejemplo un sensor muy básico: **El pulsador**. Muchos de los sensores binarios se basan en el **mismo principio de funcionamiento** que el pulsador, y por tanto se aplica el mismo procesamiento
