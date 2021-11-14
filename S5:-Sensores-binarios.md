@@ -30,6 +30,7 @@
 * [Etapa 2: Pull-up interno](#etapa-2-pull-up-interno)  
 * [Etapa 3: Sincronización](#etapa-3-sincronizaci%C3%B3n)
   * [Circuitos síncronos](#circuitos-s%C3%ADncronos)  
+  * [Señales estables](#se%C3%B1ales-estables)  
 * [Tiempo de Proyecto](#tiempo-de-proyecto)
 * [¡A practicar!](#a-practicar)  
 * [Autor](#autor)  
