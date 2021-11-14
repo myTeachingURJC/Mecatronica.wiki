@@ -159,7 +159,9 @@ Comenzamos **nuestro viaje** desde el principio: por la etapa física. Utilizare
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S05/pulsador-1.png)
 
-Los pulsadores más básicos son los **microinterruptores**, que los podemos colocar sobre una **protoboard** 
+### Micro-pulsadores
+
+Los pulsadores más básicos son los **micropulsadores**, que los podemos colocar sobre una **protoboard** 
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S05/fisica-01.png)
 
