@@ -249,9 +249,64 @@ En estas imágenes se muestran el **pulsador de papel** en sus dos estados: **ap
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S05/pulsador-casero-7.png)
 
+
+
+## Etapa 1: Procesamiento externo
+
+El **pin de salida** del pulsador, interruptor o sensor que llega hasta nuestro circuito en la FPGA debe ser **digital**, y tener alguno de estos dos valores: **0** ó **1**. Por ello se debe colocar un **circuito adicional**, si fuese necesario, para **garantizar** que siempre llegan sólo estos **dos niveles**. Este es el objetivo de la etapa 1
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/sensores-17.png)
+
+Por ejemplo, en el caso de un **pulsador**, una de sus patas la conectamos a GND (0), pero la otra queda "al aire". Si apretamos el botón, la señal de salida será **0**, pero cuando **NO** está apretado **NO HAY SEÑAL**. El pin **NO** está conectado a nada, **está al aire**. Esto **NO es válido** cuando se trabaja en electrónica digital. Sólo son posibles los valores 0 ó 1
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/sensores-18.png)
+
+Cuando el elemento de entrada es **activo** (consume energía por lo que necesita alimentación), como por ejemplo un sensor de IR, su señal de salida ya es digital (0/1) y **NO** necesita procesamiento adicional, por lo que esta etapa es innecesaria. El sensor se conecta directamente a nuestro circuito de la FPGA
+
+Sin embargo, cuando se trata de un **elemento pasivo**, como un pulsador o un interruptor, este procesamiento se puede realizar mediante **resistencias de pull-up** o **resistencias de pull-down**
+
+### Resistencia de pull-up
+
+Las **resistencias de pull-up** se colocan entre la salida del pulsador/interruptor y la señal de alimentación (VCC). Los valores de esta resistencia deben estar comprendidos en el **rango 1K - 100K**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-1-02.png)
+
+Cuando el pulsador **NO está apretado**, por el pin de la FPGA llega la señal de alimentación (VCC), a través de la resistencia R. Se recibe un **1 lógico**. Al apretar el pulsador, por el pin de la FPGA llega GND, que es un **0 lógico**. De esta forma garantizamos que siempre llega bien un 1 ó un 0
+
+Al colocar la resistencia de pull-up el pulsador se comporta con **lógica negativa**: 0-apretado, 1-NO apretado. Por ello, en las etapas posteriores colocaremos una **puerta NOT** para obtener la señal de estado con lógica positiva
+
+En este **dibujo** se muestra la conexión de un pulsador a la **Alhambra II** a través de una **resistencia de pull-up**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-1-05.png)
+
+Y este es el **montaje real**. El pulsador está conectado al **pin D0**. Se ha utilizado una resistencia de pull-up de **4K7**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-1-06.png)
+
+### Resistencia de pull-down
+
+Las **resistencias de down** se colocan entre la salida del pulsador/interruptor y **GND**. Los valores de esta resistencia deben estar comprendidos en el **rango 1K - 100K**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-1-07.png)
+
+Cuando el pulsador **NO está apretado**, por el pin de la FPGA llega GND, a través de la resistencia R. Se recibe un **0 lógico**. Al apretar el pulsador, por el pin de la FPGA llega VCC, que es un **1 lógico**. De esta forma garantizamos que siempre llega bien un 1 ó un 0
+
+Al colocar la resistencia de pull-down el pulsador se comporta con **lógica positiva**: 1-apretado, 0-NO apretado. Y por tanto no hace falta incluir ninguna puerta NOT adicional en las etapas siguientes
+
+En este **dibujo** se muestra la conexión de un pulsador a la **Alhambra II** a través de una **resistencia de pull-down**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-1-08.png)
+
+Y este es el **montaje real**. El pulsador está conectado al **pin D0**. Se ha utilizado una resistencia de pull-down de **4K7**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-1-09.png)
+
+Los **dos pulsadores** de la placa **Alhambra II**, el **SW1** y el **SW2**, utilizan resistencias de **pull-down**. Por eso los podemos leer directamente desde nuestros circuitos, y con lógica positiva
+
+
+
 ## TODO
 
-* Pulsador casero
 
 ## ¡A Practicar!
 
