@@ -392,7 +392,27 @@ El **bloque de sincronización** de un pin se implementa mediante la unión en *
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S05/etapa-3-05-sync-02.png)
 
+# Etapa 4: Normalización: Lógica positiva
 
+La etapa 4 es de **normalización**. Hace que a su salida se obtenga una señal en **lógica positiva**: 0 en reposo y 1 cuando se ha pulsado el botón o activado el sensor. Lo único que hay que hacer es añadir un **puerta NOT si es necesaria**
+
+Utilizamos el **bloque not-wire** que permite activar la NOT con un parámetro. Cuando está desactivada el componente se comporta como un **cable**
+
+## Bloque Not-wire de 1 bit
+
+El bloque **Not-wire-x01** se encuentra en el **menú Not-wire**. Tiene un parámetro para indicar si la puerta NOT se activa o no: Si está a **1**, la NOT está conectada. Si está a **0** se comporta como un cable
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-4-01-not-wire-x01.png)
+
+### Implementación
+
+La puerta NOT opcional se implementan con una **puerta XOR**. Por una de sus entradas se introduce el **valor del parámetro k** (0/1). Y por la otra la **entrada** al bloque Not-wire. Cuando el parámetro es **0**, por la salida de la XOR se obtendrá lo mismo que por la otra entrada, es decir, el mismo valor que entra al componente Not-wire. La puerta XOR se comporta como **un cable**
+
+Sin embargo, cuando el parámetro es **1**, el efecto de la XOR es que **niega** la otra entrada, comportándose como una **puerta NOT**
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-4-01-not-wire-x02.png)
+
+Dado que por una de las entradas de la XOR llega el **parámetro**, que siempre **es constante**, el **sintetizador** puede realizar las **simplificaciones** oportunas. Así, cuando **no queremos la NOT**, el parámetro vale **0**, y al simplicarlo **elimina también la XOR** (porque el circuito equivalente es un cable). Y cuando el parámetro **vale 1**, el sintetizador **deja sólo una puerta NOT**. El resultado es que **no se consumen recursos adicionales por tener el bloque Not-wire**
 
 ## TODO
 
