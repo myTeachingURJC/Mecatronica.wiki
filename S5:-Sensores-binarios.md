@@ -439,15 +439,15 @@ Hemos comprobado que con este pulsador **hay rebotes**. Ahora vamos a obtener **
 
 Esta es la captura de una **pulsación rápida**. En el **tiempo 0** es cuando empieza la captura. En la **marca azúl** es cuando se recibe el primer flanco de subida en la tecla. Vemos que hay un **transitorio**, que acaba antes de llegar a **2ms**. En la parte final, al soltar la tecla, no se aprecia nada en esta imagen
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-5-01-intro-4.png)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S05/etapa-5-01-intro-4.png)
 
 Hacemos **zoom** en la parte de la **pulsación de la tecla**, para ver más detalles de los rebotes. Se puede apreciar que hay unos 20 flancos de subida
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-5-01-intro-5.png)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S05/etapa-5-01-intro-5.png)
 
 Hacemos lo mismo con la parte final:
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-5-01-intro-6.png)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S05/etapa-5-01-intro-6.png)
 
 Ahora se apecian **dos flancos de subida**: Hay dos rebotes
 
