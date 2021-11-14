@@ -177,6 +177,12 @@ A los micropulsadores se les puede acoplar un **capuchón** para hacer más fác
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S05/fisica-05.png)
 
+El [PiGrrl Gamepad PCB](https://tienda.bricogeek.com/varios/1065-pigrrl-gamepad-pcb-4-botones.html) es un circuito impreso en el que hay que soldar **4 pulsadores** y un conector de **6 pines macho**. Se pueden usar los **cuatro micro-pulsadores** compatibles que se quieran. En esta placa se han soldado **4 pulsadores de goma**. En vez de un muelle para recuperar la posición original, se usa una **cubierta de goma**, que se deforma al pulsarse y recupera la forma al dejar de apretar
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S05/fisica-06.png)
+
+
+
 ## TODO
 
 * Teclas
