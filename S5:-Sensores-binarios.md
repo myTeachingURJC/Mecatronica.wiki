@@ -460,7 +460,7 @@ El bloque **Debouncer-x01** se encuentra en el **menú Debouncer**. Por la entra
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S05/etapa-5-02-debouncerx1-01.svg)
 
-### Ejemplo 15: Prueba con el circuito detector de rebotes
+### Prueba con el circuito detector de rebotes
 
 Para **comprobar** que efectivamente **los rebotes han desaparecido**, usamos el circuito del [Ejemplo 13](#ejemplo-13-circuito-detector-de-rebotes), pero añadiendo el **antirrebotes**. Además, por los **pines D0** y **D1** se sacan respectivamente la señal sin procesar (con rebotes) y la **señal de estado** (sin rebotes), para compararlas
 
