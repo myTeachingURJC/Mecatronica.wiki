@@ -38,6 +38,7 @@
 * [Etapa 4: Normalización: Lógica positiva](#etapa-4-normalizaci%C3%B3n-l%C3%B3gica-positiva)  
 * [Etapa 5: Antirrebotes](#etapa-5-antirrebotes)  
   * [Circuito detector de rebotes](#circuito-detector-de-rebotes)  
+  * [Midiendo los rebotes](#midiendo-los-rebotes)  
 * [Tiempo de Proyecto](#tiempo-de-proyecto)
 * [¡A practicar!](#a-practicar)  
 * [Autor](#autor)  
