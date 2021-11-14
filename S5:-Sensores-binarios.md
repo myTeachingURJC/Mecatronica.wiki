@@ -44,6 +44,7 @@
   * [Midiendo la señal de estado](#midiendo-la-se%C3%B1al-de-estado)  
 * [Bloques para pulsadores](#bloques-para-pulsadores)  
   * [Ejemplo: Pulsador de la Alhambra-II](#ejemplo-pulsador-de-la-alhambra-ii)  
+  * [Ejemplo: Conexión directa de un pulsador](#ejemplo-conexi%C3%B3n-directa-de-un-pulsador)  
 * [Tiempo de Proyecto](#tiempo-de-proyecto)
 * [¡A practicar!](#a-practicar)  
 * [Autor](#autor)  
