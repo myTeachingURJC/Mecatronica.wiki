@@ -288,7 +288,7 @@ Y este es el **montaje real**. El pulsador está conectado al **pin D0**. Se ha 
 
 Las **resistencias de down** se colocan entre la salida del pulsador/interruptor y **GND**. Los valores de esta resistencia deben estar comprendidos en el **rango 1K - 100K**
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-1-07.png)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S05/etapa-1-07.png)
 
 Cuando el pulsador **NO está apretado**, por el pin de la FPGA llega GND, a través de la resistencia R. Se recibe un **0 lógico**. Al apretar el pulsador, por el pin de la FPGA llega VCC, que es un **1 lógico**. De esta forma garantizamos que siempre llega bien un 1 ó un 0
 
