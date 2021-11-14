@@ -368,6 +368,16 @@ En este dibujo se muestran **tres flancos de subida de reloj**, y tres instantes
 
 Sin embargo, durante el **tercer flanco** también se produce un **cambio en la entrada**. Se captura un valor que está entre 0 y 1, lo que provoca el **problema de la metaestabilidad**. El biestable D entra un estado metaestable: **no es ni 0 ni 1**.
 
+## Solución: Biestables encadenados
+
+Cuando el **biestable** ha entrado en **metaestabilidad**, su salida tendrá un valor a un **nivel intermedio**, que no se sabe si es 0 ó 1. Este valor **convergerá aleatoriamente** a **0** ó a **1** al cabo de un tiempo (tmet)
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-3-04-meta-3.png)
+
+Una forma de solucionarlo es añadir un **segundo biestable D** que **capture el valor estable**. Esto garantizará que saldrá un valor estable que ya se puede conectar al resto de elementos de nuestro circuito. El **precio a pagar** es que la señal tendrá un **retardo**. Y que este retardo puede ser de **2** ó **3 ciclos**, según que el **bit metaestable** converga a un valor distinto del original o el mismo
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-3-04-meta-4.png)
+
 ## TODO
 
 
