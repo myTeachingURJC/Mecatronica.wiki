@@ -432,6 +432,54 @@ Para **comprobar los rebotes** de los pulsadores podemos utilizar un circuito mu
 
 La **señal input** se saca también por el **pin D0** para medirla con un **analizador lógico externo**
 
+### Midiendo los rebotes
+
+Hemos comprobado que con este pulsador **hay rebotes**. Ahora vamos a obtener **más información** con el **analizador lógico**, para hacernos una idea de cuánto tiempo tarda en **estabilizarse la señal**. Usamos el **mismo escenario** que el del apartado anterior, y capturamos la señal del botón con el **Pulseview**
+
+Esta es la captura de una **pulsación rápida**. En el **tiempo 0** es cuando empieza la captura. En la **marca azúl** es cuando se recibe el primer flanco de subida en la tecla. Vemos que hay un **transitorio**, que acaba antes de llegar a **2ms**. En la parte final, al soltar la tecla, no se aprecia nada en esta imagen
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-5-01-intro-4.png)
+
+Hacemos **zoom** en la parte de la **pulsación de la tecla**, para ver más detalles de los rebotes. Se puede apreciar que hay unos 20 flancos de subida
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-5-01-intro-5.png)
+
+Hacemos lo mismo con la parte final:
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-5-01-intro-6.png)
+
+Ahora se apecian **dos flancos de subida**: Hay dos rebotes
+
+Estas mediciones las repetimos varias veces, y el patrón del rebote cambia, pero siempre el **transitorio** está por debajo de los **5ms**
+
+### El bloque debouncer
+
+El bloque **Debouncer-x01** se encuentra en el **menú Debouncer**. Por la entrada llega el bit de la etapa 4. Tiene que recibir una señal normalizada (en lógica positiva). Por su salida se obtine la **señal de estado**, lista para usarse por las etapas siguientes. Es una señal totalmente limpia
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/src/etapa-5-02-debouncerx1-01.svg)
+
+### Ejemplo 15: Prueba con el circuito detector de rebotes
+
+Para **comprobar** que efectivamente **los rebotes han desaparecido**, usamos el circuito del [Ejemplo 13](#ejemplo-13-circuito-detector-de-rebotes), pero añadiendo el **antirrebotes**. Además, por los **pines D0** y **D1** se sacan respectivamente la señal sin procesar (con rebotes) y la **señal de estado** (sin rebotes), para compararlas
+
+([15-debouncer-counter-2.ice](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/Examples/15-debouncer-counter-2.ice))  
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-5-02-debouncer-x1-04.png)
+
+El **escenario** es similar al del [Ejemplo 13](#ejemplo-13-circuito-detector-de-rebotes), pero ahora están conectados los **canales 0** y **1** del analizador
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-5-02-debouncer-x1-06.png)
+
+En este **vídeo** se muestra su funcionamiento. Ahora el contador **SÓLO se incrementa** de **uno en uno**. Sólo llega un flanco de subida por cada pulsación. Nuestro **antirrebotes funciona correctamente**
+
+[![Click to see the youtube video](http://img.youtube.com/vi/7mPc7PpQVWQ/0.jpg)](https://www.youtube.com/watch?v=7mPc7PpQVWQ)
+
+### Midiendo la señal de estado
+
+Con el circuito del [ejemplo 15](#ejemplo-15-prueba-con-el-circuito-detector-de-rebotes) realizamos las **mediciones** de la señal a la entrada y la salida del **bloque antirrebotes**. Los resultados se muestran en esta imagen
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT10-Entradas-Pulsadores/etapa-5-02-debouncer-x1-05.png)
+
+En la parte superior está la señal con los rebotes. En la inferior la señal sin rebotes. Podemos apreciar que efectivamente la señal de salida (input1) es una **señal cuadrada perfecta**, sin rebotes. El precio a pagar es que la señal está **retrasada** con respecto a la original un tiempo de **5.5ms + tr**, donde **tr** es lo que tardan los **rebotes**
 
 ## TODO
 
