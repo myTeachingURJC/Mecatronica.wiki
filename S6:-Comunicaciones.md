@@ -1,12 +1,11 @@
-![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S05/Portada/Portada.png)  
+![]()  
 
-# Sesión 5: Sensores binarios
+# Sesión 6: Comunicaciones
 
 * **Tiempo**: 2h 
-* **Fecha**: Lunes, 15 de Noviembre de 2021
+* **Fecha**: Lunes, 22 de Noviembre de 2021
 * **Objetivos de la sesión**:
-  * Entender todo lo que ocurre desde que se aprieta un pulsador hasta que se obtiene una señal estable
-  * Utilizar los sensores de IR
+  * TODO
 
 ## Contenido
 
