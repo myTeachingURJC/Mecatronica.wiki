@@ -19,6 +19,16 @@
 
 ## Introducción
 
+TODO
+
+## TODO
+
+* Comunicaciones síncronas del sistema: elementos dentro del circuito. Máxima velociadd
+  * Ej. Carreras de bits, registros....
+  * Ledoscopio de ciclos?
+
+
+
 ## ¡A Practicar!
 
 ### Reto 1: Detector IR sonoro
