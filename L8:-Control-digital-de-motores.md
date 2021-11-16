@@ -62,11 +62,26 @@ TODO
   * Dos sensores infrarrojos (binarios)
   * Placa con FPGA
 
+Implementaremos un **controlador muy básico**. Cada servo sólo tendrá **3 velocidades**: Parado, adelante y atrás
+
 ### Circuito 1: Calibración individual de servos
+
+(Cto-01-calibracion-servos.ice)
+
+Utilizar el circuito de PWM de control de un servo para establecer los valores necesarios para que ambos servos, el izquierdo y el derecho estén en 3 posiciones: Parado, adelante y atrás.
+
+**¡OJO!**: Lo que se considera como **adelante** es el movimiento del servo que hace que el robot avance. Al estar dos los motores en una posición de espejo, el valor que hace que un motor **avance** hará que el otro vaya **hacia atrás**
+
+### Circuito 2: Servo con tabla de velocidades
+
+Para permitir que el servo vaya a **3 velocidades**, utilizaremos una **tabla** (memoria) de **4 posiciones**. La última posición tendrá también el valor de parado. En este circuito colocamos los valores adecuados para cada servo,y comprobamos que funcionan. Cada vez que se aprieta el pulsador se cambia a la siguiente velocidad: 0-1-2-0-1-2...
+
+### Circuito 3: Calibración movimientos del robot
+
+El controlador del servo lo metemos en su propio bloque, para que sea más fácil de integrar en nuestros circuitos. Como parámetro le pasamos la tabla de velocidades. El objetivo ahora es comprobar que el robot puede realizar diferentes movimientos: adelante, atrás y parado
 
 ### TODO
 
-* Cto calibración: Calibración individual de cada servo
 * Cto de 3 velocidades: Calibración del robot
 * Movimientos temporizados (Tabla de movimientos)
 * Control con teclas
