@@ -23,10 +23,25 @@ TODO
 
 ## TODO
 
+* Comunicaciones Paralelo:
+
 * Comunicaciones síncronas del sistema: elementos dentro del circuito. Máxima velociadd
   * Ej. Carreras de bits, registros....
   * Ledoscopio de ciclos?
+  * Carreras de bits pero usando tics manuales o de otra frecuencia (No del sistema)
+  * Protoco: Strobe
+  * Strobe + ready/busy 
+ 
+* Comunicaciones Serie:
 
+(Se usan menso bits. Conexiones con el exterior.... poquitos cables)
+
+  * Serie síncrono: SPI, I2C
+  * Serie asíncrono: Puerto serie
+
+* Ejemplos comunicacióbn Arduino-FPĜA: SPI
+* Comunicación FPGA-PC: Puerto serie
+* ¿Love FPGA?
 
 
 ## ¡A Practicar!
