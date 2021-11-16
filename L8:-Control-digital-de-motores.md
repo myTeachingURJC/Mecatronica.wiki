@@ -80,31 +80,32 @@ Para permitir que el servo vaya a **3 velocidades**, utilizaremos una **tabla** 
 
 El controlador del servo lo metemos en su propio bloque, para que sea más fácil de integrar en nuestros circuitos. Como parámetro le pasamos la tabla de velocidades. El objetivo ahora es comprobar que el robot puede realizar diferentes movimientos: adelante, atrás y parado
 
-### TODO
+Al apretar el pulsador pasamos por la secuencia de movimietnos: Parado, adelante, atrás
 
-* Cto de 3 velocidades: Calibración del robot
-* Movimientos temporizados (Tabla de movimientos)
-* Control con teclas
-* Añadiendo sensores: Calibración
-* Implementación de comportamientos: Línea negra
+### Circuito 4: Movimientos temporizados
 
-## ¡A practicar!
+Para probar el robot haremos que siga una secuencia de movimientos temporizados, por ejemplo que cambie cada segundo. Usamos una tabla de 3 bits, lo que nos permite meter hasta un total de 8 movimientos prefijados
 
-### Reto 1: Generar notas musicales
-
-Haz los cálculos necesarios para implementar 8 generadores de las frecuencias correspondientes a las notas do-re-mi-fa. Prueba los generadores de manera independiente
-
-### Reto 2: Tocas la escala musical
-
-¿Serías capaz de hacer un circuito que toque las 4 notas musicales anteriores una a continuación de la otra? Cada nota debe durar 1 segundo y luego pasar a la siguiente.
-
-Pista: Pon los 4 generadores en paralelo y usa un multiplexor de 4 a 1 para seleccionar entre ellos
-
-## Resumen de tareas a realizar
+### Circuito 5: Movimientos temporizados
 
 TODO
 
-## Conclusiones
+### Circuito 6: Control con teclas
+
+TODO
+
+### Circuito 7: Calibración de los sensores
+
+
+TODO
+
+### Circuito 8: Seguimiento línea negra
+
+TODO
+
+## ¡A practicar!
+
+Sigue trabajando en tu proyecto
 
 
 ## Conclusiones
