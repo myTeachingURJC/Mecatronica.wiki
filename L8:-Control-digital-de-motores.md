@@ -51,12 +51,27 @@ Esto es lo que obtenemos en el **analizador lógico**
 
 * Servo a dos posiciones
 
+## Motores Paso a paso (PAP)
 
 TODO
-* Señales PWM en LEDs
-* Señales PWM en motores de CC
-* Señales PWM en servos
-* Motores Paso a paso
+
+## Práctica: Robot diferencial mínimo
+
+* **Configuración**:
+  * Dos servos de rotación continua
+  * Dos sensores infrarrojos (binarios)
+  * Placa con FPGA
+
+### Circuito 1: Calibración individual de servos
+
+### TODO
+
+* Cto calibración: Calibración individual de cada servo
+* Cto de 3 velocidades: Calibración del robot
+* Movimientos temporizados (Tabla de movimientos)
+* Control con teclas
+* Añadiendo sensores: Calibración
+* Implementación de comportamientos: Línea negra
 
 ## ¡A practicar!
 
