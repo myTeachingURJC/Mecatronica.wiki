@@ -12,8 +12,6 @@
 * [Introducción](#introducci%C3%B3n) 
 * TODO
 * [¡A practicar!](#a-practicar)  
-  * [Reto 1: Detector IR sonoro](#reto-1-detector-ir-sonoro)  
-  * [Reto 2: Encoder con IR](#reto-2-encoder-con-ir)  
 * [Autor](#autor)  
 * [Licencia](#licencia)
 * [Créditos](#cr%C3%A9ditos)
