@@ -66,7 +66,7 @@ Implementaremos un **controlador muy básico**. Cada servo sólo tendrá **3 vel
 
 ### Circuito 1: Calibración individual de servos
 
-(Cto-01-calibracion-servos.ice)
+([Cto-01-calibracion-servos.ice](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L08/Examples/Cto-01-calibracion-servos.ice))
 
 Utilizar el circuito de PWM de control de un servo para establecer los valores necesarios para que ambos servos, el izquierdo y el derecho estén en 3 posiciones: Parado, adelante y atrás.
 
