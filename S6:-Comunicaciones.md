@@ -13,7 +13,7 @@
 
 * [Introducción](#introducci%C3%B3n) 
 * [Comunicaciones en paralelo](#comunicaciones-en-paralelo)  
-  * [Transmisión síncrona por reloj del sistema](#transmisi%C3%B3n-s%C3%ADncrona-por-reloj-del-sistema)  
+  * [Transmisión síncrona con reloj del sistema](#transmisi%C3%B3n-s%C3%ADncrona-con-reloj-del-sistema)  
 * TODO
 * [¡A practicar!](#a-practicar)  
 * [Autor](#autor)  
@@ -49,7 +49,7 @@ En este esquema de ejemplo se han conectado dos circuitos a través de un cable 
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S06/paralelo-02.png)
 
-### Transmisión Síncrona por reloj del sistema
+### Transmisión Síncrona con reloj del sistema
 
 Para indicar **cuando** se transmite un dato se utiliza una señal que solemos denominar **señal de reloj**. Cada **flanco de subida** de esta señal indica que hay **datos disponibles** que se deben capturar. Estos datos están **sincronizados** con esta señal de reloj, por lo que se dice que trata de una **comunicación síncrona**
 
