@@ -21,7 +21,7 @@
 
 ## Introducción
 
-TODO
+Nuestros circuitos tiene que **comunicarse** con otros circuitos, para **enviarles datos** o **recibir información** de ellos. Estos circuitos pueden estar dentro de la propia FPGA, o bien en chip diferentes. En esta sesión veremos cómo se realiza el intercambio de información y veremos ejemplos de dos mecanismos muy usados: El **SPI** y el **puerto serie**. Aprenderemos a comunicar nuestro **Arduino** con la **FPGA**, y la FPGA con nuestro **PC**
 
 ## Comunicaciones en paralelo
 
