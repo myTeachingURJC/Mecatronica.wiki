@@ -42,6 +42,11 @@ En esta figura se muestra un ejemplo de transmisión de un **dato de 8 bits** de
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S06/paralelo-01.png)
 
+En los esquemas de estos circuitos **NO se dibujan** todos los cables, para que sean legibles. En su lugar se dibuja un cable con una barra cruzada que indica el **número de bits** que se transmiten en paralelo. Además, se pueden añadir **etiquetas** para no tener que dibujar el bus completo desde el extremo inicial al final
+
+(Dibujo)
+
+### Transmisión Síncrona por reloj del sistema
 
 
 TODO
