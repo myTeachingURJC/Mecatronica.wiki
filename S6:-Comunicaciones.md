@@ -1,11 +1,13 @@
-![]()  
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S06/Portada/Portada.png)  
 
 # Sesión 6: Comunicaciones
 
 * **Tiempo**: 2h 
 * **Fecha**: Lunes, 22 de Noviembre de 2021
 * **Objetivos de la sesión**:
-  * TODO
+  * Conocer las formar de comunicación de datos entre circuitos
+  * Aprender a comunicar el Arduino con la FPGA
+  * Comunicar la FPGA con el PC por puerto serie
 
 ## Contenido
 
