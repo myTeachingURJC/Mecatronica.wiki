@@ -53,7 +53,7 @@ En este esquema de ejemplo se han conectado dos circuitos a través de un cable 
 
 Para indicar **cuando** se transmite un dato se utiliza una señal que solemos denominar **señal de reloj**. Cada **flanco de subida** de esta señal indica que hay **datos disponibles** que se deben capturar. Estos datos están **sincronizados** con esta señal de reloj, por lo que se dice que trata de una **comunicación síncrona**
 
-Las tranmisiones **más rápidas** son las que se realizan **en paralelo** y a la velocidad del reloj sistema: **Comunicaciones paralelo síncronas**
+Las transmisiones **más rápidas** son las que se realizan **en paralelo** y a la velocidad del reloj sistema: **Comunicaciones paralelo síncronas**
 
 (Dibujo)
 
