@@ -87,7 +87,7 @@ En los **circuitos receptores** que hemos usado en los ejemplos anteriores (un r
 
 En estos casos el circuito emisor tiene que tener en cuenta el **estado** del receptor: si está **ocupado** (busy) o **disponible** (ready). Para eso se utiliza la **señal de busy** (o su negada, ready)
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S06/paralelo-08.png)
 
 TODO
 
