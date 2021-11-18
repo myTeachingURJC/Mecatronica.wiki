@@ -38,7 +38,11 @@ En cualquier sistema de comunicación tenemos dos aspectos:
 
 Empezaremos por lo que ocurre en el **interior de los chips**. En nuestro caso, en el interior de la **FPGA**. Los datos se transmiten **en paralelo**, usándose **un cable para cada bit**
 
+En esta figura se muestra un ejemplo de transmisión de un **dato de 8 bits** desde un circuito origen (el transmisor) a otro destino (el receptor). Todos los bits se transmite **a la vez**, por **8 cables independientes**
+
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S06/paralelo-01.png)
+
+
 
 TODO
 
