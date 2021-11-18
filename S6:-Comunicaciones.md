@@ -91,6 +91,8 @@ En estos casos el circuito emisor tiene que tener en cuenta el **estado** del re
 
 TODO
 
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S06/paralelo-09.png)
+
 
 ## Comunicaciones serie
 
