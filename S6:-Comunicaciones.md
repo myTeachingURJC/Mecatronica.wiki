@@ -78,7 +78,7 @@ Este es el **cronograma**. Inicialmente la **señal de validación está desacti
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S06/paralelo-07.png)
 
-Ahora el flujo de información se controla con la señal de validación. Hasta que no se activa no hay transferencia de información
+Ahora el flujo de información **se controla con la señal de validación**. Hasta que no se activa no hay transferencia de información
 
 TODO
 
