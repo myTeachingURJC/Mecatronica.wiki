@@ -13,6 +13,7 @@
 
 * [Introducción](#introducci%C3%B3n) 
 * [Comunicaciones en paralelo](#comunicaciones-en-paralelo)  
+  * [Transmisión síncrona por reloj del sistema](#transmisi%C3%B3n-s%C3%ADncrona-por-reloj-del-sistema)  
 * TODO
 * [¡A practicar!](#a-practicar)  
 * [Autor](#autor)  
