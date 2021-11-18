@@ -38,7 +38,7 @@ En cualquier sistema de comunicación tenemos dos aspectos:
 
 Empezaremos por lo que ocurre en el **interior de los chips**. En nuestro caso, en el interior de la **FPGA**. Los datos se transmiten **en paralelo**, usándose **un cable para cada bit**
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S06/paralelo-01.png)
 
 TODO
 
