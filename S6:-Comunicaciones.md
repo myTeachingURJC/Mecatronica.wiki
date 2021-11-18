@@ -65,7 +65,7 @@ En el momento inicial, los tres registros están a 0. Cuando llega el prier flan
 
 ### Transmisión síncrona con señal de validación
 
-La transmisión no tiene por qué hacerse de manera continua, en cada ciclo de reloj, sino que nos puede interesar **controlar** cuándo queremos que haya transferencia y cuando no. Para ello utilizamos la **señal de validación** (Strobe). Es un tic (pulso de 1 ciclo) que indica que hay un **dato disponible** para que el receptor capture
+La transmisión no tiene por qué hacerse de manera continua, en cada ciclo de reloj, sino que nos puede interesar **controlar** cuándo queremos que haya transferencia y cuando no. Para ello utilizamos la **señal de validación** (Strobe). Es una **señal de control** que indica que hay un **dato disponible** para que el receptor capture
 
 TODO
 
