@@ -96,6 +96,7 @@ Una vez que tengas el circuito funciona prueba a usar un spiner para interrumpir
 
 # Enlaces
 
+* [Cuaderno Técnico FPGAs Libres. CT5: SPI Esclavo](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.5:-SPI-esclavo)  
 * [Tutorial FPGAs Libres para makers: Registros y comparadores](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-29:-Registros-y-comparadores). Comunicación FPGA-Arduino
 * [Universidad Rey Juan Carlos de Madrid](https://www.urjc.es/)
 * [Escuela Técnica Superior de Ingeniería de Telecomunicaciones (URJC)](https://www.urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones/content/etsit-escuela-tecnica-superior-de-ingenieria-de-telecomunicacion)
