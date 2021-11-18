@@ -55,11 +55,11 @@ Para indicar **cuando** se transmite un dato se utiliza una señal que solemos d
 
 Las transmisiones **más rápidas** son las que se realizan **en paralelo** y a la velocidad del reloj sistema: **Comunicaciones síncronas en paralelo**
 
-En esta figura se muestra un ejemplo del funcionamiento. Hay **3 registros** de 16 bits conectados en cadena, inicializados a `0000`. En cada ciclo de reloj los datos pasan del registro de la izquierda al de la derecha
+En esta figura se muestra un ejemplo del funcionamiento. Hay **3 registros** de 16 bits conectados en cadena, inicializados a `0000`. En cada ciclo de reloj los datos pasan del registro de la izquierda al de la derecha. En el estado inicial hay un `DATO` disponible a la entrada del registro 1
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S06/paralelo-03.png)
 
-
+En el momento inicial, los tres registros están a 0. Cuando llega el prier flanco, el `DATO` se captura en el **registro 1**. En el siguiente ciclo pasa al **registro 2**. Y en el tercer ciclo al **registro 3**. Así, el `DATO` tarda 1 ciclo en pasar de un registro a otro. Ha tardado 3 ciclos en llegar al registro 3
 
 
 TODO
