@@ -72,6 +72,14 @@ La transmisión no tiene por qué hacerse de manera continua, en cada ciclo de r
 
 En este ejemplo el circuito 1 envía un **dato de 8 bits** al registro, que se captura cuando se activa la **señal de validación** (strobe)
 
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S06/paralelo-06.png)
+
+Este es el **cronograma**. Inicialmente la **señal de validación está desactivada**. Por la salida del circuito 1 sale un valor cualquiera. Al llegar el **primer ciclo** el circuito 1 envía el `DATO`. Pero todavía no lo captura el registro. En el siguiente ciclo el circuito 1 **activa la señal de validación**, para indicar que el registro ya sí que puede capturar el dato. En el siguiente flanco se captura, por lo que en el **tercer ciclo** ya está el dato en el registro
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S06/paralelo-07.png)
+
+Ahora el flujo de información se controla con la señal de validación. Hasta que no se activa no hay transferencia de información
+
 TODO
 
 
