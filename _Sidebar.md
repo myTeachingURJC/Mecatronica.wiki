@@ -10,6 +10,7 @@
 * [S3: Estructuras mecánicas (II)](https://github.com/myTeachingURJC/Mecatronica/wiki/S3:-Estructuras-mec%C3%A1nicas-(II))  
 * [S4: Estructuras mecánicas (III)](https://github.com/myTeachingURJC/Mecatronica/wiki/S4:-Estructuras-mec%C3%A1nicas-(III))   
 * [S5: Sensores binarios](https://github.com/myTeachingURJC/Mecatronica/wiki/S5:-Sensores-binarios)  
+* [S6: Comunicaciones](https://github.com/myTeachingURJC/Mecatronica/wiki/S6:-Comunicaciones)  
 
 ## PRÁCTICA
 
