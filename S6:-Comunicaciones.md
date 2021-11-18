@@ -83,7 +83,11 @@ Ahora el flujo de información **se controla con la señal de validación**. Has
 
 ### Transmisión síncrona con señales de validación y ocupado
 
+En los **circuitos receptores** que hemos usado en los ejemplos anteriores (un registro) **el dato se captura en un ciclo**, pero podría ocurrir que el circuito tarde tiempo en realizar esta escritura, de manera que no se le puede enviar información en cualquier momento, sino sólo cuando está **disponible**
 
+En estos casos el circuito emisor tiene que tener en cuenta el **estado** del receptor: si está **ocupado** (busy) o **disponible** (ready). Para eso se utiliza la **señal de busy** (o su negada, ready)
+
+(Dibujo)
 
 TODO
 
