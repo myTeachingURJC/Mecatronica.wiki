@@ -33,6 +33,14 @@ TODO
 
 TODO
 
+### Escritura en la FPGA
+
+* Ejemplo de puerto de salida: Desde arduino se envía un byte a la FPGA, y se muestra por los LEDs
+
+### Lectura de la FPGA
+
+* Ejemplo de puerto de entrada: Se lee el estado de los pulsadores de la FPGA
+
 ## Comunicación FPGA-PC: Puerto serie
 
 TODO
@@ -55,7 +63,6 @@ TODO
   * Serie síncrono: SPI, I2C
   * Serie asíncrono: Puerto serie
 
-* Ejemplos comunicacióbn Arduino-FPĜA: SPI
 * Comunicación FPGA-PC: Puerto serie
 * ¿Love FPGA?
 
