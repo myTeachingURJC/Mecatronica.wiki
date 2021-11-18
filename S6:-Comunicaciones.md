@@ -32,6 +32,7 @@ En cualquier sistema de comunicación tenemos dos aspectos:
 
 * **El dato** a transmitir. Tiene un tamaño. Y una forma de transmitirse
 * **Evento de transmisión**: Cuándo transmitir el dato
+* **Sentido de la transmisión**: Los datos van de un origen a un destino
 
 ## Comunicaciones en paralelo
 
