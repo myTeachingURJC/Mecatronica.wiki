@@ -67,6 +67,8 @@ En el momento inicial, los tres registros están a 0. Cuando llega el prier flan
 
 La transmisión no tiene por qué hacerse de manera continua, en cada ciclo de reloj, sino que nos puede interesar **controlar** cuándo queremos que haya transferencia y cuando no. Para ello utilizamos la **señal de validación** (Strobe). Es una **señal de control** que indica que hay un **dato disponible** para que el receptor capture
 
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S06/paralelo-05.png)
+
 TODO
 
 
