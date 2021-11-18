@@ -66,6 +66,8 @@ En el momento inicial, los tres registros están a 0. Cuando llega el prier flan
 
 TODO
 
+Transmisión síncrona con señal de validación
+
 ## Comunicaciones serie
 
 TODO
