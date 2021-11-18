@@ -113,7 +113,6 @@ TODO
 * Comunicaciones Paralelo:
 
 * Comunicaciones síncronas del sistema: elementos dentro del circuito. Máxima velociadd
-  * Protoco: Strobe
   * Strobe + ready/busy 
  
 * Comunicaciones Serie:
