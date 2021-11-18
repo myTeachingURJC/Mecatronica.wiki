@@ -89,7 +89,7 @@ En estos casos el circuito emisor tiene que tener en cuenta el **estado** del re
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S06/paralelo-08.png)
 
-TODO
+En este **cronograma** se muestra el funcionamiento. El dato sólo se transfiere cuando el receptor está diponible (busy = 1). Al realizar la escritura, el receptor pone busy a 1. Cuando ha finalizado la operación se vuelve a poner a 0 y se puede realizar otra transferencia
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S06/paralelo-09.png)
 
@@ -115,11 +115,6 @@ TODO
 TODO
 
 ## TODO
-
-* Comunicaciones Paralelo:
-
-* Comunicaciones síncronas del sistema: elementos dentro del circuito. Máxima velociadd
-  * Strobe + ready/busy 
  
 * Comunicaciones Serie:
 
