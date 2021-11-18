@@ -14,6 +14,7 @@
 * [Introducción](#introducci%C3%B3n) 
 * [Comunicaciones en paralelo](#comunicaciones-en-paralelo)  
   * [Transmisión síncrona con reloj del sistema](#transmisi%C3%B3n-s%C3%ADncrona-con-reloj-del-sistema)  
+  * [Transmisión asíncrona con señal de validación](#transmisi%C3%B3n-s%C3%ADncrona-con-se%C3%B1al-de-validaci%C3%B3n)  
 * TODO
 * [¡A practicar!](#a-practicar)  
 * [Autor](#autor)  
