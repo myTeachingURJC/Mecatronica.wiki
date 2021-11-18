@@ -21,6 +21,22 @@
 
 TODO
 
+## Comunicaciones en paralelo
+
+TODO
+
+## Comunicaciones serie
+
+TODO
+
+## Comunicación Arduino-FPGA
+
+TODO
+
+## Comunicación FPGA-PC: Puerto serie
+
+TODO
+
 ## TODO
 
 * Comunicaciones Paralelo:
@@ -73,8 +89,6 @@ Una vez que tengas el circuito funciona prueba a usar un spiner para interrumpir
 
 # Enlaces
 
-* [Ingeniería inversa de un teclado de PC](https://github.com/Obijuan/FPGA-keyboard/wiki)
-* [FPGAs Libres. Cuaderno técnico 10: Entradas y pulsadores](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.10:-Entradas-y-pulsadores)
-* [Biblioteca PrintBots](http://www.iearobotics.com/wiki/index.php?title=Biblioteca_printbots)  
+* [Tutorial FPGAs Libres para makers: Registros y comparadores](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-29:-Registros-y-comparadores). Comunicación FPGA-Arduino
 * [Universidad Rey Juan Carlos de Madrid](https://www.urjc.es/)
 * [Escuela Técnica Superior de Ingeniería de Telecomunicaciones (URJC)](https://www.urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones/content/etsit-escuela-tecnica-superior-de-ingenieria-de-telecomunicacion)
