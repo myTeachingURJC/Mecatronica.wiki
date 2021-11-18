@@ -12,6 +12,7 @@
 ## Contenido
 
 * [Introducción](#introducci%C3%B3n) 
+* [Comunicaciones en paralelo](#comunicaciones-en-paralelo)  
 * TODO
 * [¡A practicar!](#a-practicar)  
 * [Autor](#autor)  
