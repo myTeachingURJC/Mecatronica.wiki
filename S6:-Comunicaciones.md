@@ -28,8 +28,16 @@ Este es nuestro **esquema general**, que iremos refinando. Queremos que dos circ
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S06/intro-01.png)
 
+En cualquier sistema de comunicación tenemos dos aspectos:
+
+* **El dato** a transmitir. Tiene un tamaño. Y una forma de transmitirse
+* **Evento de transmisión**: Cuándo transmitir el dato
 
 ## Comunicaciones en paralelo
+
+Empezaremos por lo que ocurre en el **interior de los chips**. En nuestro caso, en el interior de la **FPGA**. Los datos se transmiten **en paralelo**, usándose **un cable para cada bit**
+
+(Dibujo)
 
 TODO
 
