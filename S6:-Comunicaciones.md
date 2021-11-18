@@ -70,6 +70,8 @@ La transmisión no tiene por qué hacerse de manera continua, en cada ciclo de r
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S06/paralelo-05.png)
 
+En este ejemplo el circuito 1 envía un **dato de 8 bits** al registro, que se captura cuando se activa la **señal de validación** (strobe)
+
 TODO
 
 
@@ -98,9 +100,6 @@ TODO
 * Comunicaciones Paralelo:
 
 * Comunicaciones síncronas del sistema: elementos dentro del circuito. Máxima velociadd
-  * Ej. Carreras de bits, registros....
-  * Ledoscopio de ciclos?
-  * Carreras de bits pero usando tics manuales o de otra frecuencia (No del sistema)
   * Protoco: Strobe
   * Strobe + ready/busy 
  
