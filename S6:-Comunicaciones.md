@@ -53,13 +53,15 @@ En este esquema de ejemplo se han conectado dos circuitos a través de un cable 
 
 Para indicar **cuando** se transmite un dato se utiliza una señal que solemos denominar **señal de reloj**. Cada **flanco de subida** de esta señal indica que hay **datos disponibles** que se deben capturar. Estos datos están **sincronizados** con esta señal de reloj, por lo que se dice que trata de una **comunicación síncrona**
 
-Las transmisiones **más rápidas** son las que se realizan **en paralelo** y a la velocidad del reloj sistema: **Comunicaciones síncronas en paralelo**
+Las transmisiones **más rápidas** son las que se realizan **en paralelo** y a la velocidad del reloj sistema: **Comunicaciones síncronas en paralelo**. Cada transferencia dura **1 ciclo de reloj**
 
 En esta figura se muestra un ejemplo del funcionamiento. Hay **3 registros** de 16 bits conectados en cadena, inicializados a `0000`. En cada ciclo de reloj los datos pasan del registro de la izquierda al de la derecha. En el estado inicial hay un `DATO` disponible a la entrada del registro 1
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S06/paralelo-03.png)
 
 En el momento inicial, los tres registros están a 0. Cuando llega el prier flanco, el `DATO` se captura en el **registro 1**. En el siguiente ciclo pasa al **registro 2**. Y en el tercer ciclo al **registro 3**. Así, el `DATO` tarda 1 ciclo en pasar de un registro a otro. Ha tardado 3 ciclos en llegar al registro 3
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S06/paralelo-04.png)
 
 
 TODO
