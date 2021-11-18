@@ -80,6 +80,10 @@ Este es el **cronograma**. Inicialmente la **señal de validación está desacti
 
 Ahora el flujo de información **se controla con la señal de validación**. Hasta que no se activa no hay transferencia de información
 
+### Transmisión síncrona con señales de validación y ocupado
+
+
+
 TODO
 
 
