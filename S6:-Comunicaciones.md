@@ -99,6 +99,13 @@ En este **cronograma** se muestra el funcionamiento. El dato sólo se transfiere
 
 TODO
 
+* Comunicaciones Serie:
+
+(Se usan menso bits. Conexiones con el exterior.... poquitos cables)
+
+  * Serie síncrono: SPI, I2C
+  * Serie asíncrono: Puerto serie
+
 ## Comunicación Arduino-FPGA
 
 TODO
@@ -115,18 +122,7 @@ TODO
 
 TODO
 
-## TODO
- 
-* Comunicaciones Serie:
-
-(Se usan menso bits. Conexiones con el exterior.... poquitos cables)
-
-  * Serie síncrono: SPI, I2C
-  * Serie asíncrono: Puerto serie
-
-* Comunicación FPGA-PC: Puerto serie
 * ¿Love FPGA?
-
 
 ## ¡A Practicar!
 
