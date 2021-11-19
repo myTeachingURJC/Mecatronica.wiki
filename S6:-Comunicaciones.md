@@ -108,7 +108,7 @@ En este ejemplo el chip 1 le ha transitido el valor `0x55` al chip 2 a través d
 
 Ahorramos muchos cables, y los diseños son más limpios, **PERO** las comunicaciones serie son **MUCHO MÁS LENTAS**. En el ejemplo anterior, necesitamos al menos **8 ciclos de reloj** para transmitir todos los bits, mientras que en el caso paralelo lo hacíamos sólo en **1 ciclo**j
 
-Para que la comunicación serie funcione, los dos extremos tienen que seguir las **mismas reglas**. El diseñador debe decir el **orden de envío** de los bits: empezar por el de menor peso o por el mayor. También se debe determinar **qué evento usar** para indicar que **ha llegado un bit**. Se puede usar una **señal de reloj adicional** para validar cada bit,  o bien cada chip usa su **propio reloj interno**. Esto nos divide las comunicaciones serie  en dos tipos: **Síncronas** y **asíncronas**
+Para que la comunicación serie funcione, los dos extremos tienen que seguir las **mismas reglas**. El diseñador debe decir el **orden de envío** de los bits: empezar por el de menor peso o por el mayor. También se debe determinar **qué evento usar** para indicar que **ha llegado un bit**. Se puede usar una **señal de reloj adicional** para validar cada bit,  o bien cada chip usa su **propio reloj interno**. Esto nos divide las comunicaciones serie  en dos tipos: **Síncronas** y **Asíncronas**
 
 ### Comunicaciones serie síncronas
 
