@@ -97,6 +97,12 @@ En este **cronograma** se muestra el funcionamiento. El dato sólo se transfiere
 
 ## Comunicaciones serie
 
+Las comunicaciones en paralelo son **muy rápidas**, pero **consumen muchos cables**. Esto cobra especial importancia fuera del chip, cuando estamos conectando dos elementos. Si uno le tiene que enviar a otro un valor de 32 bits, **¡habría que tirar 32 cables externos!**
+
+Para **reducir el número de cables** entre chips, usamos las **comunciaciones serie**. Para transmitir un dato del emisor al receptor ahora sólo necesitamos **1 cable**. Los bits se envían **secuencialmente** uno detrás de otro por ese cable
+
+(Dibujo)
+
 TODO
 
 * Comunicaciones Serie:
