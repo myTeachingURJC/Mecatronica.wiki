@@ -99,15 +99,22 @@ En este **cronograma** se muestra el funcionamiento. El dato sólo se transfiere
 
 Las comunicaciones en paralelo son **muy rápidas**, pero **consumen muchos cables**. Esto cobra especial importancia fuera del chip, cuando estamos conectando dos elementos. Si uno le tiene que enviar a otro un valor de 32 bits, **¡habría que tirar 32 cables externos!**
 
-Para **reducir el número de cables** entre chips, usamos las **comunciaciones serie**. Para transmitir un dato del emisor al receptor ahora sólo necesitamos **1 cable**. Los bits se envían **secuencialmente** uno detrás de otro por ese cable
+Para **reducir el número de cables** entre chips, usamos las **comunciaciones serie**. Para transmitir un dato del emisor al receptor ahora sólo necesitamos sólo **1 cable**. Los bits se envían **secuencialmente** uno detrás de otro por ese cable
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S06/serie-01.png)
+
+En este ejemplo el chip 1 le ha transitido el valor `0x55` al chip 2 a través de un único cable, mediante comunicación serie. Por el cable se han enviado secuencialmente los 8 bits del dato: `01010101`
+
+Para que esta comunicación funcione, los dos extremos tienen que seguir las **mismas reglas**. El diseñador debe decir el **orden de envío** de los bits: empezar por el de menor peso o por el mayor. También se debe determinar **qué evento usar** para indicar que **ha llegado un bit**. Se puede usar una **señal de reloj adicional** para validar cada bit,  o bien cada chip usa su **propio reloj interno**. Esto nos divide las comunicaciones serie  en dos tipos: **Síncronas** y **asíncronas**
+
+### Comunicaciones serie síncronas
 
 TODO
 
-* Comunicaciones Serie:
+### Comunicaciones serie asíncronas
+ 
 
-(Se usan menso bits. Conexiones con el exterior.... poquitos cables)
+TODO
 
   * Serie síncrono: SPI, I2C
   * Serie asíncrono: Puerto serie
