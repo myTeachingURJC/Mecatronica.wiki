@@ -125,6 +125,23 @@ Algunos ejemplos de comunicaciones serie síncronas son los **buses SPI** e **I2
 
 #### Bus SPI
 
+En el Bus SPI hay un circuito, el **maestro** que lleva la voz cantante de la comunicación. Es el que genera la señal de reloj SCLK. Se puede comunicar con uno o varios circuitos, que se llaman **esclavos**
+
+Este es el esquema de comunicación **punto-punto**, entre un maestro y un esclavo
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S06/spi-01.png)
+
+Se utilizan **4 cables** en total:
+
+* **MOSI** (Master-Out, Slave-IN): Datos en el sentido maestro-esclavo
+* **MISO** (Master-In, Slave-Out): Datos en el sentido esclavo-maestro
+* **SCLK**: Señal de reloj para cada bit, generada por el maestro
+* **SS**: (Slave Select): Selección del esclavo
+
+Este es el esquema de comunicación **multipunto**, en el que el maestro se comunica con varios esclavos. Sólo el esclavo seleccionado mediante la correspondiente señal ss es el que recibe los datos de MOSI y envía las respuestas por MISO
+
+(Dibujo)
+
 ### Comunicaciones serie asíncronas
  
 
