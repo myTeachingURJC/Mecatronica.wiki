@@ -170,6 +170,8 @@ En este cronograma se muestra cómo se realiza la transmisión del dato `0x53`. 
 
 La **velocidad de la transmisión** debe ser conocida a priori tanto por el emisor como por el receptor. Se utiliza en **baudios** (que son bits por segundo). Dos velocidades muy típicas son 9600 y 115200 baudios
 
+Cuando utilizamos este tipo de comunicación desde el **PC** lo denominamos **comunicación por puerto serie**
+
 ## Comunicación Arduino-FPGA
 
 TODO
@@ -199,6 +201,7 @@ Diseña un circuito que emita un pitido cuando el sensor IR detecte el color neg
 Diseña un circuito que cuente el número de veces que se interrumpte el haz de infrarrojos. Haz que cada vez que se interrumpa se emita un pitido en el zumbador
 
 Una vez que tengas el circuito funciona prueba a usar un spiner para interrumpir el haz, y que funcione como un enconder
+
 
 
 # Autor
