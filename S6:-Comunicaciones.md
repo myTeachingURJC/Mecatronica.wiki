@@ -162,11 +162,13 @@ En las **comunicaciones serie asíncronas** cada uno de los circuitos tiene **su
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S06/serie-04.png)
 
-La comunicación es **punto-punto** entre **dos iguales**, y **full-duplex**. No hay maestros ni esclavos
+La comunicación es **punto-punto** entre **dos iguales**, y **full-duplex**. No hay maestros ni esclavos. La señal del emisor al receptor se llama **TX**. La del receptor al emisor se llama **RX**
 
 En este cronograma se muestra cómo se realiza la transmisión del dato `0x53`. En total se transmite los **8 bits** más un **bit de comienzo** (start) a 0 y un **bit de stop** a 1
 
-(Dibujo) (Cronograma)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S06/serie-05.png)
+
+La **velocidad de la transmisión** debe ser conocida a priori tanto por el emisor como por el receptor. Se utiliza en **baudios** (que son bits por segundo). Dos velocidades muy típicas son 9600 y 115200 baudios
 
 ## Comunicación Arduino-FPGA
 
