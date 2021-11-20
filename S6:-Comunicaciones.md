@@ -19,6 +19,7 @@
 * [Comunicaciones serie](#comunicaciones-serie)  
   * [Comunicaciones serie Síncronas](#comunicaciones-serie-s%C3%ADncronas)  
     * [Bus SPI](#bus-spi)  
+    * [Bus I2C](#bus-i2c)  
 * TODO
 * [¡A practicar!](#a-practicar)  
 * [Autor](#autor)  
