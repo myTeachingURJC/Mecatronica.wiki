@@ -112,6 +112,12 @@ Para que la comunicación serie funcione, los dos extremos tienen que seguir las
 
 ### Comunicaciones serie síncronas
 
+En las **comunicaciones serie síncronas** se utilizan **dos cables**: uno para el **envío de los bits** en serie y otro con la **señal de reloj** que indica cuándo se puede capturar cada bit
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S06/serie-02.png)
+
+La señal de reloj se suele denominar **SCK** y define el tiempo que transcurre entre cada bit. En este cronograma se muestra la transferencia del dato `0x55` de un circuito a otro
+
 TODO
 
 ### Comunicaciones serie asíncronas
