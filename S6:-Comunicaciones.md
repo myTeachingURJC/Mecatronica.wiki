@@ -116,9 +116,13 @@ En las **comunicaciones serie síncronas** se utilizan **dos cables**: uno para 
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S06/serie-02.png)
 
-La señal de reloj se suele denominar **SCK** y define el tiempo que transcurre entre cada bit. En este cronograma se muestra la transferencia del dato `0x55` de un circuito a otro
+La señal de reloj se suele denominar **SCK** y define el tiempo que transcurre entre cada bit. En este cronograma se muestra la transferencia de un dato de 8 bits. Se envía primero el bit más significativo
 
-TODO
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S06/serie-03.png)
+
+Algunos ejemplos de comunicaciones serie síncronas son los **buses SPI** e **I2C**
+
+#### Bus SPI
 
 ### Comunicaciones serie asíncronas
  
