@@ -140,7 +140,11 @@ Se utilizan **4 cables** en total:
 
 Este es el esquema de comunicación **multipunto**, en el que el maestro se comunica con varios esclavos. Sólo el esclavo seleccionado mediante la correspondiente señal ss es el que recibe los datos de MOSI y envía las respuestas por MISO
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S06/spi-02.png)
+
+#### Bus I2C
+
+
 
 ### Comunicaciones serie asíncronas
  
