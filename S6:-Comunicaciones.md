@@ -153,15 +153,11 @@ Este es el esquema de conexión **punto-punto** entre el maestro y un esclavo. E
 
 En esta figura se muestra la conexión de un **maestro** con **dos esclavos**. Cada uno de los esclavos tiene asignada una **dirección**. 
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S06/i2c-02.png)
 
 ### Comunicaciones serie asíncronas
- 
 
 TODO
-
-  * Serie síncrono: SPI, I2C
-  * Serie asíncrono: Puerto serie
 
 ## Comunicación Arduino-FPGA
 
