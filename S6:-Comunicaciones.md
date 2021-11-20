@@ -147,7 +147,11 @@ Este es el esquema de comunicación **multipunto**, en el que el maestro se comu
 
 El Bus I2C también es de tipo Maestro-esclavo. Está pensando para conectar fácilmente muchos esclavos, usando sólo **2 cables**, uno de **datos** y otro de **reloj**, que se denominan **SDA** y **SCL** respectivamente
 
-Este es el esquema de conexión **punto-punto** entre el maestro y un esclavo
+Este es el esquema de conexión **punto-punto** entre el maestro y un esclavo. El cable de datos SDA es **bidireccional**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S06/i2c-01.png)
+
+En esta figura se muestra la conexión de un **maestro** con **dos esclavos**. Cada uno de los esclavos tiene asignada una **dirección**. 
 
 (Dibujo)
 
