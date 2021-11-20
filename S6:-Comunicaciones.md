@@ -158,6 +158,8 @@ En esta figura se muestra la conexión de un **maestro** con **dos esclavos**. C
 
 ### Comunicaciones serie asíncronas
 
+En las **comunicaciones serie asíncronas** cada uno de los circuitos tiene **su propio reloj** para detectar la llegada de los bits, por eso **NO hay cable** con la señal de reloj. En esta figura se muestra la conexión entre dos circuitos, utilizando comunicaciones asíncronas. Sólo se necesitan **2 cables de datos**, cada uno para un **sentido de la transmisión**
+
 TODO
 
 ## Comunicación Arduino-FPGA
