@@ -215,6 +215,7 @@ Una vez que tengas el circuito funciona prueba a usar un spiner para interrumpir
 
 # Enlaces
 
+* [Tutorial FPGAs Libres para makers: Puerto serie](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-30:-Puerto-serie)  
 * [Cuaderno Técnico FPGAs Libres. CT5: SPI Esclavo](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.5:-SPI-esclavo)  
 * [Cuaderno Técnico FPGAs Libres. CT6: SPI Maestro](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.6:-SPI-maestro)  
 * [Tutorial FPGAs Libres para makers: Registros y comparadores](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-29:-Registros-y-comparadores). Comunicación FPGA-Arduino
