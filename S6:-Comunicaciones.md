@@ -18,6 +18,7 @@
   * [Transmisión síncrona con señales de validación y ocupado](#transmisi%C3%B3n-s%C3%ADncrona-con-se%C3%B1ales-de-validaci%C3%B3n-y-ocupado)  
 * [Comunicaciones serie](#comunicaciones-serie)  
   * [Comunicaciones serie Síncronas](#comunicaciones-serie-s%C3%ADncronas)  
+    * [Bus SPI](#bus-spi)  
 * TODO
 * [¡A practicar!](#a-practicar)  
 * [Autor](#autor)  
