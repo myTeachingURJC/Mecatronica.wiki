@@ -160,7 +160,13 @@ En esta figura se muestra la conexión de un **maestro** con **dos esclavos**. C
 
 En las **comunicaciones serie asíncronas** cada uno de los circuitos tiene **su propio reloj** para detectar la llegada de los bits, por eso **NO hay cable** con la señal de reloj. En esta figura se muestra la conexión entre dos circuitos, utilizando comunicaciones asíncronas. Sólo se necesitan **2 cables de datos**, cada uno para un **sentido de la transmisión**
 
-TODO
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S06/serie-04.png)
+
+La comunicación es **punto-punto** entre **dos iguales**, y **full-duplex**. No hay maestros ni esclavos
+
+En este cronograma se muestra cómo se realiza la transmisión del dato `0x53`. En total se transmite los **8 bits** más un **bit de comienzo** (start) a 0 y un **bit de stop** a 1
+
+(Dibujo) (Cronograma)
 
 ## Comunicación Arduino-FPGA
 
