@@ -193,16 +193,7 @@ TODO
 
 ## ¡A Practicar!
 
-### Reto 1: Detector IR sonoro
-
-Diseña un circuito que emita un pitido cuando el sensor IR detecte el color negro, y que se apague cuando detecte blanco
-
-### Reto 2: Encoder con IR
-
-Diseña un circuito que cuente el número de veces que se interrumpte el haz de infrarrojos. Haz que cada vez que se interrumpa se emita un pitido en el zumbador
-
-Una vez que tengas el circuito funciona prueba a usar un spiner para interrumpir el haz, y que funcione como un enconder
-
+TODO
 
 
 # Autor
