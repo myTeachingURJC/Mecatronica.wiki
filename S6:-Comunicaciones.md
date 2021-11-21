@@ -348,7 +348,18 @@ En este ejemplo se utiliza el **receptor serie** para mostrar por los LEDs los c
 
 ## Componentes virtuales en la FPGA
 
-TODO
+La **comunicación por puerto serie** nos permite implementar **interfaces gráficos** en el PC con componentes virtuales. Los componentes virtuales más básicos son los **pulsadores** y los **LEDs**. Al apretar un pulsador en la interfaz gráfica se envía el evento por el puerto serie a la FPGA y un componente obtiene una señal de estado, que se puede utilizar igual que si viniese de un componente real
+
+Este es un ejemplo de un **panel** con **4 interruptores**, **4 pulsadores** y **8 LEDs virtuales**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S06/love-fpga-01.png)
+
+Está accesible desde esta página web: [PANEL DE PRUEBA](https://fpgawars.github.io/LOVE-FPGA/Web-panels/04-Switches-04-Buttons-08-LEDs/panel.html). Es necesario utilizar un navegador que soporte **WebSerial**, como Chrome o Chromium
+
+En este ejemplo se llevan las 8 entradas virtuales (4 pulsadores y 4 interruptores) a los LEDs reales, para verlos. Y los dos pulsadores reales se muestran por los LEDs etiquetados como `a` y `b`
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S06/love-fpga-02.png)
+
 
 # Autor
 
