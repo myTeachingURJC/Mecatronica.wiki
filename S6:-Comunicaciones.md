@@ -200,6 +200,43 @@ El **circuito en la FPGA** está formado por un **registro de desplazamiento** h
 ([01-Arduino-FPGA-write.ice](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S06/Examples/01-Arduino-FPGA-write.ice))  
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S06/arduino-spi-02.png)
 
+Este es el **programa** que se carga en Arduino. Desde el bucle principal se envían los valores `0x55` y `0xAA` a la FPGA cada medio segundo
+
+```c
+#include <SPI.h>
+
+//-- Pin usado para la seleccion del esclavo
+#define SS 10
+
+void setup() {
+
+  //-- Inicializar SPI
+  SPI.begin();
+  SPI.beginTransaction (SPISettings (4000000, MSBFIRST, SPI_MODE0));
+
+}
+
+//-- Enviar un valor por el SPI para
+//-- sacarlo por los LEDs de la FPGA
+void write_LEDs(uint8_t value)
+{
+  digitalWrite(SS, LOW);
+  SPI.transfer(value); 
+  digitalWrite(SS, HIGH);
+}
+
+void loop() {
+
+  //-- Sacar valor 0xAA por los LEDs
+  write_LEDs(0xAA);
+  delay(500);
+
+  //-- Sacar valor 0x55 por los LEDs
+  write_LEDs(0x55);
+  delay(500);
+}
+```
+
 
 ### Lectura de la FPGA
 
