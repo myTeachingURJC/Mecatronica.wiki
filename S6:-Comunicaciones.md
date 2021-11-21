@@ -22,6 +22,7 @@
     * [Bus I2C](#bus-i2c)  
   * [Comunicaciones serie asíncronas](#comunicaciones-serie-as%C3%ADncronas)  
 * [Comunicación Arduino-FPGA](https://github.com/myTeachingURJC/Mecatronica/wiki/S6:-Comunicaciones#comunicaci%C3%B3n-arduino-fpga)  
+  * [Escritura en la FPGA](#escritura-en-la-fpga)  
 * TODO
 * [¡A practicar!](#a-practicar)  
 * [Autor](#autor)  
