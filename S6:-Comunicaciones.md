@@ -27,7 +27,7 @@
 * [Comunicación FPGA-PC: Puerto Serie](#comunicaci%C3%B3n-fpga-pc-puerto-serie)  
   * [Ejemplo de transmisión de un carácter](#ejemplo-de-transmisi%C3%B3n-de-un-car%C3%A1cter)  
   * [Ejemplo de recepción de un carácter](#ejemplo-de-recepci%C3%B3n-de-un-car%C3%A1cter)  
-* TODO
+* [Componentes virtuales en la FPGA](#componentes-virtuales-en-la-fpga)  
 * [¡A practicar!](#a-practicar)  
 * [Autor](#autor)  
 * [Licencia](#licencia)
