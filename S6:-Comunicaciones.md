@@ -328,7 +328,7 @@ void loop()
 
 Desde la FPGA podemos enviar información al **PC**, y recibirla de él, a través del **puerto Serie**. Para ello necesitamos utilizar los bloques **serial-tx** y **serial-rx** disponibles en la [colección stdio](https://github.com/FPGAwars/Collection-stdio)
 
-### Ejemplo de transmisión
+### Ejemplo de transmisión de un carácter
 
 TODO
 
