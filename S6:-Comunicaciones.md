@@ -255,7 +255,11 @@ En este ejemplo se envían al maestro (Arduino) el **estado de los dos pulsadore
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S06/arduino-spi-05.png)
 
-Este es el **programa** que se carga en el arduino. Realiza una lectura por el SPI cada 300ms. El valor recibido se muestra en dos leds conectados a arduino (LED1 y LED2) y se envía por el puerto serie al PC para verlo en el **monitor serie**
+Este es el mismo ejemplo, pero usando el **bloque SPI esclavo**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S06/arduino-spi-07.png)
+
+Este es el **programa** que se carga en el arduino. Realiza una **lectura** por el SPI cada 300ms. El valor recibido se muestra en dos leds conectados a arduino (LED1 y LED2) y se envía por el puerto serie al PC para verlo en el **monitor serie**
 
 ```C
 #include <SPI.h>
