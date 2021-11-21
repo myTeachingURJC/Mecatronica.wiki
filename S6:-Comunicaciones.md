@@ -249,7 +249,11 @@ Bienvenidos al mundo del **codiseño Hardware-Software**!!. Una parte se hace en
 
 ### Lectura de la FPGA
 
-* Ejemplo de puerto de entrada: Se lee el estado de los pulsadores de la FPGA
+Para **leer información** de la FPGA se utiliza también un **registro de desplazamiento** hacia la izquierda. Se usa la **señal SS** para realizar la carga del dato a enviar al maestro en el registro. La **señal del reloj** (SCLK) realiza el desplazamiento de los bits, que se van enviando por la salida del esclavo (MOSI)
+
+En este ejemplo se envían al maestro (Arduino) el estado de los dos pulsadores SW1 y SW2
+
+(Dibujo)
 
 ## Comunicación FPGA-PC: Puerto serie
 
