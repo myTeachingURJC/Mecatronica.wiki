@@ -251,9 +251,73 @@ Bienvenidos al mundo del **codiseño Hardware-Software**!!. Una parte se hace en
 
 Para **leer información** de la FPGA se utiliza también un **registro de desplazamiento** hacia la izquierda. Se usa la **señal SS** para realizar la carga del dato a enviar al maestro en el registro. La **señal del reloj** (SCLK) realiza el desplazamiento de los bits, que se van enviando por la salida del esclavo (MOSI)
 
-En este ejemplo se envían al maestro (Arduino) el estado de los dos pulsadores SW1 y SW2
+En este ejemplo se envían al maestro (Arduino) el **estado de los dos pulsadores** SW1 y SW2
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S06/arduino-spi-05.png)
+
+Este es el **programa** que se carga en el arduino. Realiza una lectura por el SPI cada 300ms. El valor recibido se muestra en dos leds conectados a arduino (LED1 y LED2) y se envía por el puerto serie al PC para verlo en el **monitor serie**
+
+```C
+#include <SPI.h>
+
+//-- Pin usado para la seleccion del esclavo
+#define SS 10
+
+//-- Pin de los LEDs
+#define LED1 7
+#define LED2 6
+
+void setup() {
+
+//-- Configurar los LEDs
+  pinMode(LED1, OUTPUT);
+  pinMode(LED2, OUTPUT);
+
+  //-- Inicializar SPI
+  SPI.begin();
+  SPI.beginTransaction (SPISettings (2000000, MSBFIRST, SPI_MODE0));
+ 
+  Serial.begin(9600);
+}
+
+//-- Leer los pulsadores de la FPGA,
+//-- a través del SPI
+uint8_t leer_pulsadores()
+{
+  //-- Activar el esclavo
+  digitalWrite(SS, LOW);
+
+  //-- Leer el valor. A la vez hay que enviar
+  //-- otro dato. Mandamos un 0 (basura)
+  uint8_t value = SPI.transfer(0x00); 
+
+  //-- Desactivar el esclavo
+  digitalWrite(SS, HIGH);
+
+  return value;
+}
+
+
+void loop() 
+{
+
+  //-- Leer los pulsadores
+  uint8_t estado = leer_pulsadores();
+
+  //-- Encender el LED1 si el pulsador SW1 está apretado
+  digitalWrite(LED1, estado & 0x01);
+
+  //-- Encender el LED2 si el puslador SW2 está apretado
+  digitalWrite(LED2, estado & 0x02);
+
+  //-- Mostrar el valor leido por puerto serie
+  Serial.write(estado+'0');
+  Serial.write("\n");
+  
+  delay(300);
+}
+
+```
 
 ## Comunicación FPGA-PC: Puerto serie
 
