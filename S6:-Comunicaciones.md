@@ -346,7 +346,7 @@ En este ejemplo se utiliza el **receptor serie** para mostrar por los LEDs los c
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S06/fpga-serial-03.png)
 
-## 
+## Componentes virtuales en la FPGA
 
 ## ¡A Practicar!
 
