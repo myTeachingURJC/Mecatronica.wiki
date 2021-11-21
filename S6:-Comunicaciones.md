@@ -348,10 +348,7 @@ En este ejemplo se utiliza el **receptor serie** para mostrar por los LEDs los c
 
 ## Componentes virtuales en la FPGA
 
-## ¡A Practicar!
-
 TODO
-
 
 # Autor
 
