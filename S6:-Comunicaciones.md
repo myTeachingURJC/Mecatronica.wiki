@@ -25,6 +25,7 @@
   * [Escritura en la FPGA](#escritura-en-la-fpga)  
   * [Lectura de la FPGA](#lectura-de-la-fpga)  
 * [Comunicación FPGA-PC: Puerto Serie](#comunicaci%C3%B3n-fpga-pc-puerto-serie)  
+  * [Ejemplo de transmisión de un carácter](#ejemplo-de-transmisi%C3%B3n-de-un-car%C3%A1cter)  
 * TODO
 * [¡A practicar!](#a-practicar)  
 * [Autor](#autor)  
