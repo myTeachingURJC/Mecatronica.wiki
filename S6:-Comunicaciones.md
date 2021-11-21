@@ -342,9 +342,10 @@ A través del **Monitor serie** de Icestudio podemos ver los caracteres recibido
 
 ### Ejemplo de recepción de un carácter
 
-TODO
+En este ejemplo se utiliza el **receptor serie** para mostrar por los LEDs los caracteres enviados desde el PC a través del terminal serie
 
-* ¿Love FPGA?
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S06/fpga-serial-03.png)
+
 
 ## ¡A Practicar!
 
