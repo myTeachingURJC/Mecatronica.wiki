@@ -181,7 +181,7 @@ Este es el **esquema de conexionado** entre Arduino y la FPGA
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S06/arduino-spi-01.png)
 
-TODO
+Veremos dos ejemplos, uno para **escribir** información de Arduino a la FPGA y para **leer datos** de la FPGA en Arduino
 
 ### Escritura en la FPGA
 
