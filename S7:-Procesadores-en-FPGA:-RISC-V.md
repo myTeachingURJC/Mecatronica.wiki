@@ -1,4 +1,4 @@
-![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S06/Portada/Portada.png)  
+![]()  
 
 # Sesión 7: Procesadores en FPGA: RISC-V
 
