@@ -237,6 +237,10 @@ void loop() {
 }
 ```
 
+Bienvenidos al mundo del **codiseño Hardware-Software**!!. Una parte se hace en software y la otra en Hardware
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S06/arduino-spi-03.png)
+
 
 ### Lectura de la FPGA
 
