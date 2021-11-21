@@ -201,6 +201,10 @@ El **circuito en la FPGA** está formado por un **registro de desplazamiento** h
 ([01-Arduino-FPGA-write.ice](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S06/Examples/01-Arduino-FPGA-write.ice))  
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S06/arduino-spi-02.png)
 
+Este mismo ejemplo se puede implementar utilizando el **bloque spi esclavo**, que encapsula todo lo necesario. Así es más facil integrar las comunicaciones en nuestros circuitos
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S06/arduino-spi-04.png)
+
 Este es el **programa** que se carga en Arduino. Desde el bucle principal se envían los valores `0x55` y `0xAA` a la FPGA cada medio segundo
 
 ```c
