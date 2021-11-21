@@ -346,6 +346,7 @@ En este ejemplo se utiliza el **receptor serie** para mostrar por los LEDs los c
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S06/fpga-serial-03.png)
 
+## 
 
 ## ¡A Practicar!
 
@@ -368,6 +369,7 @@ TODO
 
 # Enlaces
 
+* [Cuaderno Técnico FPGAs Libres. CT8: Entrada y salidas de bits con componentes virtuales](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.8:-Entrada-y-Salida-de-bits-con-componentes-virtuales)  
 * [Tutorial FPGAs Libres para makers: Puerto serie](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-30:-Puerto-serie)  
 * [Cuaderno Técnico FPGAs Libres. CT5: SPI Esclavo](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.5:-SPI-esclavo)  
 * [Cuaderno Técnico FPGAs Libres. CT6: SPI Maestro](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.6:-SPI-maestro)  
