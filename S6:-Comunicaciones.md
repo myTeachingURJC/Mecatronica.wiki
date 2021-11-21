@@ -175,6 +175,12 @@ Cuando utilizamos este tipo de comunicación desde el **PC** lo denominamos **co
 
 ## Comunicación Arduino-FPGA
 
+En la FPGA hemos aprendido a diseñar **controladores hardware** para nuestros robots: unidades de PWM, procesamiento de sensores, control de servos... Desde **Arduino** hacemos programas (software) para implementar **comportamientos** en el robot. Para comunicarnos con los controladores hardware en la FPGA utilizaremos el **bus SPI**
+
+Este es el **esquema de conexionado** entre Arduino y la FPGA
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S06/arduino-spi-01.png)
+
 TODO
 
 ### Escritura en la FPGA
