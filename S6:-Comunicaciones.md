@@ -331,6 +331,16 @@ Desde la FPGA podemos enviar información al **PC**, y recibirla de él, a trav�
 
 ### Ejemplo de transmisión de un carácter
 
+Este circuito envía el carácter 'A' cada vez que se aprieta el pulsador SW1
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S06/fpga-serial-01.png)
+
+A través del **Monitor serie** de Icestudio podemos ver los caracteres recibidos:
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S06/fpga-serial-02.png)
+
+### Ejemplo de recepción de un carácter
+
 TODO
 
 * ¿Love FPGA?
