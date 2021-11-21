@@ -182,11 +182,24 @@ Este es el **esquema de conexionado** entre Arduino y la FPGA
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S06/arduino-spi-01.png)
 
+Estos son los **pines** que vamos a utilizar:
+
+| Pin Arduino | Pin Alhambra | Descripción |
+|-------------|--------------|-------------|
+| D13         |  D13         | SCLK. Señal de reloj |
+| D12         |  D12         | MISO. Datos desde la FPGA al Arduino |
+| D11         |  D11         | MOSI. Datos desde el Arduino a la FPGA |
+| D10         |  D10         | SS. Selección de la FPGA |
+
 Veremos dos ejemplos, uno para **escribir** información de Arduino a la FPGA y para **leer datos** de la FPGA en Arduino
 
 ### Escritura en la FPGA
 
-* Ejemplo de puerto de salida: Desde arduino se envía un byte a la FPGA, y se muestra por los LEDs
+El **circuito en la FPGA** está formado por un **registro de desplazamiento** hacia la izquierda, que captura los 8 bits que llegan en serie. Se captura un bit por cada **flanco de subida** del reloj **SCLK**. Cuando termina de enviarse el dato **la señal SS** se pone a 1, **capturándose el dato** en un registro de 8 bits, cuya salida está conectada a los LEDs
+
+([01-Arduino-FPGA-write.ice](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S06/Examples/01-Arduino-FPGA-write.ice))  
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S06/arduino-spi-02.png)
+
 
 ### Lectura de la FPGA
 
