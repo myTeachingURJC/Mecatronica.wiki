@@ -18,6 +18,10 @@
 
 ## Introducción
 
+Los procesadores son circuitos digitales, y como tales, los podemos meter dentro de una FPGA. Frente a los procesadores construidos directamente en el Chip, están los **soft-cores** o **procesadores blandos** que se sintetizan en la FPGA. Esto permite que se puedan diseñar en comunidad, y **compartirlos** de forma similar al **software libre**
+
+Hay muchos procesadores listos para usar en la FPGA: Z80, AVR (Arduino), 6800... nosotros vamos a utilizar un **RISC-V** de 32-bits (RV32I)
+
 # Autor
 
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
