@@ -24,6 +24,20 @@ Hay muchos procesadores listos para usar en la FPGA: Z80, AVR (Arduino), 6800...
 
 ## System on Chip (SOC)
 
+El **procesador** es la parte principal de un **computador**, pero para su funcionamiento necesitamos más elementos. El computador compuesto del procesador y el resto de elementos, metidos dentro de la FPGA, lo denominamos un **System on chip** (SOC, Sistema en un chip)
+
+En nuestro **SOC** tenemos los siguientes elementos:
+
+* **Procesador**: Un RISC-V de 32 bits (RV32I). Utilizaremos el [FemtoRV](https://github.com/BrunoLevy/learn-fpga) creado por [Bruno Levy](https://github.com/BrunoLevy). Es un core completo, pero muy minimalista y que ocupa pocos recursos en la FPGA (Menos de 1000 bloques lógicos). Frecuencia de funcionamiento máxima: **50Mhz**. Nosotros los utilizaremos a **12Mhz**
+* **Memoria para el código**: 4KiB (Espacio para 1K instrucciones aproximadamente).
+* **Sin memoria RAM**: No usaremos variables. Haremos programas pequeños usando directamente los registros del RISC-V
+* **Periféricos**
+  * **Puerto de salida** de 8 bits
+  * **Puerto de entrada** de 8 bits
+* **Lógica de seleción**. Lógica adicional para el mapeo de los recursos (memoria y puertos), y gestión del bus de entrada del procesador
+
+### Mapa de memoria
+
 TODO
 
 # Autor
@@ -38,8 +52,10 @@ TODO
 
 # Créditos
 
+* [Bruno Levy](https://github.com/BrunoLevy). Es el autor del FemtoRV. Muchísimas gracias por publicarlo con licencia libre y compartir el conocimiento
 
 # Enlaces
 
+* [FemtoRV]()
 * [Universidad Rey Juan Carlos de Madrid](https://www.urjc.es/)
 * [Escuela Técnica Superior de Ingeniería de Telecomunicaciones (URJC)](https://www.urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones/content/etsit-escuela-tecnica-superior-de-ingenieria-de-telecomunicacion)
