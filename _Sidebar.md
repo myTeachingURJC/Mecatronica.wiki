@@ -11,6 +11,7 @@
 * [S4: Estructuras mecánicas (III)](https://github.com/myTeachingURJC/Mecatronica/wiki/S4:-Estructuras-mec%C3%A1nicas-(III))   
 * [S5: Sensores binarios](https://github.com/myTeachingURJC/Mecatronica/wiki/S5:-Sensores-binarios)  
 * [S6: Comunicaciones](https://github.com/myTeachingURJC/Mecatronica/wiki/S6:-Comunicaciones)  
+* [S7: Procesadores en FPGA: RISC-V](https://github.com/myTeachingURJC/Mecatronica/wiki/S7:-Procesadores-en-FPGA:-RISC-V)  
 
 ## PRÁCTICA
 
