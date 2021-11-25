@@ -36,9 +36,23 @@ En nuestro **SOC** tenemos los siguientes elementos:
   * **Puerto de entrada** de 8 bits
 * **Lógica de seleción**. Lógica adicional para el mapeo de los recursos (memoria y puertos), y gestión del bus de entrada del procesador
 
+TODO: Dibujo
+
 ### Mapa de memoria
 
 TODO
+
+(Dibujo)
+
+### TODO
+
+* Puesta en marcha: Prueba 1: contador binario
+* Descripción del FemtoRV
+* Lógica de selección
+* Reset
+* Puerto de salida
+* Memoria ROM
+...
 
 # Autor
 
