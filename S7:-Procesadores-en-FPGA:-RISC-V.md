@@ -22,6 +22,10 @@ Los procesadores son circuitos digitales, y como tales, los podemos meter dentro
 
 Hay muchos procesadores listos para usar en la FPGA: Z80, AVR (Arduino), 6800... nosotros vamos a utilizar un **RISC-V** de 32-bits (RV32I)
 
+## System on Chip (SOC)
+
+TODO
+
 # Autor
 
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
