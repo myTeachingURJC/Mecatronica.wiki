@@ -261,6 +261,8 @@ Este código lo podemos **simular** para comprobar que funciona correctamente. E
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S07/rars-04.png)
 
+#### Volcado del segmento de código
+
 ## TODO
 
 # Autor
