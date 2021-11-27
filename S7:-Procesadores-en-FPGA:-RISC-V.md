@@ -14,6 +14,7 @@
   * [Mapa de memoria](#mapa-de-memoria)  
   * [Implementación en Icestudio](#implementaci%C3%B3n-en-icestudio)  
 * [Programando el FemtoRV](#programando-el-femtorv)  
+  * [Configurando el simulador Rars](#configurando-el-simulador-rars)  
 * TODO
 * [Autor](#autor)  
 * [Licencia](#licencia)
