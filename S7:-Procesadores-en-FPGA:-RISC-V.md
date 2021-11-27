@@ -70,13 +70,13 @@ TODO
 ### Implementación en Icestudio
 
 Esta es la **implementación base**, con 4KiB de ROM y los dos puertos (de entrada y salida). El programa que está cargado en la RAM es el ejemplo del **contador** que se **para** al apretar el **pulsador SW1** 
-((01-risc-v-soc-test.ice)[https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S07/Example/01-risc-v-soc-test.ice])
+([01-risc-v-soc-test.ice](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S07/Example/01-risc-v-soc-test.ice))
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S07/femtorv-03.png)
 
 Este es el programa de ejemplo:
 
-((01-counter-stop.s)[https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S07/Example/01-counter-stop.s])  
+([01-counter-stop.s](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S07/Example/01-counter-stop.s))  
 ```asm
 #----------------------------------------------------
 #-- Ejemplo para el computador FemtoRV
