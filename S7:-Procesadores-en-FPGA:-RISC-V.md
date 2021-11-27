@@ -257,6 +257,8 @@ En la parte izquierda vermos el **código máquina**, formado por **5 instruccio
 
 #### Simular  
 
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S07/rars-04.png)
+
 ## TODO
 
 # Autor
