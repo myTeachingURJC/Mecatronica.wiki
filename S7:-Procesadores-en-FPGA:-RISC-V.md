@@ -11,6 +11,7 @@
 
 * [Introducción](#introducci%C3%B3n) 
 * [El computador FemtoRV](#el-computador-femtorv)  
+  * [Mapa de memoria](#mapa-de-memoria)  
 * TODO
 * [Autor](#autor)  
 * [Licencia](#licencia)
