@@ -278,7 +278,7 @@ f0040413
 0000006f
 ```
 
-
+#### Copiar el código máquina en el circuito
 
 ## TODO
 
