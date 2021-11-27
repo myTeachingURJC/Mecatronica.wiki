@@ -19,6 +19,7 @@
   * [Ejemplo 1: Encendiendo LEDs](#ejemplo-1-encendiendo-leds)  
     * [Editando el programa](#editando-el-programa)  
     * [Ensamblar](#ensamblar)  
+    * [Simular](#simular)  
 * [Autor](#autor)  
 * [Licencia](#licencia)
 * [Créditos](#cr%C3%A9ditos)
