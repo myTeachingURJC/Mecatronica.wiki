@@ -34,7 +34,6 @@ Vamos a construir un **computador MUY SIMPLE** para entender su funcionamiento. 
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S07/femtorv-01.png)
 
-
 En nuestro **SOC** tenemos los siguientes elementos:
 
 * **Procesador**: Un RISC-V de 32 bits (RV32I). Utilizaremos el [FemtoRV](https://github.com/BrunoLevy/learn-fpga) creado por [Bruno Levy](https://github.com/BrunoLevy). Es un core completo, pero muy minimalista y que ocupa pocos recursos en la FPGA (Menos de 1000 bloques lógicos). Frecuencia de funcionamiento máxima: **50Mhz**. Nosotros los utilizaremos a **12Mhz**
@@ -47,7 +46,7 @@ En nuestro **SOC** tenemos los siguientes elementos:
 
 ### Mapa de memoria
 
-TODO
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S07/femtorv-02.png)
 
 (Dibujo)
 
