@@ -236,9 +236,9 @@ f0040413
 0000006f
 ```
 
-Para probarlo y ponerlo en marcha hay que seguir el **flujo de trabajo** indicado en el segundo apartado
+Seguirmos el flujo de tabajo indicado anteriormente
 
-
+#### Editando el programa
 
 ## TODO
 
