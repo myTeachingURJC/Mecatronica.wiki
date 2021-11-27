@@ -169,6 +169,8 @@ fe029ee3
 
 ## Programando el FemtoRV
 
+El **computador FemtoRV** lo vamos a programar en **Ensamblador**, usando el [Simulador RARs](https://github.com/TheThirdOne/rars). Este es el mismo entorno que usamos en la asignaura de [Arquitectura de Computadores](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki), para aprender la progración en ensamblador de los RISC-V
+
 ## TODO
 
 # Autor
