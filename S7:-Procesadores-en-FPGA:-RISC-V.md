@@ -179,8 +179,15 @@ Para usar el RARs con el computador FemtoRV tenemos que configurar el **mapa de 
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S07/rars-01.png)
 
+### Ejemplo 1: Encendiendo LEDs
+
+Empezamos haciendo el **programa más sencillo** posible: Encender todos los LEDs. Basta con escribir el valor `0xFF` en el **puerto de salida**
+
+
+
 ### Flujo de trabajo
 
+El flujo de trabajo es el siguiente. Utilizando el RARs desarrollamos nuestros programas en ensamblador, y los simulamos. A continuación exportamos el segmento
 
 
 ## TODO
