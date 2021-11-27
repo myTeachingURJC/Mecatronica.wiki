@@ -224,6 +224,8 @@ f0040413
 0000006f
 ```
 
+Para probarlo y ponerlo en marcha hay que seguir el **flujo de trabajo** indicado en el segundo apartado
+
 ### Flujo de trabajo
 
 El flujo de trabajo es el siguiente. Utilizando el RARs desarrollamos nuestros programas en ensamblador, y los simulamos. A continuación exportamos el segmento
