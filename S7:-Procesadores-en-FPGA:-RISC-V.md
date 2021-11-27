@@ -264,6 +264,12 @@ Este código lo podemos **simular** para comprobar que funciona correctamente. E
 
 #### Volcado del segmento de código
 
+El siguiente paso es **volcar el codigo máquina** a un **fichero de texto**. Esto lo hacemos desde la opción `File/Dump Memory...` o pulsando el icono correspondiente en la parte superior del RARs. En el desplegable de la derecha seleccionamos el formato **Hexadecimal Text** (Texto hexadecimal)
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S07/rars-05.png)  
+
+
+
 ## TODO
 
 # Autor
