@@ -22,7 +22,7 @@ Los procesadores son **circuitos digitales**, y como tales, los podemos meter de
 
 Hay muchos procesadores listos para usar en la FPGA: Z80, AVR (Arduino), 6800... nosotros vamos a utilizar un **RISC-V** de 32-bits (RV32I)
 
-## System on Chip (SOC)
+## El computador FemtoRV
 
 El **procesador** es la parte principal de un **computador**, pero para su funcionamiento necesitamos más elementos. El computador compuesto del procesador y el resto de elementos, metidos dentro de la FPGA, lo denominamos un **System on chip** (SOC, Sistema en un chip)
 
