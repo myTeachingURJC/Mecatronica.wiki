@@ -25,9 +25,14 @@ Hay muchos procesadores listos para usar en la FPGA: Z80, AVR (Arduino), 6800...
 
 ## El computador FemtoRV
 
-El **procesador** es la parte principal de un **computador**, pero para su funcionamiento necesitamos más elementos. El computador compuesto del procesador y el resto de elementos, metidos dentro de la FPGA, lo denominamos un **System on chip** (SOC, Sistema en un chip)
+Los **computadores** están formados por un **procesador**, que ejecuta instrucciones, una **memoria**, que almacena las instrucciones y los datos y las **unidades de Entrada/Salida** para comunicarse con el exterior. Además necesitan componentes digitales adicionales para combinar todos esos elementos (se conoce como la **glue logic**, lógica pegamento)
+
+Cuando todos estos elementos se meten dentro de un chip (o de una FPGA), lo denominamos **System on Chip** (Soc, Sistema en un chip)
+
+Vamos a construir un **computador MUY SIMPLE** para entender su funcionamiento. Utilizaremos como procesador el [FemtoRV](https://github.com/BrunoLevy/learn-fpga) creado por [Bruno Levy](https://github.com/BrunoLevy), al que le añadiremos el resto de componentes. Este es el esquema:
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S07/femtorv-01.png)
+
 
 En nuestro **SOC** tenemos los siguientes elementos:
 
