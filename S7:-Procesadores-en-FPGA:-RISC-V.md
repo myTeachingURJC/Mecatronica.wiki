@@ -17,6 +17,7 @@
   * [Configurando el simulador Rars](#configurando-el-simulador-rars)  
   * [Flujo de trabajo](#flujo-de-trabajo)  
   * [Ejemplo 1: Encendiendo LEDs](#ejemplo-1-encendiendo-leds)  
+    * [Editando el programa](#editando-el-programa)  
 * [Autor](#autor)  
 * [Licencia](#licencia)
 * [Créditos](#cr%C3%A9ditos)
