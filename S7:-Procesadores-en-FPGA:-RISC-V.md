@@ -183,7 +183,45 @@ Para usar el RARs con el computador FemtoRV tenemos que configurar el **mapa de 
 
 Empezamos haciendo el **programa más sencillo** posible: Encender todos los LEDs. Basta con escribir el valor `0xFF` en el **puerto de salida**
 
+```asm
+# ----------------------------------------------
+# -- Programa Hola mundo: Encender los LEDs
+# ----------------------------------------------
 
+      #-- Direccion base de los perifericos
+      .eqv BASE_IO 0x7F00
+	
+      #-- Desplazamiento de los puertos
+      .eqv LEDS 0x00  #-- Puerto de salida
+      
+      #-- Valor a sacar por los LEDs
+      .eqv VALOR 0xFF
+      
+      .text
+      
+      #-- s0: Direccion base de acceso a los
+      #-- perifericos
+      li s0, BASE_IO
+      
+      #-- Valor a enviar a los LEDs
+      li t0, VALOR
+      
+      #-- Escribir el valor en los LEDs
+      sb t0, (s0)
+      
+      #-- Stop
+inf:  j inf
+```
+
+Este es el **código máquina**. El programa sólo tiene **5 instrucciones**
+
+```
+00008437
+f0040413
+0ff00293
+00540023
+0000006f
+```
 
 ### Flujo de trabajo
 
