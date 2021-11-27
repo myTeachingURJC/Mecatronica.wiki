@@ -245,6 +245,14 @@ Primero **abrimos** con el editor del RARs el ejemplo (o lo escribimos desde cer
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S07/rars-02.png)
 
+#### Ensamblar
+
+El siguiente paso es ensamblar el código y solucionar los errores. Si todo está ok, veremos una pantalla como esta
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S07/rars-03.png)
+
+En la parte izquierda vermos el **código máquina**, formado por **5 instrucciones**. También vemos las direcciones donde están almacenadas las instrucciones:  Dese la `0x00000000` hasta la `0x00000010`. Este código máquina es el que se debe situar dentro de la **memoria ROM** 
+
 ## TODO
 
 # Autor
