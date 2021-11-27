@@ -18,6 +18,7 @@
   * [Flujo de trabajo](#flujo-de-trabajo)  
   * [Ejemplo 1: Encendiendo LEDs](#ejemplo-1-encendiendo-leds)  
     * [Editando el programa](#editando-el-programa)  
+    * [Ensamblar](#ensamblar)  
 * [Autor](#autor)  
 * [Licencia](#licencia)
 * [Créditos](#cr%C3%A9ditos)
