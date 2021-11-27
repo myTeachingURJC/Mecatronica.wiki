@@ -46,19 +46,29 @@ En nuestro **SOC** tenemos los siguientes elementos:
 
 ### Mapa de memoria
 
-La memoria de código (ROM) comienza en la **dirección 0** y llega hasta la **0xFFF** (4KiB). El resto bloques de 4KiB hasta llegar a las 16Kib (dirección  0x8000) están sin usar. Excepto las direcciones 0x7F00 y 0x7F04 que se corresponden con el **puerto de salida**  y el **puerto de entrada**, ambos de 8 bits
+La memoria de código (ROM) comienza en la **dirección 0** y llega hasta la **0xFFF** (4KiB). El resto bloques de 4KiB hasta llegar a las 16Kib (dirección  0x8000) están sin usar. Excepto las direcciones `0x7F00` y `0x7F04` que se corresponden con el **puerto de salida**  y el **puerto de entrada**, ambos de 8 bits
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S07/femtorv-02.png)
 
-### TODO
+### El procesador FemtoRV
 
-* Puesta en marcha: Prueba 1: contador binario
-* Descripción del FemtoRV
-* Lógica de selección
-* Reset
-* Puerto de salida
-* Memoria ROM
-...
+TODO
+
+### Memoria ROM
+
+TODO
+
+### Puerto de salida
+
+TODO
+
+### Glue Logic
+
+TODO
+
+### Implementación en Icestudio
+
+## TODO
 
 # Autor
 
