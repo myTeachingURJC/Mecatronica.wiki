@@ -145,7 +145,7 @@ loop:
 	ret
 ```
 
-Y este es el código máquina que se debe colocar en la memoria ROM:
+Y este es el **código máquina** que se debe colocar en la memoria ROM:
 
 ```
 00008437
