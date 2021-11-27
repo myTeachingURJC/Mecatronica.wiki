@@ -20,6 +20,7 @@
     * [Editando el programa](#editando-el-programa)  
     * [Ensamblar](#ensamblar)  
     * [Simular](#simular)  
+    * [Volcado del segmento de código](#volcado-del-segmento-de-c%C3%B3digo)  
 * [Autor](#autor)  
 * [Licencia](#licencia)
 * [Créditos](#cr%C3%A9ditos)
