@@ -237,9 +237,13 @@ f0040413
 0000006f
 ```
 
-Seguirmos el flujo de tabajo indicado anteriormente
+Seguiremos el flujo de tabajo indicado anteriormente
 
 #### Editando el programa
+
+Primero **abrimos** con el editor del RARs el ejemplo (o lo escribimos desde cero)
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S07/rars-02.png)
 
 ## TODO
 
