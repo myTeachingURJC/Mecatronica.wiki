@@ -169,7 +169,17 @@ fe029ee3
 
 ## Programando el FemtoRV
 
-El **computador FemtoRV** lo vamos a programar en **Ensamblador**, usando el [Simulador RARs](https://github.com/TheThirdOne/rars). Este es el mismo entorno que usamos en la asignaura de [Arquitectura de Computadores](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki), para aprender la progración en ensamblador de los RISC-V
+El **computador FemtoRV** lo vamos a programar en **Ensamblador**, usando el [Simulador RARs](https://github.com/TheThirdOne/rars). Este es el mismo entorno que usamos en la asignaura de [Arquitectura de Computadores](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki), para aprender la programación en ensamblador de los RISC-V
+
+### Configurando el simulador RARs
+
+Para usar el RARs con el computador FemtoRV tenemos que configurar el **mapa de memoria** que viene por defecto. Esto lo hacemos desde la opción `Settings/Memory configuration...`. Hay que elegir la opción **Compact, Text at address 0**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S07/rars-01.png)
+
+### Flujo de trabajo
+
+
 
 ## TODO
 
