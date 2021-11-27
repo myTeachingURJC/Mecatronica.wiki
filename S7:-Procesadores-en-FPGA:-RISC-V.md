@@ -74,7 +74,7 @@ Esta es la **implementación base**, con 4KiB de ROM y los dos puertos (de entra
 ([01-risc-v-soc-test.ice](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S07/Example/01-risc-v-soc-test.ice))  
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S07/femtorv-03.png)
 
-Este es el programa de ejemplo:
+Este es el **programa de ejemplo**:
 
 ([01-counter-stop.s](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S07/Example/01-counter-stop.s))  
 ```asm
