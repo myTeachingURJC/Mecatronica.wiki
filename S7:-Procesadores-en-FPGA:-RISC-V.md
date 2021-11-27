@@ -26,6 +26,8 @@ Hay muchos procesadores listos para usar en la FPGA: Z80, AVR (Arduino), 6800...
 
 El **procesador** es la parte principal de un **computador**, pero para su funcionamiento necesitamos más elementos. El computador compuesto del procesador y el resto de elementos, metidos dentro de la FPGA, lo denominamos un **System on chip** (SOC, Sistema en un chip)
 
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S07/femtorv-01.png)
+
 En nuestro **SOC** tenemos los siguientes elementos:
 
 * **Procesador**: Un RISC-V de 32 bits (RV32I). Utilizaremos el [FemtoRV](https://github.com/BrunoLevy/learn-fpga) creado por [Bruno Levy](https://github.com/BrunoLevy). Es un core completo, pero muy minimalista y que ocupa pocos recursos en la FPGA (Menos de 1000 bloques lógicos). Frecuencia de funcionamiento máxima: **50Mhz**. Nosotros los utilizaremos a **12Mhz**
