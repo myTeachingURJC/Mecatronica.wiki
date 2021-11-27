@@ -257,6 +257,8 @@ En la parte izquierda vermos el **código máquina**, formado por **5 instruccio
 
 #### Simular  
 
+Este código lo podemos **simular** para comprobar que funciona correctamente. En el ejemplo del LED, ejecutamos las **5 instrucciones** paso a paso para comprobar que el valor `0xFF` se ha guardado en la dirección `0xF700`, que es donde está mapeado el **puerto de salida** donde están conectados los **LEDs**
+
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S07/rars-04.png)
 
 ## TODO
