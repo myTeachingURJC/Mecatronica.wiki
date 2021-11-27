@@ -46,9 +46,9 @@ En nuestro **SOC** tenemos los siguientes elementos:
 
 ### Mapa de memoria
 
-![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S07/femtorv-02.png)
+La memoria de código (ROM) comienza en la **dirección 0** y llega hasta la **0xFFF** (4KiB). El resto bloques de 4KiB hasta llegar a las 16Kib (dirección  0x8000) están sin usar. Excepto las direcciones 0x7F00 y 0x7F04 que se corresponden con el **puerto de salida**  y el **puerto de entrada**, ambos de 8 bits
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S07/femtorv-02.png)
 
 ### TODO
 
