@@ -12,6 +12,7 @@
 * [Introducción](#introducci%C3%B3n) 
 * [El computador FemtoRV](#el-computador-femtorv)  
   * [Mapa de memoria](#mapa-de-memoria)  
+  * [Implementación en Icestudio](#implementaci%C3%B3n-en-icestudio)  
 * TODO
 * [Autor](#autor)  
 * [Licencia](#licencia)
