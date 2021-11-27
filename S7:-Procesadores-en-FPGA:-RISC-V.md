@@ -180,9 +180,22 @@ Para usar el RARs con el computador FemtoRV tenemos que configurar el **mapa de 
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S07/rars-01.png)
 
+### Flujo de trabajo
+
+El **flujo de trabajo** que utilizaremos es **muy básico** y poco automatizado todavía, pero muy simple. Es el siguiente:
+
+* Escribir el programa en el **editor** del RARs  
+* **Ensamblar**
+* **Simular** para comprobar el funcionamiento
+* **Volcar** el segmento de código (.text) con el código máquina a un fichero de texto (Formato **Hexadecimal text**)
+* **Copiar el código máquina** en la caja de texto de la Memoria ROM en Icestudio
+* **Cargar** el diseño en la FPGA
+
+Empezamos haciendo el **programa más sencillo** posible: **Encender todos los LEDs**
+
 ### Ejemplo 1: Encendiendo LEDs
 
-Empezamos haciendo el **programa más sencillo** posible: Encender todos los LEDs. Basta con escribir el valor `0xFF` en el **puerto de salida**
+Para encender los LEDs basta con escribir el valor `0xFF` en el **puerto de salida**, que se encuentra en la dirección `0x7F00`. Es decir, sóo hay que **escribir 0xFF en la dirección 0x7F00**. Para detener el procesador usamos un **bucle infinito**
 
 ```asm
 # ----------------------------------------------
@@ -226,9 +239,6 @@ f0040413
 
 Para probarlo y ponerlo en marcha hay que seguir el **flujo de trabajo** indicado en el segundo apartado
 
-### Flujo de trabajo
-
-El flujo de trabajo es el siguiente. Utilizando el RARs desarrollamos nuestros programas en ensamblador, y los simulamos. A continuación exportamos el segmento
 
 
 ## TODO
