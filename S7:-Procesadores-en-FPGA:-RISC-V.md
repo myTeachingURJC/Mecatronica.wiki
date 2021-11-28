@@ -782,6 +782,10 @@ fe029ee3
 
 ## Automatizando el flujo de trabajo
 
+```bash
+java -jar rars1_5.jar a mc CompactTextAtZero  dump .text HexText firmware.list 01-counter-stop.s
+```
+
 ## ¡A practicar!
 
 * Retos!!!
