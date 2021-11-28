@@ -841,7 +841,7 @@ Crea un **circuito** con el **Computador FemtoRV** que tenga conectados **dos co
 
 Si tienes construido un robot con estos servos, podrás hacer que es programa haga que tu robot se mueva
 
-### Reto 2: Robot sigue líneas con el RISC-V
+### Reto 2: Robot sigue-líneas con el RISC-V
 
 Haz un circuito que integre el **computador FemtoRV**, los dos controladores de servos en el puerto de salida y dos sensores de IR conectados al puerto de entrada. Realiza un programa para que el robot siga una linea negra 
 
