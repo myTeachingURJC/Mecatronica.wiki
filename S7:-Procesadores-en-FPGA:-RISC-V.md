@@ -174,6 +174,13 @@ fe029ee3
 00008067
 ```
 
+Esta implementación base la colocamos en un bloque separado para que sea más sencilla de integrar en nuestros diseños. Para probar el **ejemplo del contador** conectamos los **8 LEDs** al **puerto de salida** y los **dos pulsadores** al **puerto de entrada**
+
+([02-risc-v-soc-test2.ice](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S07/Example/02-risc-v-soc-test2.ice))
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S07/rars-06.png)
+
+
 ## Programando el FemtoRV
 
 El **computador FemtoRV** lo vamos a programar en **Ensamblador**, usando el [Simulador RARs](https://github.com/TheThirdOne/rars). Este es el mismo entorno que usamos en la asignaura de [Arquitectura de Computadores](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki), para aprender la programación en ensamblador de los RISC-V
