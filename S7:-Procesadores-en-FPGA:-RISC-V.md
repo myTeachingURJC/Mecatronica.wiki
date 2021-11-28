@@ -302,6 +302,8 @@ El último paso es sintetizar el diseño y cargarlo en la FPGA. Al hacerlo verem
 
 ### Ejemplo 2: Mostrar el estado de los botones en los LEDs
 
+Este es un ejemplo de **lectura del puerto de entrada**. Se leen los pulsadores y su estado se escribe en el puerto de salida para verlos en los LEDs
+
 
 # Autor
 
