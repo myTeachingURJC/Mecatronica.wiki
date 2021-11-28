@@ -356,7 +356,7 @@ Este es el **circuito de prueba**:
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S07/rars-08.png)  
 
-### Ejemplo 3: Contador manual
+### Ejemplo 3: Contador manual con reset
 
 Cada vez que se aprieta el **pulsador sW1**, se incrementa un **contador** que se muestra por los **LEDs**. Al apretar el **pulsador sW2** el contador se **Inicializa a 0**
 
