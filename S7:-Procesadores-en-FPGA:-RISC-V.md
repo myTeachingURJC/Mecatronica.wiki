@@ -782,13 +782,26 @@ fe029ee3
 
 ## Automatizando el flujo de trabajo
 
+El flujo de trabajo que hemos usado es muy **básico y simple**, pero permite **entender muy bien** cómo funcionan las cosas a bajo nivel. Ahora mejoraremos ese flujo **automantizando** algunas tareas
+
+A la **memoria ROM **se le puede pasar como **parámetro** un **fichero de texto** con el código máquina, en vez de tener que hacer *copy & paste*. Utilizaremos como **plantilla** el siguiente circuito:
+
+([07-risc-v-soc-test-fichero.ice](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S07/Example/07-risc-v-soc-test-fichero.ice))  
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S07/rars-10.png)  
+
+El código máquina ahora se debe situar el fichero **firmware.list**. Al sintetizar el circuito se abre primero este fichero, se usa para rellenar la ROM y se genera el bitstream. Este fichero debe estar en el **mismo directorio** donde se encuentre el proyecto de Icestudio abierto (fichero .ice)
+
+El fichero con el código máquina también se puede obtener directamente desde la línea de comandos, sin necesidad de tener que abrir el entorno gráfico del RARs.
+
+Por ejemplo, si queremos ensamblar el fichero `01-counter-stop.s` ejecutamos este comando desde el terminal. Es necesario que el fichero `rars1_5.jar` se encuentre en ese directorio (o bien indicar la ruta como parámetro)
+
 ```
 java -jar rars1_5.jar a mc CompactTextAtZero  dump .text HexText firmware.list 01-counter-stop.s
 ```
 
-```
-./asm.sh 01-counter-stop.s
-```
+Ahora desde Icestudio simplemente le damos a la opción de cargar (Ctrl-U) y automáticamente se utilizará este fichero
+
+Para que sea más cómodo, podemos utilizar este script de la shell (asm.sh)
 
 ```bash
 #!/bin/bash
@@ -799,6 +812,19 @@ java -jar rars1_5.jar a mc CompactTextAtZero  dump .text HexText firmware.list $
 
 echo "* Fichero generado: Firmware.list"
 ```
+
+Le damos permisos de ejecución y simplemente ejecutaríamos esta línea
+
+```
+./asm.sh 01-counter-stop.s
+```
+Así, el flujo de trabajo quedaría así:
+
+* Editar el fichero fuente .s con un editor (o el propio rars)
+* Simular para comprobar que funciona
+* Ejecutar este comando desde el terminal:  `./asm.sh mi_programa.s`
+* Realizar la carga desde Icestudio
+
 
 ## ¡A practicar!
 
