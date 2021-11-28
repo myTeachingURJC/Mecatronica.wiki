@@ -288,7 +288,18 @@ f0040413
 
 #### Copiar el código máquina en el circuito
 
-## TODO
+Partimos del **circuito base** y copiamos el código en la caja de parámetros de la memoria. En el puerto de entrada no conectamos nada. Sólo conectamos los LEDs al **puerto de salida**
+
+([](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S07/Example/04-LEDs-on-test.ice))  
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S07/rars-07.png)
+
+#### Cargar el diseño
+
+El último paso es sintetizar el diseño y cargarlo en la FPGA. Al hacerlo veremos cómo todos los LEDs se quedan encendidos
+
+### Ejemplo 2: Mostrar el estado de los botones en los LEDs
+
 
 # Autor
 
