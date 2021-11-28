@@ -473,7 +473,11 @@ fe029ee3
 
 ### Ejemplo 5: Contador con botones start/stop y reset
 
-## TODO
+## Automatizando el flujo de trabajo
+
+## ¡A practicar!
+
+* Retos!!!
 
 # Autor
 
