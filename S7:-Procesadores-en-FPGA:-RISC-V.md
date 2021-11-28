@@ -359,7 +359,9 @@ Este es el **circuito de prueba**:
 
 ### Ejemplo 3: Contador manual con reset
 
-Cada vez que se aprieta el **pulsador sW1**, se incrementa un **contador** que se muestra por los **LEDs**. Al apretar el **pulsador sW2** el contador se **Inicializa a 0**
+Por los LEDs se muestra un contador que se incrementa. Al apretar el pulsador SW1 se inicializa la cuenta. Para que se pueda ver la cuenta en los LEDs es necesario realizar una pausa, o de lo contrario irá muy rápido y veremos todos los LEDs encendidos
+
+Por eso, en este programa se ha implementado la **subrutina wait** que pierde tiempo decrementando un contador
 
 ```asm
 # ----------------------------------------------
@@ -443,6 +445,28 @@ wait:
       
       #-- Contador ha llegado a cero
       ret
+```
+
+* Este es el **código máquina**:
+
+```
+00008437
+f0040413
+00000493
+00940023
+00440283
+0012f313
+00030663
+00000493
+fedff06f
+00148493
+008000ef
+fe1ff06f
+000102b7
+fff28293
+fff28293
+fe029ee3
+00008067
 ```
 
 
