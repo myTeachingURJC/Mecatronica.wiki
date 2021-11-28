@@ -24,7 +24,7 @@
     * [Copiar el código máquina en el circuito](#copiar-el-c%C3%B3digo-m%C3%A1quina-en-el-circuito)  
     * [Cargar el diseño](#cargar-el-dise%C3%B1o)   
   * [Ejemplo 2: Mostrar el estado de los botones en los LEDs](#ejemplo-2-mostrar-el-estado-de-los-botones-en-los-leds)  
-  * [Ejemplo 3: Contador manual con reset](#ejemplo-3-contador-manual-con-reset)  
+  * [Ejemplo 3: Contador con reset](#ejemplo-3-contador-con-reset)   
 * [Autor](#autor)  
 * [Licencia](#licencia)
 * [Créditos](#cr%C3%A9ditos)
