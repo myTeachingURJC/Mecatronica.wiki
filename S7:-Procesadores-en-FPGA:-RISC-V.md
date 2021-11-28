@@ -357,7 +357,7 @@ Este es el **circuito de prueba**:
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S07/rars-08.png)  
 
-### Ejemplo 3: Contador manual con reset
+### Ejemplo 3: Contador con reset
 
 Por los LEDs se muestra un contador que se incrementa. Al apretar el pulsador SW1 se inicializa la cuenta. Para que se pueda ver la cuenta en los LEDs es necesario realizar una pausa, o de lo contrario irá muy rápido y veremos todos los LEDs encendidos
 
