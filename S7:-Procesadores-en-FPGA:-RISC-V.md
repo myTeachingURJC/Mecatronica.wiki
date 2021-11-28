@@ -469,6 +469,11 @@ fe029ee3
 00008067
 ```
 
+### Ejemplo 4: Contador manual
+
+### Ejemplo 5: Contador con botones start/stop y reset
+
+## TODO
 
 # Autor
 
