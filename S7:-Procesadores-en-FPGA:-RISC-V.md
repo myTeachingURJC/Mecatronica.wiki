@@ -25,6 +25,7 @@
     * [Cargar el diseño](#cargar-el-dise%C3%B1o)   
   * [Ejemplo 2: Mostrar el estado de los botones en los LEDs](#ejemplo-2-mostrar-el-estado-de-los-botones-en-los-leds)  
   * [Ejemplo 3: Contador con reset](#ejemplo-3-contador-con-reset)   
+  * [Ejemplo 4: Contdor manual](#ejemplo-4-contador-manual)  
 * [Autor](#autor)  
 * [Licencia](#licencia)
 * [Créditos](#cr%C3%A9ditos)
@@ -470,6 +471,10 @@ fe029ee3
 ```
 
 ### Ejemplo 4: Contador manual
+
+En este ejemplo el contador se **incrementa manualmente** con la pulsación del botón 1. Cuando queremos que suceda algo al apretar un pulsador, y sólo al apretarlo, debemos hacerlo al **detectar un cambio de 1 a 0** (y solo en ese momento). Por ello debemos leer el estado del pulsador en un instante y compararlo con el estado anterior. Así decidimos si ha habido pulsación o no
+
+
 
 ### Ejemplo 5: Contador con botones start/stop y reset
 
