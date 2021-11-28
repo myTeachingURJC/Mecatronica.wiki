@@ -32,6 +32,7 @@
 * [Automatizando el flujo de trabajo](#automatizando-el-flujo-de-trabajo)  
 * [¡A practicar!](#a-practicar)  
   * [Reto 1: Movimiento de servos de rotación continua](#reto-1-movimiento-de-servos-de-rotaci%C3%B3n-continua)  
+  * [Reto 2: Robot sigue-líneas con el RISC-V](#reto-2-robot-sigue-l%C3%ADneas-con-el-risc-v)  
 * [Autor](#autor)  
 * [Licencia](#licencia)
 * [Créditos](#cr%C3%A9ditos)
