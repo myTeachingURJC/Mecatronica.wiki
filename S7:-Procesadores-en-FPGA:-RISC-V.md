@@ -22,6 +22,7 @@
     * [Simular](#simular)  
     * [Volcado del segmento de código](#volcado-del-segmento-de-c%C3%B3digo)  
     * [Copiar el código máquina en el circuito](#copiar-el-c%C3%B3digo-m%C3%A1quina-en-el-circuito)  
+    * [Cargar el diseño](#cargar-el-dise%C3%B1o)  
 * [Autor](#autor)  
 * [Licencia](#licencia)
 * [Créditos](#cr%C3%A9ditos)
