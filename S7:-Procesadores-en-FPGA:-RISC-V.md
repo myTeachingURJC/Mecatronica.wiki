@@ -290,7 +290,7 @@ f0040413
 
 Partimos del **circuito base** y copiamos el código en la caja de parámetros de la memoria. En el puerto de entrada no conectamos nada. Sólo conectamos los LEDs al **puerto de salida**
 
-([](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S07/Example/04-LEDs-on-test.ice))  
+([04-LEDs-on-test.ice](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S07/Example/04-LEDs-on-test.ice))  
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S07/rars-07.png)
 
