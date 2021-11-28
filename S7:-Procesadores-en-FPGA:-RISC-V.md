@@ -30,6 +30,7 @@
   * [Ejemplo 4: Contador manual](#ejemplo-4-contador-manual)  
   * [Ejemplo 5: Contador con botones start/stop y reset](#ejemplo-5-contador-con-botones-startstop-y-reset)   
 * [Automatizando el flujo de trabajo](#automatizando-el-flujo-de-trabajo)  
+* [¡A practicar!](#a-practicar)
 * [Autor](#autor)  
 * [Licencia](#licencia)
 * [Créditos](#cr%C3%A9ditos)
