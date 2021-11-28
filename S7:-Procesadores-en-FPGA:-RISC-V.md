@@ -348,6 +348,8 @@ ff9ff06f
 
 Para comprobar el funcionamiento en el **simulador** lo ejecutamos a una **velocidad baja** (Por ejemplo a 17 instrucciones/segundo). En cualquier momento podemos situar **manualmente** un valor en la posición `0x7F04` (puerto de entrada) para **simular** que se han apretado los pulsadores. El programa leerá este valor y lo escribirá en el la dirección `0x7F00` (puerto de salida)
 
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S07/rars-09.png)
+
 Este es el **circuito de prueba**:
 
 [05-BTNS-LEDs.ice](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S07/Example/05-BTNS-LEDs.ice)  
