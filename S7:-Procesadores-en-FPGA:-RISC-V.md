@@ -5,7 +5,9 @@
 * **Tiempo**: 2h 
 * **Fecha**: Lunes, 29 de Noviembre de 2021
 * **Objetivos de la sesión**:
-  * TODO
+  * Aprender a meter un procesador RISCV (RV32I) en la FPGA
+  * Entender el funcionamiento del computador FemtoRV
+  * Saber ensamblar programas y ejecutarlos en el procesador
 
 ## Contenido
 
@@ -825,10 +827,21 @@ Así, el flujo de trabajo quedaría así:
 * Ejecutar este comando desde el terminal:  `./asm.sh mi_programa.s`
 * Realizar la carga desde Icestudio
 
-
 ## ¡A practicar!
 
-* Retos!!!
+Ahora que ya sabes cómo meter un RISC-V en la FPGA, puedes crearte tus propios perféricos (unidades PWM, temporizadores...) y controlarlas mediante programas escritos en ensamblador que corren en el procesador RISC-V
+
+### Reto 1: Movimiento de servos de rotación continua
+
+Crea un **circuito** con el **Computador FemtoRV** que tenga conectados **dos controladores** para los **servos de rotación continua** en el **puerto de salida**. Utiliza **2 bits** para cada motor (para especificar las 3 velocidades de cada motor: parado, adelante y atrás)
+
+**Escribe** un **programa en ensamblador** que genere una secuencia de movimiento en los motores
+
+Si tienes construido un robot con estos servos, podrás hacer que es programa haga que tu robot se mueva
+
+### Reto 2: Robot sigue líneas con el RISC-V
+
+Haz un circuito que integre el **computador FemtoRV**, los dos controladores de servos en el puerto de salida y dos sensores de IR conectados al puerto de entrada. Realiza un programa para que el robot siga una linea negra 
 
 # Autor
 
