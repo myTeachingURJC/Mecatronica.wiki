@@ -136,6 +136,27 @@ Las clases serán semi-presenciales
 |-------------------|----------|--------------|-------------------|--------------------|--------------------|---------|
 |  Alhambra II      |  B07-093 | 19-oct-2021  | :heavy_check_mark:| :heavy_check_mark: | Falla toolchain en Lab |     |
 
+# Calendario de presentaciones de los proyectos
+
+* Hay **4 días** para realizar las presentaciones de los proyectos  
+* Sólo habrá un máximo de **3 presentaciones por día**
+* Cada presentación tiene asignado un **tiempo máximo de 20 minutos**. Habrá 10 minutos adicionales para preguntas
+* La documentación final del proyecto debe estar lista para el día 10-Enero-2021 (hasta las 23:59h)
+
+## Primera pasada
+
+| Lunes 13-Dic | Martes 14-Dic | Lunes 20-Dic | Martes 21-Dic |
+|--------------|---------------|--------------|---------------|
+|  GTx,GTy,GTz |               |              |               |
+ 
+
+## Definitivo
+
+| Lunes 13-Dic | Martes 14-Dic | Lunes 20-Dic | Martes 21-Dic |
+|--------------|---------------|--------------|---------------|
+|              |               |              |               |
+
+
 
 # Autor
 
