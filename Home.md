@@ -145,6 +145,12 @@ Las clases serán semi-presenciales
 
 ## Primera pasada
 
+La asignación de fechas la haremos en dos pasadas. En la primera cada grupo elije la fecha preferente en la que quiere presentar. Una vez que todos los grupos hayan elegido, los días que tengan 3 ó menos grupos se quedarán fijados y pasarán a ser definitivos
+
+Los grupos que estén en días con 4 ó más grupos deberán buscar otro hueco entre los que queden libres. Si no se llega a un acuerdo se sorteará
+
+La primera pasada la realizaremos los días **29** y **30 de Noviembre** en Clase
+
 | Lunes 13-Dic | Martes 14-Dic | Lunes 20-Dic | Martes 21-Dic |
 |--------------|---------------|--------------|---------------|
 |  GTx,GTy,GTz |               |              |               |
