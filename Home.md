@@ -155,7 +155,7 @@ La primera pasada la realizaremos los días **29** y **30 de Noviembre** en Clas
 
 | Lunes 13-Dic | Martes 14-Dic | Lunes 20-Dic | Martes 21-Dic |
 |--------------|---------------|--------------|---------------|
-|  GT3         |               |  GT2,GT9     |     GT1       |
+|  GT3         |    GT7,GT8    |  GT2,GT9     |     GT1       |
  
 
 ## Definitivo
