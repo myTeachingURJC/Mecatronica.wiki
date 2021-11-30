@@ -82,6 +82,7 @@ Las clases serán semi-presenciales
 |-------------------|---------|--------------|-------------------|--------------------|--------------------|---------|
 |  Alhambra II      | B07-092 | 19-oct-2021  | :heavy_check_mark:| :heavy_check_mark: | :heavy_check_mark: |         |
 
+* **Presentación**: 13-Dic-2021
 
 ## Grupo GT4
 * [María Marcos](https://github.com/mariamhidalgo)
@@ -162,8 +163,7 @@ La primera pasada la realizaremos los días **29** y **30 de Noviembre** en Clas
 
 | Lunes 13-Dic | Martes 14-Dic | Lunes 20-Dic | Martes 21-Dic |
 |--------------|---------------|--------------|---------------|
-|              |               |              |               |
-
+|  GT3         |  GT7,GT4,GT5  |  GT2,GT9,GT8 |     GT1, GT6  |
 
 
 # Autor
