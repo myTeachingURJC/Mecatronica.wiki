@@ -197,6 +197,50 @@ La primera pasada la realizaremos los días **29** y **30 de Noviembre** en Clas
   * [Mario Esteban](https://github.com/marioesteban11)  
   * [Daniel Parra Segovia](https://github.com/DanParSeg)
 
+### Lunes, 20-Dic-2021
+
+#### Grupo 2
+
+* **Hora**: 9:10-9:30
+* Página del proyecto: TODO
+* Integrantes: 
+  * [Irene Bandera](https://github.com/irenebm)
+  * [Verónica tornero](https://github.com/Veronica274)	
+
+### Grupo 8
+
+* **Hora**: 9:50-10:10
+* Página del proyecto: TODO
+* Integrantes: 
+  * [Alejandro Mayorga](https://github.com/amayorga27)
+  * [Alberto Delgado](https://github.com/Alberto-D))
+
+### Grupo 9
+
+* **Hora**: 10:30-10:50
+* Página del proyecto: TODO
+* Integrantes:
+  * [Nuria Diaz](https://github.com/Nuriadj) 
+  * [Jhon Alejandro Delgado](https://github.com/JhonDL) 
+
+### Martes, 21-Dic-2021
+
+### Grupo 1
+  * **Hora**: 13:10-13:30
+  * Página del proyecto: TODO
+  * Integrantes:
+    * [Achraf Errahmani](https://github.com/achrafnvl)	
+    * [Daniel Granizo](https://github.com/granizo331)
+    * [David Tapiador](https://github.com/tapi1300)
+
+### Grupo 6:
+  * **Hora**: 13:50-14:10
+  * Página del proyecto: TODO
+  * Integrantes:
+    * [Roxana Nicoleta](https://github.com/amayorga27)
+    * [Juan Carlos Manzanares](https://github.com/Juancams)  
+    * [Marina Gil Pensado](https://github.com/marinagilpen)
+
 # Autor
 
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
