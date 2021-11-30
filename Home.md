@@ -168,11 +168,34 @@ La primera pasada la realizaremos los días **29** y **30 de Noviembre** en Clas
 ### Lunes, 13-Dic-2021
 
 #### Grupo 3
-* [Carlos caminero](https://github.com/Carlosalpha1)
-* [Javier Martínez](https://github.com/jmrtzma)  
-* [Página del proyecto]()
+* **Hora**: 9:20
+* Página del proyecto: TODO
+* Integrantes del grupo:
+  * [Carlos caminero](https://github.com/Carlosalpha1)
+  * [Javier Martínez](https://github.com/jmrtzma)  
 
+### Martes, 14-Dic-2021
 
+#### Grupo GT4
+* **Hora**: 13:10-13:30
+* Página del proyecto: TODO
+* Integrantes:
+  * [María Marcos](https://github.com/mariamhidalgo)
+  * [Paula Martinez](https://github.com/paulamartinezperez)
+
+#### Grupo GT5
+* **Hora**: 13:50-14:10
+* Página del proyecto: TODO
+* Integrantes:
+  * [Alejandro Sánchez](https://github.com/alexs2900)
+  * [Álvaro Mariscal](https://github.com/alvaro0308)
+
+#### Grupo GT7
+* **Hora**: 14:30-14:50
+* Página del proyecto: TODO
+* Integrantes:
+  * [Mario Esteban](https://github.com/marioesteban11)  
+  * [Daniel Parra Segovia](https://github.com/DanParSeg)
 
 # Autor
 
