@@ -89,7 +89,7 @@ Las clases serán semi-presenciales
 
 | Material prestado |  REF | Fecha        | Test 1            | Test 2             | Test 3             |Devuelto |
 |-------------------|------|--------------|-------------------|--------------------|--------------------|---------|
-|  Alhambra II      |      |         |        |        |        |         |
+|  Alhambra II      |      |              | :heavy_check_mark:| :heavy_check_mark: | :heavy_check_mark: |         |
 
 ## Grupo GT5
 * [Alejandro Sánchez](https://github.com/alexs2900)
@@ -153,9 +153,9 @@ Los grupos que estén en días con 4 ó más grupos deberán buscar otro hueco e
 
 La primera pasada la realizaremos los días **29** y **30 de Noviembre** en Clase. El día 1 de Diciembre ya se conocerán las fechas definitivas
 
-| Lunes 13-Dic | Martes 14-Dic | Lunes 20-Dic | Martes 21-Dic |
-|--------------|---------------|--------------|---------------|
-|  GT3         |    GT7,GT8    |  GT2,GT9     |     GT1       |
+| Lunes 13-Dic | Martes 14-Dic    | Lunes 20-Dic | Martes 21-Dic |
+|--------------|------------------|--------------|---------------|
+|  GT3         |  GT7,GT4,GT5     |  GT2,GT9,GT8 |     GT1, GT6  |
  
 
 ## Definitivo
