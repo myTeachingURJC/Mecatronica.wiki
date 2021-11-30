@@ -86,7 +86,7 @@ Las clases serán semi-presenciales
 
 ## Grupo GT4
 * [María Marcos](https://github.com/mariamhidalgo)
-* [Paula Martínez]([paulamartinezperez](https://github.com/paulamartinezperez)
+* [Paula Martinez](https://github.com/paulamartinezperez)
 
 | Material prestado |  REF | Fecha        | Test 1            | Test 2             | Test 3             |Devuelto |
 |-------------------|------|--------------|-------------------|--------------------|--------------------|---------|
