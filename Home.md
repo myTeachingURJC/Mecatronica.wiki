@@ -184,7 +184,8 @@ Las clases serán semi-presenciales
 
 #### Grupo GT7
 * **Hora**: 14:30-14:50
-* Página del proyecto: TODO
+* **Wiki**: https://github.com/DanParSeg/Mecatronica-proyecto/wiki
+* **Github**: https://github.com/DanParSeg/Mecatronica-proyecto
 * Integrantes:
   * [Mario Esteban](https://github.com/marioesteban11)  
   * [Daniel Parra Segovia](https://github.com/DanParSeg)
@@ -194,7 +195,6 @@ Las clases serán semi-presenciales
 #### Grupo 2
 
 * **Hora**: 9:10-9:30
-* 
 * Página del proyecto: 
 * Integrantes: 
   * [Irene Bandera](https://github.com/irenebm)
