@@ -162,6 +162,8 @@ Las clases serán semi-presenciales
   * [Carlos caminero](https://github.com/Carlosalpha1)
   * [Javier Martínez](https://github.com/jmrtzma)  
 
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/Curso-2021-2022/Grupo-3-Spiderbot.png)
+
 ### Martes, 14-Dic-2021
 
 #### Grupo GT4
