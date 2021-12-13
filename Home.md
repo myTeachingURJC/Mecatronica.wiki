@@ -156,7 +156,8 @@ Las clases serán semi-presenciales
 
 #### Grupo 3
 * **Hora**: 9:20
-* Página del proyecto: [SpiderBot](https://github.com/jmrtzma/Mecatronica-proyecto)
+* Github del proyecto: [SpiderBot](https://github.com/jmrtzma/Mecatronica-proyecto)
+* Wiki del proyecto: [SpiderBot-wiki](https://github.com/jmrtzma/Mecatronica-proyecto/wiki)
 * Integrantes del grupo:
   * [Carlos caminero](https://github.com/Carlosalpha1)
   * [Javier Martínez](https://github.com/jmrtzma)  
