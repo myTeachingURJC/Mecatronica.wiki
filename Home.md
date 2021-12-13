@@ -176,7 +176,8 @@ Las clases serán semi-presenciales
 
 #### Grupo GT5
 * **Hora**: 13:50-14:10
-* Página del proyecto: TODO
+* **Repositorio**: https://github.com/alvaro0308/Mecatronica-Proyecto
+* **Wiki**: https://github.com/alvaro0308/Mecatronica-Proyecto/wiki
 * Integrantes:
   * [Alejandro Sánchez](https://github.com/alexs2900)
   * [Álvaro Mariscal](https://github.com/alvaro0308)
