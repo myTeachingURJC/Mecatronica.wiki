@@ -168,7 +168,8 @@ Las clases serán semi-presenciales
 
 #### Grupo GT4
 * **Hora**: 13:10-13:30
-* Página del proyecto: TODO
+* **wiki del proyecto**: https://github.com/paulamartinezperez/Mecatronica-Proyecto/wiki
+* **Repositorio**: https://github.com/paulamartinezperez/Mecatronica-Proyecto
 * Integrantes:
   * [María Marcos](https://github.com/mariamhidalgo)
   * [Paula Martinez](https://github.com/paulamartinezperez)
@@ -192,7 +193,8 @@ Las clases serán semi-presenciales
 #### Grupo 2
 
 * **Hora**: 9:10-9:30
-* Página del proyecto: TODO
+* 
+* Página del proyecto: 
 * Integrantes: 
   * [Irene Bandera](https://github.com/irenebm)
   * [Verónica tornero](https://github.com/Veronica274)	
