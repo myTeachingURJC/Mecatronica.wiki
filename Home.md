@@ -169,7 +169,7 @@ La primera pasada la realizaremos los días **29** y **30 de Noviembre** en Clas
 
 #### Grupo 3
 * **Hora**: 9:20
-* Página del proyecto: TODO
+* Página del proyecto: [SpiderBot](https://github.com/jmrtzma/Mecatronica-proyecto)
 * Integrantes del grupo:
   * [Carlos caminero](https://github.com/Carlosalpha1)
   * [Javier Martínez](https://github.com/jmrtzma)  
