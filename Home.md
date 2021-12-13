@@ -144,20 +144,7 @@ Las clases serán semi-presenciales
 * Durante las presentaciones, debe haber **al menos un miembro** de los grupos que NO presentan ese día
 * La **documentación final del proyecto** se puede completar/finalizar hasta el día **10-Enero-2021** (hasta las 23:59h)
 
-## Primera pasada
-
-La asignación de fechas la haremos en dos pasadas. En la primera cada grupo elije la fecha preferente en la que quiere presentar. Una vez que todos los grupos hayan elegido, los días que tengan 3 ó menos grupos se quedarán fijados y pasarán a ser definitivos
-
-Los grupos que estén en días con 4 ó más grupos deberán buscar otro hueco entre los que queden libres. Si no se llega a un acuerdo se sorteará
-
-La primera pasada la realizaremos los días **29** y **30 de Noviembre** en Clase. El día 1 de Diciembre ya se conocerán las fechas definitivas
-
-| Lunes 13-Dic | Martes 14-Dic    | Lunes 20-Dic | Martes 21-Dic |
-|--------------|------------------|--------------|---------------|
-|  GT3         |  GT7,GT4,GT5     |  GT2,GT9,GT8 |     GT1, GT6  |
- 
-
-## Definitivo
+## Calendario definitivo
 
 | Lunes 13-Dic | Martes 14-Dic | Lunes 20-Dic | Martes 21-Dic |
 |--------------|---------------|--------------|---------------|
