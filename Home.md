@@ -155,7 +155,10 @@ Las clases serán semi-presenciales
 ### Lunes, 13-Dic-2021
 
 #### Grupo 3 :heavy_check_mark:
-* **Hora**: 9:20
+* **Hora**: 
+  * **Preparación**: 9:10
+  * **Presentación**: 9:20-9:40
+  * **Preguntas**: 9:50
 * Github del proyecto: [SpiderBot](https://github.com/jmrtzma/Mecatronica-proyecto)
 * Wiki del proyecto: [SpiderBot-wiki](https://github.com/jmrtzma/Mecatronica-proyecto/wiki)
 * Integrantes del grupo:
