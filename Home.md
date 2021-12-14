@@ -167,7 +167,11 @@ Las clases serán semi-presenciales
 ### Martes, 14-Dic-2021
 
 #### Grupo GT4
-* **Hora**: 13:10-13:30
+
+* **Hora**: 
+  * **Preparación:** 13h
+  * **Presentación**: 13:10-13:30
+  * **Preguntas/comentarios**: 13:30 
 * **wiki del proyecto**: https://github.com/paulamartinezperez/Mecatronica-Proyecto/wiki
 * **Repositorio**: https://github.com/paulamartinezperez/Mecatronica-Proyecto
 * Integrantes:
@@ -175,7 +179,10 @@ Las clases serán semi-presenciales
   * [Paula Martinez](https://github.com/paulamartinezperez)
 
 #### Grupo GT5
-* **Hora**: 13:50-14:10
+* **Hora**:
+  * **Preparación:** 13:40
+  * **Presentación**: 13:50-14:10
+  * **Preguntas**: 14:10
 * **Repositorio**: https://github.com/alvaro0308/Mecatronica-Proyecto
 * **Wiki**: https://github.com/alvaro0308/Mecatronica-Proyecto/wiki
 * Integrantes:
@@ -183,7 +190,10 @@ Las clases serán semi-presenciales
   * [Álvaro Mariscal](https://github.com/alvaro0308)
 
 #### Grupo GT7
-* **Hora**: 14:30-14:50
+* **Hora**:
+  * **Preparación**: 14:20
+  * **Presentación**: 14:30-14:50
+  * **Preguntas**: 14:50
 * **Wiki**: https://github.com/DanParSeg/Mecatronica-proyecto/wiki
 * **Github**: https://github.com/DanParSeg/Mecatronica-proyecto
 * Integrantes:
