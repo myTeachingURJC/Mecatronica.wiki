@@ -181,6 +181,8 @@ Las clases serán semi-presenciales
   * [María Marcos](https://github.com/mariamhidalgo)
   * [Paula Martinez](https://github.com/paulamartinezperez)
 
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/Curso-2021-2022/Grupo-4-Paula-Maria.jpg)
+
 #### Grupo GT5
 * **Hora**:
   * **Preparación:** 13:40
