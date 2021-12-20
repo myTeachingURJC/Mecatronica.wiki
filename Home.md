@@ -259,10 +259,10 @@ Las clases serán semi-presenciales
   * **Preparación**: 13:40
   * **Presentación**: 13:50-14:10
   * **Preguntas**: 14:10-14:20
-* **Github**: 
-* **wiki**: 
+* **Github**: https://github.com/Juancams/Mecatronica-Proyecto
+* **wiki**: https://github.com/Juancams/Mecatronica-Proyecto/wiki
 * Integrantes:
-  * [Roxana Nicoleta](https://github.com/amayorga27)
+  * [Roxana Nicoleta](https://github.com/RoxanaAN)
   * [Juan Carlos Manzanares](https://github.com/Juancams)  
   * [Marina Gil Pensado](https://github.com/marinagilpen)
 
