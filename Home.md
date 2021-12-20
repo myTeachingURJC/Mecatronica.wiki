@@ -229,8 +229,8 @@ Las clases serán semi-presenciales
   * **Preparación**: 9:50
   * **Presentación**: 10:00-10:20
   * **Preguntas**: 10:20-10:30
-* **Github**: 
-* **Wiki**: 
+* **Github**: https://github.com/Nuriadj/Mecatronica-proyecto
+* **Wiki**: https://github.com/Nuriadj/Mecatronica-proyecto/wiki
 * Integrantes:
   * [Nuria Diaz](https://github.com/Nuriadj) 
   * [Jhon Alejandro Delgado](https://github.com/JhonDL) 
