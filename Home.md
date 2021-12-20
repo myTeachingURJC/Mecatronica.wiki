@@ -247,7 +247,7 @@ Las clases serán semi-presenciales
   * **Presentación**: 13:10-13:30
   * **Preguntas**: 13:30-13:40
 * **Github**: https://github.com/tapi1300/Mecatronica-Proyecto
-* **wiki: https://github.com/tapi1300/Mecatronica-Proyecto/wiki
+* **wiki**: https://github.com/tapi1300/Mecatronica-Proyecto/wiki
   * Página del proyecto: TODO
   * Integrantes:
     * [Daniel Granizo](https://github.com/granizo331)
