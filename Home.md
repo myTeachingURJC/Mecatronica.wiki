@@ -272,7 +272,8 @@ Las clases serán semi-presenciales
   * **Preparación**: 14:20
   * **Presentación**: 14:30-14:50
   * **Preguntas**: 14:50-15:00
-* Página del proyecto: TODO
+* Github: https://github.com/amayorga27/Mecatronica-Proyecto
+* Wiki: https://github.com/amayorga27/Mecatronica-Proyecto/wiki
 * Integrantes: 
   * [Alejandro Mayorga](https://github.com/amayorga27)
   * [Alberto Delgado](https://github.com/Alberto-D))
