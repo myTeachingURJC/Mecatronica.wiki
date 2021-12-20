@@ -169,7 +169,7 @@ Las clases serán semi-presenciales
 
 ### Martes, 14-Dic-2021
 
-#### Grupo GT4
+#### Grupo GT4 :heavy_check_mark:
 
 * **Hora**: 
   * **Preparación:** 13h
@@ -183,7 +183,7 @@ Las clases serán semi-presenciales
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/Curso-2021-2022/Grupo-4-Paula-Maria.jpg)
 
-#### Grupo GT5
+#### Grupo GT5 :heavy_check_mark:
 * **Hora**:
   * **Preparación:** 13:40
   * **Presentación**: 13:50-14:10
@@ -196,7 +196,7 @@ Las clases serán semi-presenciales
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/Curso-2021-2022/Grupo-5-Robot-explorador.jpg)
 
-#### Grupo GT7
+#### Grupo GT7 :heavy_check_mark:
 * **Hora**:
   * **Preparación**: 14:20
   * **Presentación**: 14:30-14:50
@@ -211,7 +211,7 @@ Las clases serán semi-presenciales
 
 ### Lunes, 20-Dic-2021
 
-#### Grupo 2
+#### Grupo 2 :heavy_check_mark:
 
 * **Hora**:
   * **Preparación**: 9:10
@@ -225,7 +225,7 @@ Las clases serán semi-presenciales
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/Curso-2021-2022/Grupo-2-Irene-Veronica.jpg)
 
-### Grupo 9
+### Grupo 9 :heavy_check_mark:
 
 * **Hora**:
   * **Preparación**: 9:50
@@ -241,7 +241,7 @@ Las clases serán semi-presenciales
 
 ### Martes, 21-Dic-2021
 
-### Grupo 1
+### Grupo 1 
 * **Hora**:
   * **Preparación**: 13:00
   * **Presentación**: 13:10-13:30
