@@ -225,8 +225,12 @@ Las clases serán semi-presenciales
 
 ### Grupo 9
 
-* **Hora**: 9:50-10:10
-* Página del proyecto: TODO
+* **Hora**:
+  * **Preparación**: 9:50
+  * **Presentación**: 10:00-10:20
+  * **Preguntas**: 10:20-10:30
+* **Github**: 
+* **Wiki**: 
 * Integrantes:
   * [Nuria Diaz](https://github.com/Nuriadj) 
   * [Jhon Alejandro Delgado](https://github.com/JhonDL) 
