@@ -213,23 +213,18 @@ Las clases serán semi-presenciales
 
 #### Grupo 2
 
-* **Hora**: 9:10-9:30
+* **Hora**:
+  * **Preparación**: 9:10
+  * **Presentación**: 9:20-9:40
+  * **Preguntas**: 9:40-9:50
 * Página del proyecto: 
 * Integrantes: 
   * [Irene Bandera](https://github.com/irenebm)
   * [Verónica tornero](https://github.com/Veronica274)	
 
-### Grupo 8
-
-* **Hora**: 9:50-10:10
-* Página del proyecto: TODO
-* Integrantes: 
-  * [Alejandro Mayorga](https://github.com/amayorga27)
-  * [Alberto Delgado](https://github.com/Alberto-D))
-
 ### Grupo 9
 
-* **Hora**: 10:30-10:50
+* **Hora**: 9:50-10:10
 * Página del proyecto: TODO
 * Integrantes:
   * [Nuria Diaz](https://github.com/Nuriadj) 
@@ -252,6 +247,15 @@ Las clases serán semi-presenciales
     * [Roxana Nicoleta](https://github.com/amayorga27)
     * [Juan Carlos Manzanares](https://github.com/Juancams)  
     * [Marina Gil Pensado](https://github.com/marinagilpen)
+
+### Grupo 8
+
+* **Hora**: 9:50-10:10
+* Página del proyecto: TODO
+* Integrantes: 
+  * [Alejandro Mayorga](https://github.com/amayorga27)
+  * [Alberto Delgado](https://github.com/Alberto-D))
+
 
 # Autor
 
