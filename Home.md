@@ -217,7 +217,8 @@ Las clases serán semi-presenciales
   * **Preparación**: 9:10
   * **Presentación**: 9:20-9:40
   * **Preguntas**: 9:40-9:50
-* Página del proyecto: 
+* **Github**: https://github.com/Veronica274/Mecatronica-Proyecto 
+* **Wiki**: https://github.com/Veronica274/Mecatronica-Proyecto/wiki
 * Integrantes: 
   * [Irene Bandera](https://github.com/irenebm)
   * [Verónica tornero](https://github.com/Veronica274)	
