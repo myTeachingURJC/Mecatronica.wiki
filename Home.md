@@ -207,6 +207,8 @@ Las clases serán semi-presenciales
   * [Mario Esteban](https://github.com/marioesteban11)  
   * [Daniel Parra Segovia](https://github.com/DanParSeg)
 
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/Curso-2021-2022/Grupo-7-cpu-Hormiga.jpg)
+
 ### Lunes, 20-Dic-2021
 
 #### Grupo 2
