@@ -246,7 +246,7 @@ Las clases serán semi-presenciales
     * [David Tapiador](https://github.com/tapi1300)
 
 ### Grupo 6:
-  * **Hora**: 13:50-14:10
+  * **Hora**: 13:40-14:00
   * Página del proyecto: TODO
   * Integrantes:
     * [Roxana Nicoleta](https://github.com/amayorga27)
@@ -255,7 +255,7 @@ Las clases serán semi-presenciales
 
 ### Grupo 8
 
-* **Hora**: 9:50-10:10
+* **Hora**: 14:20-14:40
 * Página del proyecto: TODO
 * Integrantes: 
   * [Alejandro Mayorga](https://github.com/amayorga27)
