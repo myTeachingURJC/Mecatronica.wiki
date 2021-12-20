@@ -194,6 +194,8 @@ Las clases serán semi-presenciales
   * [Alejandro Sánchez](https://github.com/alexs2900)
   * [Álvaro Mariscal](https://github.com/alvaro0308)
 
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/Curso-2021-2022/Grupo-5-Robot-explorador.jpg)
+
 #### Grupo GT7
 * **Hora**:
   * **Preparación**: 14:20
