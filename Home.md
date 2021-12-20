@@ -259,7 +259,8 @@ Las clases serán semi-presenciales
   * **Preparación**: 13:40
   * **Presentación**: 13:50-14:10
   * **Preguntas**: 14:10-14:20
-* Página del proyecto: TODO
+* **Github**: 
+* **wiki**: 
 * Integrantes:
   * [Roxana Nicoleta](https://github.com/amayorga27)
   * [Juan Carlos Manzanares](https://github.com/Juancams)  
@@ -271,7 +272,6 @@ Las clases serán semi-presenciales
   * **Preparación**: 14:20
   * **Presentación**: 14:30-14:50
   * **Preguntas**: 14:50-15:00
-* **Hora**: 14:20-14:40
 * Página del proyecto: TODO
 * Integrantes: 
   * [Alejandro Mayorga](https://github.com/amayorga27)
