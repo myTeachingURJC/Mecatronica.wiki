@@ -223,6 +223,8 @@ Las clases serán semi-presenciales
   * [Irene Bandera](https://github.com/irenebm)
   * [Verónica tornero](https://github.com/Veronica274)	
 
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/Curso-2021-2022/Grupo-2-Irene-Veronica.jpg)
+
 ### Grupo 9
 
 * **Hora**:
@@ -234,6 +236,8 @@ Las clases serán semi-presenciales
 * Integrantes:
   * [Nuria Diaz](https://github.com/Nuriadj) 
   * [Jhon Alejandro Delgado](https://github.com/JhonDL) 
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/Curso-2021-2022/Grupo-1-Los-legendarios.jpg)
 
 ### Martes, 21-Dic-2021
 
