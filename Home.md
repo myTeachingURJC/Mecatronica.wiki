@@ -63,7 +63,7 @@ Las clases serán semi-presenciales
 
 | Material prestado |  REF     | Fecha        | Test 1            | Test 2             | Test 3             |Devuelto |
 |-------------------|----------|--------------|-------------------|--------------------|--------------------|---------|
-|  Alhambra II      | B07-097  | 19-oct-2021  | :heavy_check_mark:| :heavy_check_mark: | :heavy_check_mark: |         |
+|  Alhambra II      | B07-097  | 19-oct-2021  | :heavy_check_mark:| :heavy_check_mark: | :heavy_check_mark: |  21-Dic-2021       |
 
 ## Grupo GT2
 * [Irene Bandera](https://github.com/irenebm)
