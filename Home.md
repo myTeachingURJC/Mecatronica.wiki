@@ -265,6 +265,7 @@ Las clases serán semi-presenciales
   * [Roxana Nicoleta](https://github.com/RoxanaAN)
   * [Juan Carlos Manzanares](https://github.com/Juancams)  
   * [Marina Gil Pensado](https://github.com/marinagilpen)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/Curso-2021-2022/Grupo-6.jpg)  
 
 ### Grupo 8
 
