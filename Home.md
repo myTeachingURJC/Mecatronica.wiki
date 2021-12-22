@@ -252,6 +252,7 @@ Las clases serán semi-presenciales
   * [Daniel Granizo](https://github.com/granizo331)
   * [David Tapiador](https://github.com/tapi1300)
   * [Achraf Errahmani](https://github.com/achrafnvl)	
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/Curso-2021-2022/Grupo-1.jpg)
 
 ### Grupo 6:
 * **Hora**:
