@@ -106,7 +106,7 @@ Las clases serán semi-presenciales
 
 | Material prestado |  REF    | Fecha        | Test 1            | Test 2             | Test 3             |Devuelto |
 |-------------------|---------|--------------|-------------------|--------------------|--------------------|---------|
-|  Alhambra II      | B07-094 | 19-oct-2021  | :heavy_check_mark:| :heavy_check_mark: | Falla toolchain en Lab |         |
+|  Alhambra II      | B07-094 | 19-oct-2021  | :heavy_check_mark:| :heavy_check_mark: | :heavy_check_mark: |         |
 
 
 ## Grupo GT7
@@ -120,7 +120,7 @@ Las clases serán semi-presenciales
 
 ## Grupo GT8
 * [Alejandro Mayorga](https://github.com/amayorga27)
-* [Alberto Delgado](https://github.com/Alberto-D))
+* [Alberto Delgado](https://github.com/Alberto-D)
 
 | Material prestado | REF     | Fecha        | Test 1            | Test 2             | Test 3             |Devuelto |
 |-------------------|---------|--------------|-------------------|--------------------|--------------------|---------|
