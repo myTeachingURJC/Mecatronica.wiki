@@ -248,11 +248,10 @@ Las clases serán semi-presenciales
   * **Preguntas**: 13:30-13:40
 * **Github**: https://github.com/tapi1300/Mecatronica-Proyecto
 * **wiki**: https://github.com/tapi1300/Mecatronica-Proyecto/wiki
-  * Página del proyecto: TODO
-  * Integrantes:
-    * [Daniel Granizo](https://github.com/granizo331)
-    * [David Tapiador](https://github.com/tapi1300)
-    * [Achraf Errahmani](https://github.com/achrafnvl)	
+* Integrantes:
+  * [Daniel Granizo](https://github.com/granizo331)
+  * [David Tapiador](https://github.com/tapi1300)
+  * [Achraf Errahmani](https://github.com/achrafnvl)	
 
 ### Grupo 6:
 * **Hora**:
