@@ -24,7 +24,7 @@ La [mecatrónica](https://es.wikipedia.org/wiki/Ingenier%C3%ADa_mecatr%C3%B3nica
 
 [![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S00/Intro-01.svg)](https://commons.wikimedia.org/w/index.php?curid=7999623)
 
-En todo **proceso de diseño** hay dos partes: una determinada por las **especificaciones del proyecto**, que se deben cumplir a rajatabla, y la otra es la **creatividad del ingeniero**: qué soluciones que han empeado para la realización del proyecto
+En todo **proceso de diseño** hay dos partes: una determinada por las **especificaciones del proyecto**, que se deben cumplir a rajatabla, y la otra es la **creatividad del ingeniero**: qué soluciones se han empleado para la realización del proyecto
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S00/Intro-02.png)
 
