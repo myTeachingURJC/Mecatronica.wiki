@@ -278,7 +278,7 @@ Las clases serán semi-presenciales
 * Integrantes: 
   * [Alejandro Mayorga](https://github.com/amayorga27)
   * [Alberto Delgado](https://github.com/Alberto-D))
-
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/Curso-2021-2022/Grupo-8.jpg)  
 
 # Autor
 
