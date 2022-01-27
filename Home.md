@@ -80,7 +80,7 @@ Las clases serán semi-presenciales
 
 | Material prestado | REF     | Fecha        | Test 1            | Test 2             | Test 3             |Devuelto |
 |-------------------|---------|--------------|-------------------|--------------------|--------------------|---------|
-|  Alhambra II      | B07-092 | 19-oct-2021  | :heavy_check_mark:| :heavy_check_mark: | :heavy_check_mark: |         |
+|  Alhambra II      | B07-092 | 19-oct-2021  | :heavy_check_mark:| :heavy_check_mark: | :heavy_check_mark: |  :heavy_check_mark:       |
 
 ## Grupo GT4
 * [María Marcos](https://github.com/mariamhidalgo)
