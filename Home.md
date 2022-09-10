@@ -31,7 +31,7 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 * TOSTADO FELIPE, JOSÉ MANUEL
 * VILLALBA HERREROS, BARBARA
 
-* Total: 21
+**Total**: 21
 
 # Grupos de Trabajo
 TODO
