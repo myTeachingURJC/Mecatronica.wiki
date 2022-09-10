@@ -1,7 +1,7 @@
 
 # NOTA
 
-Esta wiki es la **portada** de la asignatura de Mecatrónica del curso 2021-2022. Se deja aquí con fines de archivo
+Esta wiki es la **portada** de la asignatura de **Mecatrónica del curso 2021-2022**. Se deja aquí con fines de **archivo**
 
 # Información
 
