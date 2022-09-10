@@ -58,7 +58,7 @@ En estas sesiones se enseñará el funcionamiento básico de determinadas herram
 
 La nota final de la asignatura será determinada por la **realización** y **defensa del proyecto**. NO HAY EXAMEN
 
-Debido a las limitaciones de este curso (Covid, docencia híbrida...), los criterios de evaluación del proyecto no están todavía fijados y muchos de ellos los consensuaremos
+(TODO)
 
 ## Actividades a realizar
 
