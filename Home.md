@@ -31,7 +31,7 @@ TODO
 
 # Enlaces
 
-* [Guía docente](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/Curso-2021-2022/GuiaDocente_MECATRONICA.pdf)
+* [Guía docente](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/Curso-2022-2023/GuiaDocente_MECATRONICA.pdf)
 * [Universidad Rey Juan Carlos de Madrid](https://www.urjc.es/)
 * [Escuela Técnica Superior de Ingeniería de Telecomunicaciones (URJC)](https://www.urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones/content/etsit-escuela-tecnica-superior-de-ingenieria-de-telecomunicacion)
 
