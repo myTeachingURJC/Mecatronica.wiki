@@ -7,22 +7,11 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 * Curso 2022-2023
 * **Lugar**: Laboratorio L2.102
 
-# Temario
-
-* Mecánica
-* Salidas: Actuación y Potencia
-* Entradas: Sensores
-* Comportamientos por Hardware
-* Comportamientos por Software
-
 # Estudiantes
 TODO
 
 # Grupos de Trabajo
 TODO
-
-## Grupo GT1: xxx
-
 
 # Calendario de presentaciones de los proyectos
 
