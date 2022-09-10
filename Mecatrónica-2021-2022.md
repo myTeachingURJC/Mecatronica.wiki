@@ -1,12 +1,11 @@
-![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/Portada/Portada.png)
 
 # NOTA
 
-Esta wiki es la portada de la asignatura de Mecatrónica del curso 2021-2022. Se deja aquí con fines de archivo
+Esta wiki es la **portada** de la asignatura de Mecatrónica del curso 2021-2022. Se deja aquí con fines de archivo
 
 # Información
 
-Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software](https://www.urjc.es/estudios/grado/3099-ingenieria-de-robotica-software). 4º curso. 1er cuatrimestre (Q1). 6 créditos
+Asignatura de **Mecatrónica** que se impartió en el grado de [Robótica Software](https://www.urjc.es/estudios/grado/3099-ingenieria-de-robotica-software). 4º curso. 1er cuatrimestre (Q1). 6 créditos
 
 * Curso 2021-2022
 * **Lugar**: Laboratorio L2.102
