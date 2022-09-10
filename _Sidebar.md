@@ -26,4 +26,4 @@
 
 # Cursos Anteriores
 
-* [2021-2022](https://github.com/myTeachingURJC/Mecatronica/wiki/Mecatr%C3%B3nica-2021-2022)
+* [2021-2022](https://github.com/myTeachingURJC/Mecatronica/wiki/Mecatr%C3%B3nica-2021_2022)
