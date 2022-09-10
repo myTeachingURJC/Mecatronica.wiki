@@ -3,7 +3,7 @@
 # Sesión 0: Presentación
 
 * **Tiempo**: 20 Minutos 
-* **Fecha**: Lunes, 12 de Septiembre de 2021
+* **Fecha**: Lunes, 12 de Septiembre de 2022
 * **Objetivos de la sesión**:
   * Presentación de la asignatura
   * Introducción a la mecatrónica
