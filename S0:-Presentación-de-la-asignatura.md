@@ -56,16 +56,24 @@ En estas sesiones se enseñará el funcionamiento básico de determinadas herram
 
 ## Evaluación
 
-La nota final de la asignatura será determinada por la **realización** y **defensa del proyecto**. NO HAY EXAMEN
+NO HAY EXAMEN. La nota final de la asignatura será determinada por la **realización** y **defensa del proyecto**, así como por tu trabajo personal
 
-(TODO)
+* **Proyecto en grupo**: 60%. Diseño y construcción de un mini-robot educativo desde cero
+  * Documentación en una wiki de Github
+  * Ficheros fuentes de todos los diseños en un repositorio de Github
+  * Defensa oral del proyecto (20 min). **Obligatorio**: Debe estar y participar todos los integrantes del equipo
+* **Trabajo personal**: 40%. Bitácora personal en wiki de Github + Ficheros fuentes en repositorio personal
+  * Número de commits
+  * Distribución de los commits en el tiempo
+
+
 
 ## Actividades a realizar
 
 * Envíame tu usuario de github (A través de la actividad de Aula Virtual)
 * Formar los grupos
 * Id pensando sobre qué robot os gustaría construir. Haced un borrador de una propuesta inicial
-* Envíame los nombres de las personas que forman tu grupo
+* Envíame los nombres de las personas que forman tu grupo (A través de la actividad de Aula Virtual)
 
 # Autor
 
