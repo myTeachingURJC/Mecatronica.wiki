@@ -58,11 +58,11 @@ En estas sesiones se enseñará el funcionamiento básico de determinadas herram
 
 NO HAY EXAMEN. La nota final de la asignatura será determinada por la **realización** y **defensa del proyecto**, así como por tu trabajo personal
 
-* **Proyecto en grupo**: 60%. Diseño y construcción de un mini-robot educativo desde cero
+* **Proyecto en grupo: 60%**. Diseño y construcción de un mini-robot educativo desde cero
   * Documentación en una wiki de Github
   * Ficheros fuentes de todos los diseños en un repositorio de Github
   * Defensa oral del proyecto (20 min). **Obligatorio**: Debe estar y participar todos los integrantes del equipo
-* **Trabajo personal**: 40%. Bitácora personal en wiki de Github + Ficheros fuentes en repositorio personal
+* **Trabajo personal: 40%**. Bitácora personal en wiki de Github + Ficheros fuentes en repositorio personal
   * Número de commits
   * Distribución de los commits en el tiempo
 
