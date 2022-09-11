@@ -42,6 +42,10 @@ Aprovecha para investigar/estudiar sobre aquellos **tipos de robots** que maś t
 
 Para la realización del proyecto tendréis que formar **equipos de 2 ó 3 integrantes**, y en la presentación final deberán participar todos los miembros. Todo el desarrollo del proyecto se hará en un **repositorio de Github**, de manera pública, para que se pueda hacer un seguimiento de los avances: pull-request, issues, documentación...
 
+## Herramientas Software
+
+TODO
+
 ## Organización de las clases
 
 Las clases se organizarán en **sesiones de teoría** y **sesiones de práctica**
