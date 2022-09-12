@@ -44,7 +44,31 @@ Para la realización del proyecto tendréis que formar **equipos de 2 ó 3 integ
 
 ## Herramientas Software
 
-TODO
+Para desarrollar y documentar nuestro mini-robot usaremos **programas de diseño**
+
+Necesitamos conocer **los principios básicos** del diseño asistido ppr ordenador, para las difentes partes del robot (mecánica, electrónica...)
+
+Es muy importante tener en la cabeza este principio de diseño:
+
+**LA HERRAMIENTA NO HACE AL INGENIERO**
+
+Para diseñar tenemos que tomar decisiones, elegir alternativas, evaluarlas y descartarlas, calcular las soluciones óptimas... y en general aprender a **tener sentido común**. Las soluciones únicas no existen
+
+Las herramientas de diseño asistido por ordenador (CAD) facilitan la labor a los ingenieros, y nos permiten ser más productivos. Pero si no sabes diseñar, por mucho que uses una herramienta, no mejorarás
+
+Para aprender los principios de diseño utilizaremos **Herramientas Libres**, que están englobadas en lo que llamamos **Patrimonio tecnológico de la humanidad**
+
+Nuestro objetivo es diseñar un robot educativo para aprender los principios de diseño. Al mismo tiempo que nosotros aprendemos, otras personas, de cualquier parte del mundo también lo podrán hacer. Podrán estudiar nuestro diseño, mejorarlo, modificarlo, adaptarlo y compartirlo. Para lograrlo hay que diseñarlo con **Software Libre**
+
+* Diseño 2D: Inkscape 1.2
+* Diseño 3D: FreeCAD
+* Diseño de PCBs: KiCAD
+* Diseño de Circuitos Digitales con FPGA: Icestudio
+* Desarrollo de proyectos
+  * Git
+  * VSCode
+
+El objetivo final de la asignatura es que dejeis un legado, que les sirve a otros estudiantes/ingenieros/adicionados para aprender
 
 ## Organización de las clases
 
