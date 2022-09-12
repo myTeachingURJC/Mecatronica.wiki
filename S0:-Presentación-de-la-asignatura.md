@@ -45,21 +45,19 @@ Para la realización del proyecto tendréis que formar **equipos de 2 ó 3 integ
 
 ## Herramientas Software
 
-Para desarrollar y documentar nuestro mini-robot usaremos **programas de diseño**
+Para desarrollar y documentar nuestro mini-robot usaremos **programas de diseño asistido por ordenador** (CAD). Aprenderemos los **principios básicos** del diseño para las difentes partes del robot (mecánica, electrónica...)
 
-Necesitamos conocer **los principios básicos** del diseño asistido ppr ordenador, para las difentes partes del robot (mecánica, electrónica...)
-
-Es muy importante tener en la cabeza este principio de diseño:
+Es muy importante tener en la cabeza este **principio de diseño**:
 
 **LA HERRAMIENTA NO HACE AL INGENIERO**
 
 Para diseñar tenemos que tomar decisiones, elegir alternativas, evaluarlas y descartarlas, calcular las soluciones óptimas... y en general aprender a **tener sentido común**. Las soluciones únicas no existen
 
-Las herramientas de diseño asistido por ordenador (CAD) facilitan la labor a los ingenieros, y nos permiten ser más productivos. Pero si no sabes diseñar, por mucho que uses una herramienta, no mejorarás
+Las **herramientas CAD** facilitan la labor a los ingenieros, y nos permiten ser **más productivos**. Pero si no sabes diseñar, por mucho que uses una herramienta, no mejorarás
 
 Para aprender los principios de diseño utilizaremos **Herramientas Libres**, que están englobadas en lo que llamamos **Patrimonio tecnológico de la humanidad**
 
-Nuestro objetivo es diseñar un robot educativo para aprender los principios de diseño. Al mismo tiempo que nosotros aprendemos, otras personas, de cualquier parte del mundo también lo podrán hacer. Podrán estudiar nuestro diseño, mejorarlo, modificarlo, adaptarlo y compartirlo. Para lograrlo hay que diseñarlo con **Software Libre**
+Nuestro objetivo es **diseñar un robot educativo** para aprender los principios de diseño. Al mismo tiempo que nosotros aprendemos, otras personas, de cualquier parte del mundo también lo podrán hacer. Podrán estudiar nuestro diseño, mejorarlo, modificarlo, adaptarlo y compartirlo. Para lograrlo hay que diseñarlo con **Software Libre**
 
 * **Diseño 2D**: [Inkscape](https://inkscape.org/es/). Última versión: 1.2
 * **Diseño 3D**: [FreeCAD](https://www.freecadweb.org/)
