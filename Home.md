@@ -11,6 +11,7 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 
 ## Usuario de Github entregado
 * [Víctor de la torre](https://github.com/vdelatorre2019)
+* [Rodrigo Rodas Barrera](https://github.com/Rodri4s)  
 
 ## Pendientes de recibir usuario github
 * BARRA , ANGELO VINCENZO
@@ -27,7 +28,6 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 * PÉREZ BOHOYO, VIDAL
 * PILO MUÑOZ, BENJAMÍN
 * RANDO HERNÁNDEZ, JORGE
-* RODAS BARRERA, RODRIGO
 * SANCHEZ RODRIGUEZ, CRISTIAN
 * SANZ CONEJO, UNAI
 * SORIA RUBIO, BLANCA
