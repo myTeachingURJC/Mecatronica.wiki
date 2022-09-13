@@ -9,6 +9,10 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 
 # Estudiantes
 
+## Usuario de Github entregado
+* [Víctor de la torre](https://github.com/vdelatorre2019)
+
+## Pendientes de recibir usuario github
 * BARRA , ANGELO VINCENZO
 * BERNAL RUIZ, GUILLERMO
 * CABRERA MORENO, ALEJANDRO
