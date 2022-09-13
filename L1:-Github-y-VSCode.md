@@ -74,7 +74,7 @@ Una vez instalado en tu ordenador, realiza la prueba incial: Ejecuta otra vez el
 
 Indicaremos a git el **nombre de tu usuario** en github y la **dirección de correo** que tienes como principal en github. Puedes comprobar si ya lo tienes configura abiendo un terminal y ejecutando el comando: ```git config --global -l```
 
-En mi caso, como ya lo tengo configura, obtengo lo siguiente:
+En mi caso, como ya lo tengo configurado, obtengo lo siguiente:
 
 ```
 $ git config --global -l
