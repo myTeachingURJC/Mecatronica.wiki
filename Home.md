@@ -37,7 +37,8 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 **Total**: 21
 
 # Grupos de Trabajo
-TODO
+
+* Pendiente de recibir los grupos
 
 # Calendario de presentaciones de los proyectos
 
