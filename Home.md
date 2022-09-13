@@ -31,7 +31,6 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 * SANCHEZ RODRIGUEZ, CRISTIAN
 * SANZ CONEJO, UNAI
 * SORIA RUBIO, BLANCA
-* TORRE ROSA, VÍCTOR DE LA
 * TOSTADO FELIPE, JOSÉ MANUEL
 * VILLALBA HERREROS, BARBARA
 
