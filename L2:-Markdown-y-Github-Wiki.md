@@ -460,6 +460,8 @@ Al cabo de unos segundos se nos habrá generado el fichero **test.pdf**
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L02/Markdown-09.gif)
 
+## Creando la wiki personal en Github
+
 TODO
 
 * Tutorial en vivo sobre el uso de la wiki (Pendiente de documentarse)
