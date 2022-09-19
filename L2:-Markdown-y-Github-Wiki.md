@@ -497,36 +497,33 @@ En la parte superior derecha vemos que pone un "1" al lado de **Pages**. Esto no
 
 ### Editando una página de la wiki
 
-
-TODO
-
-## Editando una página de la wiki
-
 Para **modificar** una página de la wiki pinchamos en el botón superior derecho que pone **Edit**. Vamos a editar nuestra página principal:
 
-![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/L02/wiki-04.png)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L02/Wiki-05.png)
 
 Al apretar el botón de **EDIT** entramos en el **modo edición** y podemos añadir más textos. Por defecto estamos en la pestaña que pone **Write**: modo de escritura
 
-![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/L02/wiki-05.png)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L02/Wiki-06.png)
 
 En cualquier momento podemos pinchar en la **pestaña Preview** para ver una **previsualización** del texto markdown actual. Como de momento sólo hemos introducido texto normal, no notaremos mucha diferencia (salvo que en el modo de previsualización NO nos permite escribir)
 
-![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/L02/wiki-06.png)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L02/Wiki-07.png)
 
-Volvemos a la pestaña **Write** para continuar escribiendo. Vamos a escribir un texto en **Negrita**. Ya hemos visto en la clase de teoría que para resaltar un texto en negrita utilizamos los **dos asterioscos** colocados delante y detrás de la frase a convertir en negrita: `**Texto en negrita**`
+Volvemos a la pestaña **Write** para continuar escribiendo. Vamos a escribir un texto en **Negrita**. Para ello utilizamos los **dos asterioscos** colocados delante y detrás de la frase a convertir en negrita: `**Texto en negrita**`
 
 Github nos ofrece la posiblidad de hacerlo a través de la **interfaz web**, seleccionando el texto y pinchando en el botón **B**. Nos añade automáticamente los dos asteriscos. En esta **animación** se muestra el proceso: Se añade el texto en negrita, se previualiza y se vuelve al **modo write**:
 
-![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/L02/wiki-07.gif)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L02/Wiki-08.gif)
 
-En la **barra de formato** tenemos más opciones: encabezados (h1, h2, h3), itálica, enlace, imágenes...
+En la **barra de formato** (Marcada como 1 en la figura) tenemos más opciones: encabezados (h1, h2, h3), itálica, enlace, imágenes... Las netritas están marcadas con el número 2 en la figura:
 
-![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/L02/wiki-08.png)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L02/Wiki-09.png)
 
 Una vez terminada la edición, pinchamos en el botón de **Save Page**. Este es el aspecto actual de nuestra wiki:
 
-![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/L02/wiki-09.png)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L02/Wiki-10.png)
+
+### TODO
 
 ## Historial de la wiki
 
