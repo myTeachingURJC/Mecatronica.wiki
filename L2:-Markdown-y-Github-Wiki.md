@@ -35,6 +35,7 @@
   * [Practicando con markdown en el VSCode](#practicando-con-markdown-en-el-vscode)  
   * [Generar un fichero PDF a partir de Markdown](#generar-un-fichero-pdf-a-partir-de-markdown)  
   * [Nuestra Wiki personal en Github](#nuestra-wiki-personal-en-github)  
+    * [Crear la wiki](#crear-la-wiki)  
 * [¡A practicar!](#a-practicar) 
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
 * [Conclusiones](#conclusiones)  
