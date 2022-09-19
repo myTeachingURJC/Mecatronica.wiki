@@ -162,6 +162,8 @@ Por ello, han aparecido los **lenguajes de marcas ligeros**. Son los que usan po
 
 # Parte II: Markdown y Wiki
 
+En esta parte describimos el **lenguaje Markdown** y lo utilizaremos para crear **nuestra primera wiki**
+
 ## Markdown
 
 El [Markdown](https://es.wikipedia.org/wiki/Markdown) es un lenguaje de marcado ligero, utilizado en los ficheros **Readme.md** de github, y también para escribir documentos en su **wiki** (Es lo que haremos en esta asignatura). Su sintáxis es **muy ligera** y espartana, lo que hace que se aprenda **MUY RÁPIDAMENTE**. Es un lenguaje que se ha popularizado muchísimo para escribir las documentaciones e instrucciones de nuestros programas
