@@ -68,7 +68,7 @@ Para **describir** o **explicar** un proyecto en ingeniería utilizamos un **len
 
 Imaginemos que estamos escribiendo un **documento técnico** para describir nuestro último robot. Este es uno de los fragmentos:
 
-![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S01/lenguaje-01.png)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L02/Intro-01.png)
 
 **Observamos** varias cosas:
 
