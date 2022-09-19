@@ -35,7 +35,7 @@ Usaremos la wiki con **dos propósitos**:
 
 En la asignatura trabajaremos con **dos repositorios**: El **repositorio del proyecto** y un **repositorio personal**. Ambos serán **públicos**
 
-### Repositorio: Mecatronica-Proyecto
+### Repositorio del grupo: Mecatronica-Proyecto
 
 El **proyecto de mecatrónica** lo realizarás con tu **grupo de trabajo** en un **repositorio público de Github**. Primero debéis elegir a un **representante** de vuestro grupo de trabajo
 
@@ -49,7 +49,7 @@ El **proyecto de mecatrónica** lo realizarás con tu **grupo de trabajo** en un
 
 * En la **página principal de la wiki** deberá figurar también la información de todos los miembros del grupo, con los enlaces a sus cuentas de github
 
-### Repositorio: Mecatronica-2022-2023
+### Repositorio personal: Mecatronica-2022-2023
 
 Cada uno de los miembros (incluido el representante) deberán **crear un repositorio** personal llamado **Mecatronica-2022-2023**. Este repositorio también será **público**, y en él se irán subiendo todos los archivos relativos a las pruebas/experimentos que cada uno realiza para aprender o practicar
 
