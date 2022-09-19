@@ -34,7 +34,7 @@
 * [Parte III: Actividades guiadas](#parte-iii-actividades-guiadas)  
   * [Practicando con markdown en el VSCode](#practicando-con-markdown-en-el-vscode)  
   * [Generar un fichero PDF a partir de Markdown](#generar-un-fichero-pdf-a-partir-de-markdown)  
-  * [Creando la Wiki personal en Github](#creando-la-wiki-personal-en-github)  
+  * [Nuestra Wiki personal en Github](#nuestra-wiki-personal-en-github)  
 * [¡A practicar!](#a-practicar) 
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
 * [Conclusiones](#conclusiones)  
