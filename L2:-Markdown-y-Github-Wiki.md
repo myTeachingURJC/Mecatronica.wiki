@@ -562,47 +562,8 @@ Ahora **editamos la wiki** y ponemos el enlace a la imagen utilizando la notaci�
 
 Y así es como queda la wiki de momento
 
-### TODO
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L02/Wiki-15.png)
 
-![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/L02/wiki-11-img-03.png)
-
-## Creando la plantilla de la barra lateral
-
-Nuestra wiki, según las indicaciones de las ESPECIFICACIONES de la práctica 0, deberá tener un **panel lateral índice**. Para crear el panel lateral pinchamos en la opción **Add a custom sidebar** situado en la parte derecha de la wiki:
-
-![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/L02/wiki-12-sidebar-01.png)
-
-La **barra lateral** es otra página de la wiki, que se edita **exactamente igual** que el resto de páginas. En la barra lateral deberemos colocar **enlaces** a las **páginas de la documentación** de las diferentes prácticas. Como de momento no las tenemos hechas, simplemente pondremos la **plantilla** con los nombres, sin añadir los enlaces todavía:
-
-![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/L02/wiki-12-sidebar-02.png)
-
-En la parte superior pondremos un enlace a la página principal (Se deja indicado, pero lo debes hacer tú, es parte de la práctica)
-
-Grabamos la página. Así es como nos está quedando:
-
-![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/L02/wiki-12-sidebar-03.png)
-
-## Creando la plantilla para la práctica P0
-
-¡¡Ya tenemos **todos los conocimientos** necesarios para **realizar la página principal** indicada en las Especificaciones!!  
-
-Vamos a dejar indicado en el **borrador** de la página principal TODO lo que nos indican las **ESPECIFICACIONES** que debemos incluir. TAmbién aprovechamos y **borramos el gif animado**, que lo pusimos para aprender a meter imágenes, pero que NO forma parte de la documentación de nuestras prácticas
-
-**Editamos** la página principal y hacemos **copy&paste** de las especificaciones, y las ponemos como una lista de items. La barra lateral ya está hecha (a falta de los enlaces) por lo que no la ponemos
-
-![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/L02/wiki-13-plantilla-01.png)
-
-**Guardamos** la página. Así es como nos ha quedado el **borrador**:
-
-![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/L02/wiki-13-plantilla-02.png)
-
-TODO
-
-* Tutorial en vivo sobre el uso de la wiki (Pendiente de documentarse)
-  * Editar la wiki
-  * Subiendo imágenes
-  * La wiki es otro repo
- 
 
 ## ¡A Practicar!
 
