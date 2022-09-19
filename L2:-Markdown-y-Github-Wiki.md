@@ -421,10 +421,13 @@ Esto es lo que te debe aparecer:
 
 Fíjate que el fichero `README.md` tiene la extensión `.md`. Esto significa que se trata de un fichero **Markdown**. Esto lo puedes ver también en la parte inferior derecha de la ventana del VSCode. Verás que dice *Markdown*
 
+Los ficheros en **Markdown** están en **texto plano** por lo que se pueden editar con cualquir editor de textos. El VSCODE trae por defecto un visualizador de Markdowns, que nos permite ver una **vista previa**. Para ello pinchamos en el icono de la parte superior derecha (remarcado en rojo en la figura anterior). En la parte de la derecha nos aparecerá el **texto renderizado**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L02/Markdown-02.png)
+
 TODO
 
 * Tutorial en vivo sobre el uso de la wiki (Pendiente de documentarse)
-  * Crear el repositorio **Mecatronica-2022-2023**
   * Crear la wiki
   * Editar la wiki
   * Elementos de Markdown
