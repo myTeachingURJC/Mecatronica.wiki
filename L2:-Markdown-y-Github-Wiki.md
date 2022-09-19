@@ -13,7 +13,7 @@
 
 * [Introducción](#introducci%C3%B3n)  
 * [Repositorios de trabajo](#repositorios-de-trabajo)  
-  * [Repositorio Mecatronica-Proyecto](#repositorio-mecatronica-proyecto)  
+  * [Repositorio Mecatronica-Proyecto](#repositorio-del-grupo-mecatronica-proyecto)  
   * [Repositorio Mecatronica-2022-2023](#repositorio-mecatronica-2022-2023) 
 * [Parte I: Wiki y Markdown](#parte-i-wiki-y-markdown)  
 * [¡A practicar!](#a-practicar) 
