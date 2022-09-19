@@ -419,7 +419,7 @@ Esto es lo que te debe aparecer:
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L02/Markdown-01.png)  
 
-Fíjate que el fichero `README.md` tiene la extensión `.md`. Esto significa que se trata de un fichero **Markdown**. Esto lo puedes ver también en la parte inferior derecha de la ventana del VSCode. Verás que *Markdown*
+Fíjate que el fichero `README.md` tiene la extensión `.md`. Esto significa que se trata de un fichero **Markdown**. Esto lo puedes ver también en la parte inferior derecha de la ventana del VSCode. Verás que dice *Markdown*
 
 TODO
 
