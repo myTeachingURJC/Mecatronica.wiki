@@ -443,6 +443,8 @@ El documento final será parecido a este:
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L02/Markdown-06.gif)
 
+## Generar un fichero PDF a partir de Markdown
+
 TODO
 
 * Tutorial en vivo sobre el uso de la wiki (Pendiente de documentarse)
