@@ -82,118 +82,20 @@ El objeto de esta bitácora, además de servir de documentación, es la de **pra
   * El fichero README.md y otros .md
   * Practicar: Página principal que contenga información sobre tí (¡¡no pongas información personal!!)
 
-## Parte II: Diseño 2D e Inkscape
-
-En esta parte empezaremos a practicar con el **diseño 2D**, aprendiendo **técnicas básicas**. Usaremos el programa **Inkscape**
-
-Los **gráficos generador por ordenador** son de dos tipos: **Mapas de bits** y **gráficos vectoriales**
-
-### Mapa de bits
-
-Las imágenes están formadas por una **rejilla de píxeles**. Reciben también el nombre de imágnes ráster (o imágenes de pixels). Cada posición de la rejilla contiene el **color del píxel**
-
-Si se hace **zoom** de estas imágenes se podrán ver los píxeles
-
-### Graficos vectoriales
-
-Los gráficos están definidos por ecuaciones matemáticas que modelan los diferentes elementos: rectas, curvas, polígonos... A partir de estos modelos se obtienen los píxeles a mostrar. Permite **zoom infinito**. No se aprecian los píxeles
-
-### El formato SVG: Scalable Vector Graphics
-
-Formato de gráficos vectoriales 2D, que está estandarizado por el W3C. Se ha integrado como parte de las tecnologías web. Los ficheros en formato SVG con ficheros de texto, definidos en **XML**
-
-https://www.w3.org/TR/SVG/paths.html#PathElement
-
-### El programa Inkscape
-
-Nos permite trabajor con gráficos vectoriales, y guardarlo de forma nativa en ficheros .SVG
-
-* Tutorial sobre el uso de Inkscape
-  * Movimientos básicos: zoom, desplazamientos
-  * Página
-  * Dibujando líneas
-  * Seleccionando y moviendo
-  * Multilineas
-  * **Figuras**: **Trazos** y **relleno**
-  * Cambiando el color del trazo y del fondo
-  * Figuras abiertas y cerradas
-  * Rotación de figuras
-  * Editando puntos
-  * Práctica: Dibuja un tornillo plano
-  * **Concepto**: Eje z (altura)
-  * Uso de pag-up, home, end, pag-down
-  * Edición de puntos: Añadir. Conectar. Desconectar
-  * Puntos y pendientes: Curvas
-  * Unir puntos/separarlos
-  * **Concepto**: Operaciones booleanas
-  * **Conepto**: Agrupar/desagrupar
-  * **Concepto** Capas!!
-  * **Objeto**: Círculo
-  * Ajuste de puntos (Snap!)
-  * Relleno con patrón
-  * Guías
-  * Vectorización manual de imágenes (copiar)
-
 ## ¡A Practicar!
 
-Para practicar las diferentes técnicas de dibujo te propongo estos retos. Aprovecha además, para subirlos al repositorio **Mecatrónica-2022-2023**, e incluirlos en tu bitácora (en la wiki)
 
-### Reto 1: Cabeza de un robot
+### Reto 1: 
 
-Dibuja esta cabeza de robot, lo más parecida posible (sin usar la técnica de calcado). El dibujo es un boceto, por lo que las dimensiones no importan. Hazlo lo más parecido que puedas, pero las proporciones pueden cambiar
-
-![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L02/Reto-1.png)
-
-Para hacer las **antenas** dibuja primero una en **posición vertical** a partir de la **unión** de un **rectángulo** y un **círculo**. Luego **rótalo**, **cópialo** y aplica una **simetría en el eje y**
-
-
-### Reto 2: Dibuja un eslabón utilizando guías y ajustes a elementos
-
-Dibuja un eslabón similar a este. Las dimensiones pueden variar, y las proporciones, pero el eslabón debe ser geométricamente perfecto, compuesto por la **unión** de **dos círculos** en los extremos y un **rectángulo** central
-
-![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L02/Reto-2.png)
-
-La clave están en usar **las guías** y **los ajustes a elementos** (snap). Crea un círculo y ajústale dos guías, una vertical y una horizontal que pasen por su centro. Luego ajusta otras dos guías que pasen por la parte superior y por la inferior
-
-![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L02/Reto-2-2.png)
-
-**Copia** el círculo y muévelo al otro extremo. Coloca una **guía vertical** central. Añade el **rectángulo** central
-
-![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L02/Reto-2-3.png)
-
-Aplica una **operación Booleana de Unión**. Coloca dos nuevos círculos encima, que hacen de alojamientos para el eje. **Agrúpalo** todo para que sea un único eslabón
-
-### Reto 3: Eslabón con medidas
-
-Haz este eslabón, de medidas exactas. Añade también las dimensiones y las líneas auxiliares, en una **capa** diferente
-
-![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L02/Reto-3-1.png)
-
-### Reto 4: Cadena cinemática
-
-Dibuja esta cadena cinemática, compuesta por los eslabones del reto 3 (mismas dimensiones). Une unos eslabones con otros utilizando los ajustes a elementos. Coloca el texto en una capa separada
-
-![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L02/Reto-4-1.png)
-
-### Reto 5: Calcando a Peper
-
-En este reto te propongo que crees tu propio robot Peper, usando la técnica de calcado. Esta es la imagen de cómo me ha quedado a mí. Yo no sé dibujar apenas, pero gracias al calcado puedo hacer cosas dignas 😀️
-
-![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L02/Reto-5-1.png) 
-
-Esta es la imagen original para utilizar en el calcado:
-
-![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L02/pepper_500x.webp)
 
 
 ## Resumen de tareas a realizar
 
-- [ ] Créate el repositorio **Mecatronica-2022-2023**
-- [ ] Créate una wiki en ese repositorio
+- [ ] Créate el repositorio **Mecatronica-2022-2023** en tu cuenta personal de github
+- [ ] Créate una wiki en el repositorio **Mecatrónica-2022-2023**. Ahí estará tu bitácora personal
 - [ ] Elige un responsable de tu grupo de trabajo
 - [ ] El responsable debe crear el repositorio **Mecatronica-Proyectos**
 - [ ] El responsable dede crear la wiki en el repositorio **Mecatronica-Proyectos**
-- [ ] Instálate Inkscape
 - [ ] Haz los ejemplos de la sesión presencial
 - [ ] ¡Haz los retos!
 
@@ -215,7 +117,6 @@ TODO
 # Créditos
 
 * **Logo de Markdown**: De Dustin Curtis - https://github.com/dcurtis/markdown-mark/tree/master/svg, CC0, https://commons.wikimedia.org/w/index.php?curid=31095459
-* **Logo de SVG**: By W3C, CC BY-SA 4.0, https://commons.wikimedia.org/w/index.php?curid=89557878
 
 # Enlaces
 
