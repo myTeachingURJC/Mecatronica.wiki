@@ -23,6 +23,15 @@
   * [Lenguajes de marcas simplificados o ligeros](#lenguajes-de-marcas-simplificados-o-ligeros)  
 * [Parte II: Markdown y wiki](#parte-ii-markdown-y-wiki)  
   * [Markdown](#markdown)  
+    * [Encabezados](#encabezados)  
+    * [Texto y saltos de línea](#texto-y-saltos-de-l%C3%ADnea)  
+    * [Listas](#listas)  
+    * [Resaltado de texto](#resaltado-de-texto)
+    * [Código](#c%C3%B3digo)  
+    * [Enlaces internos y externos](#enlaces-internos-y-externos)  
+    * [Imágenes](#im%C3%A1genes)  
+    * [Citas](#citas)  
+    * [Tablas](#tablas)
 * [¡A practicar!](#a-practicar) 
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
 * [Conclusiones](#conclusiones)  
@@ -167,6 +176,229 @@ En esta parte describimos el **lenguaje Markdown** y lo utilizaremos para crear 
 ## Markdown
 
 El [Markdown](https://es.wikipedia.org/wiki/Markdown) es un lenguaje de marcado ligero, utilizado en los ficheros **Readme.md** de github, y también para escribir documentos en su **wiki** (Es lo que haremos en esta asignatura). Su sintáxis es **muy ligera** y espartana, lo que hace que se aprenda **MUY RÁPIDAMENTE**. Es un lenguaje que se ha popularizado muchísimo para escribir las documentaciones e instrucciones de nuestros programas
+
+### Encabezados
+
+Los encabezados se escriben con el caracter `#`. Se pueden tener hasta **6 niveles**:
+
+```markdown
+# Encabezado nivel 1
+## Encabezado de nivel 2
+### Encabezado de nivel 3
+#### Encabezado de nivel 4
+##### Encabezado de nivel 5
+###### Encabezado de nivel 6
+```
+
+Este es el resultado que producen en su presentación
+
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S01/markdown-01.png)
+
+### Texto y saltos de línea
+
+El texto se escribe normalmente y se renderiza siempre en la **misma línea**. Para comenzar un párrafo nuevo hay que introducir **dos saltos de línea**. También se pueden tener texto en líneas separadas si al final de cada línea se introducen **dos espacios** y un **salto de línea**
+
+```markdown
+# Prueba de texto
+
+Este es un texto que está en 
+la misma línea, aunque en el 
+editor se escribe en líneas separadas
+
+Esto comienza en un párrafo nuevo
+porque se han puesto dos saltos de línea
+
+Y esto está en líneas sepadas  
+porque tras cada linea hay  
+dos espacios y un salto de línea
+```
+
+Al renderizarlo vemos el efecto que tiene
+
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S01/markdown-02.png)
+
+### Listas
+
+Las **listas sin numeración** se crean con un asterisco `*` al comienzo de la línea. Se pueden anidar colocando **dos espacios** delante del asterisco
+
+```markdown
+# Listas no ordenadas
+
+* Elemento 1
+* Otro elemento
+* Más elementos
+  * Elemento anidado
+  * Anidado 2
+    * Anidado 3   
+```
+Se renderizan así:
+
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S01/markdown-03.png)
+
+Podemos crear **listas ordenadas** escribiendo directamente los **números** seguidos de un **punto**
+
+```markdown
+# Listas ordenadas
+
+Estos son los puntos a seguir:
+
+1. Leer la documentación
+2. Practicar
+3. Practicar más
+4. Y seguir practicando más y más
+```
+
+Y este es el **renderizado**:
+
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S01/markdown-04.png)
+
+### Resaltado de texto
+
+El texto se puede resaltar en cursiva colocando un `*` al comienzo y otro al final. Para resaltar en negrita se colocan dos asteriscos consecutivos `**`
+
+```markdown
+# Resaltado de texto
+
+Ejemplo de *texto en cursiva*  
+Ejemplo de **texto en negrita**
+```
+
+Renderizado:
+
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S01/markdown-05.png)
+
+### Código
+
+Cuando queremos insertar texto que represente **código**, utilizamos **tres apóstrofos** para indicar el comienzo (\`\`\`) y otros tres para indicar el final
+
+````markdown
+```
+# -- Ejemplo de código en python
+a = 2
+print("Programa en python")
+print(f"La variable a vale {a}")
+```
+````
+
+Esto se **renderiza** así:
+
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S01/markdown-06.png)
+
+
+Si tras el los tres apóstrofos iniciales indicamos el lenguaje de programación usado, se realizará un resaltado de sintáxis básico. Así, como el código anterior es python, lo podríamos poner así:
+
+````markdown
+```python
+# -- Ejemplo de código en python
+a = 2
+print("Programa en python")
+print(f"La variable a vale {a}")
+```
+````
+
+y se **renderizaría** así:
+
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S01/markdown-07.png)
+
+También podemos insertar **código dentro de la línea**, poniéndolo entre apóstrofos (`)
+
+```markdown
+En python la expresión `print(f" a + b = {2 + 1} ")` produce como resultado `a + b = 3` 
+```
+
+Se **renderiza** así:
+
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S01/markdown-08.png)
+
+### Enlaces internos y externos
+
+Los enlaces a una **página web externa** se define utilizando esta notación: `[Texto enlace](URL página)`. También podemos poner enlaces a cualquier encabezado definido en nuestro documento con esta sintáxis: `[Texto enlace interno](#encabezado)`
+
+En este ejemplo se definen dos enlaces, uno externo y otro interno, al encabezado `Enlaces`
+
+```markdown
+# Enlaces 
+
+## Enlaces externos
+
+En wikipedia encontramos más información sobre [markdown](https://es.wikipedia.org/wiki/Markdown)
+
+## Enlaces internos
+
+Aquí hay información sobre [los enlaces](#Enlaces) en markdwon
+```
+Esto es lo que se ve en el renderizado:
+
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S01/markdown-09.png)
+
+### Imágenes
+
+Las imágenes se introducen en el documento con la siguiente sintáxis: `![](imagen)` donde *imagen* puede ser bien el **nombre del fichero** dentro de **nuestro sistema de ficheros local** o bien una **URL** de una imagen de internet
+
+```markdown
+# Imágenes
+
+## Imagen en fichero local
+
+![](Logo-urjc.png)
+
+
+## Imagen en URL
+
+![](https://upload.wikimedia.org/wikipedia/commons/2/2f/CC_BY-SA_3.0.png)
+```
+
+Si tenemos el fichero **Logo-urjc.png** en la misma carpeta donde está guardado este fichero en markdown, el **renderizado** sería el siguiente:
+
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S01/markdown-10.png)
+
+### Citas
+
+Las citas se pone con el carácter `>` al comienzo:
+
+```markdown
+# Citas
+
+Un par de citas de Isaac Asimov:
+
+> Escribo por la misma razón por la que respiro, porque si no lo hiciera, moriría
+
+> Estoy convencido de que la autoeducación es el único tipo de educación que existe
+```
+
+Este es el **renderizado**:
+
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S01/markdown-11.png)
+
+### Tablas
+
+Se pueden hacer **tablas** muy **básicas**. El **formato** es el que utilizariamos si las quisieramos construir usando caracteres ASCII en un archivo de texto:
+
+```markdown
+|         | Col 1 | Col 2| Col 3| Col4 |
+|---------|-------|------|------|------|
+|  Fila 1 |   1   |   2  |   3  |  4   |
+|  Fila 2 |   2   |   4  |   6  |  8   |
+|  Fila 3 |   3   |   6  |   9  |  12  |
+```
+
+El renderizado queda así:
+
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S01/markdown-12.png)
+
+Esta es otra tabla que incluye **texto** y **enlaces**. Fijate que la cantidad de espacios usados no influye. Las celdas pueden estar descuadradas. Es el renderizador el que dibuja la tabla con el tamaño exacto:
+
+```markdown
+|          |  node.js  | Django | Flask | Electron |
+|----------|-----------|--------|-------|----------|
+| Lenguaje | Js        | Python | Python| js       |
+| URL      | [link](https://nodejs.org/es/) | [link](https://www.djangoproject.com/)  | [Link](https://flask.palletsprojects.com/en/1.1.x/) | [Link](https://www.electronjs.org/) |
+| Versión  |  14.15.5  | 3.1.6  | 1.1.2 | 11.2.3 |
+``` 
+
+Al **renderizarlo** queda así:
+
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S01/markdown-13.png)
 
 TODO
 
