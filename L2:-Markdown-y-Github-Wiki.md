@@ -32,6 +32,7 @@
   * [Citas](#citas)  
   * [Tablas](#tablas)  
 * [Parte III: Actividades guiadas](#parte-iii-actividades-guiadas)  
+  * [Practicando con markdown en el VSCode](#practicando-con-markdown-en-el-vscode)  
 * [¡A practicar!](#a-practicar) 
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
 * [Conclusiones](#conclusiones)  
