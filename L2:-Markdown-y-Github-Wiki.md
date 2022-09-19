@@ -116,6 +116,41 @@ En una **primera fase**, un **analizador síntáctico** lee el documento y crea 
 
 En una **segunda fase**, este árbol se le pasa a otro programa para que lo recorra y procese la información. Ejemplos de procesado automático sería la generación de una tabla de contenidos, la traducción a otro lenguaje (como HTML, PDF...), su representación en un dispositivo, etc.
 
+## Sintaxis del marcado: Etiquetas
+
+La **sintaxis** usada para dotar de **estructura** a los documentos depende del **lenguaje de marcado** empleado. En lenguajes como *GML*, *SGML*, *XML*, *HTML*, *XHTML*, etc se utilizan **etiquetas** para delimitar las zonas del documento. Típicamente las etiquetas (*tags*) se escriben usando una **palabra** situada entre los **símbolos `<` y `>`**. Hay una etiqueta para **comenzar** el nuevo bloque, y otra para terminarlo:
+
+* Etiqueta de **comienzo** de bloque: `<nombre>`
+* Etiqueta de **final** de bloque: `</nombre>`
+
+Para dar **estructura** a nuestro **ejemplo**, podríamos **definir** las siguientes **etiquetas**:
+
+* **Documento**: `<documento>` y `</documento>`
+* **Apartado**: `<apartado>` y `</apartado>`
+* **Sub-apartado**: `<subapartado>` y `</subapartado>`
+* **Párrafo**: `<parrafo>` y `</parrafo>`
+* **Negrita**: `<negrita>` y `</negrita>`
+
+Usando estas etiquetas, nuestro **documento ejemplo** lo escribiríamos así:
+
+```xml
+<documento>
+  <apartado>1. Estructura mecánica
+    <parrafo>
+      Está formada por las siguientes partes: <negrita>chásis</negrita>, <negrita>cubierta</negrita> y <negrita>ruedas</negrita>
+    </parrafo>
+    <subapartado>1.1 Chásis
+      <parrafo>
+        El chásis está diseñado para ser <negrita>impreso en 3D</negrita>. 
+        Consiste en una <negrita>base hexagonal</negrita> con dos vaciados rectangulares para el 
+        <negrita>alojamiento de los motores</negrita>...
+      </parrafo>
+    </subapartado> 
+  </apartado>
+</documento>
+```
+
+
 ## Parte I: Wiki y Markdown
 
 * [Markdown](https://es.wikipedia.org/wiki/Markdown). Lenguaje de marcado ligero
