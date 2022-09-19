@@ -58,9 +58,24 @@ En este repositorio se debe crear otra **wiki** que alojará la **bitácora de t
 
 El objeto de esta bitácora, además de servir de documentación, es la de **practicar el uso de las wiki** y el **Markdown**. ¡La única manera de aprender es practicando!
 
-## Lenguajes de marcado
+# Parte I: Introducción a los Lenguajes de marcado
 
-TODO
+Antes de empezar con el lenguaje **markdown** vamos a presentar su contexto, y tener una idea más precisa del **ecosistema de los lenguajes de marcado** 
+
+## Lenguajes y Metalenguajes
+
+Para **describir** o **explicar** un proyecto en ingeniería utilizamos un **lenguaje** humano, como por ejemplo el Español (pero podría ser también el Inglés). Usando este lenguaje podemos escribir un **documento técnico**
+
+Imaginemos que estamos escribiendo un **documento técnico** para describir nuestro último robot. Este es uno de los fragmentos:
+
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S01/lenguaje-01.png)
+
+**Observamos** varias cosas:
+
+* El documento tiene una **estructura**. Tiene un **apartado**, numerado como 1, y dentro hay un **sub-apartado**, denotado por 1.1 y a su vez, dentro de este hay un **párrafo**
+* Hay palabras especiales, que se han resaltado frente a otras. Aparecen con un estilo diferente: negrita o cursiva
+* Una misma palabra, por ejemplo node.js, aparece con **estilos diferentes** según si está en el texto o forma parte del título del apartado
+* El apartado y el subapartado están numerados. Además de establecerse un orden, estos números nos permiten **referenciar** esos elementos. Así, en otras partes del documento podemos mencionar el apartado 1, el sub-apartado 1.1, etc...
 
 ## Parte I: Wiki y Markdown
 
