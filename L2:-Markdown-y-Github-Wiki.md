@@ -486,15 +486,15 @@ Por defecto la página está configurada para admitir **markdown**, que es el qu
 
 En la parte inferior podemos añadir (opcionalmente) **comentarios** a los cambios realizados. Pinchamos en el botón **Save Page** para crear y almacenar la página
 
-TODO
-
-![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/L02/wiki-03.png)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L02/Wiki-04.png)
 
 Nos aparece el aspecto actual de la página. En la parte superior del navegador tenemos la **URL completa** de nuestra **página principal de la wiki**. Esta es la dirección que utilizaremos para dar **acceso directo** a otras personas a nuestra **documentación**
 
-La dirección de la wiki de mi repositorio de ejemplo es: [https://github.com/Obijuan/LTAW-Practicas/wiki](https://github.com/Obijuan/2021-2022-LTAW-Practicas/wiki)
+La dirección de la wiki de mi repositorio de ejemplo es: [https://github.com/Obijuan/Mecatronica-2022-2023/wiki](https://github.com/Obijuan/Mecatronica-2022-2023/wiki)
 
 En la parte superior derecha vemos que pone un "1" al lado de **Pages**. Esto nos indica que actualmente la wiki contiene sólo 1 página. Es la que acabamos de crear
+
+### Editando una página de la wiki
 
 TODO
 
