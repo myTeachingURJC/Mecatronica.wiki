@@ -38,6 +38,7 @@
     * [Crear la wiki](#crear-la-wiki)  
     * [Editando una página de la wiki](#editando-una-p%C3%A1gina-de-la-wiki)  
     * [Historial de la wiki](#historial-de-la-wiki)  
+    * [Colocando una imagen de prueba](#colocando-una-imagen-de-prueba)  
 * [¡A practicar!](#a-practicar) 
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
 * [Conclusiones](#conclusiones)  
