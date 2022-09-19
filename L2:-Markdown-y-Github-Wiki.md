@@ -441,7 +441,7 @@ Y ahora vamos **añadiendo** todos los elementos descritos en **la sección ante
 
 El documento final será parecido a este:
 
-
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L02/Markdown-06.gif)
 
 TODO
 
