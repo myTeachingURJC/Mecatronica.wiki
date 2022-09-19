@@ -169,7 +169,7 @@ Muchas veces utilizamos los lenguajes de marcado (XML o HTML) para **escribir do
 
 Por ello, han aparecido los **lenguajes de marcas ligeros**. Son los que usan por ejemplo en la **Wikipedia**, o en el texto que estás leyendo en esta **wiki**. El lenguaje que vamos a utilizar es [markdown](https://es.wikipedia.org/wiki/Markdown)
 
-# Parte II: Markdown y Wiki
+# Parte II: Markdown
 
 En esta parte describimos el **lenguaje Markdown** y lo utilizaremos para crear **nuestra primera wiki**
 
