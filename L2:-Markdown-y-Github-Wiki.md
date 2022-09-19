@@ -138,7 +138,8 @@ Usando estas etiquetas, nuestro **documento ejemplo** lo escribiríamos así:
 <documento>
   <apartado>1. Estructura mecánica
     <parrafo>
-      Está formada por las siguientes partes: <negrita>chásis</negrita>, <negrita>cubierta</negrita> y <negrita>ruedas</negrita>
+      Está formada por las siguientes partes: <negrita>chásis</negrita>, 
+      <negrita>cubierta</negrita> y <negrita>ruedas</negrita>
     </parrafo>
     <subapartado>1.1 Chásis
       <parrafo>
