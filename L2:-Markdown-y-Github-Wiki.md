@@ -397,6 +397,12 @@ Al **renderizarlo** queda así:
 
 ![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S01/markdown-13.png)
 
+# Parte III: Actividades guiadas
+
+Es el momento de practicar. Primero practicaremos con el markdown, usando el **VSCode**. Después usaremos el markdown directamente en la wiki de nuestro repositorio personal
+
+## Practicando con Markdown en el VSCode
+
 TODO
 
 * Tutorial en vivo sobre el uso de la wiki (Pendiente de documentarse)
