@@ -17,7 +17,6 @@
   * [Repositorio Personal: Mecatronica-2022-2023](#repositorio-personal-mecatronica-2022-2023)  
 * [Parte I: Introducción a los lenguajes de marcado](#parte-i-introducci%C3%B3n-a-los-lenguajes-de-marcado)  
   * [Lenguajes y metalenguajes](#lenguajes-y-metalenguajes)  
-* [Lenguajes de marcado](#lenguajes-de-marcado)  
 * [Parte I: Wiki y Markdown](#parte-i-wiki-y-markdown)  
 * [¡A practicar!](#a-practicar) 
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
@@ -78,7 +77,7 @@ Imaginemos que estamos escribiendo un **documento técnico** para describir nues
 * Hay palabras especiales, que se han resaltado frente a otras. Aparecen con un estilo diferente: negrita
 * El apartado y el subapartado están numerados. Además de establecerse un orden, estos números nos permiten **referenciar** esos elementos. Así, en otras partes del documento podemos mencionar el apartado 1, el sub-apartado 1.1, etc...
 
-### Metalenguajes
+## Metalenguajes
 
 Imaginemos ahora que este documento lo queremos escribir a través de **otra persona**, dictándoselo, o a través de **una máquina** con reconocimiento de voz, como Alexa. Si queremos obtener un resultado similar al anterior, **no** podemos meramente leer el texto tal cual. Es decir, **NO** funcionaría si decimos esto:
 
