@@ -524,26 +524,26 @@ Una vez terminada la edición, pinchamos en el botón de **Save Page**. Este es 
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L02/Wiki-10.png)
 
-### TODO
-
 ## Historial de la wiki
 
 Debajo del título (*Home* en mi caso) nos aparece el **número de ediciones** que hemos realizado hasta el momento: 2. Si pinchamos en ese enlace vemos el **historial de la wiki**: todos los cambios que se han realizado hasta llegar a la versión actual
 
-![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/L02/wiki-10-rev-01.png)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L02/Wiki-11.png)
 
 En la **izquierda** están los comentarios de los cambios (por defecto, nos añade un nombre si nosotros no hemos escrito ningún comentario). En la derecha aparece un **código** que enlaza a la wiki que había en esa versión. Vamos a pinchar para ver **cómo estaba**:
 
-![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/L02/wiki-10-rev-02.png)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L02/Wiki-12.png)
 
 En la **URL** que aparece en el navegador podemos ver si estamos accediendo a la última versión o bien a alguna anterior. Por ejemplo, la URL de la primera versión es:
 
-[https://github.com/Obijuan/LTAW-Practicas/wiki/Home/e4815986f0b199b165812dd688b41f90577bc94b](https://github.com/Obijuan/LTAW-Practicas/wiki/Home/e4815986f0b199b165812dd688b41f90577bc94b)
+[https://github.com/Obijuan/Mecatronica-2022-2023/wiki/Home/b003e6eb5518355573f50624130c373f598b1b79](https://github.com/Obijuan/Mecatronica-2022-2023/wiki/Home/b003e6eb5518355573f50624130c373f598b1b79)
 
 Mientras que la **última versión** de la **página principal** estará siempre en esta URL:
 
-[https://github.com/Obijuan/LTAW-Practicas/wiki](https://github.com/Obijuan/LTAW-Practicas/wiki)
+[https://github.com/Obijuan/Mecatronica-2022-2023/wiki](https://github.com/Obijuan/Mecatronica-2022-2023/wiki)
  
+### TODO
+
 ## Colocando una imagen de prueba
 
 Las imágenes en la wiki se añaden en **dos pasos**:
