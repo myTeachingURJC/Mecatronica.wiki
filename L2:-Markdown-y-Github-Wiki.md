@@ -84,17 +84,15 @@ Imaginemos ahora que este documento lo queremos escribir a través de **otra per
 
 > "Uno punto estructura mecánica está formada por las siguientes partes dos puntos chásis, cubierta y ruedas uno punto uno Chásis el chásis está diseñado para ser impreso en 3D punto consiste en una base hexagonal con dos vaciados rectangulares para el alojamiento de los motores..."
 
-TODO
-
 No funciona porque tenemos que añadir **más información**, no sólo el texto a escribir. Tenemos que explicar o indicar a **qué categoría** pertenece cada palabra (apartado, sub-apartado, párrafo), o **qué atributos** tiene esta palabra (negrita, cursiva) por ejemplo
 
-![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S01/lenguaje-02.png)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L02/lenguajes-01.png)
 
 Cuando **usamos un lenguage** para **describir** otro **lenguaje** o hablar sobre él, lo denominamos **metalenguaje**. Así, para obtener un documento como nosotros queremos tendríamos que decir algo como lo siguiente. Entre paréntesis se incluyen las **palabras nuevas**, que **NO forman parte del texto** que queremos escribir. Son las **palabras del metalenguaje**
 
-> "(*Alexa comienza un documento nuevo*) (*Apartado 1*) Node punto js (*Sub-apartado 1.1*) Introducción  (*Párrafo*) (*Activa cursiva*) Node punto js (*Desactiva cursiva*) es un entorno (*activa negrita*) multiplataforma (*desactiva negrita*) y de (*activa negrita*) código abierto (*desactiva negrita*) basado en el lenguaje de programación (*activa negrita*) Javascript (*desactiva negrita*)"
+> "(*Alexa comienza un documento nuevo*) (*Apartado 1*) Estructura mecánica (*Párrafo*) Está formada por las siguientes partes: (*Activa negrita*)Chásis, cubierta y ruedas(*Desactiva negrita*) (*Sub apartado 1.1*) Chásis (*Párrafo*) El chásis está diseñado para ser (*Activa negrita*) impreso en 3D. Consiste en una (*Activa negrita*)base hexagonal(*Desactiva negrita*) con dos vaciados rectangualres..."
 
-Las **nuevas palabras** que hemos añadido, **NO** tienen nada que ver con el documento técnico. **No** forman parte de este documento técnico. No se usan para describir cualidades de node.js ni aportar información técnica. Se usan para **describir** cómo representar **las palabras** del documento técnico: cada una, según su posición, con un **estilo diferente**
+Las **nuevas palabras** que hemos añadido, **NO** tienen nada que ver con el documento técnico. **No** forman parte de este documento técnico. No se usan para describir nuestro robot ni aportar información técnica. Se usan para **describir** cómo representar **las palabras** del documento técnico: cada una, según su posición, con un **estilo diferente**
 
 Así, las palabras y frases que **hemos tenido que añadir** para que una persona o una máquina (Alexa) nos escriba el documento técnico por nosotros son:
 
@@ -102,8 +100,6 @@ Así, las palabras y frases que **hemos tenido que añadir** para que una person
 * **Apartado x**
 * **Sub-apartado x**
 * **Párrafo**
-* **Activa cursiva**
-* **Desactiva cursiva**
 * **Activa negrita**
 * **Desactiva negrita**
 
