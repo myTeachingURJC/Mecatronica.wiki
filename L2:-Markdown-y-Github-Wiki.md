@@ -542,8 +542,6 @@ En la **URL** que aparece en el navegador podemos ver si estamos accediendo a la
 Mientras que la **última versión** de la **página principal** estará siempre en esta URL:
 
 [https://github.com/Obijuan/Mecatronica-2022-2023/wiki](https://github.com/Obijuan/Mecatronica-2022-2023/wiki)
- 
-### TODO
 
 ## Colocando una imagen de prueba
 
@@ -552,17 +550,19 @@ Las imágenes en la wiki se añaden en **dos pasos**:
 * **Paso 1**: Subir la imagen a tu repositorio
 * **Paso 2**: Enlazar la imagen usando markdown desde la wiki
 
-Como ejemplo de colocar una imagen en la wiki utilizaremos la que ya hemos previamente subido en el [Ejercicio 2 de la Sesión L1](https://github.com/myTeachingURJC/2021-2022-LTAW/wiki/L1:-Practica-0#ejercicio-2) de laboratorio: [Ejercicio2-img1.gif](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/L01/Ejercicio2-img1.gif)
+Como ejemplo de colocar una imagen en la wiki utilizaremos la que ya hemos subido previamente: El logo de la URJC ()
 
 El **paso 1** ya está, por tanto, completado: la imagen se encuentra ya en nuestro repositorio. Nos vamos al repositorio en la web y localizamos el fichero: copiamos su URL
 
-![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/L02/wiki-11-img-01.gif)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L02/Wiki-13.gif)
 
 Ahora **editamos la wiki** y ponemos el enlace a la imagen utilizando la notación markdown (también podemos usar la barra de formato)
 
-![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/L02/wiki-11-img-02.gif)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L02/Wiki-14.gif)
 
 Y así es como queda la wiki de momento
+
+### TODO
 
 ![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/L02/wiki-11-img-03.png)
 
