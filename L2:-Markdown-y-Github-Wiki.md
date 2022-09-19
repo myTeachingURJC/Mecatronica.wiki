@@ -22,6 +22,7 @@
   * [Sintaxis del marcado: Etiquetas](#sintaxis-del-marcado-etiquetas)  
   * [Lenguajes de marcas simplificados o ligeros](#lenguajes-de-marcas-simplificados-o-ligeros)  
 * [Parte II: Markdown y wiki](#parte-ii-markdown-y-wiki)  
+  * [Markdown](#markdown)  
 * [¡A practicar!](#a-practicar) 
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
 * [Conclusiones](#conclusiones)  
