@@ -14,7 +14,7 @@
 * [Introducción](#introducci%C3%B3n)  
 * [Repositorios de trabajo](#repositorios-de-trabajo)  
   * [Repositorio del grupo: Mecatronica-Proyecto](#repositorio-del-grupo-mecatronica-proyecto)  
-  * [Repositorio Personal: Mecatronica-2022-2023](#repositorio-mecatronica-2022-2023) 
+  * [Repositorio Personal: Mecatronica-2022-2023](#repositorio-personal-mecatronica-2022-2023)  
 * [Parte I: Wiki y Markdown](#parte-i-wiki-y-markdown)  
 * [¡A practicar!](#a-practicar) 
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
