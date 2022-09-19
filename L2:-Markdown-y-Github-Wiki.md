@@ -429,6 +429,18 @@ Vamos a practicar. Crearmos el fichero nuevo `test.md`. Como hemos usado la exte
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L02/Markdown-03.png)
 
+**Ocultamos** el explorador de archivos del VSCode (panel izquierdo) y abrimos la **previsualización** del fichero `test.md`
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L02/Markdown-04.gif)  
+
+El previsualizador se **actualiza** según añadimos el código markdown, lo que resulta muy útil. Empezamos definiendo un **encabezado** y **escribiendo** un texto
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L02/Markdown-05.gif)
+
+Y ahora vamos **añadiendo** todos los elementos descritos en **la sección anterior**, para **aprender** y **practicar** (Se deja como ejercicio). No te olvides de subir la imagen del logo de la URJC ([Logo-urjc.png](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L02/Logo-urjc.png)), que debe estar junto al fichero `test.md`
+
+El documento final será parecido a este:
+
 
 
 TODO
