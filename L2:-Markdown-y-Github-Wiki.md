@@ -161,6 +161,12 @@ Por ello, han aparecido los **lenguajes de marcas ligeros**. Son los que usan po
 
 # Parte II: Markdown y Wiki
 
+## Markdown
+
+Es el formato utilizado en los ficheros **Readme.md** de github, y también para escribir documentos en su **wiki** (Esto lo haremos en las praćticas). Su sintáxis es **muy ligera** y espartana, lo que hace que se aprenda **MUY RÁPIDAMENTE**. Es un lenguaje que se ha popularizado muchísimo para escribir las documentaciones e instrucciones de nuestros programas
+
+TODO
+
 * [Markdown](https://es.wikipedia.org/wiki/Markdown). Lenguaje de marcado ligero
 * Tutorial en vivo sobre el uso de la wiki (Pendiente de documentarse)
   * Crear el repositorio **Mecatronica-2022-2023**
