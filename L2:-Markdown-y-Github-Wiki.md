@@ -482,9 +482,11 @@ Pinchamos en el botón verde que dice **Create the first page**. Nos aparecerá 
 
 Ya podemos introducir los datos de la nueva página. El título que tiene por defecto es **Home**. Lo podemos cambiar al que más nos guste (página principal, documentación, etc...)
 
-Por defecto la página está configurada para admitir **markdown**, que es el que usaremos, pero son válidos otros formatos. En la parte central es donde introducimos el texto. Por defecto se ha inicializado con el mensaje **Welcome to the LTAW-Practicas wiki!**
+Por defecto la página está configurada para admitir **markdown**, que es el que usaremos, pero son válidos otros formatos. En la parte central es donde introducimos el texto. Por defecto se ha inicializado con el mensaje **Welcome to the Mecatronica-2022-2023 wiki!**
 
 En la parte inferior podemos añadir (opcionalmente) **comentarios** a los cambios realizados. Pinchamos en el botón **Save Page** para crear y almacenar la página
+
+TODO
 
 ![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/L02/wiki-03.png)
 
