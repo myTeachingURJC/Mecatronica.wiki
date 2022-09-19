@@ -37,6 +37,7 @@
   * [Nuestra Wiki personal en Github](#nuestra-wiki-personal-en-github)  
     * [Crear la wiki](#crear-la-wiki)  
     * [Editando una página de la wiki](#editando-una-p%C3%A1gina-de-la-wiki)  
+    * [Historial de la wiki](#historial-de-la-wiki)  
 * [¡A practicar!](#a-practicar) 
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
 * [Conclusiones](#conclusiones)  
