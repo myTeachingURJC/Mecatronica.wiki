@@ -152,6 +152,11 @@ Usando estas etiquetas, nuestro **documento ejemplo** lo escribiríamos así:
 </documento>
 ```
 
+## Lenguajes de marcas simplificados o ligeros
+
+Muchas veces utilizamos los lenguajes de marcado (XML o HTML) para **escribir documentación**. Es decir, les damos una **estructura** para poder modificar su **presentación**: que aparezca letras resaltadas en negritas, que las letras de los títulos sean más grandes, etc... En estos casos los lenguajes de marcado se hacen **pesados** y **oscuros**. Y no aportan apenas ventajas
+
+Por ello, han aparecido los **lenguajes de marcas ligeros**. Son los que usan por ejemplo en la **Wikipedia**, o en el texto que estás leyendo en esta **wiki**. El lenguaje que vamos a utilizar es [markdown](https://es.wikipedia.org/wiki/Markdown)
 
 ## Parte I: Wiki y Markdown
 
