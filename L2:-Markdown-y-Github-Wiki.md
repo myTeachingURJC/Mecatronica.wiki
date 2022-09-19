@@ -76,6 +76,37 @@ Imaginemos que estamos escribiendo un **documento técnico** para describir nues
 * Hay palabras especiales, que se han resaltado frente a otras. Aparecen con un estilo diferente: negrita
 * El apartado y el subapartado están numerados. Además de establecerse un orden, estos números nos permiten **referenciar** esos elementos. Así, en otras partes del documento podemos mencionar el apartado 1, el sub-apartado 1.1, etc...
 
+### Metalenguajes
+
+Imaginemos ahora que este documento lo queremos escribir a través de **otra persona**, dictándoselo, o a través de **una máquina** con reconocimiento de voz, como Alexa. Si queremos obtener un resultado similar al anterior, **no** podemos meramente leer el texto tal cual. Es decir, **NO** funcionaría si decimos esto:
+
+> "Uno punto estructura mecánica está formada por las siguientes partes dos puntos chásis, cubierta y ruedas uno punto uno Chásis el chásis está diseñado para ser impreso en 3D punto consiste en una base hexagonal con dos vaciados rectangulares para el alojamiento de los motores..."
+
+TODO
+
+No funciona porque tenemos que añadir **más información**, no sólo el texto a escribir. Tenemos que explicar o indicar a **qué categoría** pertenece cada palabra (apartado, sub-apartado, párrafo), o **qué atributos** tiene esta palabra (negrita, cursiva) por ejemplo
+
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S01/lenguaje-02.png)
+
+Cuando **usamos un lenguage** para **describir** otro **lenguaje** o hablar sobre él, lo denominamos **metalenguaje**. Así, para obtener un documento como nosotros queremos tendríamos que decir algo como lo siguiente. Entre paréntesis se incluyen las **palabras nuevas**, que **NO forman parte del texto** que queremos escribir. Son las **palabras del metalenguaje**
+
+> "(*Alexa comienza un documento nuevo*) (*Apartado 1*) Node punto js (*Sub-apartado 1.1*) Introducción  (*Párrafo*) (*Activa cursiva*) Node punto js (*Desactiva cursiva*) es un entorno (*activa negrita*) multiplataforma (*desactiva negrita*) y de (*activa negrita*) código abierto (*desactiva negrita*) basado en el lenguaje de programación (*activa negrita*) Javascript (*desactiva negrita*)"
+
+Las **nuevas palabras** que hemos añadido, **NO** tienen nada que ver con el documento técnico. **No** forman parte de este documento técnico. No se usan para describir cualidades de node.js ni aportar información técnica. Se usan para **describir** cómo representar **las palabras** del documento técnico: cada una, según su posición, con un **estilo diferente**
+
+Así, las palabras y frases que **hemos tenido que añadir** para que una persona o una máquina (Alexa) nos escriba el documento técnico por nosotros son:
+
+* **Comienza un documento nuevo**
+* **Apartado x**
+* **Sub-apartado x**
+* **Párrafo**
+* **Activa cursiva**
+* **Desactiva cursiva**
+* **Activa negrita**
+* **Desactiva negrita**
+
+Estas palabras forman nuestro **Metalenguaje**. Es nuestro **LENGUAJE DE MARCADO**, que nos permite hablar sobre el texto de nuestro interés. Con este ejemplo del dictado hemos visto que **ESTAMOS OBLIGADOS** a que **existan** estos metalenguajes, o de lo contrario no podríamos tener la posibilidad de desarrollar tecnología para que una máquina escriba o procese documentos por nosotros
+
 ## Parte I: Wiki y Markdown
 
 * [Markdown](https://es.wikipedia.org/wiki/Markdown). Lenguaje de marcado ligero
