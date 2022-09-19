@@ -21,7 +21,7 @@
   * [Procesamiento automático](#procesamiento-autom%C3%A1tico)  
   * [Sintaxis del marcado: Etiquetas](#sintaxis-del-marcado-etiquetas)  
   * [Lenguajes de marcas simplificados o ligeros](#lenguajes-de-marcas-simplificados-o-ligeros)  
-* [Parte II: Markdown y wiki](#parte-ii-markdown)  
+* [Parte II: Markdown](#parte-ii-markdown)  
   * [Encabezados](#encabezados)  
   * [Texto y saltos de línea](#texto-y-saltos-de-l%C3%ADnea)  
   * [Listas](#listas)  
