@@ -16,7 +16,7 @@
 ## PRÁCTICA
 
 * [L1: Github y VSCode](https://github.com/myTeachingURJC/Mecatronica/wiki/L1:-Github-y-VSCode)  
-* [L2: Wiki. Diseño 2D. Inkscape](https://github.com/myTeachingURJC/Mecatronica/wiki/L2:-Wiki.-Dise%C3%B1o-2D.-Inkscape)  
+* [L2-bis: Wiki](https://github.com/myTeachingURJC/Mecatronica/wiki/L2_bis:-Dise%C3%B1o-2D.-Inkscape)  
 * [L3: Diseño 3D. FreeCAD](https://github.com/myTeachingURJC/Mecatronica/wiki/L3:-Dise%C3%B1o-3D.-FreeCAD)  
 * [L4: Diseño 3D. Croquis](https://github.com/myTeachingURJC/Mecatronica/wiki/L4:-Dise%C3%B1o-3D.-Croquis)  
 * [L5: Diseño digital. FPGAs Libres. Icestudio](https://github.com/myTeachingURJC/Mecatronica/wiki/L5:-Dise%C3%B1o-digital.-FPGAs-Libres.-Icestudio)  
