@@ -172,11 +172,9 @@ Por ello, han aparecido los **lenguajes de marcas ligeros**. Son los que usan po
 
 En esta parte describimos el **lenguaje Markdown** y lo utilizaremos para crear **nuestra primera wiki**
 
-## Markdown
-
 El [Markdown](https://es.wikipedia.org/wiki/Markdown) es un lenguaje de marcado ligero, utilizado en los ficheros **Readme.md** de github, y también para escribir documentos en su **wiki** (Es lo que haremos en esta asignatura). Su sintáxis es **muy ligera** y espartana, lo que hace que se aprenda **MUY RÁPIDAMENTE**. Es un lenguaje que se ha popularizado muchísimo para escribir las documentaciones e instrucciones de nuestros programas
 
-### Encabezados
+## Encabezados
 
 Los encabezados se escriben con el caracter `#`. Se pueden tener hasta **6 niveles**:
 
@@ -193,7 +191,7 @@ Este es el resultado que producen en su presentación
 
 ![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S01/markdown-01.png)
 
-### Texto y saltos de línea
+## Texto y saltos de línea
 
 El texto se escribe normalmente y se renderiza siempre en la **misma línea**. Para comenzar un párrafo nuevo hay que introducir **dos saltos de línea**. También se pueden tener texto en líneas separadas si al final de cada línea se introducen **dos espacios** y un **salto de línea**
 
@@ -216,7 +214,7 @@ Al renderizarlo vemos el efecto que tiene
 
 ![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S01/markdown-02.png)
 
-### Listas
+## Listas
 
 Las **listas sin numeración** se crean con un asterisco `*` al comienzo de la línea. Se pueden anidar colocando **dos espacios** delante del asterisco
 
@@ -251,7 +249,7 @@ Y este es el **renderizado**:
 
 ![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S01/markdown-04.png)
 
-### Resaltado de texto
+## Resaltado de texto
 
 El texto se puede resaltar en cursiva colocando un `*` al comienzo y otro al final. Para resaltar en negrita se colocan dos asteriscos consecutivos `**`
 
@@ -266,7 +264,7 @@ Renderizado:
 
 ![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S01/markdown-05.png)
 
-### Código
+## Código
 
 Cuando queremos insertar texto que represente **código**, utilizamos **tres apóstrofos** para indicar el comienzo (\`\`\`) y otros tres para indicar el final
 
@@ -309,7 +307,7 @@ Se **renderiza** así:
 
 ![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S01/markdown-08.png)
 
-### Enlaces internos y externos
+## Enlaces internos y externos
 
 Los enlaces a una **página web externa** se define utilizando esta notación: `[Texto enlace](URL página)`. También podemos poner enlaces a cualquier encabezado definido en nuestro documento con esta sintáxis: `[Texto enlace interno](#encabezado)`
 
@@ -330,7 +328,7 @@ Esto es lo que se ve en el renderizado:
 
 ![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S01/markdown-09.png)
 
-### Imágenes
+## Imágenes
 
 Las imágenes se introducen en el documento con la siguiente sintáxis: `![](imagen)` donde *imagen* puede ser bien el **nombre del fichero** dentro de **nuestro sistema de ficheros local** o bien una **URL** de una imagen de internet
 
@@ -351,7 +349,7 @@ Si tenemos el fichero **Logo-urjc.png** en la misma carpeta donde está guardado
 
 ![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S01/markdown-10.png)
 
-### Citas
+## Citas
 
 Las citas se pone con el carácter `>` al comienzo:
 
@@ -369,7 +367,7 @@ Este es el **renderizado**:
 
 ![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S01/markdown-11.png)
 
-### Tablas
+## Tablas
 
 Se pueden hacer **tablas** muy **básicas**. El **formato** es el que utilizariamos si las quisieramos construir usando caracteres ASCII en un archivo de texto:
 
