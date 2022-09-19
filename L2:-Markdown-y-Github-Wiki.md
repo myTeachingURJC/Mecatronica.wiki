@@ -407,7 +407,7 @@ Es el momento de practicar. Primero practicaremos con el markdown, usando el **V
 
 Todas las prácticas las haremos en nuestro repositorio personal, que **debes crear en tu cuenta de github**. Usa como nombre `Mecatronica-2022-2023`. Si no tienes el repositorio creado, aprovecha para crearlo ahora mismo
 
-* **Crea el repositorio ** `Mecatronica-2022-2023`
+* **Crea el repositorio** `Mecatronica-2022-2023`
 
 La creación de repositorios la vimos en la [sesión de laboratorio L1](https://github.com/myTeachingURJC/Mecatronica/wiki/L1:-Github-y-VSCode). Pon un texto en la **descripción** y pincha en la casilla de verificación corespondiente para que **se cree un fichero README.md** inicial
 
