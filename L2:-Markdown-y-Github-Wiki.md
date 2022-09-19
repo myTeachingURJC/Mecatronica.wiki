@@ -35,9 +35,11 @@
 
 ## Introducción
 
-En esta sesión aprenderemos a manejar la **Wiki de Github** usando el lenguaje de markado **Markdown**. En la segunda parte veremos técnicas y conceptos de **diseño 2D**, que practicaremos con el programa de dibujo vectorial **Inkscape**
+En esta sesión aprenderemos a manejar la **Wiki de Github** usando el lenguaje de markado **Markdown**
 
-En esta wiki está el guión de lo que haremos, pero todavía no está la documentación completa. Todas las demostraciones se harán presencialmente
+Usaremos la wiki con **dos propósitos**:
+* La creación de tu **Bitácora personal**: Es con la que se evaluará tu trabajo personal en la asignatura, junto con el repositorio
+* **Documentación** del proyecto en grupo
 
 ## Repositorios de trabajo
 
