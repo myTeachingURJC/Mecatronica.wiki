@@ -105,6 +105,18 @@ Así, las palabras y frases que **hemos tenido que añadir** para que una person
 
 Estas palabras forman nuestro **Metalenguaje**. Es nuestro **LENGUAJE DE MARCADO**, que nos permite hablar sobre el texto de nuestro interés. Con este ejemplo del dictado hemos visto que **ESTAMOS OBLIGADOS** a que **existan** estos metalenguajes, o de lo contrario no podríamos tener la posibilidad de desarrollar tecnología para que una máquina escriba o procese documentos por nosotros
 
+## Procesamiento automático
+
+TODO
+
+Disponer de un documento descrito con un **lenguaje de marcado** nos permite **crear** una **estructura de datos** en **árbol** para representarlo. Esto permite que **otros programas** puedan **recorrer** este árbol para **analizar** todas sus partes y procesarlas
+
+En una **primera fase**, un **analizador síntáctico** lee el documento y crea la **estructura de árbol**, siempre y cuando la sintáxis del documento sea **correcta**. En caso de no serlo el analizador reporta un error
+
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/S01/lenguaje-07.png)
+
+En una **segunda fase**, este árbol se le pasa a otro programa para que lo recorra y procese la información. Ejemplos de procesado automático sería la generación de una tabla de contenidos, la traducción a otro lenguaje (como HTML, PDF...), su representación en un dispositivo, etc.
+
 ## Parte I: Wiki y Markdown
 
 * [Markdown](https://es.wikipedia.org/wiki/Markdown). Lenguaje de marcado ligero
