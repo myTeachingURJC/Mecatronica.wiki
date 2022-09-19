@@ -20,6 +20,7 @@
   * [Metalenguajes](#metalenguajes)  
   * [Procesamiento automático](#procesamiento-autom%C3%A1tico)  
   * [Sintaxis del marcado: Etiquetas](#sintaxis-del-marcado-etiquetas)  
+  * [Lenguajes de marcas simplificados o ligeros](#lenguajes-de-marcas-simplificados-o-ligeros)  
 * [Parte I: Wiki y Markdown](#parte-i-wiki-y-markdown)  
 * [¡A practicar!](#a-practicar) 
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
