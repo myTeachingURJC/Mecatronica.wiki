@@ -3,13 +3,10 @@
 # Sesión Laboratorio 2
 
 * **Tiempo**: 2h
-* **Fecha**: Martes, 20 de Septiembre de 2021
+* **Fecha**: Martes, 20 de Septiembre de 2022
 * **Objetivos de la sesión**: 
-  * Manejo de la wiki de github
   * Familiarzarse con el formato Markdown
-  * Introducción al diseño 2D
-  * Primeros diseños con Inkscape
-  * Formato SVG
+  * Manejo de la wiki de github
   * ¡Practicar!
 
 ## Contenido 
