@@ -73,8 +73,7 @@ Imaginemos que estamos escribiendo un **documento técnico** para describir nues
 **Observamos** varias cosas:
 
 * El documento tiene una **estructura**. Tiene un **apartado**, numerado como 1, y dentro hay un **sub-apartado**, denotado por 1.1 y a su vez, dentro de este hay un **párrafo**
-* Hay palabras especiales, que se han resaltado frente a otras. Aparecen con un estilo diferente: negrita o cursiva
-* Una misma palabra, por ejemplo node.js, aparece con **estilos diferentes** según si está en el texto o forma parte del título del apartado
+* Hay palabras especiales, que se han resaltado frente a otras. Aparecen con un estilo diferente: negrita
 * El apartado y el subapartado están numerados. Además de establecerse un orden, estos números nos permiten **referenciar** esos elementos. Así, en otras partes del documento podemos mencionar el apartado 1, el sub-apartado 1.1, etc...
 
 ## Parte I: Wiki y Markdown
