@@ -446,6 +446,20 @@ El documento final será parecido a este:
 
 ## Generar un fichero PDF a partir de Markdown
 
+A partir de un documento en **markdown** se pueden generar documentos en **PDF** y **html**. Desde VSCode hay muchas extensiones que nos permiten trabajar con markdown. Para realizar conversiones podemos usar por ejemplo la extensión [Markdown PDF](https://github.com/yzane/vscode-markdown-pdf)
+
+Para instalarla nos vamos a parte de las **extensiones** en VSCode y escribirmos **Markdown** en el buscador. Seleccionamos **Markdown PDF** y le damos a **install**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L02/Markdown-07.gif)
+
+Abrimos el documento `test.md` y pulsamos con el botón derecho del ratón. Se nos desplegará un menú que tiene las opciones para exportar a los diferentes formatos. Pinchamos en **Export (PDF)**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L02/Markdown-08.gif)
+
+Al cabo de unos segundos se nos habrá generado el fichero **test.pdf**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L02/Markdown-09.gif)
+
 TODO
 
 * Tutorial en vivo sobre el uso de la wiki (Pendiente de documentarse)
