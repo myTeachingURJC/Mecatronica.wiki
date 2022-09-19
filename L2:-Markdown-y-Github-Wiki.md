@@ -425,6 +425,12 @@ Los ficheros en **Markdown** están en **texto plano** por lo que se pueden edit
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L02/Markdown-02.png)
 
+Vamos a practicar. Crearmos el fichero nuevo `test.md`. Como hemos usado la extensión `.md` el VSCode lo reconoce como Markdown y lo vemos escrito en la parte inferior
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L02/Markdown-03.png)
+
+
+
 TODO
 
 * Tutorial en vivo sobre el uso de la wiki (Pendiente de documentarse)
