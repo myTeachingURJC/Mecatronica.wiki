@@ -461,7 +461,37 @@ Al cabo de unos segundos se nos habrá generado el fichero **test.pdf**
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L02/Markdown-09.gif)
 
-## Creando la wiki personal en Github
+## Nuestra wiki personal en Github
+
+En esta wiki es donde deberás escribir tu **Bitácora personal** mostrando todos tus avances, los retos realizados y las cosas que vas aprendiendo
+
+### Crear la wiki
+
+Empezamos creando primero la wiki. Ve a la **página principal** de **tu repositorio personal** (`Mecatronica-2022-2023`). En mi caso se ve así:
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L02/Wiki-01.png)
+
+**Pinchamos** en la pestaña que dice **Wiki**. Como todavía no tenemos ninguna wiki creada, nos aparecerá una pantalla como esta:
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L02/Wiki-02.png)
+
+Pinchamos en el botón verde que dice **Create the first page**. Nos aparecerá una página como esta:
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L02/Wiki-03.png)
+
+Ya podemos introducir los datos de la nueva página. El título que tiene por defecto es **Home**. Lo podemos cambiar al que más nos guste (página principal, documentación, etc...)
+
+Por defecto la página está configurada para admitir **markdown**, que es el que usaremos, pero son válidos otros formatos. En la parte central es donde introducimos el texto. Por defecto se ha inicializado con el mensaje **Welcome to the LTAW-Practicas wiki!**
+
+En la parte inferior podemos añadir (opcionalmente) **comentarios** a los cambios realizados. Pinchamos en el botón **Save Page** para crear y almacenar la página
+
+![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/L02/wiki-03.png)
+
+Nos aparece el aspecto actual de la página. En la parte superior del navegador tenemos la **URL completa** de nuestra **página principal de la wiki**. Esta es la dirección que utilizaremos para dar **acceso directo** a otras personas a nuestra **documentación**
+
+La dirección de la wiki de mi repositorio de ejemplo es: [https://github.com/Obijuan/LTAW-Practicas/wiki](https://github.com/Obijuan/2021-2022-LTAW-Practicas/wiki)
+
+En la parte superior derecha vemos que pone un "1" al lado de **Pages**. Esto nos indica que actualmente la wiki contiene sólo 1 página. Es la que acabamos de crear
 
 TODO
 
