@@ -33,14 +33,14 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 * [Vidal Pérez](https://github.com/vidalperezbohoyo)  
 
 ### Sin grupo de momento
-* [Cristian Sánchez](https://github.com/csanrod)  
-* [Carlos Iglesias](https://github.com/ciglesias1995)  
-* [Angelo Barra](https://github.com/angelobarra)  
-* [Alejandro Cabrera](https://github.com/alcabmo)  
-* [Guillermo Bernal](https://github.com/gbernalr)  
-* PILO MUÑOZ, BENJAMÍN
-* TOSTADO FELIPE, JOSÉ MANUEL
-* VILLALBA HERREROS, BARBARA (Delegada)
+* [Cristian Sánchez](https://github.com/csanrod)  (**FALTA**: Elegir y confirmar grupo)  
+* [Carlos Iglesias](https://github.com/ciglesias1995)  (**FALTA**: Elegir y confirmar grupo)  
+* [Angelo Barra](https://github.com/angelobarra)  (**FALTA**: Elegir y confirmar grupo)  
+* [Alejandro Cabrera](https://github.com/alcabmo)  (**FALTA**: Elegir y confirmar grupo)  
+* [Guillermo Bernal](https://github.com/gbernalr)  (**FALTA**: Elegir y confirmar grupo)  
+* PILO MUÑOZ, BENJAMÍN (**FALTA**: Elegir y confirmar grupo. **FALTA**: Enviar usuario github)  
+* TOSTADO FELIPE, JOSÉ MANUEL (**FALTA**: Elegir y confirmar grupo. **FALTA**: Enviar usuario github)
+* VILLALBA HERREROS, BARBARA (Delegada) (**FALTA**: Elegir y confirmar grupo. **FALTA**: Enviar usuario github)
 
 **Total**: 21
 
