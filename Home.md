@@ -38,6 +38,15 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 
 # Grupos de Trabajo
 
+* **GT1**
+  * [Luis Miguel López](https://github.com/chuismiguel)  
+  * Juan Camilo Carmona (**FALTA**: Enviar usuario github. Enviar confirmación de su grupo)  
+
+* **GT2**
+  * [Walter Humphrey](https://github.com/WalterHumphrey)  (**FALTA**: Enviar confirmación de su grupo)  
+  * [Rodrigo Rodas](https://github.com/Rodri4s)  (**FALTA**: Enviar confirmación de su grupo)  
+  * [Juan Fernández](https://github.com/JuanFernandezEva)   
+
 * Pendiente de recibir los grupos
 
 # Calendario de presentaciones de los proyectos
