@@ -10,26 +10,26 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 # Estudiantes
 
 ## Usuario de Github entregado
-* [Víctor de la torre](https://github.com/vdelatorre2019)  
-* [Rodrigo Rodas](https://github.com/Rodri4s)  
-* [Walter Humphrey](https://github.com/WalterHumphrey)  
+* [Luis Miguel López](https://github.com/chuismiguel)  (**GT1**)
+* [Rodrigo Rodas](https://github.com/Rodri4s)  (**GT2**)
+* [Walter Humphrey](https://github.com/WalterHumphrey)  (**GT2**)
+* [Juan Fernández](https://github.com/JuanFernandezEva)   (**GT2**)
+* [Unai Sanz](https://github.com/USanz)  (**GT3**)  
+* [Jorge Rando](https://github.com/jorgerando)  (**GT3**)  
+* [Javier de la Canóniga](https://github.com/javi-dbgr)  (**GT3**)  
+* [Víctor de la torre](https://github.com/vdelatorre2019)  (**GT4**)
+* [Rubén Montilla](https://github.com/RubiMonti) (**GT4**)  
+* [Blanca Soria](https://github.com/Blancasr)  (**GT4**)
+* [Patricia Colmenar](https://github.com/patricia241) (**GT5**) 
+* [Vidal Pérez](https://github.com/vidalperezbohoyo)  (**GT5**)
 * [Cristian Sánchez](https://github.com/csanrod)  
-* [Juan Fernández](https://github.com/JuanFernandezEva)   
 * [Carlos Iglesias](https://github.com/ciglesias1995)  
 * [Angelo Barra](https://github.com/angelobarra)  
-* [Javier de la Canóniga](https://github.com/javi-dbgr)  
 * [Alejandro Cabrera](https://github.com/alcabmo)  
 * [Guillermo Bernal](https://github.com/gbernalr)  
-* [Patricia Colmenar](https://github.com/patricia241)  
-* [Luis Miguel López](https://github.com/chuismiguel)  
-* [Vidal Pérez](https://github.com/vidalperezbohoyo)  
-* [Blanca Soria](https://github.com/Blancasr)  
-* [Jorge Rando](https://github.com/jorgerando)  
-* [Rubén Montilla](https://github.com/RubiMonti)  
-* [Unai Sanz](https://github.com/USanz)  
 
 ## Pendientes de recibir usuario github
-* CARMONA SANCHEZ, JUAN CAMILO
+* CARMONA SANCHEZ, JUAN CAMILO (**GT1**)
 * PILO MUÑOZ, BENJAMÍN
 * TOSTADO FELIPE, JOSÉ MANUEL
 * VILLALBA HERREROS, BARBARA (Delegada)
