@@ -9,57 +9,40 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 
 # Estudiantes
 
-### GT1
-* [Luis Miguel López](https://github.com/chuismiguel)  (**GT1**)
-* [Rodrigo Rodas](https://github.com/Rodri4s)  (**GT2**)
-* [Walter Humphrey](https://github.com/WalterHumphrey)  (**GT2**)
-* [Juan Fernández](https://github.com/JuanFernandezEva)   (**GT2**)
-* [Unai Sanz](https://github.com/USanz)  (**GT3**)  
-* [Jorge Rando](https://github.com/jorgerando)  (**GT3**)  
-* [Javier de la Canóniga](https://github.com/javi-dbgr)  (**GT3**)  
-* [Víctor de la torre](https://github.com/vdelatorre2019)  (**GT4**)
-* [Rubén Montilla](https://github.com/RubiMonti) (**GT4**)  
-* [Blanca Soria](https://github.com/Blancasr)  (**GT4**)
-* [Patricia Colmenar](https://github.com/patricia241) (**GT5**) 
-* [Vidal Pérez](https://github.com/vidalperezbohoyo)  (**GT5**)
+### (GT1) Grupo de trabajo 1
+* [Luis Miguel López](https://github.com/chuismiguel)
+* CARMONA SANCHEZ, JUAN CAMILO (**FALTA**: Enviar usuario github. **FALTA**: Enviar confirmación de su grupo)  
+
+### (GT2) Grupo de trabajo 2
+* [Juan Fernández](https://github.com/JuanFernandezEva)   
+* [Rodrigo Rodas](https://github.com/Rodri4s)  (**FALTA**: Enviar confirmación de su grupo)  
+* [Walter Humphrey](https://github.com/WalterHumphrey)  (**FALTA**: Enviar confirmación de su grupo)  
+
+### (GT3) Grupo de trabajo 3
+* [Unai Sanz](https://github.com/USanz)  
+* [Javier de la Canóniga](https://github.com/javi-dbgr)  
+* [Jorge Rando](https://github.com/jorgerando)  (**FALTA**: Enviar confirmación de su grupo)  
+
+### (GT4) Grupo de trabajo 4
+* [Víctor de la torre](https://github.com/vdelatorre2019) 
+* [Rubén Montilla](https://github.com/RubiMonti) 
+* [Blanca Soria](https://github.com/Blancasr)  (**FALTA**: Enviar confirmación de su grupo)  
+
+### (GT5) Grupo de trabajo 5
+* [Patricia Colmenar](https://github.com/patricia241) 
+* [Vidal Pérez](https://github.com/vidalperezbohoyo)  
+
+### Sin grupo de momento
 * [Cristian Sánchez](https://github.com/csanrod)  
 * [Carlos Iglesias](https://github.com/ciglesias1995)  
 * [Angelo Barra](https://github.com/angelobarra)  
 * [Alejandro Cabrera](https://github.com/alcabmo)  
 * [Guillermo Bernal](https://github.com/gbernalr)  
-
-## Pendientes de recibir usuario github
-* CARMONA SANCHEZ, JUAN CAMILO (**GT1**)
 * PILO MUÑOZ, BENJAMÍN
 * TOSTADO FELIPE, JOSÉ MANUEL
 * VILLALBA HERREROS, BARBARA (Delegada)
 
 **Total**: 21
-
-# Grupos de Trabajo
-
-* **GT1**
-  * [Luis Miguel López](https://github.com/chuismiguel)  
-  * Juan Camilo Carmona (**FALTA**: Enviar usuario github. Enviar confirmación de su grupo)  
-* **GT2**
-  * [Walter Humphrey](https://github.com/WalterHumphrey)  (**FALTA**: Enviar confirmación de su grupo)  
-  * [Rodrigo Rodas](https://github.com/Rodri4s)  (**FALTA**: Enviar confirmación de su grupo)  
-  * [Juan Fernández](https://github.com/JuanFernandezEva)   
-* **GT3**
-  * [Unai Sanz](https://github.com/USanz)  
-  * [Jorge Rando](https://github.com/jorgerando)  (**FALTA**: Enviar confirmación de su grupo)  
-  * [Javier de la Canóniga](https://github.com/javi-dbgr)  
-* **GT4**
-  * [Víctor de la torre](https://github.com/vdelatorre2019)  
-  * [Rubén Montilla](https://github.com/RubiMonti)  
-  * [Blanca Soria](https://github.com/Blancasr)  (**FALTA**: Enviar confirmación de su grupo)  
-* **GT5**  
-  * [Patricia Colmenar](https://github.com/patricia241)  
-  * [Vidal Pérez](https://github.com/vidalperezbohoyo)  
-
-
-
-* Pendiente de recibir los grupos
 
 # Calendario de presentaciones de los proyectos
 
