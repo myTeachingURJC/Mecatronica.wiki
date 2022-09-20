@@ -32,7 +32,7 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 * [Patricia Colmenar](https://github.com/patricia241) 
 * [Vidal Pérez](https://github.com/vidalperezbohoyo)  
 
-### Sin grupo de momento
+### Sin grupo
 * [Cristian Sánchez](https://github.com/csanrod)  (**FALTA**: Elegir y confirmar grupo)  
 * [Carlos Iglesias](https://github.com/ciglesias1995)  (**FALTA**: Elegir y confirmar grupo)  
 * [Angelo Barra](https://github.com/angelobarra)  (**FALTA**: Elegir y confirmar grupo)  
