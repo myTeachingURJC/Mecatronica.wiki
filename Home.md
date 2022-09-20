@@ -9,7 +9,7 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 
 # Estudiantes
 
-## Usuario de Github entregado
+### GT1
 * [Luis Miguel López](https://github.com/chuismiguel)  (**GT1**)
 * [Rodrigo Rodas](https://github.com/Rodri4s)  (**GT2**)
 * [Walter Humphrey](https://github.com/WalterHumphrey)  (**GT2**)
