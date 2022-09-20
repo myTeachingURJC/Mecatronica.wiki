@@ -13,10 +13,6 @@
 ## Contenido 
 
 * [Introducción](#introducci%C3%B3n)  
-* [Repositorios de trabajo](#repositorios-de-trabajo)  
-  * [Repositorio Mecatronica-Proyecto](#repositorio-mecatronica-proyecto)  
-  * [Repositorio Mecatronica-2022-2023](#repositorio-mecatronica-2022-2023) 
-* [Parte I: Wiki y Markdown](#parte-i-wiki-y-markdown)  
 * [Parte II: Diseño 2D e Inkscape](#parte-ii-dise%C3%B1o-2d-e-inkscape)  
   * [Mapa de bits](mapa-de-bits)
   * [Gráficos vectoriales](#graficos-vectoriales)  
@@ -36,50 +32,9 @@
 
 ## Introducción
 
-En esta sesión aprenderemos a manejar la **Wiki de Github** usando el lenguaje de markado **Markdown**. En la segunda parte veremos técnicas y conceptos de **diseño 2D**, que practicaremos con el programa de dibujo vectorial **Inkscape**
+En esta sesión veremos técnicas y conceptos de **diseño 2D**, que practicaremos con el programa de dibujo vectorial **Inkscape**
 
 En esta wiki está el guión de lo que haremos, pero todavía no está la documentación completa. Todas las demostraciones se harán presencialmente
-
-## Repositorios de trabajo
-
-En la asignatura trabajaremos con **dos repositorios**: El **repositorio del proyecto** y un **repositorio personal**. Ambos serán **públicos**
-
-### Repositorio: Mecatronica-Proyecto
-
-El **proyecto de mecatrónica** lo realizarás con tu **grupo de trabajo** en un **repositorio público de Github**. Primero debéis elegir a un **representante** de vuestro grupo de trabajo
-
-* El **representante** de cada grupo deberá **crear** el repositorio: **Mecatronica-Proyecto**. En ese repositorio se almacenarán todos los ficheros del proyecto (dibujos, imágenes, archivos 3D, código...)
-
-* El **representante** del grupo deberá dar **permisos de escritura** en ese repositorio a **todos** los **miembros de su grupo de trabajo**, para que puedan hacer sus *commits* directamente (Los miembros también pueden hacer un *fork* y emitir *pull-request*, pero es más rápido y fácil si envían directamente los commits)
-
-* La **memoria del proyecto** se realizará en formato **markdown** en la wiki del proyecto
-
-* El **representante deberá crear** la wiki, y dar permisos al resto de miembros de su grupo para editarla
-
-* En la **página principal de la wiki** deberá figurar también la información de todos los miembros del grupo, con los enlaces a sus cuentas de github
-
-### Repositorio: Mecatronica-2022-2023
-
-Cada uno de los miembros (incluido el representante) deberán **crear un repositorio** personal llamado **Mecatronica-2022-2023**. Este repositorio también será **público**, y en él se irán subiendo todos los archivos relativos a las pruebas/experimentos que cada uno realiza para aprender o practicar
-
-En este repositorio se debe crear otra **wiki** que alojará la **bitácora de trabajo personal** de cada uno: dibujos, diseños, ... en general la **evolución personal** dentro del proyecto. Las bitácoras son **documentos personales** y por tanto el lenguaje puede ser coloquial y poco preciso. Dan una idea cómo has ido **evolucionando** en el proyecto: qué cosas estás aprendiendo, qué diseños estás haciendo, qué errores se han producido y cómo se han solucionado. Todo esto a título personal. Muchos de estos elementos luego se utilizarán en la memoria final del proyecto (en el repositorio Mecatronica-Proyecto)
-
-El objeto de esta bitácora, además de servir de documentación, es la de **practicar el uso de las wiki** y el **Markdown**. ¡La única manera de aprender es practicando!
-
-## Parte I: Wiki y Markdown
-
-* [Markdown](https://es.wikipedia.org/wiki/Markdown). Lenguaje de marcado ligero
-* Tutorial en vivo sobre el uso de la wiki (Pendiente de documentarse)
-  * Crear el repositorio **Mecatronica-2022-2023**
-  * Crear la wiki
-  * Editar la wiki
-  * Elementos de Markdown
-  * Subiendo imágenes
-  * La wiki es otro repo
-  * Creando una barra lateral personalizada
-  * Extensión: Markdown PDF
-  * El fichero README.md y otros .md
-  * Practicar: Página principal que contenga información sobre tí (¡¡no pongas información personal!!)
 
 ## Parte II: Diseño 2D e Inkscape
 
