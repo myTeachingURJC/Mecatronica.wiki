@@ -142,14 +142,10 @@ Esta es la imagen original para utilizar en el calcado:
 
 ## Resumen de tareas a realizar
 
-- [ ] Créate el repositorio **Mecatronica-2022-2023**
-- [ ] Créate una wiki en ese repositorio
-- [ ] Elige un responsable de tu grupo de trabajo
-- [ ] El responsable debe crear el repositorio **Mecatronica-Proyectos**
-- [ ] El responsable dede crear la wiki en el repositorio **Mecatronica-Proyectos**
 - [ ] Instálate Inkscape
 - [ ] Haz los ejemplos de la sesión presencial
 - [ ] ¡Haz los retos!
+- [ ] Mete todo tu trabajo en el repositorio Mecatronica-2022-2023 y en tu bitácora persona (¡Cuantos más commits, mejor!)  
 
 
 ## Conclusiones
