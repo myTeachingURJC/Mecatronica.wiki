@@ -10,9 +10,12 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 # Estudiantes
 
 ## Usuario de Github entregado
-* [Víctor de la torre](https://github.com/vdelatorre2019)
+* [Víctor de la torre](https://github.com/vdelatorre2019)  
 * [Rodrigo Rodas](https://github.com/Rodri4s)  
-* [Walter Humphrey](https://github.com/WalterHumphrey)
+* [Walter Humphrey](https://github.com/WalterHumphrey)  
+* [Cristian Sánchez](https://github.com/csanrod)  
+* [Juan Fernández](https://github.com/JuanFernandezEva)   
+* [Carlos Iglesias](https://github.com/ciglesias1995)  
 
 ## Pendientes de recibir usuario github
 * BARRA , ANGELO VINCENZO
@@ -21,14 +24,12 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 * CARMONA SANCHEZ, JUAN CAMILO
 * COLMENAR SOLER, PATRICIA
 * DE LA CANÓNIGA CARBAJO, JAVIER
-* FERNÁNDEZ EVA, JUAN
 * IGLESIAS PUERTA, CARLOS
 * LÓPEZ MARTÍN, LUIS MIGUEL
 * MONTILLA FERNÁNDEZ, RUBÉN
 * PÉREZ BOHOYO, VIDAL
 * PILO MUÑOZ, BENJAMÍN
 * RANDO HERNÁNDEZ, JORGE
-* SANCHEZ RODRIGUEZ, CRISTIAN
 * SANZ CONEJO, UNAI
 * SORIA RUBIO, BLANCA
 * TOSTADO FELIPE, JOSÉ MANUEL
