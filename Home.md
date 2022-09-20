@@ -44,8 +44,10 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 
 **Total**: 21
 
-# Calendario de presentaciones de los proyectos
+# Calendario de presentación de los proyectos
 
+* Las presentaciones se harán en **Diciembre**  
+* Fechas: Por asignar
 
 # Presentaciones
 
