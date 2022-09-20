@@ -20,17 +20,17 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 * [Javier de la Canóniga](https://github.com/javi-dbgr)  
 * [Alejandro Cabrera](https://github.com/alcabmo)  
 * [Guillermo Bernal](https://github.com/gbernalr)  
+* [Patricia Colmenar](https://github.com/patricia241)  
+* [Luis Miguel López](https://github.com/chuismiguel)  
+* [Vidal Pérez](https://github.com/vidalperezbohoyo)  
+* [Blanca Soria](https://github.com/Blancasr)  
 
 ## Pendientes de recibir usuario github
 * CARMONA SANCHEZ, JUAN CAMILO
-* COLMENAR SOLER, PATRICIA
-* LÓPEZ MARTÍN, LUIS MIGUEL
 * MONTILLA FERNÁNDEZ, RUBÉN
-* PÉREZ BOHOYO, VIDAL
 * PILO MUÑOZ, BENJAMÍN
 * RANDO HERNÁNDEZ, JORGE
 * SANZ CONEJO, UNAI
-* SORIA RUBIO, BLANCA
 * TOSTADO FELIPE, JOSÉ MANUEL
 * VILLALBA HERREROS, BARBARA
 
