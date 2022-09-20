@@ -1,12 +1,10 @@
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L2-bis/Portada/Portada.png)  
 
-# Sesión Laboratorio 2
+# Sesión Laboratorio 2-bis
 
 * **Tiempo**: 2h
-* **Fecha**: Martes, 20 de Septiembre de 2021
+* **Fecha**: Martes, 27 de Septiembre de 2022
 * **Objetivos de la sesión**: 
-  * Manejo de la wiki de github
-  * Familiarzarse con el formato Markdown
   * Introducción al diseño 2D
   * Primeros diseños con Inkscape
   * Formato SVG
