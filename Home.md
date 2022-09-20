@@ -24,15 +24,15 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 * [Luis Miguel López](https://github.com/chuismiguel)  
 * [Vidal Pérez](https://github.com/vidalperezbohoyo)  
 * [Blanca Soria](https://github.com/Blancasr)  
+* [Jorge Rando](https://github.com/jorgerando)  
+* [Rubén Montilla](https://github.com/RubiMonti)  
+* [Unai Sanz](https://github.com/USanz)  
 
 ## Pendientes de recibir usuario github
 * CARMONA SANCHEZ, JUAN CAMILO
-* MONTILLA FERNÁNDEZ, RUBÉN
 * PILO MUÑOZ, BENJAMÍN
-* RANDO HERNÁNDEZ, JORGE
-* SANZ CONEJO, UNAI
 * TOSTADO FELIPE, JOSÉ MANUEL
-* VILLALBA HERREROS, BARBARA
+* VILLALBA HERREROS, BARBARA (Delegada)
 
 **Total**: 21
 
