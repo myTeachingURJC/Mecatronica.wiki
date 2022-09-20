@@ -56,7 +56,15 @@ Usaremos la wiki con **dos propósitos**:
 
 ## Repositorios de trabajo
 
-En la asignatura trabajaremos con **dos repositorios**: El **repositorio del proyecto** y un **repositorio personal**. Ambos serán **públicos**
+En la asignatura trabajaremos con **dos repositorios**: Un **repositorio personal** (uno por estudiante) y un **repositorio del proyecto** (uno por grupo de trabajo). Ambos serán **públicos**
+
+### Repositorio personal: Mecatronica-2022-2023
+
+Cada estudiante, a título individual, deberá **crear un repositorio personal** llamado **Mecatronica-2022-2023**. Este repositorio será **público**, y en él se irán subiendo todos los archivos relativos a las pruebas/experimentos que cada uno realiza para aprender o practicar
+
+En este repositorio se debe crear una **wiki** que alojará la **bitácora de trabajo personal** de cada uno: dibujos, diseños, ... en general la **evolución personal** dentro de la asignatura. Las bitácoras son **documentos personales** y por tanto el lenguaje puede ser coloquial y poco preciso. Dan una idea cómo has ido **evolucionando** en la asignatura: qué cosas estás aprendiendo, qué diseños estás haciendo, qué errores has cometido y cómo los has solucionado. Todo esto a título personal
+
+El objeto de esta bitácora, además de servir de documentación, es la de **practicar el uso de las wiki** y el **Markdown**. ¡La única manera de aprender es practicando!
 
 ### Repositorio del grupo: Mecatronica-Proyecto
 
@@ -72,13 +80,6 @@ El **proyecto de mecatrónica** lo realizarás con tu **grupo de trabajo** en un
 
 * En la **página principal de la wiki** deberá figurar también la información de todos los miembros del grupo, con los enlaces a sus cuentas de github
 
-### Repositorio personal: Mecatronica-2022-2023
-
-Cada uno de los miembros (incluido el representante) deberán **crear un repositorio** personal llamado **Mecatronica-2022-2023**. Este repositorio también será **público**, y en él se irán subiendo todos los archivos relativos a las pruebas/experimentos que cada uno realiza para aprender o practicar
-
-En este repositorio se debe crear otra **wiki** que alojará la **bitácora de trabajo personal** de cada uno: dibujos, diseños, ... en general la **evolución personal** dentro del proyecto. Las bitácoras son **documentos personales** y por tanto el lenguaje puede ser coloquial y poco preciso. Dan una idea cómo has ido **evolucionando** en el proyecto: qué cosas estás aprendiendo, qué diseños estás haciendo, qué errores se han producido y cómo se han solucionado. Todo esto a título personal. Muchos de estos elementos luego se utilizarán en la memoria final del proyecto (en el repositorio Mecatronica-Proyecto)
-
-El objeto de esta bitácora, además de servir de documentación, es la de **practicar el uso de las wiki** y el **Markdown**. ¡La única manera de aprender es practicando!
 
 # Parte I: Introducción a los Lenguajes de marcado
 
