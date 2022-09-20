@@ -559,7 +559,7 @@ El **paso 1** ya está, por tanto, completado: la imagen se encuentra ya en nues
 
 Ahora **editamos la wiki** y ponemos el enlace a la imagen utilizando la notación markdown (también podemos usar la barra de formato)
 
-![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L02/Wiki-14.gif)
+![Animación](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L02/Wiki-14.gif)
 
 Y así es como queda la wiki de momento
 
