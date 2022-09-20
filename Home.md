@@ -41,11 +41,20 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 * **GT1**
   * [Luis Miguel López](https://github.com/chuismiguel)  
   * Juan Camilo Carmona (**FALTA**: Enviar usuario github. Enviar confirmación de su grupo)  
-
 * **GT2**
   * [Walter Humphrey](https://github.com/WalterHumphrey)  (**FALTA**: Enviar confirmación de su grupo)  
   * [Rodrigo Rodas](https://github.com/Rodri4s)  (**FALTA**: Enviar confirmación de su grupo)  
   * [Juan Fernández](https://github.com/JuanFernandezEva)   
+* **GT3**
+  * [Unai Sanz](https://github.com/USanz)  
+  * [Jorge Rando](https://github.com/jorgerando)  (**FALTA**: Enviar confirmación de su grupo)  
+  * [Javier de la Canóniga](https://github.com/javi-dbgr)  
+* **GT4**
+  * [Víctor de la torre](https://github.com/vdelatorre2019)  
+  * [Rubén Montilla](https://github.com/RubiMonti)  
+  * [Blanca Soria](https://github.com/Blancasr)  (**FALTA**: Enviar confirmación de su grupo)  
+
+
 
 * Pendiente de recibir los grupos
 
