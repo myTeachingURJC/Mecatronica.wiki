@@ -568,15 +568,21 @@ Y así es como queda la wiki de momento
 
 ## ¡A Practicar!
 
+La única manera de dominar algo es practicando. Hay que practicar, practicar y practicar. Cuanto más se practique, mucho mejor  
+Puedes practicar como más te guste, pero yo te propongo aquí algunos retos
 
-### Reto 1: 
+### Reto 1: Tu CV  
 
+Una manera muy buena de comenzar una bitácora de trabajo (pública), es dando información sobre tí (¡Sin poner datos personales!). Una especie de mini-currículum: Formación, Intereses, situación actual, fotos...
 
+### Reto 2: Comienza tu bitácora
+
+Piensa en cómo organizar tu bitácora. Esta es la segunda sesión de Laboratorio, y ya hemos practicado con Github/VisualCode y el Markdown. Te propongo empieces la bitácora describiendo estas cosas que has aprendido, los problemas encontrados, cómo tienes pensado organizarla, etc...
 
 ## Resumen de tareas a realizar
 
 - [ ] Créate el repositorio **Mecatronica-2022-2023** en tu cuenta personal de github
-- [ ] Créate una wiki en el repositorio **Mecatrónica-2022-2023**. Ahí estará tu bitácora personal
+- [ ] Créate una **wiki** en el repositorio **Mecatrónica-2022-2023**. Ahí estará tu bitácora personal
 - [ ] Elige un responsable de tu grupo de trabajo
 - [ ] El responsable debe crear el repositorio **Mecatronica-Proyectos**
 - [ ] El responsable dede crear la wiki en el repositorio **Mecatronica-Proyectos**
@@ -586,7 +592,7 @@ Y así es como queda la wiki de momento
 
 ## Conclusiones
 
-TODO
+Tras finalizar esta sesión, ya tenemos **todas las herramientas listas** para **documentar** y **almacenar** nuestro proyecto y trabajo personal. Sabemos usar un **repositorio** desde VSCode, crear documentos en **Markdown** locales y escribir en las **wikis** de github
 
 # Autores
 
