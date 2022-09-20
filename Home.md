@@ -53,6 +53,9 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
   * [Víctor de la torre](https://github.com/vdelatorre2019)  
   * [Rubén Montilla](https://github.com/RubiMonti)  
   * [Blanca Soria](https://github.com/Blancasr)  (**FALTA**: Enviar confirmación de su grupo)  
+* **GT5**  
+  * [Patricia Colmenar](https://github.com/patricia241)  
+  * [Vidal Pérez](https://github.com/vidalperezbohoyo)  
 
 
 
