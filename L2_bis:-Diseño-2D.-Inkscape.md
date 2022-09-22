@@ -36,8 +36,6 @@ En esta sesión veremos técnicas y conceptos de **diseño 2D**, que practicarem
 
 ## Gráficos generados por ordenador
 
-En esta parte empezaremos a practicar con el **diseño 2D**, aprendiendo **técnicas básicas**. Usaremos el programa **Inkscape**
-
 Los **gráficos generador por ordenador** son de dos tipos: **Mapas de bits** y **gráficos vectoriales**
 
 ### Mapa de bits
