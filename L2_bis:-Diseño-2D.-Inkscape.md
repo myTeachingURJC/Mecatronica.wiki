@@ -14,7 +14,7 @@
 
 * [Introducción](#introducci%C3%B3n)  
   * [Gráficos generados por ordenador](#gr%C3%A1ficos-generados-por-ordenador)  
-  * [Mapa de bits](mapa-de-bits)
+    * [Mapa de bits](mapa-de-bits)
   * [Gráficos vectoriales](#graficos-vectoriales)  
   * [El formato SVG](#el-formato-svg-scalable-vector-graphics)  
   * [El programa Inkscape](#el-programa-inkscape)  
