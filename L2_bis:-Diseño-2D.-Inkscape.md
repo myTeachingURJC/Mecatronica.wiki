@@ -39,6 +39,8 @@ En esta sesión veremos técnicas y conceptos de **diseño 2D**, que practicarem
 Los ordenadores, desde hace muchas décadas, nos permiten **definir**, **almacenar** y **mostrar** información gráfica. Es lo se denomina **Gráficos generados por ordenador**. Las imágenes se pueden definir y almacenar de diferentes maneras. Las clasificaremos en estos **dos tipos**: 
 **Mapas de bits** y **gráficos vectoriales**
 
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L2-bis/Intro-01.png)  
+
 ### Mapa de bits
 
 Las imágenes están formadas por una **rejilla de píxeles**. Reciben también el nombre de imágnes ráster (o imágenes de pixels). Cada posición de la rejilla contiene el **color del píxel**
