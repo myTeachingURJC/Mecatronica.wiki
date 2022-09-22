@@ -30,13 +30,11 @@
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
 
-## Introducción
+# Introducción
 
 En esta sesión veremos técnicas y conceptos de **diseño 2D**, que practicaremos con el programa de dibujo vectorial **Inkscape**
 
-En esta wiki está el guión de lo que haremos, pero todavía no está la documentación completa. Todas las demostraciones se harán presencialmente
-
-## Parte II: Diseño 2D e Inkscape
+## Gráficos generados por ordenador
 
 En esta parte empezaremos a practicar con el **diseño 2D**, aprendiendo **técnicas básicas**. Usaremos el programa **Inkscape**
 
