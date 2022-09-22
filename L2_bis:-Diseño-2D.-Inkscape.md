@@ -49,11 +49,15 @@ Las imágenes están formadas por una **rejilla de píxeles**. Reciben también 
 
 En los ordenadores actuales, con **más resolución**, los píxeles no se aprecian. PERO la imagen sigue estando formada por píxeles, por lo que si se hace zoom, se podrán ver. En esencia, son **imágenes discretas**, generadas mediante la unión de **píxeles individuales**
 
+TODO
+
 (Dibujo: Imagen ok, pero con un zoom en una zona donde se ven los píxeles)
 
  Cada posición de la rejilla contiene el **color del píxel**
 
 Si se hace **zoom** de estas imágenes se podrán ver los píxeles
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L2-bis/Intro-04.png)
 
 ### Graficos vectoriales
 
