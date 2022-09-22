@@ -43,7 +43,15 @@ Los ordenadores, desde hace muchas décadas, nos permiten **definir**, **almacen
 
 ### Mapa de bits
 
-Las imágenes están formadas por una **rejilla de píxeles**. Reciben también el nombre de imágnes ráster (o imágenes de pixels). Cada posición de la rejilla contiene el **color del píxel**
+Las imágenes están formadas por una **rejilla de píxeles**. Reciben también el nombre de [imágenes ráster](https://en.wikipedia.org/wiki/Raster_graphics) (o imágenes de pixels). Son las imágenes originales, utilizadas desde el principio de la existencia de los ordenadores. En los ordenadores retro, de baja resolución, se pueden ver todos los píxeles que componen la imagen
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L2-bis/Intro-02.png)
+
+En los ordenadores actuales, con **más resolución**, los píxeles no se aprecian. PERO la imagen sigue estando formada por píxeles, por lo que si se hace zoom, se podrán ver. En esencia, son **imágenes discretas**, generadas mediante la unión de **píxeles individuales**
+
+(Dibujo: Imagen ok, pero con un zoom en una zona donde se ven los píxeles)
+
+ Cada posición de la rejilla contiene el **color del píxel**
 
 Si se hace **zoom** de estas imágenes se podrán ver los píxeles
 
