@@ -36,7 +36,8 @@ En esta sesión veremos técnicas y conceptos de **diseño 2D**, que practicarem
 
 ## Gráficos generados por ordenador
 
-Los **gráficos generador por ordenador** son de dos tipos: **Mapas de bits** y **gráficos vectoriales**
+Los ordenadores, desde hace muchas décadas, nos permiten **definir**, **almacenar** y **mostrar** información gráfica. Es lo se denomina **Gráficos generados por ordenador**. Las imágenes se pueden definir y almacenar de diferentes maneras. Las clasificaremos en estos **dos tipos**: 
+**Mapas de bits** y **gráficos vectoriales**
 
 ### Mapa de bits
 
