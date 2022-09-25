@@ -75,11 +75,16 @@ En esta figura se muestra gráficamente la **diferencia** entre las **imágenes 
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L2-bis/Intro-04.png)
 
-(Dibujo)
+Las **pantallas** están contruidas físicamente mediante píxeles (por ejemplo LEDs). Es decir, que son de **naturaleza discreta**. Por eso las imáganes de píxeles se proyectan directametne en las pantallas
+
+Pero en el caso de las **imágenes verctoriales** hay que hacer un **procesado**. Los elementos geométricos se procesan según la vista actual de la figura (mayor o menor zoom) y se obtiene el **mapa de bits** correspondientes. Esta mapa de bits es el que se muestra en la pantalla
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L2-bis/Intro-07.png)
+
+(Descripción del ejemplo)  
 
 #### TODO ####
 
-Los gráficos están definidos por ecuaciones matemáticas que modelan los diferentes elementos: rectas, curvas, polígonos... A partir de estos modelos se obtienen los píxeles a mostrar. Permite **zoom infinito**. No se aprecian los píxeles
 
 ### El formato SVG: Scalable Vector Graphics
 
