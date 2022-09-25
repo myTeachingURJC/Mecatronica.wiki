@@ -53,6 +53,14 @@ En los ordenadores actuales, con **más resolución**, los píxeles no se apreci
 
 Estas imágenes se almacenan en **memoria** en su **formato crudo** (raw): Una tabla (array) en la que cada elemento contiene el **color de un pixel**
 
+En esta figura se representa esta idea, con un ejemplo en el que se usa **1 bit** para representar a cada **píxel**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L2-bis/Intro-05.png)
+
+Esta imagen de ejemplo está formada por 8 filas y 11 columnas de píxeles. En cada posición hay un bit que indica si el píxel está **encendido** (1) o **apagado** (0). Cada uno de estos bits se almacena en un array de 8x11
+
+La cantidad de bits usados para representar un pixel se denomina **profundidad**. En este ejemplo, al usar 1 bit de profundidad, sólo se pueden representar imágenes en un único color (monocromo) 
+
 
 TODO
 
