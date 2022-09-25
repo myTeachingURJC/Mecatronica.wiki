@@ -69,6 +69,16 @@ Otra posibilidad es comprimir la información y luego almacenarla en el fichero.
 
 ### Graficos vectoriales
 
+En los **graficos vectoriales** se puede hacer *zoom* sin ver los píxeles. Esto es posible porque están definidos por **elementos geométricos**: rectas, curvas, polígonos... en vez de píxeles discretos
+
+En esta figura se muestra gráficamente la **diferencia** entre las **imágenes por mapas de bits**, y **los gráficos vectoriales**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L2-bis/Intro-04.png)
+
+(Dibujo)
+
+#### TODO ####
+
 Los gráficos están definidos por ecuaciones matemáticas que modelan los diferentes elementos: rectas, curvas, polígonos... A partir de estos modelos se obtienen los píxeles a mostrar. Permite **zoom infinito**. No se aprecian los píxeles
 
 ### El formato SVG: Scalable Vector Graphics
