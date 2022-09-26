@@ -11,7 +11,7 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 
 ### (GT1) Grupo de trabajo 1
 * [Luis Miguel López](https://github.com/chuismiguel)
-* CARMONA SANCHEZ, JUAN CAMILO (**FALTA**: Enviar usuario github. **FALTA**: Enviar confirmación de su grupo)  
+* CARMONA SANCHEZ, JUAN CAMILO (**FALTA**: Enviar usuario github)  
 
 ### (GT2) Grupo de trabajo 2
 * [Juan Fernández](https://github.com/JuanFernandezEva)   
@@ -34,15 +34,16 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 
 ### (GT6) Grupo de trabajo 6
 * [Cristian Sánchez](https://github.com/csanrod)  
+* [Benjamín Pilo](https://github.com/benjapm) 
 * [Carlos Iglesias](https://github.com/ciglesias1995)  (**FALTA**:confirmar grupo) 
-* [Benjamín Pilo](https://github.com/benjapm) (**FALTA**:confirmar grupo)   
 
+### (GT7) Grupo de trabajo 7
+* [Angelo Barra](https://github.com/angelobarra)  
+* [Bárbara](https://github.com/bb6698) (Delegada) (**FALTA**: confirmar grupo)
 
 ### Sin grupo
-* [Angelo Barra](https://github.com/angelobarra)  (**FALTA**: Elegir y confirmar grupo)  
 * [Alejandro Cabrera](https://github.com/alcabmo)  (**FALTA**: Elegir y confirmar grupo)  
 * [Guillermo Bernal](https://github.com/gbernalr)  (**FALTA**: Elegir y confirmar grupo)  
-* [Bárbara](https://github.com/bb6698) (Delegada) (**FALTA**: Elegir y confirmar grupo)
 * [Jose Manuel Tostado](https://github.com/Josetost) (**FALTA**: Elegir y confirmar grupo)
 
 **Total**: 21
