@@ -40,7 +40,7 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 * [Guillermo Bernal](https://github.com/gbernalr)  (**FALTA**: Elegir y confirmar grupo)  
 * [Benjamín Pilo](https://github.com/benjapm) (**FALTA**: Elegir y confirmar grupo)  
 * [Bárbara](https://github.com/bb6698) (Delegada) (**FALTA**: Elegir y confirmar grupo)
-* TOSTADO FELIPE, JOSÉ MANUEL (**FALTA**: Elegir y confirmar grupo. **FALTA**: Enviar usuario github)
+* [Jose Manuel Tostado](https://github.com/Josetost) (**FALTA**: Elegir y confirmar grupo)
 
 **Total**: 21
 
