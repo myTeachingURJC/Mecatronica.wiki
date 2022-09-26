@@ -41,10 +41,11 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 * [Angelo Barra](https://github.com/angelobarra)  
 * [Bárbara](https://github.com/bb6698) (Delegada) (**FALTA**: confirmar grupo)
 
-### Sin grupo
-* [Alejandro Cabrera](https://github.com/alcabmo)  (**FALTA**: Elegir y confirmar grupo)  
-* [Guillermo Bernal](https://github.com/gbernalr)  (**FALTA**: Elegir y confirmar grupo)  
-* [Jose Manuel Tostado](https://github.com/Josetost) (**FALTA**: Elegir y confirmar grupo)
+### (GT8) Grupo de trabajo 8
+
+* [Alejandro Cabrera](https://github.com/alcabmo) 
+* [Guillermo Bernal](https://github.com/gbernalr)  (**FALTA**: confirmar grupo)  
+* [Jose Manuel Tostado](https://github.com/Josetost) (**FALTA**:confirmar grupo)
 
 **Total**: 21
 
