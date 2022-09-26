@@ -23,7 +23,6 @@
 * [Resumen](#resumen)  
 * [Terminología](#terminolog%C3%ADa)  
 * [Tiempo para el proyecto](#tiempo-para-el-proyecto)  
-  * [Herramientas a Instalar](#herramientas-a-instalar)
 * [Autor](#autor)  
 * [Licencia](#licencia)  
 * [Créditos](#cr%C3%A9ditos)  
@@ -235,12 +234,6 @@ Algunas de las actividades a realizar:
 * Enviadme vuestro usuario de Github
 * Completad los grupos de trabajo
 * Id pensando sobre el proyecto
-
-## Herramientas a Instalar
-
-* [Inkscape](https://inkscape.org/es/): Dibujo vectorial 2D
-* [Freecad](https://www.freecadweb.org/): Diseño 3D
-* [VSCode](https://code.visualstudio.com/): Acceso a Github
 
 # Autor
 
