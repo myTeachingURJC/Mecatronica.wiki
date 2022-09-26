@@ -26,7 +26,7 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 ### (GT4) Grupo de trabajo 4
 * [Víctor de la torre](https://github.com/vdelatorre2019) 
 * [Rubén Montilla](https://github.com/RubiMonti) 
-* [Blanca Soria](https://github.com/Blancasr)  (**FALTA**: Enviar confirmación de su grupo)  
+* [Blanca Soria](https://github.com/Blancasr) 
 
 ### (GT5) Grupo de trabajo 5
 * [Patricia Colmenar](https://github.com/patricia241) 
@@ -44,7 +44,7 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 ### (GT8) Grupo de trabajo 8
 
 * [Alejandro Cabrera](https://github.com/alcabmo) 
-* [Guillermo Bernal](https://github.com/gbernalr)  (**FALTA**: confirmar grupo)  
+* [Guillermo Bernal](https://github.com/gbernalr)  
 * [Jose Manuel Tostado](https://github.com/Josetost) (**FALTA**:confirmar grupo)
 
 **Total**: 21
