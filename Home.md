@@ -32,13 +32,16 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 * [Patricia Colmenar](https://github.com/patricia241) 
 * [Vidal Pérez](https://github.com/vidalperezbohoyo)  
 
+### (GT6) Grupo de trabajo 6
+* [Cristian Sánchez](https://github.com/csanrod)  
+* [Carlos Iglesias](https://github.com/ciglesias1995)  (**FALTA**:confirmar grupo) 
+* [Benjamín Pilo](https://github.com/benjapm) (**FALTA**:confirmar grupo)   
+
+
 ### Sin grupo
-* [Cristian Sánchez](https://github.com/csanrod)  (**FALTA**: Elegir y confirmar grupo)  
-* [Carlos Iglesias](https://github.com/ciglesias1995)  (**FALTA**: Elegir y confirmar grupo)  
 * [Angelo Barra](https://github.com/angelobarra)  (**FALTA**: Elegir y confirmar grupo)  
 * [Alejandro Cabrera](https://github.com/alcabmo)  (**FALTA**: Elegir y confirmar grupo)  
 * [Guillermo Bernal](https://github.com/gbernalr)  (**FALTA**: Elegir y confirmar grupo)  
-* [Benjamín Pilo](https://github.com/benjapm) (**FALTA**: Elegir y confirmar grupo)  
 * [Bárbara](https://github.com/bb6698) (Delegada) (**FALTA**: Elegir y confirmar grupo)
 * [Jose Manuel Tostado](https://github.com/Josetost) (**FALTA**: Elegir y confirmar grupo)
 
