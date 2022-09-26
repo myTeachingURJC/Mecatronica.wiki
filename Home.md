@@ -15,13 +15,13 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 
 ### (GT2) Grupo de trabajo 2
 * [Juan Fernández](https://github.com/JuanFernandezEva)   
-* [Rodrigo Rodas](https://github.com/Rodri4s)  (**FALTA**: Enviar confirmación de su grupo)  
-* [Walter Humphrey](https://github.com/WalterHumphrey)  (**FALTA**: Enviar confirmación de su grupo)  
+* [Rodrigo Rodas](https://github.com/Rodri4s) 
+* [Walter Humphrey](https://github.com/WalterHumphrey)    
 
 ### (GT3) Grupo de trabajo 3
 * [Unai Sanz](https://github.com/USanz)  
 * [Javier de la Canóniga](https://github.com/javi-dbgr)  
-* [Jorge Rando](https://github.com/jorgerando)  (**FALTA**: Enviar confirmación de su grupo)  
+* [Jorge Rando](https://github.com/jorgerando) 
 
 ### (GT4) Grupo de trabajo 4
 * [Víctor de la torre](https://github.com/vdelatorre2019) 
@@ -39,13 +39,13 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 
 ### (GT7) Grupo de trabajo 7
 * [Angelo Barra](https://github.com/angelobarra)  
-* [Bárbara](https://github.com/bb6698) (Delegada) (**FALTA**: confirmar grupo)
+* [Bárbara](https://github.com/bb6698) (Delegada) 
 
 ### (GT8) Grupo de trabajo 8
 
 * [Alejandro Cabrera](https://github.com/alcabmo) 
 * [Guillermo Bernal](https://github.com/gbernalr)  
-* [Jose Manuel Tostado](https://github.com/Josetost) (**FALTA**:confirmar grupo)
+* [Jose Manuel Tostado](https://github.com/Josetost) 
 
 **Total**: 21
 
