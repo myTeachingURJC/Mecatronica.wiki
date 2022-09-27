@@ -107,6 +107,14 @@ Creamos un fichero de texto llamado, por ejemplo, `Ex-01.svg`. Lo puedes meter, 
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L2-bis/svg-01.png)
 
+Guardamos el ficheros y lo visualizamos desde el **explorador de ficheros**. Veremos cómo se renderiza el icono en Linux. Si hacemos doble click se abre un visualizador para verlo. Hacemos zoom para observarlo de cerca:
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L2-bis/svg-02.png)
+
+También se puede ver **directamente desde el navegador**:
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L2-bis/svg-03.png)
+
 ### El programa Inkscape
 
 Nos permite trabajor con gráficos vectoriales, y guardarlo de forma nativa en ficheros .SVG
