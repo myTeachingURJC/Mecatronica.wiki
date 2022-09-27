@@ -154,7 +154,7 @@ Según cómo sea tu pantalla, te pueden aparecer en la parte de la derecha, en v
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L2-bis/Inkscape-07.png)
 
-**¡¡Ya estamos listos para dibujar**
+**¡¡Ya estamos listos para dibujar!!**
 
 ## TODO
 
