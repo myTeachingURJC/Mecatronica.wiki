@@ -171,6 +171,15 @@ En la ventana que aparece, pincha en `Sistema` y podrás ver las rutas de la car
 
 La carpeta `inkscape` la puedes **borrar con seguridad**. Perderás la configuración actual, pero podrás arrancar Inkscape de nuevo con su **configuración por defecto**
 
+## Menú de Ayuda y tutoriales
+
+En el menú de `Ayuda` encontramos mucha información útil (aunque en inglés), para comenzar los primeros pasos. En concreto, hay unos **Tutoriales** de arranque, que en realidad son **dibujos** creados con el propio Inkscape. Vamos a cargar el primero: **El tutorial básico**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L2-bis/Inkscape-10.png)
+
+Se nos abre una **ventana nueva** de **Inkscape** y se carga el documento con el **tutorial básico**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L2-bis/Inkscape-11.png)
 
 
 ## TODO
