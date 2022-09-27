@@ -103,6 +103,10 @@ Este es un **ejemplo** en el que se dibuja un círculo azul (Ejemplo tomado de [
 </svg>
 ```
 
+Creamos un fichero de texto llamado, por ejemplo, `Ex-01.svg`. Lo puedes meter, si quieres, en tu repositorio personal, para hacer pruebas. Si lo creamos con **vscode**, se nos resaltará la sintáxis:
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L2-bis/svg-01.png)
+
 ### El programa Inkscape
 
 Nos permite trabajor con gráficos vectoriales, y guardarlo de forma nativa en ficheros .SVG
