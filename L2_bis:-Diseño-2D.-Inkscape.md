@@ -182,12 +182,17 @@ Se nos abre una **ventana nueva** de **Inkscape** y se carga el documento con el
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L2-bis/Inkscape-11.png)
 
+## Movimientos básicos
+
+Sguimos con el **Tutorial básico** abierto. Lo usaremos como primer elemento para practicar la **navegación**
+
 Usando la **rueda del ratón**, desplazamos el documento hacia **arriba y hacia abajo**. También podemos usar la **barra de desplazamiento lateral**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L2-bis/Inkscape-12.png)
 
 ## TODO
 
 * Tutorial sobre el uso de Inkscape
-  * Movimientos básicos: zoom, desplazamientos
   * Página
   * Dibujando líneas
   * Seleccionando y moviendo
