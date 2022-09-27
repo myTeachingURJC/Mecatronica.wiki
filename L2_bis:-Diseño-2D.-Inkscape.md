@@ -83,12 +83,9 @@ Pero en el caso de las **imágenes verctoriales** hay que hacer un **procesado**
 
 En esta figura se muestra un **ejemplo** en el que se dibuja una circunferencia. Vectorialmente está definida mediante **4 parámetros**: La posición del centro *(x,y)*, el radio (*r*), y el grosor del trazo (*th*). La imagen que se muestra en la pantalla del ordenador se **recalcula** según la vista. Así, en la **vista 1**, se meustra la figura completa. Sin embargo, en la **vista 2** se visualiza sólo un segmento de la circunferencia. En ambos casos la imagen correspondiente se **recalcula** a partir de los parámetros 
 
+## El formato SVG: Scalable Vector Graphics
 
-
-#### TODO ####
-
-
-### El formato SVG: Scalable Vector Graphics
+#### TODO #### 
 
 Formato de gráficos vectoriales 2D, que está estandarizado por el W3C. Se ha integrado como parte de las tecnologías web. Los ficheros en formato SVG con ficheros de texto, definidos en **XML**
 
