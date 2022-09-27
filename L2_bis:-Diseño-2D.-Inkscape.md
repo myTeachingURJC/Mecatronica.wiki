@@ -156,6 +156,22 @@ Según cómo sea tu pantalla, te pueden aparecer en la parte de la derecha, en v
 
 **¡¡Ya estamos listos para dibujar!!**
 
+## Ficheros de configuración
+
+La **configuración** actual de Inkscape se guarda la **carpeta inkscape** que en Linux se encuentra en tu carpeta de usuario (Home), dentro de la carpeta `.inkscape`. Así por ejemplo, en mi máquina está en la ruta `/home/obijuan/.config/inkscape` 
+
+Para saber dónde está **tu configuración**, ve al menú `Edición/Preferencias`:
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L2-bis/Inkscape-08.png)
+
+En la ventana que aparece, pincha en `Sistema` y podrás ver las rutas de la carpeta de configuración y de resto de **ficheros de configuración**:
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L2-bis/Inkscape-09.png)
+
+La carpeta `inkscape` la puedes **borrar con seguridad**. Perderás la configuración actual, pero podrás arrancar Inkscape de nuevo con su **configuración por defecto**
+
+
+
 ## TODO
 
 * Tutorial sobre el uso de Inkscape
