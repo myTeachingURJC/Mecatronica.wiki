@@ -182,6 +182,7 @@ Se nos abre una **ventana nueva** de **Inkscape** y se carga el documento con el
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L2-bis/Inkscape-11.png)
 
+Usando la **rueda del ratón**, desplazamos el documento hacia **arriba y hacia abajo**. También podemos usar la **barra de desplazamiento lateral**
 
 ## TODO
 
