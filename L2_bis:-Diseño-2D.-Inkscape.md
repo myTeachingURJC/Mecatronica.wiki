@@ -118,7 +118,7 @@ También se puede ver **directamente desde el navegador**:
 
 # El programa Inkscape
 
-El [Inkscape](https://inkscape.org/) es un programa de **dibujo 2D**, para crear **gráficos vectoriales**, que utiliza el `SVG` como **formato nativo**. 
+El [Inkscape](https://inkscape.org/) es un programa de **dibujo 2D**, para crear **gráficos vectoriales**, que utiliza el `SVG` como **formato nativo**. Se usa sobre todo para **dibujos artísticos**. NO es una herramienta específica de **Dibujo técnico**, pero contiene herramientas que nos son útiles para tareas más técnicas
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L2-bis/Inkscape-01.png)
 
@@ -138,7 +138,23 @@ La **primera vez** que arrancas Inkscape te aparecerá una **ventana** como la s
 
 Por defecto se configura con la apariencia que tengas en tu sistema operativo. Yo tengo el tema **dark** por defecto, por lo que me aparece en oscuro. Dejamos las opciones que vienen por defecto, y pinchamos en **Guardar**
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L2-bis/Inkscape-04.png)  
+
+En la siguiente pantalla pinchamos en **Gracias**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L2-bis/Inkscape-05.png)  
+
+Por último desmarcamos la casilla que pone **Mostrar esto siempre**, para que nos vuelva a aparecer esta pantalla de Bienvenida, y pinchamos en **Documento nuevo**
+
+Ahora nos aparece la ventana principal, donde ya podemos dibujar. Fíjate en los iconos señalados en la parte superior
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L2-bis/Inkscape-06.png)
+
+Según cómo sea tu pantalla, te pueden aparecer en la parte de la derecha, en vertical o bien en la parte superior. A mí me gusta tenerlos en la parte superior. Si te **aparecen en la derecha**, ve a la opción `Ver` y **desmarca** la casilla que pone **Pantalla Ancha** 
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L2-bis/Inkscape-07.png)
+
+**¡¡Ya estamos listos para dibujar**
 
 ## TODO
 
