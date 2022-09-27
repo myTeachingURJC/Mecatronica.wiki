@@ -127,6 +127,18 @@ Es un programa **libre y multiplataforma**, por lo que pertenece al **patrimonio
 
 Pasemos unos minutos **cotilleando el código**, y viendo los **últimos commits**. ¿Por qué?. Porque podemos 😎️
 
+La **versión** que vamos a utilizar en el curso 2022-2023 es **Inkscape 1.2.1**
+
+## Arrancando el inkscape la primera vez
+
+La **primera vez** que arrancas Inkscape te aparecerá una **ventana** como la siguiente
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L2-bis/Inkscape-03.png)
+
+Por defecto se configura con la apariencia que tengas en tu sistema operativo. Yo tengo el tema **dark** por defecto, por lo que me aparece en oscuro. Dejamos las opciones que vienen por defecto, y pinchamos en **Guardar**
+
+(Dibujo)
+
 ## TODO
 
 * Tutorial sobre el uso de Inkscape
