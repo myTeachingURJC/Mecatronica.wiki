@@ -211,6 +211,7 @@ Al navegar por un dibujo solemos utilizar esos dos movimiento: **Zoom para acerc
   * Página
   * Dibujando líneas
   * Seleccionando y moviendo
+  * Viendo los nodos de una línea
   * Multilineas
   * **Figuras**: **Trazos** y **relleno**
   * Cambiando el color del trazo y del fondo
