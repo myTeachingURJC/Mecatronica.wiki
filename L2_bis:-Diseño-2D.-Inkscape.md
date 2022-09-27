@@ -115,7 +115,7 @@ También se puede ver **directamente desde el navegador**:
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L2-bis/svg-03.png)
 
-### El programa Inkscape
+# El programa Inkscape
 
 Nos permite trabajor con gráficos vectoriales, y guardarlo de forma nativa en ficheros .SVG
 
