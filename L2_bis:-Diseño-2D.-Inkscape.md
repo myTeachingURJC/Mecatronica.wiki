@@ -191,9 +191,19 @@ Usando la **rueda del ratón**, desplazamos el documento hacia **arriba y hacia 
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L2-bis/Inkscape-12.png)
 
-Si apretamos la tecla `Ctrl` y a la vez damos a la rueda del ratón hacemos un **zoom** hacia dentro o hacia afuera. Se hace hacia donde esté situado el puntero del ratón:
+Si apretamos la tecla `Ctrl` y a la vez damos a la **rueda del ratón** hacemos un **zoom** hacia **dentro** o hacia **afuera**. Se hace hacia donde esté situado el **puntero del ratón**:
 
-(Animación)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L2-bis/Inkscape-13.gif)
+
+Si mantenemos **pulsada la rueda** y **arrastramos el ratón**, nos movemos por el documento hacia la dirección del ratón
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L2-bis/Inkscape-14.gif)
+
+Al navegar por un dibujo solemos utilizar esos dos movimiento: **Zoom para acercarnos** y luego el **desplazamiento** para ver los objetos situados alrededor
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L2-bis/Inkscape-15.gif)
+
+
 
 ## TODO
 
