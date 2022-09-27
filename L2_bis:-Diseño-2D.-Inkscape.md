@@ -125,6 +125,8 @@ Es un programa **libre y multiplataforma**, por lo que pertenece al **patrimonio
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L2-bis/Inkscape-02.png)
 
+Pasemos unos minutos **cotilleando el código**, y viendo los **últimos commits**. ¿Por qué?. Porque podemos 😎️
+
 ## TODO
 
 * Tutorial sobre el uso de Inkscape
