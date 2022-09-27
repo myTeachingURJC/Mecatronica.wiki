@@ -85,11 +85,23 @@ En esta figura se muestra un **ejemplo** en el que se dibuja una circunferencia.
 
 ## El formato SVG: Scalable Vector Graphics
 
-#### TODO #### 
+El [formato SVG](https://es.wikipedia.org/wiki/Gr%C3%A1ficos_vectoriales_escalables) es un estándar internacional abierto, creado por el W3C, para la definición de **gráficos 2D vectoriales**
 
-Formato de gráficos vectoriales 2D, que está estandarizado por el W3C. Se ha integrado como parte de las tecnologías web. Los ficheros en formato SVG con ficheros de texto, definidos en **XML**
+La docuentación del estándar se encuentra en esta web: [SVG 2, del W3C](https://www.w3.org/TR/SVG/Overview.html)  
 
-https://www.w3.org/TR/SVG/paths.html#PathElement
+Los **ficheros SVG** son **archivos de texto** en **XML**. Esto permite modificarlos usando cualquier **editor de texto**. También generarlos desde nuestros programas
+
+Este es un **ejemplo** en el que se dibuja un círculo azul (Ejemplo tomado de [Esta página de wikipedia](https://es.wikipedia.org/wiki/Gr%C3%A1ficos_vectoriales_escalables))
+
+```svg
+<svg viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg" >
+    <title>Estructura basica del SVG</title>
+    <style>
+        .circle {fill: blue}
+    </style>
+    <circle class="circle" cx="5" cy="5" r="5" />
+</svg>
+```
 
 ### El programa Inkscape
 
