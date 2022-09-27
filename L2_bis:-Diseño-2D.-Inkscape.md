@@ -117,7 +117,11 @@ También se puede ver **directamente desde el navegador**:
 
 # El programa Inkscape
 
-Nos permite trabajor con gráficos vectoriales, y guardarlo de forma nativa en ficheros .SVG
+El [Inkscape](https://inkscape.org/) es un programa de **dibujo 2D**, para crear **gráficos vectoriales**, que utiliza el `SVG` como **formato nativo**. Es un programa **libre y multiplataforma**. Pertenece al **patrimonio tecnológico de la humanidad**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L2-bis/Inkscape-01.png)
+
+## TODO
 
 * Tutorial sobre el uso de Inkscape
   * Movimientos básicos: zoom, desplazamientos
