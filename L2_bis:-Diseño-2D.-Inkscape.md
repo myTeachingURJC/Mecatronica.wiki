@@ -191,6 +191,10 @@ Usando la **rueda del ratón**, desplazamos el documento hacia **arriba y hacia 
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L2-bis/Inkscape-12.png)
 
+Si apretamos la tecla `Ctrl` y a la vez damos a la rueda del ratón hacemos un **zoom** hacia dentro o hacia afuera. Se hace hacia donde esté situado el puntero del ratón:
+
+(Animación)
+
 ## TODO
 
 * Tutorial sobre el uso de Inkscape
