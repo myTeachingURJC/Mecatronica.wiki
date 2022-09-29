@@ -256,6 +256,20 @@ Muchas veces no hace falta ni siquiera pieza. Se puede utilizar **sólo la brida
 
 ##### Fijación por tuerca
 
+Las **tuercas** también se pueden utilizar como topes. Es el sistema más sencillo:
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S02/tope-tuerca.png)
+
+Sin embargo, presenta los siguientes **problemas**:
+
+* La tuerca no se puede apretar fuerte contra el eslabón, o de lo contrario el **rozamiento sería muy alto** y NO habría giro. Hay que dejar por tanto una **holgura**
+
+(Dibujo de la holgura, visto desde arriba)
+
+* Al no estar apretada, la tuerca se terminaría saliendo, debido a las **vibraciones** y el **movimeinto**
+
+###### TODO
+
 * Autoblocantes
 * Doble tuerca
 * Fijador de tuercas
