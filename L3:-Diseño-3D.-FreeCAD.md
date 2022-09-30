@@ -314,7 +314,7 @@ La Geometría constructiva es muy fácil de entender y de aplicar y nos permite 
 
 * [Taller Freecad en la Universidad de Huelva](https://github.com/Obijuan/mycourses/wiki/2017-04-21-Taller-Freecad-ETSI-OSL-UHU)  
 * [Lista de Libros de FreeCAD](https://wiki.freecadweb.org/Books)  
-* []()
+* [Libro: Freecad for Makers](https://hackspace.raspberrypi.com/books/freecad)  (Inglés)  
 * [Universidad Rey Juan Carlos de Madrid](https://www.urjc.es/)
 * [Escuela Técnica Superior de Ingeniería de Telecomunicaciones (URJC)](https://www.urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones/content/etsit-escuela-tecnica-superior-de-ingenieria-de-telecomunicacion)
 
