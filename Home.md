@@ -35,7 +35,7 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 ### (GT6) Grupo de trabajo 6
 * [Cristian Sánchez](https://github.com/csanrod)  
 * [Benjamín Pilo](https://github.com/benjapm) 
-* [Carlos Iglesias](https://github.com/ciglesias1995)  (**FALTA**:confirmar grupo) 
+* [Carlos Iglesias](https://github.com/ciglesias1995)  
 
 ### (GT7) Grupo de trabajo 7
 * [Angelo Barra](https://github.com/angelobarra)  
