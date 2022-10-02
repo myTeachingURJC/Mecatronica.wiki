@@ -11,7 +11,7 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 
 ### (GT1) Grupo de trabajo 1
 * [Luis Miguel López](https://github.com/chuismiguel)
-* CARMONA SANCHEZ, JUAN CAMILO (**FALTA**: Enviar usuario github)  
+* [Juan Camilo](https://github.com/camilo-0715)  
 
 ### (GT2) Grupo de trabajo 2
 * [Juan Fernández](https://github.com/JuanFernandezEva)   
