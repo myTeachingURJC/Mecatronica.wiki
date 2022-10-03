@@ -3,7 +3,7 @@
 # Sesión 2: Estructuras mecánicas
 
 * **Tiempo**: 2h 
-* **Fecha**: Lunes, 27 de Septiembre de 2021
+* **Fecha**: Lunes, 3 de Octubre de 2021
 * **Objetivos de la sesión**:
   * Implementación de articulaciomes lineales y de rotación, tanto activas como pasivas
   * Conocer la terminología y usos de los elementos necesarios: Ejes, topes, tornillos, pernos, tuercas, pasadores...
