@@ -435,12 +435,7 @@ TODO
 
 ## Tiempo de proyecto
 
-* En responsable de cada proyecto
-* El responsable tiene el repositorio oficial del proyecto: Mecatronica-proyecto
-* El resto del grupo enviarán pull-request/push directos a ese repo maestro
-* El proyecto debe tener una página principal (wiki)
-* Todos deben tener un repositorio personal: mecatronica-2021-2022
-* Bitácora en la wiki
+Aprovecha este tiempo para practicar y continuar con tu bitácora y avanzar en el proyecto
 
 ## TODO
 
