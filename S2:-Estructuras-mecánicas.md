@@ -280,7 +280,7 @@ Sin embargo, presenta los siguientes **problemas**:
 
 ### El problema de la fricción
 * Partes donde hay fricción
-  * Eje-eslabonñ
+  * Eje-eslabon
   * Eslabón-Eslabón
 * Reglas generales
   * Fricción entre metales es baja
