@@ -341,7 +341,6 @@ TODO
 
 * Tutorial sobre el uso de Inkscape
   * Dibujando líneas
-  * Seleccionando y moviendo
   * Viendo los nodos de una línea
   * Multilineas
   * **Figuras**: **Trazos** y **relleno**
