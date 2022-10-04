@@ -203,7 +203,11 @@ Al navegar por un dibujo solemos utilizar esos dos movimiento: **Zoom para acerc
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L2-bis/Inkscape-15.gif)
 
+# Tutorial de Inkscape
 
+Vamos a practicar con el Inkscape, aprendiendo las acciones básicas
+
+## Comenzamos: Crear un documento nuevo
 
 ## TODO
 
