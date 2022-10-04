@@ -279,7 +279,9 @@ En esta animación se muestra el proceso completo:
 
 ## Guardando el dibujo
 
-Vamos a guardar el dibijo para no perderlo. Pinchamos en el menú 
+Vamos a guardar el dibijo para no perderlo. Pinchamos en el menú **Archivo/Guardar**, o bien le damos al icono mostrado en el pantallazo, o pulsamos el **atajo Ctrl-S**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L2-bis/Tut-14-save.png)
 
 TODO
 
