@@ -226,6 +226,12 @@ La página por defecto es una **Din A4**. Para verlo o modificarlo pinchamos en 
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L2-bis/Tut-03-pagina.png)
 
+Con el icono que está a la derecha del tipo de página, cambiamos a modo **apaisado/vertical**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L2-bis/Tut-04-pagina.png)
+
+
+
 TODO
 
 ## TODO
