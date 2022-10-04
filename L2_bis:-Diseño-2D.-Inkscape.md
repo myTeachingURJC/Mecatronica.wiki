@@ -295,6 +295,16 @@ El fichero se ha guardado en **Formato SVG**. Ahora vemos su nombre en la **part
 
 ## Estableciendo el color del fondo de los rectángulos
 
+Con la herramienta de creación de rectángulos seleccionada (apartados anteriores) pinchamos en la parte inferior en el recuadro con el color que queramos. En este ejemplo pinchamos en el **Rojo**. El cursor tendrá forma de **cruz** con un rectángulo del color seleccionado
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L2-bis/Tut-17-rect-color.png)
+
+Las flejas que apuntan hacia arriba y hacia abajo en la parte derecha de los colores nos permiten obtener más colores para elegir
+
+Dibujamos **otro rectángulo**, debajo del anterior. Nos sale en **color rojo** (que es el que teníamos seleccionado)
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L2-bis/Tut-18-rect-color.png)
+
 TODO
 
 ## TODO
