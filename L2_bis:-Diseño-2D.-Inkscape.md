@@ -273,6 +273,10 @@ Una vez terminado, este rectángulo **queda seleccionado** y en **modo edición*
 
 ¡Ya tenemos Nuestro primer dibujo! 😎️
 
+En esta animación se muestra el proceso completo:
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L2-bis/Tut-13-rectangulo.gif)
+
 ## Guardando el dibujo
 
 
