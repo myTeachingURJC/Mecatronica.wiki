@@ -234,6 +234,10 @@ Pulsando en la fecha de la derecha nos aparece un menú para seleccionar el **ti
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L2-bis/Tut-05-pagina.png)  
 
+Vamos a seleccionar, por ejemplo, un tamaño **Din A5** (Cuartilla)
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L2-bis/Tut-06-pagina.png)
+
 TODO
 
 ## TODO
