@@ -22,6 +22,7 @@
   * [Ficheros de configuración](#ficheros-de-configuraci%C3%B3n)  
   * [Menú de ayuda y tutoriales](#men%C3%BA-de-ayuda-y-tutoriales)  
   * [Movimientos básicos](#movimientos-b%C3%A1sicos)  
+  * [Estableciendo el color del fondo de los rectángulos](#estableciendo-el-color-del-fondo-de-los-rect%C3%A1ngulos)  
 * [Tutorial de Inkscape](#tutorial-de-inkscape)  
   * [Comenzamos: Crear un documento nuevo](#comenzamos-crear-un-documento-nuevo)  
   * [Configurando la página](#configurando-la-p%C3%A1gina)  
