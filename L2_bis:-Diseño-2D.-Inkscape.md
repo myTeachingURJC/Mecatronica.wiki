@@ -262,6 +262,12 @@ Para crear un rectángulo pinchamos en el icono indicado en esta figura. El **cu
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L2-bis/Tut-10-rectangulo.png)
 
 Si es la primera vez, tendremos seleccionado el **color negro**
+
+Para dibujar el rectángulo nos situamos en la página en el lugar donde queremos color la **esquina superior izquierda del rectángulo**, apretamos el botón izquierdo del ratón y lo arrastramos hasta la posición de la **esquina inferior derecha del rectángulo**. Nos aparecerá un rectángulo negro (si es que era el color seleccionado)
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L2-bis/Tut-11-rectangulo.png)
+
+
 TODO
 
 ## TODO
