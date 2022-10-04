@@ -292,6 +292,8 @@ El fichero se ha guardado en **Formato SVG**. Ahora vemos su nombre en la **part
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L2-bis/Tut-16-save.png)
 
+## Estableciendo el color del fondo de los rectángulos
+
 TODO
 
 ## TODO
