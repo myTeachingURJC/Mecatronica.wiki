@@ -252,6 +252,9 @@ Así es como nos queda:
 
 Volvemos a cambiar al tamaño por defecto: **Din A4** para continuar con el tutorial
 
+## Usando formas: Rectángulo
+
+
 TODO
 
 ## TODO
@@ -331,6 +334,7 @@ En este reto te propongo que crees tu propio robot Peper, usando la técnica de 
 Esta es la imagen original para utilizar en el calcado:
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L02/pepper_500x.webp)
+
 
 
 ## Resumen de tareas a realizar
