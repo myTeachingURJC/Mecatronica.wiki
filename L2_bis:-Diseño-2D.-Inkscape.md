@@ -305,6 +305,16 @@ Dibujamos **otro rectángulo**, debajo del anterior. Nos sale en **color rojo** 
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L2-bis/Tut-18-rect-color.png)
 
+Vamos ahora a cambiar el color del rectángulo negro. Para ello pinchamos en la herramienta de **Selección**, y luego hacemos click sobre el rectángulo negro, que quedará **seleccionado**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L2-bis/Tut-19-rect-color.png)
+
+Sabemos que está seleccionado porque aparecen **flechas** en todo su perímetro. Ahora pinchamos en el nuevo color que queremos para el rectángulo, por ejemplo el **azul**. El rectángulo cambia al nuevo color
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L2-bis/Tut-20-rect-color.png)
+
+
+
 TODO
 
 ## TODO
