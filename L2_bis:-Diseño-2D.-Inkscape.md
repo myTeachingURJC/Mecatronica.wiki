@@ -27,6 +27,7 @@
   * [Usando formas: Rectángulo](#usando-formas-rect%C3%A1ngulo)  
   * [Guardando el dibujo](#guardando-el-dibujo)  
   * [Estableciendo el color del fondo de los rectángulos](#estableciendo-el-color-del-fondo-de-los-rect%C3%A1ngulos)  
+  * [Moviendo objetos](#moviendo-objetos)  
 * [Tutorial de Inkscape](#tutorial-de-inkscape)  
 * [¡A practicar!](#a-practicar) 
   * [Reto 1: Cabeza de un robot](#reto-1-cabeza-de-un-robot)  
