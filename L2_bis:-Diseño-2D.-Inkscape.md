@@ -273,6 +273,10 @@ Una vez terminado, este rectángulo **queda seleccionado** y en **modo edición*
 
 ¡Ya tenemos Nuestro primer dibujo! 😎️
 
+## Guardando el dibujo
+
+
+
 TODO
 
 ## TODO
