@@ -279,7 +279,7 @@ En esta animación se muestra el proceso completo:
 
 ## Guardando el dibujo
 
-
+Vamos a guardar el dibijo para no perderlo. Pinchamos en el menú 
 
 TODO
 
