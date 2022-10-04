@@ -313,7 +313,9 @@ Sabemos que está seleccionado porque aparecen **flechas** en todo su perímetro
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L2-bis/Tut-20-rect-color.png)
 
+Si pulsamos **ESC** la selección se elimina, y vemos cómo queda el dibujo:
 
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L2-bis/Tut-21-rect-color.png)
 
 TODO
 
