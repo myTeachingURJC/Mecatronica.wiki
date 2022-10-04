@@ -337,6 +337,10 @@ En esta **animación** lo vemos en acción:
 
 TODO
 
+### Reto 1: Dibujar un robot con rectángulos
+
+* Practicar con rectángulos: movimiento, escalado y cambio de color
+
 ## TODO
 
 * Tutorial sobre el uso de Inkscape
