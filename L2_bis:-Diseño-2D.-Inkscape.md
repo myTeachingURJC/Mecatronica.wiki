@@ -328,6 +328,12 @@ Ahora simplemente apretamos el botón izquierdo del ratón y lo arrastramos. El 
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L2-bis/Tut-23-move.png)
 
+En esta **animación** lo vemos en acción:
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L2-bis/Tut-24-move.gif)
+
+## Escalando objetos
+
 TODO
 
 ## TODO
