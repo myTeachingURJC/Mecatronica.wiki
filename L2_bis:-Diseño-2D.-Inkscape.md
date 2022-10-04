@@ -222,6 +222,10 @@ Se abre una ventana nueva donde podemos ver una zona blanca: Es la **página** d
 
 ## Configurando la página
 
+La página por defecto es una **Din A4**. Para verlo o modificarlo pinchamos en el icono de la parte inferior izquierda, y luego, en la parte superior podemos ver la **página actual**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L2-bis/Tut-03-pagina.png)
+
 TODO
 
 ## TODO
