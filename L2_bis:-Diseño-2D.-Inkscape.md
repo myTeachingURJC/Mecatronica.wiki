@@ -267,6 +267,11 @@ Para dibujar el rectángulo nos situamos en la página en el lugar donde queremo
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L2-bis/Tut-11-rectangulo.png)
 
+Una vez terminado, este rectángulo **queda seleccionado** y en **modo edición** por eso vemos dos cuadrados pequeños en las esquinas, y un círculo. Sirven para cambiar los parámetros del rectángulo (dimensiones y redonde de las esquinas). Pero ahora no lo vamos a hacer. Para salir del modo edición pulsamos la tecla **ESC**. Así es como nos queda:
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L2-bis/Tut-12-rectangulo.png)
+
+¡Ya tenemos Nuestro primer dibujo! 😎️
 
 TODO
 
