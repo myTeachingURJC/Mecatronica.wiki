@@ -320,6 +320,14 @@ Si pulsamos **ESC** la selección se elimina, y vemos cómo queda el dibujo:
 
 ## Moviendo objetos
 
+Los rectángulos creados (así como cualquier otro dibujo que hayamos hecho) se puede cambiar de posición muy fácilmente. Al pasar el cursor por encima de un objeto, su icono cambia y aparecen unas flechas (NO hace falta que esté previamente seleccionado)
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L2-bis/Tut-22-rect-color.png)
+
+Ahora simplemente apretamos el botón izquierdo del ratón y lo arrastramos. El rectángulo se moverá junto con el cursor. Lo colocamos en la nueva posición y dejamos de apretar el botón. El rectángulo se coloca en la nueva posición y aparece **seleccionado**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L2-bis/Tut-23-move.png)
+
 TODO
 
 ## TODO
