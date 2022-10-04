@@ -284,6 +284,10 @@ Vamos a guardar el dibijo para no perderlo. Pinchamos en el menú **Archivo/Guar
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L2-bis/Tut-14-save.png)
 
+Se nos abre una ventana nueva. En la parte superior escribimos el **Nombre del fichero**. Escribiremos: `Dibujo-01`. En la parte inferior derecha vemos el **formato por defecto**, que es **SVG**. Lo dejamos como está y pinchamos en el botón de **Guardar**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L2-bis/Tut-15-save.png)
+
 TODO
 
 ## TODO
