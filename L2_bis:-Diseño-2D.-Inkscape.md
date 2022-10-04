@@ -255,7 +255,13 @@ Volvemos a cambiar al tamaño por defecto: **Din A4** para continuar con el tuto
 
 ## Usando formas: Rectángulo
 
+Vamos a crear nuestra primera **forma**: Un objeto rectangular. Se denomina **forma** porque NO ES UN OBJETO SIMPLE, sino que es paramétrico. No está definido por su puntos, sino por sus **parámetros**
 
+Para crear un rectángulo pinchamos en el icono indicado en esta figura. El **cursor** cambiará de forma, y nos aparecerá **una cruz** y un mini-rectángulo de color negro. El fondo de este rectángulo nos indica el color actual de relleno del rectángulo. Esto depende del color que tengamos selecionado previamente
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L2-bis/Tut-10-rectangulo.png)
+
+Si es la primera vez, tendremos seleccionado el **color negro**
 TODO
 
 ## TODO
