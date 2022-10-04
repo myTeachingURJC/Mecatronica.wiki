@@ -250,6 +250,8 @@ Así es como nos queda:
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L2-bis/Tut-09-pagina.png)
 
+Volvemos a cambiar al tamaño por defecto: **Din A4** para continuar con el tutorial
+
 TODO
 
 ## TODO
