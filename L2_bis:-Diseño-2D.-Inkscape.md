@@ -230,7 +230,9 @@ Con el icono que está a la derecha del tipo de página, cambiamos a modo **apai
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L2-bis/Tut-04-pagina.png)
 
+Pulsando en la fecha de la derecha nos aparece un menú para seleccionar el **tipo de página**
 
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L2-bis/Tut-05-pagina.png)  
 
 TODO
 
