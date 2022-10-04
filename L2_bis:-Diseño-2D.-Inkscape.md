@@ -238,12 +238,23 @@ Vamos a seleccionar, por ejemplo, un tamaño **Din A5** (Cuartilla)
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L2-bis/Tut-06-pagina.png)
 
+La nueva hoja la vemos en la parte superior izquierda
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L2-bis/Tut-07-pagina.png)
+
+Para establecer un tamaño personalizado simplemente hacemos clic en el tipo de página y escribimos las nuevas dimensiones, usando las unidades que necesitemos (mm, cm...). Por ejemplo, vamos a establecer una **hoja de 10x20cm**:
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L2-bis/Tut-08-pagina.gif)
+
+Así es como nos queda:
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L2-bis/Tut-09-pagina.png)
+
 TODO
 
 ## TODO
 
 * Tutorial sobre el uso de Inkscape
-  * Página
   * Dibujando líneas
   * Seleccionando y moviendo
   * Viendo los nodos de una línea
