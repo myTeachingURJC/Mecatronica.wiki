@@ -105,6 +105,8 @@ Ahora pasamos a la pestaña de **Documento**
 
 Ahora **aplicamos los cambios**
 
+#### Mostrar
+
 Seleccionamos ahora el **Menú Mostrar** en la parte de la izquierda, y la pestaña de **Vista 3D**
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L03/configuracion-07.png)
