@@ -46,7 +46,7 @@
 
 ## Introducción
 
-Para hacer los diseños en 3D hay muchas técnicas. Empezaremos con la técnica más sencilla: la geometría constructiva, que nos permitirá aprender y hacer nuestros primeros objetos. Utilizaremos la herramienta **Freecad**, que es **libre** y **multiplataforma**, y que pertenece al **patrimonio tecnológico de la humanidad**
+Para hacer los diseños en 3D hay muchas técnicas. Empezaremos con la técnica más sencilla: la **geometría constructiva**, que nos permitirá aprender y hacer nuestros primeros objetos. Utilizaremos la herramienta **Freecad**, que es **libre** y **multiplataforma**, y que pertenece al **patrimonio tecnológico de la humanidad**
 
 ## Introducción a FreeCAD
 
