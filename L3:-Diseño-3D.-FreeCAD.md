@@ -51,7 +51,7 @@ Para hacer los diseños en 3D hay muchas técnicas. Empezaremos con la técnica 
 ## Introducción a FreeCAD
 
 * [FreeCAD](https://www.freecadweb.org) es un programa de diseño 3D **Libre** y multiplataforma
-* La versión que usaremos en este curso es la última estable: **0.19**
+* La versión que usaremos en este curso es la última estable: **0.20.1**
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L03/Intro-1-Freecad-info.png)
 
