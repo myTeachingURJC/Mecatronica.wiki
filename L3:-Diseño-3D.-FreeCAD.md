@@ -3,7 +3,7 @@
 # Sesión Laboratorio 3
 
 * **Tiempo**: 2h
-* **Fecha**: Martes, 5 de Oct de 2021
+* **Fecha**: Lunes, 10 de Oct de 2022
 * **Objetivos de la sesión**: 
   * Introducción al diseño 3D
   * Introducción al programa FreeCAD
