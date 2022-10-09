@@ -149,6 +149,10 @@ Las piezas se muestra en varios **estilos de dibujo**. Para ver la impresora mej
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L03/Intro-2-Prusa-i3-02.png)
 
+##### Estilo de la navegación
+
+
+
 #### Notas
 * Enseñar a cambiar el estilo de la navegación
 * Configurar para navegación Blender
