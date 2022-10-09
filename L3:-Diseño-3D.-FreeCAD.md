@@ -82,6 +82,8 @@ Se nos abre la **ventana de configuración**:
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L03/configuracion-03.png)  
 
+#### General
+
 Hacemos los cambios indicados en esta figura:
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L03/configuracion-04.png)
