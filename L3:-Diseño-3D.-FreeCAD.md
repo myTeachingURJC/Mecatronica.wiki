@@ -67,6 +67,10 @@ Puedes aprender sobre FreeCAD con estos **Videotutoriales**. Son un poco antiguo
 
 * **FreeCAD. Temporada II** ([Wiki](http://www.iearobotics.com/wiki/index.php?title=Tutorial_Freecad._Temporada_2)) ([Vídeos](https://www.youtube.com/playlist?list=PLmnz0JqIMEzUqEM-nxqhZoDaqszVXijOb))
 
+### Configuración de FreeCAD la primera vez
+
+TODO
+
 ### Navegación básica
 
 ¡Empezamos con FreeCAD! Vamos a navegar por algunos **proyectos ya hechos**, para familiarizarnos con la interfaz gráfica y la navegación en 3D
