@@ -123,6 +123,11 @@ Ahora configuramos los colores del banco de trabajo **Start**, para que sea un t
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L03/configuracion-09.png)
 
+#### Part
+
+También cambiamos las configuraciones del banco de trabajo **Part**. Para ello activamos este banco de trabajo y nos vamos a las preferencias (**Editar/Preferencias**)
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L03/configuracion-10.png)
 
 ### Navegación básica
 
