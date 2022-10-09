@@ -19,6 +19,7 @@
     * [General](#general)  
     * [Mostrar](#mostrar)  
     * [Start](#start)  
+    * [Part](#part)  
   * [Navegación básica](#navegaci%C3%B3n-b%C3%A1sica)  
     * [Ejemplo 1: Prusa i3](#ejemplo-1-prusa-i3)  
     * [Ejemplo 2: Cúpula geodésica (Domo)](#ejemplo-2-c%C3%BApula-geod%C3%A9sica-domo)  
