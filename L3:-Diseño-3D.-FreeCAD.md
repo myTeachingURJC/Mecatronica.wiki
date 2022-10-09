@@ -106,6 +106,9 @@ Seleccionamos ahora el **Menú Mostrar** en la parte de la izquierda, y la pesta
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L03/configuracion-07.png)
 
+En la pestaña **Navegación** activamos estas opciones
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L03/configuracion-08.png)
 
 TODO
 
