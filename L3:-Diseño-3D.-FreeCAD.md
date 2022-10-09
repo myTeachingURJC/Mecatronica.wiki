@@ -22,6 +22,7 @@
     * [Part](#part)  
   * [Navegación básica](#navegaci%C3%B3n-b%C3%A1sica)  
     * [Ejemplo 1: Prusa i3](#ejemplo-1-prusa-i3)  
+      * [Estilo de la navegación](#estilo-de-la-navegaci%C3%B3n)  
     * [Ejemplo 2: Cúpula geodésica (Domo)](#ejemplo-2-c%C3%BApula-geod%C3%A9sica-domo)  
     * [Ejemplo 3: Piezas de referencia](#ejemplo-3-piezas-de-referencia)  
 * [Geometría Constructiva](#geometr%C3%ADa-constructiva)  
