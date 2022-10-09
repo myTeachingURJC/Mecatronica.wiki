@@ -110,7 +110,10 @@ En la pestaña **Navegación** activamos estas opciones
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L03/configuracion-08.png)
 
-TODO
+Ahora configuramos los colores del banco de trabajo **Start**, para que sea un tema oscuro
+
+![https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L03/configuracion-09.png]
+
 
 ### Navegación básica
 
