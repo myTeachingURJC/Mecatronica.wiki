@@ -82,6 +82,17 @@ Se nos abre la **ventana de configuración**:
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L03/configuracion-03.png)  
 
+Hacemos los cambios indicados en esta figura:
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L03/configuracion-04.png)
+
+* **Selección del idioma**
+* **Selección del tema de la interfaz**. A mí personalmente me gustan los **temas oscuros**, por eso selecciono el tema **Behave-dark**
+
+Pinchamos en **Apply** y automáticamente se aplicarán los cambios. El tema pasará a oscuro:
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L03/configuracion-05.png)  
+
 TODO
 
 ### Navegación básica
