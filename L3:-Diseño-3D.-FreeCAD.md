@@ -70,6 +70,18 @@ Puedes aprender sobre FreeCAD con estos **Videotutoriales**. Son un poco antiguo
 
 ### Configuración de FreeCAD la primera vez
 
+La **primera vez** que ejecutamos FreeCAD, recién instalado, nos aparecerá una pantalla como esta
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L03/configuracion-01.png)
+
+Lo primero que hacemos es configurar FreeCAD. Nos vamos a **Edit/Preferences**:
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L03/configuracion-02.png)  
+
+Se nos abre la **ventana de configuración**:
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L03/configuracion-03.png)  
+
 TODO
 
 ### Navegación básica
