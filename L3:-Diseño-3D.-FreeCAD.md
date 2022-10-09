@@ -93,6 +93,18 @@ Pinchamos en **Apply** y automáticamente se aplicarán los cambios. El tema pas
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L03/configuracion-05.png)  
 
+Ahora pasamos a la pestaña de **Documento**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L03/configuracion-06.png)
+
+* Seleccionamos **Guardar miniatura en el archivo del proyecto al guardar el documento**. En algunos sistemas operativos, como Linux, las minuaturas aparecerán en el explorador de archivos
+* Escribirmos la autoraría y la licencia, por defecto. En mi caso pongo mi nombre **Obijuan** y mi licencia por defecto es la **Creative commons Attribution-Sharealike**
+
+Ahora **aplicamos los cambios**
+
+
+
+
 TODO
 
 ### Navegación básica
