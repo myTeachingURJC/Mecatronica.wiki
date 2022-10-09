@@ -79,6 +79,8 @@ La **primera vez** que ejecutamos FreeCAD, recién instalado, nos aparecerá una
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L03/configuracion-01.png)
 
+Los ficheros de configuración se encuentran en el directorio: **.config/FreeCAD** en el directorio home. Basta con **Borrar** esta carpeta para volver al **estado inicial**
+
 Lo primero que hacemos es configurar FreeCAD. Nos vamos a **Edit/Preferences**:
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L03/configuracion-02.png)  
