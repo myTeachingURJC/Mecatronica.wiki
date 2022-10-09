@@ -16,6 +16,7 @@
 * [Introducción a FreeCAD](#introducci%C3%B3n-a-freecad)  
   * [Tutoriales de FreeCAD](#tutoriales-freecad)  
   * [Configuración de FreeCAD la primera vez](#configuraci%C3%B3n-de-freecad-la-primera-vez)  
+    * [General](#general)  
   * [Navegación básica](#navegaci%C3%B3n-b%C3%A1sica)  
     * [Ejemplo 1: Prusa i3](#ejemplo-1-prusa-i3)  
     * [Ejemplo 2: Cúpula geodésica (Domo)](#ejemplo-2-c%C3%BApula-geod%C3%A9sica-domo)  
