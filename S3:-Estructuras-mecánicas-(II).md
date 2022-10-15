@@ -104,7 +104,7 @@ En esta figura se muestra la pinza sosteniendo una **monea de un euro**, a escal
 
 ### Modelo Alámbrico
 
-Vamos a **simplificar el diseño** para quedarnos sólo con los **puntos de interes**, y unirlos mediante líneas de longitud fija (barras muy finas). El dedo fija es un eslabón en forma de L. Usamos **dos barras** que forman un **ángulo recto** y cuya base está **anclada al eje x**. En el punto de articulación tenemos 3 barras de diferentes longitudes y con un ángulo fijo de unión entre ellas
+Vamos a **simplificar el diseño** para quedarnos sólo con los **puntos de interes**, y unirlos mediante líneas de longitud fija (barras muy finas). El dedo fijo es un eslabón en forma de L. Usamos **dos barras** que forman un **ángulo recto** y cuya base está **anclada al eje x**. En el punto de articulación tenemos 3 barras de diferentes longitudes y con un ángulo fijo de unión entre ellas
 
 Utilizamos las siguientes **restricciones**:
 
