@@ -294,7 +294,9 @@ Instala las siguientes colecciones. En próximas versiones de icestudio la insta
 * [iceFF](https://github.com/FPGAwars/iceFF/wiki): Biestables
 * [Jedi](https://github.com/FPGAwars/Collection-Jedi): Todo lo que necesita un buen Jedi del hardware 😎️
 
+Una vez re-arrancado Icestudio, verás todas las nuevas colecciones:
 
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L05/collection-12.png)
 
 ## Instala Icestudio en tu portátil
 
@@ -311,14 +313,13 @@ Las instrucciones de instalación está aquí:
 - [ ] Comprobar que pasa el test 1
 - [ ] Comprobar que pasa el test 2
 - [ ] Comprobar que pasa el test 3
-- [ ] Instala las colecciones iceK, iceWires y Jedi en Icestudio del Laboratorio
-- [ ] Instala Icestudio en tu portátil (programa + toolchains)
+- [ ] Instala las colecciones iceK, iceWires,  iceIO, iceGates, iceMux, iceCoders, iceFF y Jedi en Icestudio del Laboratorio
+- [ ] Instala Icestudio en tu portátil (programa + toolchains + colecciones)
 - [ ] Comprueba que el "hola mundo" funciona
-- [ ] Instala las colecciones iceK, iceWires y Jedi en tu portátil
 
 ## Conclusiones
 
-TODO
+¡Ya lo tenemos todo listo para **hacer circuitos digitales para nuestros robots**!
 
 # Autores
 
