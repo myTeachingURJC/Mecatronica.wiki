@@ -12,34 +12,41 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 ### (GT1) Grupo de trabajo 1
 * [Luis Miguel López](https://github.com/chuismiguel)
 * [Juan Camilo](https://github.com/camilo-0715)  
+* Placa Entregada
 
 ### (GT2) Grupo de trabajo 2
 * [Juan Fernández](https://github.com/JuanFernandezEva)   
 * [Rodrigo Rodas](https://github.com/Rodri4s) 
-* [Walter Humphrey](https://github.com/WalterHumphrey)    
+* [Walter Humphrey](https://github.com/WalterHumphrey)   
+* Placa Entregada 
 
 ### (GT3) Grupo de trabajo 3
 * [Unai Sanz](https://github.com/USanz)  
 * [Javier de la Canóniga](https://github.com/javi-dbgr)  
 * [Jorge Rando](https://github.com/jorgerando) 
+* Placa entregada
 
 ### (GT4) Grupo de trabajo 4
 * [Víctor de la torre](https://github.com/vdelatorre2019) 
 * [Rubén Montilla](https://github.com/RubiMonti) 
 * [Blanca Soria](https://github.com/Blancasr) 
+* Placa entregada
 
 ### (GT5) Grupo de trabajo 5
 * [Patricia Colmenar](https://github.com/patricia241) 
 * [Vidal Pérez](https://github.com/vidalperezbohoyo)  
+* Placa entregada
 
 ### (GT6) Grupo de trabajo 6
 * [Cristian Sánchez](https://github.com/csanrod)  
 * [Benjamín Pilo](https://github.com/benjapm) 
 * [Carlos Iglesias](https://github.com/ciglesias1995)  
+* Placa entrega
 
 ### (GT7) Grupo de trabajo 7
 * [Angelo Barra](https://github.com/angelobarra)  
 * [Bárbara](https://github.com/bb6698) (Delegada) 
+* Placa entregada
 
 ### (GT8) Grupo de trabajo 8
 
