@@ -221,9 +221,33 @@ Veremos cómo el **LED0** está encendido (Este circuito ha sustituido al anteri
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L05/icestudio-22.png)
 
-## Instalando colecciones de componentes
+## Colecciones de componentes y ejemplos
 
 En icestudio los componentes están agrupados en **Colecciones**, que son pequeñas bibliotecas que incluyen bloques y circuitos de ejemplo. Al instalar Icestudio viene una única colección instalada: la colección **por defecto**
+
+Vamos a instalar más colecciones. En la [wiki de Icestudio](https://github.com/FPGAwars/icestudio/wiki) están en el panel derecho los enlaces a las colecciones estándares:
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L05/collection-01.png)
+
+Algunas colecciones son ya **estables**. Significa que los bloques no van a cambiar su interfaz, y están documentados. Pero hay muchas más **colecciones en desarrollo**
+
+### Instalando la colección iceK
+
+Como ejemplo, vamos a instalar la **colección iceK**, que contiene **constantes**. Desde la wiki de Icestudio, pinchamos en [iceK](https://github.com/FPGAwars/iceK/wiki). Esto nos lleva a la **wiki de la colección iceK**, donde está su documentación (en Inglés):
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L05/collection-02.png)
+
+Pinchamos en el nombre (en la parte superior izquierda) para ir a la parte donde está el código. Aquí, pinchamos en el botón verde que pone **Code** y luego en **Download ZIP**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L05/collection-03.png)
+
+Se nos descargará el fichero **iceK-main.zip**, que contiene la última versión
+
+Ahora desde Icestudio nos vamos a **Herramientas/Colecciones/Añadir**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L05/collection-04.png)
+
+
 
 * Instalar la [colección iceK](https://github.com/FPGAwars/iceK). Contiene constantes
 * Instalar la [colección iceWires](https://github.com/FPGAwars/iceWires/wiki)
