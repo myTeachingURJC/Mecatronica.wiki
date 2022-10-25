@@ -248,7 +248,9 @@ Ahora desde Icestudio nos vamos a **Herramientas/Colecciones/Añadir**
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L05/collection-04.png)
 
+Seleccionamos el archivo **iceK-main.zip** y pinchamos en **Abrir**
 
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L05/collection-05.png)
 
 * Instalar la [colección iceK](https://github.com/FPGAwars/iceK). Contiene constantes
 * Instalar la [colección iceWires](https://github.com/FPGAwars/iceWires/wiki)
