@@ -127,11 +127,11 @@ En la siguiente pantalla elegimos la placa a usar por defecto. En nuestro caso e
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L05/icestudio-02.png)  
 
-Nos aparecerán las siguientes **notificaciones** en la parte de la derecha:
+Nos aparecerá la siguiente **notificación** en la parte de la derecha:
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L05/icestudio-03.png)
 
-La roja es un **error** que se produce porque **no está instalada la Toolchain** todavía. Al cabo de un rato desaparecerán todas las notificaciones menos la última. De momento **NO INSTALES LA TOOLCHAIN**
+Nos indica que NO tenemos instalada la Toolchain. De momento **NO INSTALES LA TOOLCHAIN**. Ignora este mensaje
 
 ### Test de comprobación 2
 
