@@ -24,7 +24,6 @@
   * [Arrancando Icestudio en el Laboratorio por primera vez](#arrancando-icestudio-en-el-laboratorio-por-primera-vez)
   * [Test de comprobación 2](#test-de-comprobaci%C3%B3n-2)  
   * [Instalando la toolchain](#instalando-la-toolchain)  
-  * [Instalando la toolchain desde Pendrive](#instalando-la-toolchain-desde-pendrive)  
   * [Test de comprobación 3](#test-de-comprobaci%C3%B3n-3)  
 * [Instalando colecciones de componentes](#instalando-colecciones-de-componentes)  
 * [Instala Icestudio en tu portátil](#instala-icestudio-en-tu-port%C3%A1til)  
@@ -191,21 +190,6 @@ Al cabo de un tiempo nos aparecerá una notificación indicando que ya se ha ins
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L05/icestudio-15.png)
 
 Los drivers en el laboratorio ya están instalado. Así que **ignoramos** esta notificación
-
-### Instalando la toolchain desde pendrive
-
-La toolchain se descarga de los **repositorios de github**. Para ello Icestudio se conecta a la **API pública** de Github de forma **anónima**. Esto tiene el inconveniente de que los accesos a esta API **están limitados** a un cierto número por IP. Aquí en el laboratorio se accede a github con la misma IP (como si fuese un único ordenador) por lo que tras ciertas instalaciones nos aparecerá un error
-
-Habrá que esperar una hora para volver a tener más accesos disponibles (Desde tu casa esto no te ocurrirá, pero desde el laboratorio sí). Para poder instalarlo más rápidamente en el laboratorio sin tener que esperar, instalaremos las toolchains desde un **Pen drive**  
-
-* **Conecta el Pendrive** y copia a tu directorio HOME el fichero `icestudio-toolchain.tgz`
-* **Abre un terminal** y ejecuta estos comandos **desde tu directorio HOME**, para descomprimir e instalar la toolchain
-```bash
-rm -r .icestudio
-tar vzxf icestudio-toolchain.tgz
-```
-
-**Arranca** ahora icestudio.  ¡¡Ya lo tienes listo para continuar!!
 
 ### Test de comprobación 3
 
