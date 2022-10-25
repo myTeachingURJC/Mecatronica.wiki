@@ -252,9 +252,47 @@ Seleccionamos el archivo **iceK-main.zip** y pinchamos en **Abrir**
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L05/collection-05.png)
 
-* Instalar la [colección iceK](https://github.com/FPGAwars/iceK). Contiene constantes
-* Instalar la [colección iceWires](https://github.com/FPGAwars/iceWires/wiki)
-* Instalar la [colección Jedi](https://github.com/FPGAwars/Collection-Jedi)
+Nos aparece una ventana donde podemos cambiar el nombre con el que aparecerá la colección. Pinchamos directamente en **OK**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L05/collection-06.png)
+
+¡Y ya está! Nos aparece una notificación indicando que ya está la colección instalada
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L05/collection-07.png)
+
+### Comprobando la colección iceK
+
+Una vez instalada, debido a un **bug en la versión de icestudio 0.10-rc1**, hay que **arrancar otra vez Icestudio**, o bien abrir **una ventana nueva** para poder ver los componentes de la colección recién instalada
+
+Una vez hecho esto, nos vamos al panel izquierdo y pinchamos en el icono del **Bloque de Lego**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L05/collection-08.png)
+
+Nos aparece un **panel movible**, que podemos situar en cualquier parte. Veremos que aparece la colección **iceK-main**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L05/collection-09.png)
+
+Ahora podemos pinchar en ella y acceder a **todos los componentes** de sus diferentes carpetas
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L05/collection-10.gif)
+
+En este ejemplo se han colocado los bloques de **1-bit** y una **constante de 4-bits**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L05/collection-11.png)
+
+### Instalando más colecciones
+
+Instala las siguientes colecciones. En próximas versiones de icestudio la instalación se podrá hacer automáticamente desde Icestudio, pero de momento hay que instalar **manualmente** cada una de las colecciones:
+
+* [iceWires](https://github.com/FPGAwars/iceWires/wiki): Cables y buses
+* [iceIO](https://github.com/FPGAwars/iceIO/wiki): Pines de entrada/salida
+* [iceGates](https://github.com/FPGAwars/iceGates/wiki): Puertas lógicas
+* [iceMux](https://github.com/FPGAwars/iceMux/wiki): Multiplexores y demultiplexores
+* [iceCoders](https://github.com/FPGAwars/iceCoders/wiki): Codificadores y decodificaciones binarios  
+* [iceFF](https://github.com/FPGAwars/iceFF/wiki): Biestables
+* [Jedi](https://github.com/FPGAwars/Collection-Jedi): Todo lo que necesita un buen Jedi del hardware 😎️
+
+
 
 ## Instala Icestudio en tu portátil
 
