@@ -111,11 +111,10 @@ Icestudio está formado por **dos partes**: por un lado está la **interfaz grá
 
 Icestudio **ya está instalado** en todos los [Laboratorios Linux de la ETSIT](https://labs.etsit.urjc.es/) de la URJC, pero sólo la parte gráfica. Las **Toolchain** se deben instalar **en una segunda fase**
 
-Para arrancar icestudio desde los PCs del laboratorio entra en tu **cuenta de Linux** abre un **terminal** y ejecuta estos comandos:
+Para **arrancar icestudio** desde los **PCs del laboratorio** entra en tu **cuenta de Linux**  y busca Icestudio desde el menú de Actividades. También puedes cargarlo desde el **terminal**, ejecutando este comando:
 
 ```
-cd /opt/icestudio/
-./icestudio 
+/opt/appimage/icestudio/IceStudio-0.10-rc1.AppImage
 ```
 
 Si es la **primera vez** que lo ejecutamos nos aparecerá esta pantalla:
