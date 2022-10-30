@@ -103,14 +103,9 @@ En esta figura se resume el **proceso de funcionamiento de Icestudio**:
 
 ### TODO
 
-* Creación del circuito de manera gráfica  (Fichero .ice)  
-* Fase 1: Convertir el circuito gráfico a Verilog. Esto es necesario para que se pueda procesar automáticamente
 * Fase 2: Síntesis: Generar el bitstream a partir del HDL  
 * Fase 3: Carga. Guardar el bitstream en la flash de la placa, para configurar la FPGA
 * Fas3 4: Configuración de la FPGA: El circuito emerge
-
-
-TODO
 
 # Cables y LEDs
 
