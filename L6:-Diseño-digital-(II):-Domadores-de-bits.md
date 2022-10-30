@@ -98,6 +98,9 @@ En esta figura se resume el **proceso de funcionamiento de Icestudio**:
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/icestudio-01.png)
 
+* **Creación del circuito fuente**: El usuario diseña el circuito en Icestudio. Es lo que llamamos el **Circuito fuente**. Se almacena en un fichero con extensión `.ice`. En esta figura el circuito se llama `Ejemplo.ice`
+* **Fase 1:** Conversión a Verilog: Cuando el usuario aprieta el botón de cargar el circuito en la FPGA comienza la primera fase. Icestudio analiza el circuito gráfico y lo re-escribe en **Lenguaje Verilog**. El **lenguaje Verilog** es un **lenguaje de descripción Hardware** (HDL). Icestudio genera el fichero `main.v` con el código en verilog
+
 ### TODO
 
 * Creación del circuito de manera gráfica  (Fichero .ice)  
