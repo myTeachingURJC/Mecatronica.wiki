@@ -88,9 +88,22 @@ Afortunadamente, en el 2015, la situación cambió, y gracias a la **Ingeniera A
 
 A partir de ahí, la comunidad empezó a **documentar** las FPGAs. El nuevo ecosistema creado, para diferenciarlo del anterior, lo llamamos ecosistema de **FPGAs libres**. Y las FPGAs que están totalmente documentadas, las denominamos como **FPGAs Libres**
 
-Actualmente, el proyecto de documentación y mantenimiento de las herramienta para FPGAs libres es [Symbiflow](https://symbiflow.github.io/)
+Actualmente, el proyecto de documentación y mantenimiento de las herramienta para FPGAs libres es [F4PGA](https://f4pga.org/) (Anteriormente conocido como proyecto Symbiflow)
 
 ## Icestudio
+
+[Icestudio](https://icestudio.io/) es la **herramienta libre y multiplataforma** que usaremos para crear nuestro circuitos digitales. Estos circuitos los crearemos de una **manera gráfica**
+
+En esta figura se resume el **proceso de funcionamiento de Icestudio**:
+
+### TODO
+
+* Creación del circuito de manera gráfica  (Fichero .ice)  
+* Fase 1: Convertir el circuito gráfico a Verilog. Esto es necesario para que se pueda procesar automáticamente
+* Fase 2: Síntesis: Generar el bitstream a partir del HDL  
+* Fase 3: Carga. Guardar el bitstream en la flash de la placa, para configurar la FPGA
+* Fas3 4: Configuración de la FPGA: El circuito emerge
+
 
 TODO
 
