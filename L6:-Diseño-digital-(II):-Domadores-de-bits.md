@@ -89,7 +89,17 @@ Actualmente, el proyecto de documentación y mantenimiento de las herramienta pa
 
 ## Cables y LEDs
 
+Comenzamos con la construcción de circuitos básicos para encender LEDs. Utilizaremos las constantes que se encuentran en la [colección iceK](https://github.com/FPGAwars/iceK/wiki)
+
 ### Reto 1: Encender un LED
+
+Vamos a construir el **circuito hola mundo** desde cero: Encender un LED
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/Reto-01-Ledon-01.png)
+
+Primero colocamos un **bit constante a 1**. Abrimos el panel lateral izquierda, seleccionamos la **colección iceK**, la **carpeta Bits** y el elemento **bit-1**. Lo colocamos en nuestro circuito
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/Reto-01-Ledon-02.png)
 
 * Bit constante
 * Pin de salida
