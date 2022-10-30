@@ -96,7 +96,7 @@ Actualmente, el proyecto de documentación y mantenimiento de las herramienta pa
 
 En esta figura se resume el **proceso de funcionamiento de Icestudio**:
 
-[![]()](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/icestudio-01.png)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/icestudio-01.png)
 
 ### TODO
 
