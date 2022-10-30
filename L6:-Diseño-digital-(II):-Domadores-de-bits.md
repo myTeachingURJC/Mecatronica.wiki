@@ -29,7 +29,7 @@
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
 
-## Introducción
+# Introducción
 
 Recordamos nuestro modelo de robot. Hay un elemento, **el procesador** que es el realiza todo el procesamiento de la información: a patir de la información de **entrada** recibida por los **sensores** se genera una nueva información de **salida** para los **actuadores**
 
@@ -47,7 +47,7 @@ Eso será lo que haremos: bajaremos hasta el **nivel de los bits** para tener in
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/intro-04.png)
 
-### FPGAs
+## FPGAs
 
 ¿Cómo vamos a hacer nuestros circuitos digitales? Utilizando **FPGAs**
 
@@ -73,7 +73,7 @@ El **flujo de trabajo** es el siguiente. Partimos de un **diseño fuente** de nu
 
 Una herramienta, conocida con el nombre de **sintetizador**, procesa el circuito y genera los **bits de configuración** necesarios para establecer las **conexiones** en la FPGA y obtener nuestro circuito original. Estos bits reciben el nombre de **Bitstream**. Son los que se envían a la FPGA para establecer su configuración
 
-### FPGAs libres
+## FPGAs libres
 
 Las FPGAs aparecieron en los años 80, sin embargo, la información sobre el **formato del bitstream** y la organización interna de los elementos en su interior **NO estaban disponibles**. Los fabricantes **no dan acceso** a esta información. Para usar las FPGAs **sólo lo puedes hacer con sus Herramientas**. No puedes crearte las tuyas propias por no tener acceso a esta información
 
@@ -89,7 +89,11 @@ A partir de ahí, la comunidad empezó a **documentar** las FPGAs. El nuevo ecos
 
 Actualmente, el proyecto de documentación y mantenimiento de las herramienta para FPGAs libres es [Symbiflow](https://symbiflow.github.io/)
 
-## Cables y LEDs
+## Icestudio
+
+TODO
+
+# Cables y LEDs
 
 Comenzamos con la construcción de circuitos básicos para encender LEDs. Utilizaremos las constantes que se encuentran en la [colección iceK](https://github.com/FPGAwars/iceK/wiki)
 
