@@ -94,7 +94,7 @@ Comenzamos con la construcción de circuitos básicos para encender LEDs. Utiliz
 
 ### Reto 1: Encender un LED
 
-Vamos a construir el **circuito hola mundo** desde cero: Encender un LED
+Vamos a construir el **circuito hola mundo** desde cero: Encender un LED. En el camino aprenderemos el **manejo básico de Icestudio**: colocación de componentes, movimiento, borrado, conexión mediante cables...
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/Reto-01-Ledon-01.png)
 
