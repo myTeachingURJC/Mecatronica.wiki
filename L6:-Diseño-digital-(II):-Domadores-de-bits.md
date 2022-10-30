@@ -3,16 +3,17 @@
 # Sesión Laboratorio 6
 
 * **Tiempo**: 2h
-* **Fecha**: Martes, 26 de Oct de 2021
+* **Fecha**: Lunes, 31 de Oct de 2022
 * **Objetivos de la sesión**: 
-  * TODO
+  * Un Primer contacto con sistemas digitales en FPGA
+  * Practicar con el diseño de circuitos sencillos en Icestudio
+  * Colección iceK: manejo de constantes
 
 ## Contenido 
 
 * [Introducción](#introducci%C3%B3n) 
   * [FPGAs](#fpgas)  
   * [FPGAs Libres](#fpgas-libres)  
-* [Colecciones de componentes](#colecciones-de-componentes)  
 * [Cables y LEDs](#cables-y-leds)  
 * [Entradas y pulsadores](#entradas-y-pulsadores)  
 * [Modificando un bit: NOT](#modificando-un-bit-not)  
@@ -85,30 +86,6 @@ Afortunadamente, en el 2015, la situación cambió, y gracias a la **Ingeniera A
 A partir de ahí, la comunidad empezó a **documentar** las FPGAs. El nuevo ecosistema creado, para diferenciarlo del anterior, lo llamamos ecosistema de **FPGAs libres**. Y las FPGAs que están totalmente documentadas, las denominamos como **FPGAs Libres**
 
 Actualmente, el proyecto de documentación y mantenimiento de las herramienta para FPGAs libres es [Symbiflow](https://symbiflow.github.io/)
-
-### Icestudio
-
-TODO
-
-## Colecciones de componentes
-
-* [iceK](https://github.com/FPGAwars/iceK): Constantes
-* [iceWires](https://github.com/FPGAwars/iceWires): Cables y buses  
-* [iceInputs](https://github.com/FPGAwars/iceInputs): Pulsadores y bits de entrada
-* [iceSignals](https://github.com/FPGAwars/iceSignals): Gestión de sales de 1 bit
-* [iceCounter](https://github.com/FPGAwars/iceCounter): Contadores
-* [iceMux](https://github.com/FPGAwars/iceMux): Multiplexores y demultiplexores  
-* [iceHearts](https://github.com/FPGAwars/iceHeart): Bombeo de bits (divisores)
-* [iceFF](https://github.com/FPGAwars/iceFF): Biestables (Flip-flops)
-* [iceArith](https://github.com/FPGAwars/iceArith): Operaciones aritméticas
-* [iceComp](https://github.com/FPGAwars/iceComp): Comparadores
-* [iceRok](https://github.com/FPGAwars/iceRok): Mediciones y visualización el PulseView
-* [iceMachines](https://github.com/FPGAwars/iceMachines): Máquinas
-* [iceRegs](https://github.com/FPGAwars/iceRegs): Registros
-* [iceSerial](https://github.com/FPGAwars/iceSerial): Comunicaciones serie
-* [iceGates](https://github.com/FPGAwars/iceGates): Puertas lógicas
-* [iceMem](https://github.com/FPGAwars/iceMem): Memorias
-* [iceMeassure](https://github.com/FPGAwars/iceMeasure): Mediciones  
 
 ## Cables y LEDs
 
