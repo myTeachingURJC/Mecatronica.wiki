@@ -14,6 +14,7 @@
 * [Introducción](#introducci%C3%B3n) 
   * [FPGAs](#fpgas)  
   * [FPGAs Libres](#fpgas-libres)  
+  * [Icestudio](#icestudio)  
 * [Cables y LEDs](#cables-y-leds)  
   * [Reto 1: Encender un LED](#reto-1-encender-un-led)  
     * [Colocación de componentes](#colocaci%C3%B3n-de-componentes)  
