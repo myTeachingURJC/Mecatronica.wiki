@@ -110,6 +110,23 @@ El siguiente paso es poner un **pin de salida**. Es el lugar por donde saldrá e
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/Reto-01-Ledon-04.png)  
 
+A cada pin de salida se le puede dar un **nombre opcional**. Escribimos, por ejemplo, `LED` y pinchamos en **OK**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/Reto-01-Ledon-05.png)
+
+Aparecerá el **bloque de salida**, con el nombre dado en la parte superior. Moviendo el ratón lo posicionamos y apretamos el botón izquierdo del ratón
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/Reto-01-Ledon-06.png)
+
+El **bloque de salida** colocado es **genérico**. Todavía no se ha asignado a ningún pin real de la FPGA. Para **asociarlo a un pin** pinchamos en el desplegable que pone `NULL`. Ahora seleccionamos el pin, por ejemplo `LED7`, que es el LED de mayor peso de la tarjeta Alhambra II. Es el LED que queremos encender
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/Reto-01-Ledon-07.png)
+
+Tendremos el **bloque de salida** ya configurado, asociado al `LED7`  
+En esta **animación** se muestra el proceso:
+
+
+
 * Pin de salida
 * Síntesis del circuito 
 * Cambiar pin de salida para ir hacia otro LED
