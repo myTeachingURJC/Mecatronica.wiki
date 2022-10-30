@@ -106,6 +106,10 @@ En esta **animación** se muestra el proceso:
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/Reto-01-Ledon-03.gif)
 
+El siguiente paso es poner un **pin de salida**. Es el lugar por donde saldrá el bit hacia el exterior. Esto lo hacemos pinchando en **Basic/Output**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/Reto-01-Ledon-04.png)  
+
 * Pin de salida
 * Síntesis del circuito 
 * Cambiar pin de salida para ir hacia otro LED
