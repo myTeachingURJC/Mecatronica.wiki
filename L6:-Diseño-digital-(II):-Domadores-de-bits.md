@@ -102,7 +102,10 @@ Primero colocamos un **bit constante a 1**. Abrimos el panel lateral izquierda, 
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/Reto-01-Ledon-02.png)
 
-* Bit constante
+En esta **animación** se muestra el proceso:
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/Reto-01-Ledon-03.gif)
+
 * Pin de salida
 * Síntesis del circuito 
 * Cambiar pin de salida para ir hacia otro LED
