@@ -123,6 +123,9 @@ El **bloque de salida** colocado es **genérico**. Todavía no se ha asignado a 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/Reto-01-Ledon-07.png)
 
 Tendremos el **bloque de salida** ya configurado, asociado al `LED7`  
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/Reto-01-Ledon-08.png)  
+
 En esta **animación** se muestra el proceso:
 
 
