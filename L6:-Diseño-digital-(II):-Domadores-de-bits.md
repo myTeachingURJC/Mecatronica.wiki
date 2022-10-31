@@ -14,7 +14,7 @@
 * [Introducción](#introducci%C3%B3n) 
   * [FPGAs](#fpgas)  
   * [FPGAs Libres](#fpgas-libres)  
-  * [Icestudio](#icestudio)  
+* [Icestudio](#icestudio)  
 * [Cables y LEDs](#cables-y-leds)  
   * [Reto 1: Encender un LED](#reto-1-encender-un-led)  
     * [Colocación de componentes](#colocaci%C3%B3n-de-componentes)  
@@ -90,9 +90,13 @@ A partir de ahí, la comunidad empezó a **documentar** las FPGAs. El nuevo ecos
 
 Actualmente, el proyecto de documentación y mantenimiento de las herramienta para FPGAs libres es [F4PGA](https://f4pga.org/) (Anteriormente conocido como proyecto Symbiflow)
 
-## Icestudio
+# Icestudio
 
 [Icestudio](https://icestudio.io/) es la **herramienta libre y multiplataforma** que usaremos para crear nuestro circuitos digitales. Estos circuitos los crearemos de una **manera gráfica**
+
+Antes de empezar a diseñar nuestros circuitos, y entender su funcionamiento a nivel hardware, vamos a aprender de forma intuitiva qué es lo que está ocurriendo a **nivel de Icestudio** para que nuestros **circuitos fuentes** se transformen en **circuitos reales**
+
+## Del circuito fuente al circuito real
 
 En esta figura se resume el **proceso de funcionamiento de Icestudio**:
 
