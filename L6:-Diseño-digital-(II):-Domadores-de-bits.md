@@ -119,6 +119,21 @@ La fase de síntesis la realizan las herramientas del proyecto **F4PGA** (que en
 
 Para entender mejor estas ideas a nivel práctico, vamos a continuar por donde lo habíamos dejado en la sesión anterior: Cargamos de nuevo el circuito `01. One LED` que simplemente enciende el LED0 de la placa
 
+En las colecciones instaladas, además de bloques hay **ejemplos**. Para utilizarlos primero hay que **seleccionar una colección**. En nuestro caso, como bajos a usar la **colección por defecto**, nos vamos al menú **Seleccionar/Colección** y pinchamos sobre la opción `Por defecto`
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/icestudio-02.png)  
+
+Siempre se nos mostrará un tick ✅️ en la derecha de la colección seleccionada actualmente
+
+Ahora nos vamos a **Archivo/Ejemplo**. Ahí nos aparecerán los ejemplos de la **colección seleccionada**. Seleccionamos el ejemplo `1.Básico`/`01.Un LED`
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/icestudio-03.png)  
+
+Se nos abre y lo vemos. Ya podemos empezar a trabajar con él (Recuerda darle a la opción de **CONVERTIR**, como vimos en la sesión anterior)  
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/icestudio-04.png)
+
+
 ### TODO
 
 # Cables y LEDs
