@@ -142,13 +142,25 @@ Pinchamos en **Archivo/Guardar como ** y le damos el nombre `Ejemplo.ice`. Lo gu
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/icestudio-05.png)
 
-El nombre del fichero del circuito actual (sin extensión) lo vemos en la parte inferior izquierda:
+El **nombre del fichero** del circuito actual (sin extensión) lo vemos en la parte inferior izquierda:
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/icestudio-06.png)
 
+## Viendo los recursos que ocupa el circuito en la FPGA
 
+TODO
 
-### TODO
+## Viendo el fichero fuente Ejemplo.ice
+
+ TODO
+
+## Viendo el fichero verilog generado
+
+TODO
+
+## Viendo el Bitstream
+
+TODO
 
 # Cables y LEDs
 
