@@ -99,18 +99,21 @@ Antes de empezar a diseñar nuestros circuitos, y entender su funcionamiento a n
 
 ## Del circuito fuente al circuito real
 
+A nivel de usuario, creamos nuestro circuito gráficamente, pinchamos en un botón y mágicamente este circuito se **materializa** en un **circuito real**, con existencia física
+
+Así es como diseñaremos: construimos circuitos y los probamos físicamente, sin necesidad de conocer los detalles de lo que ocurre por debajo. Sin embargo, como ingenierios, nos interesa tener algo de intuición de lo que está pasando
+
 En esta figura se resume el **proceso de funcionamiento de Icestudio**:
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/icestudio-01.png)
 
 * **Creación del circuito fuente**: El usuario diseña el circuito en Icestudio. Es lo que llamamos el **Circuito fuente**. Se almacena en un fichero con extensión `.ice`. En esta figura el circuito se llama `Ejemplo.ice`
 * **Fase 1: Conversión a Verilog**: Cuando el usuario aprieta el botón de cargar el circuito en la FPGA comienza la primera fase. Icestudio analiza el circuito gráfico y lo re-escribe en **Lenguaje Verilog**. El **lenguaje Verilog** es un **lenguaje de descripción Hardware** (HDL). Icestudio genera el fichero `main.v` con el código en verilog
+* **Fase 2: Síntesis**: El fichero en verilog se transforma en otro fichero que contiene los **bits de configuración** de las uniones dentro de la FPGA, para que nuestro circuito se materialice. Este fichero es binario, y se llama el **Bitstream**. La fase de síntesis la realizan las herramientas del proyecto **F4PGA** (que en Icestudio están disponibles al **instalar la toolchain**). Esta fase es la más crítica, y complicada, y el que existan herramientas libres que hagan esta síntesis es lo que ha provocado la aparición del ecosistema de las FPGAs libres (y que puedan existir herramientas como Icestudio)
+* **Fase 3: Carga en Flash**. En esta fase el bitstream se almacena en la memoria flash de la placa que estemos utilizando (en nuestro caso en la flash de la tarjeta Alhambra II)
+* **Fase 4: Configuración de la FPGA**. El último paso es que **se materialice** el circuito en la FPGA. Es decir, es el proceso mediante el cual se lee la memoria flash con el bitstream y se **establecen** las uniones entre los componentes internos, dando lugar a la **aparición de nuestro circuito**. Esto lo hace automáticamente la FPGA al recibir la alimentación 
 
 ### TODO
-
-* Fase 2: Síntesis: Generar el bitstream a partir del HDL  
-* Fase 3: Carga. Guardar el bitstream en la flash de la placa, para configurar la FPGA
-* Fas3 4: Configuración de la FPGA: El circuito emerge
 
 # Cables y LEDs
 
