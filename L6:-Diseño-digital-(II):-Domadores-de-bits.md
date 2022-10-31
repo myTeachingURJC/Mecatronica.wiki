@@ -114,6 +114,10 @@ La fase de síntesis la realizan las herramientas del proyecto **F4PGA** (que en
 * **Fase 3: Carga en Flash**. En esta fase el bitstream se almacena en la memoria flash de la placa que estemos utilizando (en nuestro caso en la flash de la tarjeta Alhambra II)
 * **Fase 4: Configuración de la FPGA**. El último paso es que **se materialice** el circuito en la FPGA. Es decir, es el proceso mediante el cual se lee la memoria flash con el bitstream y se **establecen** las uniones entre los componentes internos, dando lugar a la **aparición de nuestro circuito**. Esto lo hace automáticamente la FPGA al recibir la alimentación 
 
+## Abriendo el circuito de ejemplo 1 de la colección por defecto
+
+Para entender mejor estas ideas a nivel práctico, vamos a continuar por donde lo habíamos dejado en la sesión anterior: Cargamos de nuevo el circuito `01. One LED` que simplemente enciende el LED0 de la placa
+
 ### TODO
 
 # Cables y LEDs
