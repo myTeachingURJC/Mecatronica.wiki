@@ -17,6 +17,7 @@
 * [Icestudio](#icestudio)  
   * [Del circuito fuente al circuito real](#del-circuito-fuente-al-circuito-real)  
   * [Abriendo el circuito de ejemplo 1 de la colección por defecto](#abriendo-el-circuito-de-ejemplo-1-de-la-colecci%C3%B3n-por-defecto)  
+  * [Guardando el circuito en nuestro directorio](#guardando-el-circuito-en-nuestro-directorio)  
 * [Cables y LEDs](#cables-y-leds)  
   * [Reto 1: Encender un LED](#reto-1-encender-un-led)  
     * [Colocación de componentes](#colocaci%C3%B3n-de-componentes)  
