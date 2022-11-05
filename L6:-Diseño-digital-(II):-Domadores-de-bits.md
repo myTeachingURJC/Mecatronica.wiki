@@ -138,7 +138,7 @@ Se nos abre y lo vemos. Ya podemos empezar a trabajar con él (Recuerda darle a 
 
 Este circuito de ejemplo viene con Icestudio, y está almacenado en un **directorio del sistema** (que normalmente es de sólo lectura). Vamos a **guardarlo en un directorio en nuestro disco duro**. Así lo **podremos modificar** y podremos **ver los ficheros intermedios** generados
 
-Pinchamos en **Archivo/Guardar como ** y le damos el nombre `Ejemplo.ice`. Lo guardamos por ejemplo en nuestro directorio personal (Home)
+Pinchamos en **Archivo/Guardar como** y le damos el nombre `Ejemplo.ice`. Lo guardamos por ejemplo en nuestro directorio personal (Home)
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/icestudio-05.png)
 
