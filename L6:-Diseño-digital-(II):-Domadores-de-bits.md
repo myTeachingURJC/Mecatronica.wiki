@@ -342,6 +342,18 @@ Las fuentes completas se pueden ver aquí:
 
 ## Viendo el fichero verilog generado
 
+El fichero **Ejemplo.ice** con el ejemplo del LED lo hemos guardado en nuestro home (aunque podría estar en cualquier carpeta). En la misma carpeta donde está el fichero fuente aparece el directorio `ice-build`
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/icestudio-15.png)
+
+Dentro de esa carpeta aparece una con el nombre `Ejemplo` y en su interior están todos los ficheros generados en la **síntesis del circuito**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/icestudio-16.png)
+
+El fichero con el código verilog es `main.v`, que abrimos también con el VSCODE
+
+
+
 TODO
 
 ## Viendo el Bitstream
