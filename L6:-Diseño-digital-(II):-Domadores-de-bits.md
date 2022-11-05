@@ -198,7 +198,7 @@ En la caja de búsqueda ponemos JSON, y lo seleccionamos. Ahora ya vemos la sint
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/icestudio-14.png)  
 
-Las fuentes compeltas se pueden ver aquí:
+Las fuentes completas se pueden ver aquí:
 
 ```JSON
 {
@@ -338,8 +338,6 @@ Las fuentes compeltas se pueden ver aquí:
   }
 }
 ```
-
- TODO
 
 ## Viendo el fichero verilog generado
 
