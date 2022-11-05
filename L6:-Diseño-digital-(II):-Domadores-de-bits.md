@@ -149,7 +149,39 @@ El **nombre del fichero** del circuito actual (sin extensión) lo vemos en la pa
 
 ## Viendo los recursos que ocupa el circuito en la FPGA
 
-TODO
+Los circuito que hacemos consumen **recursos de la FPGA**. El tipo de recurso y la cantidad dependen de la FPGA usada. En el caso de la **Tarjeta Alhambra II**, la FPGA es una **Lattice ICE40Hx8K** que dispone de los siguientes recursos:
+
+* **LC**: Bloques lógicos: 7680
+* **RAM**: Bloques de memoria RAM de 4096 bits: 32
+* **IO**: Bloques de E/S: 256
+
+Para conocer los recursos consumidos hay que activar la opción **Ver/Recursos de la FPGA**:
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/icestudio-07.png)
+
+En la **parte inferior** es donde se verán **los recuros**, aunque hasta que no se haga la síntesis no aparecerán valores concretos:
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/icestudio-08.png)  
+
+Si ahora realizamos la síntesis (o la carga) ya sí podremos ver los recursos de este circuito:
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/icestudio-09.png)  
+
+En este ejemplo vemos que se usan **2 bloques lógicos**, **8 bloques de E/S** y **Ningún bloque de RAM**  
+
+Nos puede resultar curioso que se usen 8 bloques de E/S, cuando sólo se está usando **un pin de salida**. Esto es así porque por defecto **están activadas las reglas de la placa**. Estas reglas hacen que todos los pines de los LEDs no usados se conecten a 0 para que estén apagados. Como hay 8 LEDs, se usan 8 bloques IO
+
+Podemos **activar/desactivar** las reglas de la placa en la opción  **Editar/Preferencias/Reglas de la placa**. En nuestro caso están activas, y por eso aparece un tic ✅️ en la derecha:
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/icestudio-10.png)  
+
+Si desconectamos las reglas, sintetizamos, y vemos los recursos, aparece lo siguiente:
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/icestudio-11.png)
+
+Ahora vemos que efectivamente, el circuito consume sólo 1 bloque de entrada/salida.
+
+**¡No olvidar volver a conectar las reglas!**
 
 ## Viendo el fichero fuente Ejemplo.ice
 
