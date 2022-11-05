@@ -472,6 +472,8 @@ En esta **animación** se muestra el proceso:
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/Reto-01-Ledon-09.gif)
 
+#### Uniendo los componentes mediante un cable
+
 Para completar el circuito hay que **tirar un cable** para unir el bit constante `1` con el pin del LED7. Para ello acercamos el cursor a la salida del `Bit1`. La forma del cursor cambiará a una cruz. En ese momento dejamos apretado el **botón izquierdo** del ratón y arrastramos hasta la parte izquierda del bloque de salida. Soltamos el bóton. **¡Ya tenemos nuestro primer cable!**
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/Reto-01-Ledon-10.png)  
