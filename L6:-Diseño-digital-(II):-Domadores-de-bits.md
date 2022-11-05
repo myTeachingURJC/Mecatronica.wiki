@@ -21,6 +21,7 @@
   * [Viendo los recursos que ocupa el circuito en la FPGA](#viendo-los-recursos-que-ocupa-el-circuito-en-la-fpga)  
   * [Viendo el fichero fuente Ejemplo.ice](#viendo-el-fichero-fuente-ejemploice)  
   * [Viendo el fichero Verilog generado](#viendo-el-fichero-verilog-generado)  
+  * [Viendo el bitstream](#viendo-el-bitstream)  
 * [Cables y LEDs](#cables-y-leds)  
   * [Reto 1: Encender un LED](#reto-1-encender-un-led)  
     * [Colocación de componentes](#colocaci%C3%B3n-de-componentes)  
