@@ -414,7 +414,19 @@ endmodule
 
 ## Viendo el Bitstream
 
-TODO
+El fichero `hardware.bin` contiene el **Bitstream**: Los bits de configuración que establecen las unciones entre los elementos de la FPGA, y hacen que **se materialice*** nuestro circuito
+
+Este fichero está en **binario**, por lo que hay que abrirlo con un editar hexadecimal. Esto también lo podemos hacer desde el VSCODE, con la extensión `Hex Editor`:
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/icestudio-19.png)
+
+Abrimos el fichero `hardware.bin`. Nos indica que es binario y no lo abre por defecto. Pinchamos en `Open anyway` y buscamos y seleccionamos la opción `Hex Editor`
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/icestudio-20.png)  
+
+Ahora ya podemos ver el fichero binario:
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/icestudio-21.png)  
 
 # Cables y LEDs
 
