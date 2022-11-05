@@ -25,6 +25,7 @@
 * [Cables y LEDs](#cables-y-leds)  
   * [Reto 1: Encender un LED](#reto-1-encender-un-led)  
     * [Colocación de componentes](#colocaci%C3%B3n-de-componentes)  
+    * [Uniendo los componentes mediante un cable](#uniendo-los-componentes-mediante-un-cable)  
 * [Entradas y pulsadores](#entradas-y-pulsadores)  
 * [Modificando un bit: NOT](#modificando-un-bit-not)  
 * [Buses](#buses)  
