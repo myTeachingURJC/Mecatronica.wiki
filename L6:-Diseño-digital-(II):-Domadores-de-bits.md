@@ -486,7 +486,14 @@ En esta **animación** se muestra el proceso:
 
 #### Síntesis y carga del circuito
 
-* Síntesis del circuito 
+Ya tenemos nuestro primer circuito construido. Ahora lo **sintetizaremos** y **cargaremos** en la placa Alhambra-II. Este proceso se hace apretando el icono de `carga` situado en la parte inferior derecha:
+
+(dibujo)  
+(Animación)   
+(Placa con el LED)  
+
+
+### TODO 
 * Cambiar pin de salida para ir hacia otro LED
 * Cambiar pin de salida para ir hacia otra salida de la placa (D0, GP1...)
 
