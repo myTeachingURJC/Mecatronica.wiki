@@ -483,6 +483,8 @@ En esta **animación** se muestra el proceso:
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/Reto-01-Ledon-11.gif)  
 
+#### Síntesis y carga del circuito
+
 * Síntesis del circuito 
 * Cambiar pin de salida para ir hacia otro LED
 * Cambiar pin de salida para ir hacia otra salida de la placa (D0, GP1...)
