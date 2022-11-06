@@ -500,6 +500,9 @@ Al cabo de unos segundos, el **bitstream se habrá generado** y **cargado** en l
 
 **¡Hemos creado el circuito HOLA MUNDO desde cero!**. Y lo hemos cargado en la placa. Hemos diseñado desde 0 nuestro **primer circuito digital REAL**
 
+#### Navegación en Icestudio
+
+
 
 ### TODO 
 * Cambiar pin de salida para ir hacia otro LED
