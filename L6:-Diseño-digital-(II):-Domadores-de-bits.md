@@ -26,6 +26,7 @@
   * [Reto 1: Encender un LED](#reto-1-encender-un-led)  
     * [Colocación de componentes](#colocaci%C3%B3n-de-componentes)  
     * [Uniendo los componentes mediante un cable](#uniendo-los-componentes-mediante-un-cable)  
+    * [Panel de herramientas](#panel-de-herramientas)  
     * [Síntesis y Carga de circuitos en la placa](#s%C3%ADntesis-y-carga-del-circuito)  
     * [Añadiendo documentación](#a%C3%B1adiendo-documentaci%C3%B3n)  
     * [Navegación en Icestudio](#navegaci%C3%B3n-en-icestudio)  
