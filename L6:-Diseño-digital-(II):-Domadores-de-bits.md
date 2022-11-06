@@ -494,9 +494,11 @@ En esta **animación** se muestra el proceso de carga:
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/icestudio-23.gif)  
 
-Al cabo de unos segundos, el **bitstream se habrá generado** y **cargado** en la placa. Veremos cómo el LED7 está encendido (y el resto apagados por la acción de las reglas de la placa)  
+Al cabo de unos segundos, el **bitstream se habrá generado** y **cargado** en la placa. Veremos cómo **el LED7 está encendido** (y el resto apagados por la acción de las reglas de la placa)  
 
-(Placa con el LED)  
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/icestudio-24.png)
+
+**¡Hemos creado el circuito HOLA MUNDO desde cero!**. Y lo hemos cargado en la placa. Hemos diseñado desde 0 nuestro **primer circuito digital REAL**
 
 
 ### TODO 
