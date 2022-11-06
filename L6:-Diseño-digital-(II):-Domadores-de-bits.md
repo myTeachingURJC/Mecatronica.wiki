@@ -528,6 +528,14 @@ Si ahora situamos el cursor en el **marco** de la caja y hacemos **doble click**
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/icestudio-29.png)
 
+En esta **animación** se muestra el proceso completo
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/icestudio-30.gif)
+
+#### Editando documentación
+
+Para pasar del **modo renderizado** al **modo de edición** basta con hacer doble click
+
 TODO
 
 #### Navegación en Icestudio
