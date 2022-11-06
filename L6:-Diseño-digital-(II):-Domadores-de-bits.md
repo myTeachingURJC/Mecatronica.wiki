@@ -504,6 +504,12 @@ Al cabo de unos segundos, el **bitstream se habrá generado** y **cargado** en l
 
 #### Añadiendo documentación
 
+El circuito todavía no está completado. **¡¡Falta la documentación!!**. En este caso es un circuito muy sencillo, pero como regla genera, SIEMPRE añadiremos documentación para que otras personas puedan entender mejor nuestro circuito
+
+Para añadir documentación nos vamos al menú **Básico/Información** (O bien abrimos el **panel de herramientas**)
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/icestudio-25.png)
+
 TODO
 
 #### Navegación en Icestudio
