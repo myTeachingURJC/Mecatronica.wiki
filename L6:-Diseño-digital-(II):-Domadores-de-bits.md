@@ -576,7 +576,19 @@ Fíjate que los cables siguen uniendo los bloques al moverlos, y cambian su tray
 
 #### Seleccionando bloques
 
+Podemos seleccionar grupos de bloques, para actuar sobre ellos. Por ejemplo para mover varios bloques (dejando los otros en sus posiciones). Para selección pinchamos en un punto del fondo (donde no haya elementos) y lo arrastramos. Nos aparecerá un rectángulo azul que es el que delimita la zona con los componentes a seleccionar
 
+Por ejemplo, vamos a seleccionar el bloque de texto:
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/icestudio-37.png)
+
+Al soltar el botón izquierdo del ratón el texto quedará seleccionado
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/icestudio-38.png)
+
+En esta **animación** se muestra cómo se seleccionan dos bloques, y luego se mueven a la vez
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/icestudio-39.gif)
 
 
 ### 
