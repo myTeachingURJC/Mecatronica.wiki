@@ -490,6 +490,10 @@ En esta **animación** se muestra el proceso:
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/Reto-01-Ledon-11.gif)  
 
+#### Panel de herramientas
+
+TODO
+
 #### Síntesis y carga del circuito
 
 Ya tenemos nuestro primer circuito construido. Ahora lo **sintetizaremos** y **cargaremos** en la placa Alhambra-II. Este proceso se hace apretando el icono de `carga` situado en la parte inferior derecha:
