@@ -593,9 +593,15 @@ En esta **animación** se muestra cómo se seleccionan dos bloques, y luego se m
 
 #### Borrando bloques
 
+Para borrar un bloque o un grupo de bloque, primero los seleccionamos y luego apretamos la tecla **DELETE** o **SUPR**. En cualquier momento podemos recuperar el bloque borrado usando la tecla **Ctrl-Z** (Deshacer)
+
+Si lo que se borra es un bloque que tenía un cable, el propio cable también se elimina. En esta **animación** se muestra el borrado de varios elementos (y su recuparación posterior con Ctrl-Z)
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/icestudio-40.gif)
+
+#### Borrando cables
+
 ### TODO
-* Undo (Ctrl-z)
-* Borrando cables
 * Editando cables
 * Cambiar pin de salida para ir hacia otro LED
 * Cambiar pin de salida para ir hacia otra salida de la placa (D0, GP1...)
