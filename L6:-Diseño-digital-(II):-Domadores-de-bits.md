@@ -534,28 +534,42 @@ En esta **animación** se muestra el proceso completo
 
 #### Editando documentación
 
-Para pasar del **modo renderizado** al **modo de edición** basta con hacer doble click
+Para pasar del **modo renderizado** al **modo de edición** basta con hacer doble click en el texto. Una vez que acabamos la edición (o el cambio del tamaño de la caja) volvemos a hacer doble click sobre el marco 
 
-TODO
+Se muestra en esta **animación**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/icestudio-31.gif)
 
 #### Navegación en Icestudio
 
-Utilizamores nuesro primer cir
+Utilizamores nuesro primer circuito para aprender las maneras básicas de navegar. Pinchando con el **Botón derecho** del ratón y arrastrándolo **movemos nuestro punto de vista** (la cámara). NO estamos moviendo el circuito, nos estamos moviendo nosotros
 
+En esta **animación** se muestra
 
-* Zoom in/ Zoom-out
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/icestudio-32.gif)
+
+Con la rueda del ratón hacemos **zoom** hacia dentro o hacia fuera. Este zoom se centra en el cursor del ratón. Es decir, donde tengamos el puntero es hacia donde nos acercamos o nos alejamos
+
+En esta **animación** se hacen diferentes acercamientos y alejamientos:
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/icestudio-33.gif)
+
+Así es como nos ha quedado el circuito tras estos acercamientos y alejamientos:
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/icestudio-34.png)
+
+Para volver a la situación inicial, con el circuito centrado en la pantalla, y con el zoom en su estado original, pulsamos la tecla **Ctrl-1** (O bien al menú **Editar/Ajustar contenido**)
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/icestudio-35.png)
+
+### 
 * Desplazamiento
-* Selección de bloques
-* Centrado del circuito: ctr-1
-* Pantallazo: ctrl-P
-
-### TODO 
+* Selección de bloques 
 * Cambiar pin de salida para ir hacia otro LED
 * Cambiar pin de salida para ir hacia otra salida de la placa (D0, GP1...)
 
 #### Explorando el ejemplo
 
-* Añadir comentarios: Markdown
 * Entrar en el bloque Bit 1
 * código Verilog
 * Pin de salida del bloque (verde)
