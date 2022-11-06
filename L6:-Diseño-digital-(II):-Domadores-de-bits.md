@@ -501,7 +501,14 @@ Al cabo de unos segundos, el **bitstream se habrá generado** y **cargado** en l
 
 **¡Hemos creado el circuito HOLA MUNDO desde cero!**. Y lo hemos cargado en la placa. Hemos diseñado desde 0 nuestro **primer circuito digital REAL**
 
+#### Añadiendo documentación
+
+TODO
+
 #### Navegación en Icestudio
+
+Utilizamores nuesro primer cir
+
 
 * Zoom in/ Zoom-out
 * Desplazamiento
