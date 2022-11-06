@@ -590,9 +590,10 @@ En esta **animación** se muestra cómo se seleccionan dos bloques, y luego se m
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/icestudio-39.gif)
 
+#### Borrando bloques
 
 ### TODO
-* Borrando bloques
+* Undo (Ctrl-z)
 * Borrando cables
 * Editando cables
 * Cambiar pin de salida para ir hacia otro LED
