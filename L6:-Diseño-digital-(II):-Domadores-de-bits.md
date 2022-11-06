@@ -562,6 +562,16 @@ Para volver a la situación inicial, con el circuito centrado en la pantalla, y 
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/icestudio-35.png)
 
+#### Moviendo bloques
+
+En nuestro circuito hola mundo tenemos **dos tipos de elementos**: bloques y un cable Hay en total **3 bloques**: la constante 1, la salida y la caja de texto de documentación
+
+Los bloques se pueden arrastrar con el ratón, logrando su movimiento. Así los podemos recolocar
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/icestudio-36.gif)  
+
+
+
 ### 
 * Desplazamiento
 * Selección de bloques 
