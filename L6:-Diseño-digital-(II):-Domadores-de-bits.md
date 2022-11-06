@@ -502,7 +502,11 @@ Al cabo de unos segundos, el **bitstream se habrá generado** y **cargado** en l
 
 #### Navegación en Icestudio
 
-
+* Zoom in/ Zoom-out
+* Desplazamiento
+* Selección de bloques
+* Centrado del circuito: ctr-1
+* Pantallazo: ctrl-P
 
 ### TODO 
 * Cambiar pin de salida para ir hacia otro LED
@@ -515,13 +519,6 @@ Al cabo de unos segundos, el **bitstream se habrá generado** y **cargado** en l
 * código Verilog
 * Pin de salida del bloque (verde)
 * Edición del bloque
-
-#### Navegación en Icestudio
-* Zoom in/ Zoom-out
-* Desplazamiento
-* Selección de bloques
-* Centrado del circuito: ctr-1
-* Pantallazo: ctrl-P
 
 ### Reto 2: Encender dos LEDs
 * Copy & paste del reto 1
