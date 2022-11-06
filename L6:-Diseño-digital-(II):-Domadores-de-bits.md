@@ -492,7 +492,10 @@ Ya tenemos nuestro primer circuito construido. Ahora lo **sintetizaremos** y **c
 
 En esta **animación** se muestra el proceso de carga:
 
-(Animación)   
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/icestudio-23.gif)  
+
+Al cabo de unos segundos, el **bitstream se habrá generado** y **cargado** en la placa. Veremos cómo el LED7 está encendido (y el resto apagados por la acción de las reglas de la placa)  
+
 (Placa con el LED)  
 
 
