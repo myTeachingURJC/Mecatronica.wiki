@@ -32,6 +32,7 @@
     * [Moviendo bloques](#moviendo-bloques)  
     * [Seleccionando bloques](#seleccionando-bloques)  
     * [Borrando bloques](#borrando-bloques)  
+    * [Borrando cables](#borrando-cables)  
 * [Entradas y pulsadores](#entradas-y-pulsadores)  
 * [Modificando un bit: NOT](#modificando-un-bit-not)  
 * [Buses](#buses)  
