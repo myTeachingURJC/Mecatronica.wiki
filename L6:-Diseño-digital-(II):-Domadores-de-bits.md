@@ -27,6 +27,7 @@
     * [Colocación de componentes](#colocaci%C3%B3n-de-componentes)  
     * [Uniendo los componentes mediante un cable](#uniendo-los-componentes-mediante-un-cable)  
     * [Síntesis y Carga de circuitos en la placa](#s%C3%ADntesis-y-carga-del-circuito)  
+    * [Navegación en Icestudio](#navegaci%C3%B3n-en-icestudio)  
 * [Entradas y pulsadores](#entradas-y-pulsadores)  
 * [Modificando un bit: NOT](#modificando-un-bit-not)  
 * [Buses](#buses)  
