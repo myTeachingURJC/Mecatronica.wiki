@@ -571,11 +571,14 @@ Los bloques se pueden arrastrar con el ratón, logrando su movimiento. Así los 
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/icestudio-36.gif)  
 
+Fíjate que los cables siguen uniendo los bloques al moverlos, y cambian su trayectoria
+
+#### Seleccionando bloques
+
+
 
 
 ### 
-* Desplazamiento
-* Selección de bloques 
 * Cambiar pin de salida para ir hacia otro LED
 * Cambiar pin de salida para ir hacia otra salida de la placa (D0, GP1...)
 
