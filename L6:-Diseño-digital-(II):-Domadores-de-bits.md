@@ -30,6 +30,7 @@
     * [Añadiendo documentación](#a%C3%B1adiendo-documentaci%C3%B3n)  
     * [Navegación en Icestudio](#navegaci%C3%B3n-en-icestudio)  
     * [Moviendo bloques](#moviendo-bloques)  
+    * [Seleccionando bloques](#seleccionando-bloques)  
 * [Entradas y pulsadores](#entradas-y-pulsadores)  
 * [Modificando un bit: NOT](#modificando-un-bit-not)  
 * [Buses](#buses)  
