@@ -488,7 +488,10 @@ En esta **animación** se muestra el proceso:
 
 Ya tenemos nuestro primer circuito construido. Ahora lo **sintetizaremos** y **cargaremos** en la placa Alhambra-II. Este proceso se hace apretando el icono de `carga` situado en la parte inferior derecha:
 
-(dibujo)  
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/icestudio-22.png)  
+
+En esta **animación** se muestra el proceso de carga:
+
 (Animación)   
 (Placa con el LED)  
 
