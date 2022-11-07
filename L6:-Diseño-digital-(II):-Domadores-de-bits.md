@@ -603,11 +603,11 @@ Por ejemplo, vamos a seleccionar el bloque de texto:
 
 Al soltar el botón izquierdo del ratón el texto quedará seleccionado
 
-![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/Reto-01-Ledon-30.png)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/Reto-01-Ledon-31.png)
 
 En esta **animación** se muestra cómo se seleccionan dos bloques, y luego se mueven a la vez
 
-![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/Reto-01-Ledon-31.gif)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/Reto-01-Ledon-32.gif)
 
 #### Borrando bloques
 
@@ -615,7 +615,7 @@ Para borrar un bloque o un grupo de bloque, primero los seleccionamos y luego ap
 
 Si lo que se borra es un bloque que tenía un cable, el propio cable también se elimina. En esta **animación** se muestra el borrado de varios elementos (y su recuparación posterior con Ctrl-Z)
 
-![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/Reto-01-Ledon-32.gif)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/Reto-01-Ledon-33.gif)
 
 #### Borrando cables
 
