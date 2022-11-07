@@ -589,7 +589,7 @@ En nuestro circuito hola mundo tenemos **dos tipos de elementos**: bloques y un 
 
 Los bloques se pueden arrastrar con el ratón, logrando su movimiento. Así los podemos recolocar
 
-![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/icestudio-36.gif)  
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/Reto-01-Ledon-29.gif)  
 
 Fíjate que los cables siguen uniendo los bloques al moverlos, y cambian su trayectoria
 
@@ -599,15 +599,15 @@ Podemos seleccionar grupos de bloques, para actuar sobre ellos. Por ejemplo para
 
 Por ejemplo, vamos a seleccionar el bloque de texto:
 
-![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/icestudio-37.png)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/Reto-01-Ledon-30.png)  
 
 Al soltar el botón izquierdo del ratón el texto quedará seleccionado
 
-![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/icestudio-38.png)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/Reto-01-Ledon-30.png)
 
 En esta **animación** se muestra cómo se seleccionan dos bloques, y luego se mueven a la vez
 
-![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/icestudio-39.gif)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/Reto-01-Ledon-31.gif)
 
 #### Borrando bloques
 
