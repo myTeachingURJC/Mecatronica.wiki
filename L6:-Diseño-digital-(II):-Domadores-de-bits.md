@@ -623,12 +623,13 @@ Para borrar sólo los cables, hay que acercar el cursor al cable hasta que apare
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/Reto-01-Ledon-34.png)
 
-Al clicar sobre la `X` desaparece el cable, tal y como se meustra en esta **animación**:
+Al clicar sobre la `X` desaparece el cable, tal y como se muestra en esta **animación**:
 
-TODO
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/Reto-01-Ledon-35.gif)
+
+#### Editando cables
 
 ### TODO
-* Editando cables
 * Cambiar pin de salida para ir hacia otro LED
 * Cambiar pin de salida para ir hacia otra salida de la placa (D0, GP1...)
 
