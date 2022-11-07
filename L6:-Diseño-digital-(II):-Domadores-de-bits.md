@@ -529,29 +529,29 @@ El circuito todavía no está completado. **¡¡Falta la documentación!!**. En 
 
 Para añadir documentación nos vamos al menú **Básico/Información** (O bien abrimos el **panel de herramientas**)
 
-![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/icestudio-25.png)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/Reto-01-Ledon-18.png)
 
 Aparecerá una **caja negra** que podemos colocar en la posición que queramos. Hacemos click con el botón izquierdo del ratón para fijar el objeto
 
-![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/icestudio-26.png)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/Reto-01-Ledon-19.png)
 
 Arrastrando la izquina inferior derecha podemos cambiar el tamaño de esta caja. Vamos a hacerla un poco más ancha para que nos quepa más texto
 
-![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/icestudio-27.png)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/Reto-01-Ledon-20.png)
 
 Es una **caja de texto** donde podemos escribir la documentación, usando el **formato Markdown**. Esto nos permite resaltar encabezados, poner palabras en negrita, o incluso añadir imágenes
 
 Si pinchamos en la caja aparecerá un cursor parpadeante, que nos indica que podemos escribir. Es el momento de poner nuestra documentación en Markdown. Etamos en el **modo de edición**
 
-![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/icestudio-28.png)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/Reto-01-Ledon-21.png)
 
 Si ahora situamos el cursor en el **marco** de la caja y hacemos **doble click**, entramos en el **modo renderizado** donde se interpreta el markdown y se muestra el texto final
 
-![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/icestudio-29.png)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/Reto-01-Ledon-22.png)
 
 En esta **animación** se muestra el proceso completo
 
-![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/icestudio-30.gif)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/Reto-01-Ledon-23.gif)
 
 #### Editando documentación
 
