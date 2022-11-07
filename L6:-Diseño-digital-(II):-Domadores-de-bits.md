@@ -615,7 +615,7 @@ Para borrar un bloque o un grupo de bloque, primero los seleccionamos y luego ap
 
 Si lo que se borra es un bloque que tenía un cable, el propio cable también se elimina. En esta **animación** se muestra el borrado de varios elementos (y su recuparación posterior con Ctrl-Z)
 
-![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/icestudio-40.gif)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/Reto-01-Ledon-32.gif)
 
 #### Borrando cables
 
