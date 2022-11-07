@@ -619,6 +619,14 @@ Si lo que se borra es un bloque que tenía un cable, el propio cable también se
 
 #### Borrando cables
 
+Para borrar sólo los cables, hay que acercar el cursor al cable hasta que aparezca una `X` roja
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/Reto-01-Ledon-34.png)
+
+Al clicar sobre la `X` desaparece el cable, tal y como se meustra en esta **animación**:
+
+TODO
+
 ### TODO
 * Editando cables
 * Cambiar pin de salida para ir hacia otro LED
