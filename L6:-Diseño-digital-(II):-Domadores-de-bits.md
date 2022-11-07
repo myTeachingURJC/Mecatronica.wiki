@@ -493,21 +493,33 @@ En esta **animación** se muestra el proceso:
 
 #### Panel de herramientas
 
-TODO
+El menú **Basico** se usa mucho. Es el que contiene, entre otras cosas, los bloques de entrada y salida. Debido a que se usa mucho, también está accesible como **un panel de herramientas** que se puede situar en cualquier parte, similar al **panel de componentes**
+
+Se puede abrir a partir del menú **Editar/Herramientas**, o bien pulsando el **atajo** `Ctrl-T`:
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/Reto-01-Ledon-12.png)  
+
+Aparece el **panel de herramientas**, que podemos colocar en diferentes lugares
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/Reto-01-Ledon-13.png)  
+
+En esta **Animación** se muestra el proceso
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/Reto-01-Ledon-14.gif)
 
 #### Síntesis y carga del circuito
 
 Ya tenemos nuestro primer circuito construido. Ahora lo **sintetizaremos** y **cargaremos** en la placa Alhambra-II. Este proceso se hace apretando el icono de `carga` situado en la parte inferior derecha:
 
-![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/icestudio-22.png)  
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/Reto-01-Ledon-15.png)  
 
 En esta **animación** se muestra el proceso de carga:
 
-![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/icestudio-23.gif)  
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/Reto-01-Ledon-16.gif)  
 
 Al cabo de unos segundos, el **bitstream se habrá generado** y **cargado** en la placa. Veremos cómo **el LED7 está encendido** (y el resto apagados por la acción de las reglas de la placa)  
 
-![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/icestudio-24.png)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/Reto-01-Ledon-17.png)
 
 **¡Hemos creado el circuito HOLA MUNDO desde cero!**. Y lo hemos cargado en la placa. Hemos diseñado desde 0 nuestro **primer circuito digital REAL**
 
