@@ -559,7 +559,7 @@ Para pasar del **modo renderizado** al **modo de edición** basta con hacer dobl
 
 Se muestra en esta **animación**
 
-![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/icestudio-31.gif)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/Reto-01-Ledon-24.gif)
 
 #### Navegación en Icestudio
 
@@ -567,21 +567,21 @@ Utilizamores nuesro primer circuito para aprender las maneras básicas de navega
 
 En esta **animación** se muestra
 
-![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/icestudio-32.gif)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/Reto-01-Ledon-25.gif)
 
 Con la rueda del ratón hacemos **zoom** hacia dentro o hacia fuera. Este zoom se centra en el cursor del ratón. Es decir, donde tengamos el puntero es hacia donde nos acercamos o nos alejamos
 
 En esta **animación** se hacen diferentes acercamientos y alejamientos:
 
-![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/icestudio-33.gif)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/Reto-01-Ledon-26.gif)
 
 Así es como nos ha quedado el circuito tras estos acercamientos y alejamientos:
 
-![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/icestudio-34.png)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/Reto-01-Ledon-27.png)
 
 Para volver a la situación inicial, con el circuito centrado en la pantalla, y con el zoom en su estado original, pulsamos la tecla **Ctrl-1** (O bien al menú **Editar/Ajustar contenido**)
 
-![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/icestudio-35.png)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/Reto-01-Ledon-28.png)
 
 #### Moviendo bloques
 
