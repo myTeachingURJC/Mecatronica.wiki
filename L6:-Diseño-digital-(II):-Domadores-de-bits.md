@@ -630,9 +630,21 @@ Al clicar sobre la `X` desaparece el cable, tal y como se muestra en esta **anim
 
 #### Editando cables
 
-### TODO
-* Cambiar pin de salida para ir hacia otro LED
-* Cambiar pin de salida para ir hacia otra salida de la placa (D0, GP1...)
+Por defecto los cables se colocan automáticamente, con una trayectoria determinada. Sin embargo es posible editarlos para añadir nuevos puntos por donde queremos que pasen. Esto es muy útil para ordenarlos o mejorar la legibilidad del circuito
+
+Para añadir un nuevo punto basta con pinchar sobre una parte del cable y arrastrar el ratón. Aparecerá un círculo verde que se corresponde con el nuevo punto introducido
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/Reto-01-Ledon-36.png)
+
+Podemos añadir tantos puntos como queramos para definir la trayectoria del cable. Vamos a añadir otro punto, repitiendo el proceso anterior:
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/Reto-01-Ledon-37.png)
+
+Al apartar el cursor del cable, podemos ver cómo ha quedado:
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/Reto-01-Ledon-38.png)  
+
+Siempre que acerquemos el cursor al cable podremos ver los puntos añadidos, y por supuesto los podremos eliminar (pinchando en la `X` o bien moverlos a nuevas posiciones)
 
 #### Explorando el ejemplo
 
@@ -640,6 +652,8 @@ Al clicar sobre la `X` desaparece el cable, tal y como se muestra en esta **anim
 * código Verilog
 * Pin de salida del bloque (verde)
 * Edición del bloque
+* Cambiar pin de salida para ir hacia otro LED
+* Cambiar pin de salida para ir hacia otra salida de la placa (D0, GP1...)
 
 ### Reto 2: Encender dos LEDs
 * Copy & paste del reto 1
