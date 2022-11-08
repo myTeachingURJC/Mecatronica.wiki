@@ -35,6 +35,7 @@
     * [Borrando bloques](#borrando-bloques)  
     * [Borrando cables](#borrando-cables)  
     * [Editando cables](#editando-cables)  
+    * [Explorando el ejemplo](#explorando-el-ejemplo)  
 * [Entradas y pulsadores](#entradas-y-pulsadores)  
 * [Modificando un bit: NOT](#modificando-un-bit-not)  
 * [Buses](#buses)  
