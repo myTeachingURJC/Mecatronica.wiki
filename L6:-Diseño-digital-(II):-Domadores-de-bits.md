@@ -442,7 +442,7 @@ Ahora ya podemos ver el fichero binario:
 
 # Cables y LEDs
 
-Comenzamos con la construcción de circuitos básicos para encender LEDs. Utilizaremos las constantes que se encuentran en la [colección iceK](https://github.com/FPGAwars/iceK/wiki)
+Comenzamos con la **construcción de circuitos básicos** para encender **LEDs**. Utilizaremos las constantes que se encuentran en la [colección iceK](https://github.com/FPGAwars/iceK/wiki)
 
 ### Reto 1: Encender un LED
 
