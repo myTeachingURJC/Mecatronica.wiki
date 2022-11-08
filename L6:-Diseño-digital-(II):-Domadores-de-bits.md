@@ -647,14 +647,53 @@ Al apartar el cursor del cable, podemos ver cómo ha quedado:
 
 Siempre que acerquemos el cursor al cable podremos ver los puntos añadidos, y por supuesto los podremos eliminar (pinchando en la `X` o bien moverlos a nuevas posiciones)
 
+El proceso completo lo vemos en esta **animación**:
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/Reto-01-Ledon-39.gif)  
+
 #### Explorando el ejemplo
 
-* Entrar en el bloque Bit 1
-* código Verilog
-* Pin de salida del bloque (verde)
-* Edición del bloque
-* Cambiar pin de salida para ir hacia otro LED
-* Cambiar pin de salida para ir hacia otra salida de la placa (D0, GP1...)
+Partimos de nuestro ejemplo inicial. Si hacemos doble click sobre el bloque del Bit 1, entramos en su interior. Podemos ver cómo está implementado ese bloque
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/Reto-01-Ledon-40.png)
+
+En el caso del bloque `Bit 1`, como es un bloque básico, está implementado **directamente en Verilog**. En la parte superior izquierda vermos el nombre del bloque actual y su versión. En la parte inferior izquierda, vemos un mapa de situación, para saber en qué profundidad estamos. En este ejemplo el nivel superior es un documento **Sin título** (ya que todavía no lo hemos guardado). Nosotros estamos en un nivel inferior, dentro de **Bit 1**
+
+Para volver al nivel anterior pinchamos en la opción que pone **Volver**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/Reto-01-Ledon-41.png)
+
+En esta animación se muestra cómo entramos y salimos del Bloque **Bit-1**:
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/Reto-01-Ledon-42.gif)  
+
+
+Si ahora hacemos doble click en el **Bloque de salida**, nos aparece una ventana que nos permite cambiar/añadir un nombre. 
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/Reto-01-Ledon-43.png)
+
+Por ejemplo vamos a escribir `TEST`, y pulsamos el botón de OK
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/Reto-01-Ledon-44.png)
+
+El nombre de la salida se habrá actualizado:
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/Reto-01-Ledon-45.gif)
+
+Por último, podemos cambiar en cualquier momento el **pin asociado** al bloque de salida. Ahora mismos está asociado al LED7, pero se puede cambiar a cualquier otro. Por ejemplo lo pondremos en el **LED0**
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/Reto-01-Ledon-46.png)
+
+(Es posible escribir en la caja de búsqueda el texto del pin para ir más rápido)  
+
+Ahora el **bloque de salida** está asocado a un nuevo PIN (conectado al LED0)
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/Reto-01-Ledon-47.png)
+
+Si ahora lo cargamos en la placa, se encenderá sólo el LED0:
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/Reto-01-Ledon-48.png)
+
 
 ### Reto 2: Encender dos LEDs
 * Copy & paste del reto 1
