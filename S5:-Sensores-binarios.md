@@ -3,7 +3,7 @@
 # Sesión 5: Sensores binarios
 
 * **Tiempo**: 2h 
-* **Fecha**: Lunes, 15 de Noviembre de 2021
+* **Fecha**: Lunes, 8 de Noviembre de 2022
 * **Objetivos de la sesión**:
   * Entender todo lo que ocurre desde que se aprieta un pulsador hasta que se obtiene una señal estable
   * Utilizar los sensores de IR
