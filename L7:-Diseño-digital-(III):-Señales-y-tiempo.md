@@ -3,7 +3,7 @@
 # Sesión Laboratorio 7
 
 * **Tiempo**: 2h
-* **Fecha**: Lumes, 14 de Nov de 2022
+* **Fecha**: Lunes, 14 de Nov de 2022
 * **Objetivos de la sesión**: 
   * TODO
 
