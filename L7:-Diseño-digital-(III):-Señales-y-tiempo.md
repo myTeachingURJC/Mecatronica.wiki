@@ -5,7 +5,10 @@
 * **Tiempo**: 2h
 * **Fecha**: Lunes, 14 de Nov de 2022
 * **Objetivos de la sesión**: 
-  * TODO
+  * Aprender a diseñar e implementar generadores de frecuencia fija y variable en hardware
+  * Estudiar los contadores y sus tipos
+  * Revisar la terminología empleada con las señales periódicas
+  * Realizar los cálculos necesarios
 
 ## Contenido 
 
@@ -53,7 +56,9 @@
 
 ## Introducción
 
-TODO
+La **noción de tiempo** en los circuitos digitales nace a partir de una señal periódica fundamental: **el reloj del sistema**. Nuestras unidades de tiempo básicas son estos ciclos del relojs del sistema
+
+Utilizando **contadores**, que ya sabemos cómo implementar (un registro para guardar el estado más un circuito combinacional para calcular el estado siguiente), vamos a usarlos para **crear señales periódicas** de las frecuencias que necesitemos. Estudiaremos sus propiedades y cómo crear **generadores** de frecuencias fijas ó variables
 
 ## Reloj del sistema
 
