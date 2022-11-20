@@ -3,7 +3,7 @@
 # Sesión 6: Comunicaciones
 
 * **Tiempo**: 2h 
-* **Fecha**: Lunes, 22 de Noviembre de 2021
+* **Fecha**: Lunes, 20 de Noviembre de 2022
 * **Objetivos de la sesión**:
   * Conocer las formar de comunicación de datos entre circuitos
   * Aprender a comunicar el Arduino con la FPGA
