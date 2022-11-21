@@ -5,7 +5,7 @@
 * **Tiempo**: 2h 
 * **Fecha**: Lunes, 21 de Noviembre de 2022
 * **Objetivos de la sesión**:
-  * Conocer las formar de comunicación de datos entre circuitos
+  * Conocer las formas de comunicación de datos entre circuitos
   * Aprender a comunicar el Arduino con la FPGA
   * Comunicar la FPGA con el PC por puerto serie
 
