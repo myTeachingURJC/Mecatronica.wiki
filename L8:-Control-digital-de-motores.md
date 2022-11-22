@@ -67,7 +67,7 @@ W (ciclos) = P * T
 
 Así, por ejemplo, si queremos un **ciclo de trabajo del 50%**, a una **frecuencia de 50Hz** (240_000 ciclos), la anchura del pulso debe ser de W = 0.5 * 240_000 = 120_000 Ciclos
 
-### Ejemplo 1: Señal PWM de 50Hz y ciclo del 10%
+### Ejemplo 1: Señal PWM de 50Hz y ciclo de trabajo del 10%
 
 Para comprender el funcionamiento, y ver su implementación, vamos **encender LEDs** con distinta intensidad. Según la cantidad de potencia transmitida (el ciclo de trabajo), el LED se encenderá con mayor o menor intensidad
 
