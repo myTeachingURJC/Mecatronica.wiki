@@ -26,7 +26,7 @@ Nuestros circuitos son **digitales**. Las señales que generamos **sólo pueden 
 
 ## Señales PWM
 
-Las señales de PWM tiene dos parámetros: La **frecuencia** y la **anchura del pulso**. La anchura del pulso determina el valor medio de potencia que transmite la señal, y determina su **ciclo de trabajo**. La frecuencia hay que ajustarla en función del medio donde estamos transmitiendo la potencia
+Las **señales de PWM** tiene dos parámetros: La **frecuencia** y la **anchura del pulso**. La anchura del pulso determina el valor medio de potencia que transmite la señal, y determina su **ciclo de trabajo**. La frecuencia hay que ajustarla en función del medio donde estamos transmitiendo la potencia
 
 Por ejemplo, si queremos controlar la **intensidad de luz** emitida por un LED, la frecuencia debe ser igual o superior a 50Hz para no ver el parpadeo. En el caso de controlar la **potencia que se transmite a un motor** tiene que ser lo suficientemente alta como para que el motor no la pueda seguir, y que responda así a su **valor medio**. Suele ser una buena idea utilizar frecuencias NO audibles para evitar escuchar tonos indeseados 
 
