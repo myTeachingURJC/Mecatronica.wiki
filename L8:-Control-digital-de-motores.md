@@ -107,7 +107,11 @@ Los valores `W0` y `W1` los introducimos al **comparador**, usando un multiplexo
 
 * Servo a dos posiciones
 
-## Motores Paso a paso (PAP)
+## Control de Servos
+
+TODO
+
+### Ejemplo 4: Servo a dos posiciones
 
 TODO
 
