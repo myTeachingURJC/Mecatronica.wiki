@@ -35,8 +35,10 @@ Por ejemplo, si queremos controlar la **intensidad de luz** emitida por un LED, 
 
 La **estructura general** de un generador de señales PWM está compuesta por dos elementos:
 
-* **Contador del sistema Módulo M**: El parámetro M determina la frecuencia de la señal pwm
-* **Un comparador**: Genera la señal binaria de salida comparando el **valor de la anchura** que queremos para el pulso (en ciclos) con el valor actual del contador
+* **Contador del sistema Módulo M**: El parámetro M determina la frecuencia de la señal pwm. Es decir, el **periodo T**
+* **Un comparador**: Genera la señal binaria de salida comparando el **valor de la anchura** que queremos para el pulso (en ciclos) con el valor actual del contador. Es el parámetro W
+
+(Dibujo)
 
 ### Ejemplo 1: Señal PWM de 50Hz y ciclo del 10%
 
