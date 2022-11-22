@@ -68,7 +68,13 @@ Así, por ejemplo, si queremos un **ciclo de trabajo del 50%**, a una **frecuenc
 
 ### Ejemplo 1: Señal PWM de 50Hz y ciclo del 10%
 
-Se genera una señal PWM de 50Hz y ciclo de trabajo del 10%. La señal se envía al LED0 y se lleva también al analizador lógico para comprobar su funcionamiento
+Para comprender el funcionamiento, y ver su implementación, vamos **encender LEDs** con distinta intensidad. Según la cantidad de potencia transmitida (el ciclo de trabajo), el LED se encenderá con mayor o menor intensidad
+
+Como no queremos ver el **parpadeo del LED**, necesitamos usar una **frecuecia MAYOR O IGUAL a 50Hz**. Esto ya lo hemos calculado, mi parámetro **T** será de **240_000** ciclos
+
+Para encender el LED al 10%, necesitamos una anchura de pulso de `W = 0.1 * T = 24_000 Ciclos`
+
+Para comprobar que la señal generada es correcta, además de mostrarla por el **LED0**, la mediremos con el **analizador lógico**
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L08/pwm-01.png)
 
