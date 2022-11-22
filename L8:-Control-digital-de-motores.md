@@ -3,9 +3,12 @@
 # Sesión Laboratorio 8
 
 * **Tiempo**: 2h
-* **Fecha**: Martes, 9 de Nov de 2021
+* **Fecha**: Martes, 22 de Nov de 2022
 * **Objetivos de la sesión**: 
-  * TODO
+  * Aprender a generar señales PWM
+  * Controladr la intensidad de LEDs
+  * Mover Servos
+  * Mover un robot diferencial con dos servos de rotación continua
 
 ## Contenido 
 
@@ -18,7 +21,7 @@
 
 ## Introducción
 
-TODO
+Nuestros circuitos son **digitales**. Las señales que generamos **sólo pueden tener los valores 0 y 1**. Sin embargo, estas señales son suficientes para **controlar la potencia** que se envía a los actuadores del robot. Veremos experimentalmente cómo podemos cambiar la **luminosidad de los LEDs**, cómo **mover los motores a diferentes velocidades** y cómo usar la **técnica de PWM** para el **control de servos**, tanto servos angulares como de rotación continua
 
 ## Señales PWM
 
