@@ -6,7 +6,7 @@
 * **Fecha**: Martes, 22 de Nov de 2022
 * **Objetivos de la sesión**: 
   * Aprender a generar señales PWM
-  * Controladr la intensidad de LEDs
+  * Controlar la intensidad de LEDs
   * Mover Servos
   * Mover un robot diferencial con dos servos de rotación continua
 
