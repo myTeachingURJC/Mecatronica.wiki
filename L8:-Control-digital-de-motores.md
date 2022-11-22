@@ -38,7 +38,33 @@ La **estructura general** de un generador de señales PWM está compuesta por do
 * **Contador del sistema Módulo M**: El parámetro M determina la frecuencia de la señal pwm. Es decir, el **periodo T**
 * **Un comparador**: Genera la señal binaria de salida comparando el **valor de la anchura** que queremos para el pulso (en ciclos) con el valor actual del contador. Es el parámetro W
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L08/pwm-03.png)
+
+En los circuitos que vamos a realizar, utilizaremos como unidades los **ciclos del reloj del sistema**. Por ello siempre lo primero a realizar será **calcular T** y **W en ciclos**, a partir de sus unidades de Tiempo (o frecuencia)
+
+En todos los ejemplos vamos a utilizar una frecuencia de 50Hz (aunque podría ser cualquier otra). Para calcular el periodo en ciclos simplemente dividimos la frecuencia del sistema (12Mhz) entre la frecuencia objetivo:
+
+```
+T = 12Mhz / 50Hz = 12_000_000 Hz / 50 Hz = 240_000 Ciclos
+```
+
+El contador tiene que se capaz de contar, al menos, desde **0** hasta **239_000**. Por lo que necesitamos que tenga como mínimo 18 bits
+
+```
+N = Bits del contador = math.ceil(math.log2(239_000)) = 18 bits
+```
+
+Por supuesto podemos utilizar contadores de más de 18 bits
+
+El **Ciclo de trabajo** (P) nos indica la cantidad de potencia que se transmite. Se expresa en porcentaje. Un ciclo de trabajo del 10% significa que sólo se tranmite el 10% de la potencia
+
+La **anchura W** (en ciclos) la calculamos **multiplicando el ciclo de trabajo por el periodo**:
+
+```
+W (ciclos) = P * T
+```
+
+Así, por ejemplo, si queremos un **ciclo de trabajo del 50%**, a una **frecuencia de 50Hz** (240_000 ciclos), la anchura del pulso debe ser de W = 0.5 * 240_000 = 120_000 Ciclos
 
 ### Ejemplo 1: Señal PWM de 50Hz y ciclo del 10%
 
