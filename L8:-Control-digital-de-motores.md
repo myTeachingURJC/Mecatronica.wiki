@@ -15,7 +15,7 @@
 * [Introducción](#introducci%C3%B3n) 
 * [Señales PWM](#se%C3%B1ales-pwm)  
 * [Generador de señales PWM](#generador-de-se%C3%B1ales-pwm)  
-  * [Ejemplo 1: Señal PWM de 50Hz y ciclo del 10%](#ejemplo-1-se%C3%B1al-pwm-de-50hz-y-ciclo-del-10)  
+  * [Ejemplo 1: Señal PWM de 50Hz y ciclo de trabajo del 10%](#ejemplo-1-se%C3%B1al-pwm-de-50hz-y-ciclo-de-trabajo-del-10)  
 * TODO
 * [Conclusiones](#conclusiones)  
 * [Autores](#autores)
