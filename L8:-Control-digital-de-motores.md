@@ -83,6 +83,12 @@ Esto es lo que obtenemos en el **analizador lógico**
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L08/pwm-02.png)
 
+Si miramos la placa, vemos que el LED0 luce, pero no tanto como cuando lo conectamos directamente al bit constante 1
+
+**EXPERIMENTO**: Encender el LED1 con el bit constante 1, y comparar la luminosidad
+
+**¡Ya sabemos cómo controlador la pontencia!**. Así de fácil es 
+
 ### Ejemplo 2: LEDs dos intensidades
 
 ### Ejemplo 3: LEDs a 8 intensidades con tabla
