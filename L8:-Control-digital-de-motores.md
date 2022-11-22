@@ -89,16 +89,16 @@ Si miramos la placa, vemos que el LED0 luce, pero no tanto como cuando lo conect
 
 **¡Ya sabemos cómo controlador la pontencia!**. Así de fácil es 
 
-### Ejemplo 2: LEDs dos intensidades
+### Ejemplo 2: LED a dos intensidades
 
-VAmos a hacer ahora que el mismo LED0 luzca a dos intensidades diferentes, que se corresponden con los ciclos de trabajo del 10% y del 60%. Necesitamos calcular las anchuras `W0` y `W1` correspondientes a estos ciclos de trabajo
+Vamos a hacer ahora que el mismo LED0 luzca a dos intensidades diferentes, que se corresponden con los ciclos de trabajo del 10% y del 60%. Necesitamos calcular las anchuras `W0` y `W1` correspondientes a estos ciclos de trabajo
 
 * **W0** = Anchura para ciclo de trabajo del 10% = 0.1 * T = 24_000 ciclos
 * **W1** = Anchura para ciclo de trabajo del 60% = 0.6 * T = 144_000 ciclos
 
-Los valores W0 y W1 los introducimos al **comparador**, usando un multiplexor 2-1. Cuando el pulsador está apretado se envía W1, por lo que el LED luce más. Cuando se suelta, la potencia baja al 10% y el LED09 baja su intensidad
+Los valores `W0` y `W1` los introducimos al **comparador**, usando un multiplexor 2-1. Cuando el pulsador está apretado se envía W1, por lo que el LED luce más. Cuando se suelta, la potencia cae al 10% y el LED0 baja su intensidad
 
-
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L08/pwm-04.png)
 
 ### Ejemplo 3: LEDs a 8 intensidades con tabla
 
