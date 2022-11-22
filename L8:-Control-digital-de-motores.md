@@ -13,6 +13,7 @@
 ## Contenido 
 
 * [Introducción](#introducci%C3%B3n) 
+* [Señales PWM](#se%C3%B1ales-pwm)  
 * TODO
 * [Conclusiones](#conclusiones)  
 * [Autores](#autores)
