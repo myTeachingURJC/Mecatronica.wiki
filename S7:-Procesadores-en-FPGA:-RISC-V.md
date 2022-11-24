@@ -772,7 +772,7 @@ fe029ee3
 
 El flujo de trabajo que hemos usado es muy **básico y simple**, pero permite **entender muy bien** cómo funcionan las cosas a bajo nivel. Ahora mejoraremos ese flujo **automantizando** algunas tareas
 
-A la **memoria ROM **se le puede pasar como **parámetro** un **fichero de texto** con el código máquina, en vez de tener que hacer *copy & paste*. Utilizaremos como **plantilla** el siguiente circuito:
+A la **memoria ROM** se le puede pasar como **parámetro** un **fichero de texto** con el código máquina, en vez de tener que hacer *copy & paste*. Utilizaremos como **plantilla** el siguiente circuito:
 
 ([07-risc-v-soc-test-fichero.ice](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S07/Example/07-risc-v-soc-test-fichero.ice))  
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S07/rars-10.png)  
