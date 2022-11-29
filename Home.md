@@ -69,7 +69,7 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 
 | Lunes 5-Dic | Lunes 12-Dic | Martes 13-Dic | Lunes 19-Dic | Martes 20-Dic |
 |-------------|--------------|---------------|--------------|---------------|
-|             |              |               |              |               |
+|             |              |   GT3, GT4    | GT1,  GT5, GT7 |  GT2, GT6, GT8   |
 
 
 # Presentaciones
