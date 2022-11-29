@@ -58,8 +58,19 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 
 # Calendario de presentación de los proyectos
 
-* Las presentaciones se harán en **Diciembre**  
-* Fechas: Por asignar
+* Hay **5 días** para realizar las presentaciones de los proyectos  
+* Sólo habrá un máximo de **3 presentaciones por día**
+* Cada presentación tiene asignado un **tiempo máximo de 20 minutos**. Habrá 10 minutos adicionales para preguntas
+* El día de su presentación, deben estar **TODOS los miembros del grupo** al que le toque la presentación
+* Durante las presentaciones, debe haber **al menos un miembro** de los grupos que NO presentan ese día
+* La **documentación final del proyecto** se puede completar/finalizar hasta el día **12-Enero-2021** (hasta las 23:59h)
+
+## Calendario provisional
+
+| Lunes 5-Dic | Lunes 12-Dic | Martes 13-Dic | Lunes 19-Dic | Martes 20-Dic |
+|-------------|--------------|---------------|--------------|---------------|
+|             |              |               |              |               |
+
 
 # Presentaciones
 
