@@ -65,11 +65,11 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 * Durante las presentaciones, debe haber **al menos un miembro** de los grupos que NO presentan ese día
 * La **documentación final del proyecto** se puede completar/finalizar hasta el día **12-Enero-2021** (hasta las 23:59h)
 
-## Calendario provisional
+## Calendario definitivo
 
 | Lunes 5-Dic | Lunes 12-Dic | Martes 13-Dic | Lunes 19-Dic | Martes 20-Dic |
 |-------------|--------------|---------------|--------------|---------------|
-|             |              |   GT3, GT4    | GT1,  GT5, GT7 |  GT2, GT6, GT8   |
+|  Lab        | Lab          |   GT3, GT4    | GT1,  GT5, GT7 |  GT2, GT6, GT8   |
 
 
 # Presentaciones
