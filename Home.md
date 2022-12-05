@@ -96,8 +96,8 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
   * **Preparación:** 13:40
   * **Presentación**: 13:50-14:10
   * **Preguntas**: 14:10
-* **wiki del proyecto**: 
-* **Repositorio**: 
+* **wiki del proyecto**: https://github.com/RubiMonti/Mecatronica-Proyecto/wiki  
+* **Repositorio**: https://github.com/RubiMonti/Mecatronica-Proyecto  
 * Integrantes:
   * [Víctor de la torre](https://github.com/vdelatorre2019) 
   * [Rubén Montilla](https://github.com/RubiMonti) 
