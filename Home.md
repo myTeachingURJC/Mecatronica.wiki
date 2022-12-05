@@ -153,13 +153,12 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
   * **Preparación**: 13:10
   * **Presentación**: 13:10-13:30
   * **Preguntas/comentarios**: 13:30
-* Github del proyecto: 
-* Wiki del proyecto: 
+* Github del proyecto: [Gaaarra](https://github.com/WalterHumphrey/Mecatronica-Proyecto)  
+* Wiki del proyecto: [Gaaarra](https://github.com/WalterHumphrey/Mecatronica-Proyecto/wiki)  
 * Integrantes del grupo:
   * [Juan Fernández](https://github.com/JuanFernandezEva)   
   * [Rodrigo Rodas](https://github.com/Rodri4s) 
   * [Walter Humphrey](https://github.com/WalterHumphrey)   
-  
   
 (TODO: Foto) 
 
