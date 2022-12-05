@@ -74,6 +74,23 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 
 # Presentaciones
 
+## Presentaciones
+
+### Martes, 13-Dic-2022
+
+#### Grupo 3
+* **Hora**: 
+  * **Preparación**: 13:10
+  * **Presentación**: 13:20-13:40
+  * **Preguntas**: 13:50
+* Github del proyecto: [Roball](https://github.com/USanz/Mecatronica-Proyecto)
+* Wiki del proyecto: [Roball](https://github.com/USanz/Mecatronica-Proyecto/wiki)
+* Integrantes del grupo:
+  * [Unai Sanz](https://github.com/USanz)  
+  * [Javier de la Canóniga](https://github.com/javi-dbgr)  
+  * [Jorge Rando](https://github.com/jorgerando) 
+
+(TODO: Foto)  
 
 # Autor
 
