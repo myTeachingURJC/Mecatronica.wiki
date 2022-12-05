@@ -120,6 +120,17 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
   
 (TODO: Foto) 
 
+### Grupo 5
+* **Hora**: 
+  * **Preparación**: 9:40
+  * **Presentación**: 9:50-10:10
+  * **Preguntas/comentarios**: 10:10
+* Github del proyecto:
+* Wiki del proyecto: 
+* Integrantes del grupo:
+  * [Patricia Colmenar](https://github.com/patricia241) 
+  * [Vidal Pérez](https://github.com/vidalperezbohoyo)  
+
 # Autor
 
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
