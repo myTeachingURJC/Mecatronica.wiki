@@ -105,6 +105,21 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 
 (TODO: Foto)  
 
+## Lunes, 19-Dic-2022
+
+### Grupo 1
+* **Hora**: 
+  * **Preparación**: 9:10
+  * **Presentación**: 9:10-9:30
+  * **Preguntas/comentarios**: 9:30
+* Github del proyecto: 
+* Wiki del proyecto: 
+* Integrantes del grupo:
+  * [Luis Miguel López](https://github.com/chuismiguel)
+  * [Juan Camilo](https://github.com/camilo-0715
+  
+(TODO: Foto) 
+
 # Autor
 
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
