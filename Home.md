@@ -182,8 +182,8 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
   * **Preparación**: 14:20
   * **Presentación**: 14:30-14:50
   * **Preguntas/comentarios**: 14:50
-* Github del proyecto:
-* Wiki del proyecto:  
+* Github del proyecto: [Tractor](https://github.com/alcabmo/Mecatronica-Proyecto)  
+* Wiki del proyecto:  No creada
 * Integrantes del grupo:
   * [Alejandro Cabrera](https://github.com/alcabmo) 
   * [Guillermo Bernal](https://github.com/gbernalr)  
