@@ -81,8 +81,8 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 #### Grupo 3
 * **Hora**: 
   * **Preparación**: 13:10
-  * **Presentación**: 13:20-13:40
-  * **Preguntas**: 13:50
+  * **Presentación**: 13:10-13:30
+  * **Preguntas/comentarios**: 13:30
 * Github del proyecto: [Roball](https://github.com/USanz/Mecatronica-Proyecto)
 * Wiki del proyecto: [Roball](https://github.com/USanz/Mecatronica-Proyecto/wiki)
 * Integrantes del grupo:
@@ -91,6 +91,19 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
   * [Jorge Rando](https://github.com/jorgerando) 
 
 (TODO: Foto)  
+
+#### Grupo GT4 
+
+* **Hora**: 
+  * **Preparación:** 13:40
+  * **Presentación**: 13:50-14:10
+  * **Preguntas**: 14:10
+* **wiki del proyecto**: 
+* **Repositorio**: 
+* Integrantes:
+  * [Víctor de la torre](https://github.com/vdelatorre2019) 
+  * [Rubén Montilla](https://github.com/RubiMonti) 
+  * [Blanca Soria](https://github.com/Blancasr) 
 
 # Autor
 
