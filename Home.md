@@ -138,8 +138,8 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
   * **Preparación**: 10:20
   * **Presentación**: 10:30-10:50
   * **Preguntas/comentarios**: 10:50
-* Github del proyecto: 
-* Wiki del proyecto:  
+* Github del proyecto: [Robot básico](https://github.com/angelobarra/Mecatronica-Proyecto)  
+* Wiki del proyecto:  [Robot básico](https://github.com/angelobarra/Mecatronica-Proyecto/wiki)  
 * Integrantes del grupo:
   * [Angelo Barra](https://github.com/angelobarra)  
   * [Bárbara](https://github.com/bb6698) (Delegada) 
