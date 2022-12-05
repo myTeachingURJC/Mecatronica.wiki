@@ -162,34 +162,32 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
   
 (TODO: Foto) 
 
-### Grupo 6
+### Grupo 8
 * **Hora**: 
   * **Preparación**: 13:40
   * **Presentación**: 13:50-14:10
   * **Preguntas/comentarios**: 14:10
-* Github del proyecto: [Beerbot](https://github.com/csanrod/Mecatronica-Proyecto)  
-* Wiki del proyecto: [beerbot](https://github.com/csanrod/Mecatronica-Proyecto/wiki)  
-* Integrantes del grupo:
-  * [Cristian Sánchez](https://github.com/csanrod)  
-  * [Benjamín Pilo](https://github.com/benjapm) 
-  * [Carlos Iglesias](https://github.com/ciglesias1995)  
-  
-
-(TODO: Foto) 
-
-### Grupo 8
-* **Hora**: 
-  * **Preparación**: 14:20
-  * **Presentación**: 14:30-14:50
-  * **Preguntas/comentarios**: 14:50
 * Github del proyecto: [Tractor](https://github.com/alcabmo/Mecatronica-Proyecto)  
 * Wiki del proyecto:  No creada
 * Integrantes del grupo:
   * [Alejandro Cabrera](https://github.com/alcabmo) 
   * [Guillermo Bernal](https://github.com/gbernalr)  
   * [Jose Manuel Tostado](https://github.com/Josetost) 
- 
 
+(TODO: Foto) 
+
+### Grupo 6
+* **Hora**: 
+  * **Preparación**: 14:20
+  * **Presentación**: 14:30-14:50
+  * **Preguntas/comentarios**: 14:50
+* Github del proyecto: [Beerbot](https://github.com/csanrod/Mecatronica-Proyecto)  
+* Wiki del proyecto: [beerbot](https://github.com/csanrod/Mecatronica-Proyecto/wiki)  
+* Integrantes del grupo:
+  * [Cristian Sánchez](https://github.com/csanrod)  
+  * [Benjamín Pilo](https://github.com/benjapm) 
+  * [Carlos Iglesias](https://github.com/ciglesias1995)  
+ 
 (TODO: Foto) 
 
 # Autor
