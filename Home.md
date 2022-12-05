@@ -116,7 +116,7 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 * Wiki del proyecto: 
 * Integrantes del grupo:
   * [Luis Miguel López](https://github.com/chuismiguel)
-  * [Juan Camilo](https://github.com/camilo-0715
+  * [Juan Camilo](https://github.com/camilo-0715)
   
 (TODO: Foto) 
 
