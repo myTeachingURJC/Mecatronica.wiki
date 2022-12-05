@@ -146,6 +146,43 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 
 (TODO: Foto) 
 
+## Martes, 20-Dic-2022
+
+### Grupo 2
+* **Hora**: 
+  * **Preparación**: 13:10
+  * **Presentación**: 13:10-13:30
+  * **Preguntas/comentarios**: 13:30
+* Github del proyecto: 
+* Wiki del proyecto: 
+* Integrantes del grupo:
+  
+  
+(TODO: Foto) 
+
+### Grupo 6
+* **Hora**: 
+  * **Preparación**: 13:40
+  * **Presentación**: 13:50-14:10
+  * **Preguntas/comentarios**: 14:10
+* Github del proyecto: 
+* Wiki del proyecto: 
+* Integrantes del grupo:
+  
+
+(TODO: Foto) 
+
+### Grupo 8
+* **Hora**: 
+  * **Preparación**: 14:20
+  * **Presentación**: 14:30-14:50
+  * **Preguntas/comentarios**: 14:50
+* Github del proyecto:
+* Wiki del proyecto:  
+* Integrantes del grupo:
+ 
+
+(TODO: Foto) 
 
 # Autor
 
