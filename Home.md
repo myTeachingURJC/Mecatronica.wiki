@@ -185,6 +185,9 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 * Github del proyecto:
 * Wiki del proyecto:  
 * Integrantes del grupo:
+  * [Alejandro Cabrera](https://github.com/alcabmo) 
+  * [Guillermo Bernal](https://github.com/gbernalr)  
+  * [Jose Manuel Tostado](https://github.com/Josetost) 
  
 
 (TODO: Foto) 
