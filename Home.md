@@ -74,11 +74,9 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 
 # Presentaciones
 
-## Presentaciones
+## Martes, 13-Dic-2022
 
-### Martes, 13-Dic-2022
-
-#### Grupo 3
+### Grupo 3
 * **Hora**: 
   * **Preparación**: 13:10
   * **Presentación**: 13:10-13:30
@@ -92,7 +90,7 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 
 (TODO: Foto)  
 
-#### Grupo GT4 
+### Grupo GT4 
 
 * **Hora**: 
   * **Preparación:** 13:40
@@ -104,6 +102,8 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
   * [Víctor de la torre](https://github.com/vdelatorre2019) 
   * [Rubén Montilla](https://github.com/RubiMonti) 
   * [Blanca Soria](https://github.com/Blancasr) 
+
+(TODO: Foto)  
 
 # Autor
 
