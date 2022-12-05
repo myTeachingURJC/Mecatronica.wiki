@@ -125,8 +125,8 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
   * **Preparación**: 9:40
   * **Presentación**: 9:50-10:10
   * **Preguntas/comentarios**: 10:10
-* Github del proyecto:
-* Wiki del proyecto: 
+* Github del proyecto: [M4Y4](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto)  
+* Wiki del proyecto: [M4Y4](https://github.com/vidalperezbohoyo/Mecatronica-Proyecto/wiki)  
 * Integrantes del grupo:
   * [Patricia Colmenar](https://github.com/patricia241) 
   * [Vidal Pérez](https://github.com/vidalperezbohoyo)  
