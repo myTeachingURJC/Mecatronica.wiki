@@ -156,6 +156,9 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 * Github del proyecto: 
 * Wiki del proyecto: 
 * Integrantes del grupo:
+  * [Juan Fernández](https://github.com/JuanFernandezEva)   
+  * [Rodrigo Rodas](https://github.com/Rodri4s) 
+  * [Walter Humphrey](https://github.com/WalterHumphrey)   
   
   
 (TODO: Foto) 
