@@ -167,8 +167,8 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
   * **Preparación**: 13:40
   * **Presentación**: 13:50-14:10
   * **Preguntas/comentarios**: 14:10
-* Github del proyecto: 
-* Wiki del proyecto: 
+* Github del proyecto: [Beerbot](https://github.com/csanrod/Mecatronica-Proyecto)  
+* Wiki del proyecto: [beerbot](https://github.com/csanrod/Mecatronica-Proyecto/wiki)  
 * Integrantes del grupo:
   * [Cristian Sánchez](https://github.com/csanrod)  
   * [Benjamín Pilo](https://github.com/benjapm) 
