@@ -74,7 +74,7 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
 
 | Lunes 5-Dic | Lunes 12-Dic | Martes 13-Dic | Lunes 19-Dic | Martes 20-Dic |
 |-------------|--------------|---------------|--------------|---------------|
-|  Lab        | Lab          |   GT3, GT4    | GT1,  GT5, GT7 |  GT2, GT6, GT8   |
+|  Lab        | Lab          |   GT3, GT4, GT2    | GT1,  GT5, GT7 |  GT6, GT8   |
 
 
 # Presentaciones
