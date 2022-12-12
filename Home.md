@@ -143,8 +143,8 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
   * **Preparación**: 10:20
   * **Presentación**: 10:30-10:50
   * **Preguntas/comentarios**: 10:50
-* Github del proyecto: [Robot básico](https://github.com/angelobarra/Mecatronica-Proyecto)  
-* Wiki del proyecto:  [Robot básico](https://github.com/angelobarra/Mecatronica-Proyecto/wiki)  
+* Github del proyecto: [IL-Blu](https://github.com/angelobarra/Mecatronica-Proyecto)  
+* Wiki del proyecto:  [IL-Blu](https://github.com/angelobarra/Mecatronica-Proyecto/wiki)  
 * Integrantes del grupo:
   * [Angelo Barra](https://github.com/angelobarra)  
   * [Bárbara](https://github.com/bb6698) (Delegada) 
