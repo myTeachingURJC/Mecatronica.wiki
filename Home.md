@@ -64,6 +64,10 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 * El día de su presentación, deben estar **TODOS los miembros del grupo** al que le toque la presentación
 * Durante las presentaciones, debe haber **al menos un miembro** de los grupos que NO presentan ese día
 * La **documentación final del proyecto** se puede completar/finalizar hasta el día **12-Enero-2021** (hasta las 23:59h)
+ 
+## Horario de acceso al Laboratorio L3-104
+
+De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)  
 
 ## Calendario definitivo
 
