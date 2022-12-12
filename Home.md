@@ -110,6 +110,22 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
 
 (TODO: Foto)  
 
+### Grupo 2
+* **Hora**: 
+  * **Preparación**: 14:20
+  * **Presentación**: 14:20-14:40
+  * **Preguntas/comentarios**: 14:50
+* Github del proyecto: [Gaaarra](https://github.com/WalterHumphrey/Mecatronica-Proyecto)  
+* Wiki del proyecto: [Gaaarra](https://github.com/WalterHumphrey/Mecatronica-Proyecto/wiki)  
+* Integrantes del grupo:
+  * [Juan Fernández](https://github.com/JuanFernandezEva)   
+  * [Rodrigo Rodas](https://github.com/Rodri4s) 
+  * [Walter Humphrey](https://github.com/WalterHumphrey)   
+  
+(TODO: Foto) 
+
+
+
 ## Lunes, 19-Dic-2022
 
 ### Grupo 1
@@ -153,19 +169,6 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
 
 ## Martes, 20-Dic-2022
 
-### Grupo 2
-* **Hora**: 
-  * **Preparación**: 13:10
-  * **Presentación**: 13:10-13:30
-  * **Preguntas/comentarios**: 13:30
-* Github del proyecto: [Gaaarra](https://github.com/WalterHumphrey/Mecatronica-Proyecto)  
-* Wiki del proyecto: [Gaaarra](https://github.com/WalterHumphrey/Mecatronica-Proyecto/wiki)  
-* Integrantes del grupo:
-  * [Juan Fernández](https://github.com/JuanFernandezEva)   
-  * [Rodrigo Rodas](https://github.com/Rodri4s) 
-  * [Walter Humphrey](https://github.com/WalterHumphrey)   
-  
-(TODO: Foto) 
 
 ### Grupo 8
 * **Hora**: 
