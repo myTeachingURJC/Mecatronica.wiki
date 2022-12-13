@@ -101,7 +101,7 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
   * **Preparación:** 13:40
   * **Presentación**: 13:50-14:10
   * **Preguntas**: 14:10
-* **wiki del proyecto**: [Gusanillo](https://github.com/RubiMonti/Mecatronica-Proyecto/wiki)  
+* **wiki del proyecto**: [OrugoBot](https://github.com/Blancasr/Mecatronica-Proyecto/wiki/1.-ORUGOBOT)  
 * **Repositorio**: [Gusanillo](https://github.com/RubiMonti/Mecatronica-Proyecto)  
 * Integrantes:
   * [Víctor de la torre](https://github.com/vdelatorre2019) 
