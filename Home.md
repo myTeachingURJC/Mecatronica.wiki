@@ -93,7 +93,7 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
   * [Javier de la Canóniga](https://github.com/javi-dbgr)  
   * [Jorge Rando](https://github.com/jorgerando) 
 
-(TODO: Foto)  
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/Curso-2022-2023/GT3-Roball.jpg)
 
 ### Grupo GT4 
 
@@ -108,7 +108,7 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
   * [Rubén Montilla](https://github.com/RubiMonti) 
   * [Blanca Soria](https://github.com/Blancasr) 
 
-(TODO: Foto)  
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/Curso-2022-2023/GT4-Orugobot.jpg)
 
 ### Grupo 2
 * **Hora**: 
@@ -122,8 +122,7 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
   * [Rodrigo Rodas](https://github.com/Rodri4s) 
   * [Walter Humphrey](https://github.com/WalterHumphrey)   
   
-(TODO: Foto) 
-
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/Curso-2022-2023/GT2-Gaaarra.jpg)
 
 
 ## Lunes, 19-Dic-2022
