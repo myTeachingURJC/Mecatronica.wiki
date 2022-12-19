@@ -18,7 +18,7 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 * [Juan Fernández](https://github.com/JuanFernandezEva)   
 * [Rodrigo Rodas](https://github.com/Rodri4s) 
 * [Walter Humphrey](https://github.com/WalterHumphrey)   
-* Placa Entregada 
+* Placa FPGA Entregada. Placa FPGA Devuelta (13-Dic-2022)   
 
 ### (GT3) Grupo de trabajo 3
 * [Unai Sanz](https://github.com/USanz)  
