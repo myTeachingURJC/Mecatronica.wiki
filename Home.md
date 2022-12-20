@@ -30,7 +30,7 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 * [Víctor de la torre](https://github.com/vdelatorre2019) 
 * [Rubén Montilla](https://github.com/RubiMonti) 
 * [Blanca Soria](https://github.com/Blancasr) 
-* Placa entregada
+* Placa entregada. Placa FPGA Devuelta (20-Dic-2022)   
 
 ### (GT5) Grupo de trabajo 5
 * [Patricia Colmenar](https://github.com/patricia241) 
@@ -41,7 +41,7 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 * [Cristian Sánchez](https://github.com/csanrod)  
 * [Benjamín Pilo](https://github.com/benjapm) 
 * [Carlos Iglesias](https://github.com/ciglesias1995)  
-* Placa entrega
+* Placa entrega. Placa FPGA Devuelta (20-Dic-2022)   
 
 ### (GT7) Grupo de trabajo 7
 * [Angelo Barra](https://github.com/angelobarra)  
