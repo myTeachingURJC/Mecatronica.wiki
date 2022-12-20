@@ -138,7 +138,7 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
   * [Luis Miguel López](https://github.com/chuismiguel)  
   * [Juan Camilo](https://github.com/camilo-0715)  
   
-(TODO: Foto) 
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/Curso-2022-2023/GT1-Kombat-bot.jpg)
 
 ### Grupo 5
 * **Hora**: 
@@ -151,7 +151,7 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
   * [Patricia Colmenar](https://github.com/patricia241) 
   * [Vidal Pérez](https://github.com/vidalperezbohoyo)  
 
-(TODO: Foto) 
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/Curso-2022-2023/GT5-m4y4.jpg) 
 
 ### Grupo 7
 * **Hora**: 
@@ -164,7 +164,7 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
   * [Angelo Barra](https://github.com/angelobarra)  
   * [Bárbara](https://github.com/bb6698) (Delegada) 
 
-(TODO: Foto) 
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/Curso-2022-2023/GT7-IL-blue.jpg)
 
 ## Martes, 20-Dic-2022
 
