@@ -175,7 +175,6 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
   * **Presentación**: 13:50-14:10
   * **Preguntas/comentarios**: 14:10
 * Github del proyecto: [Tractor](https://github.com/alcabmo/Mecatronica-Proyecto)  
-* Wiki del proyecto:  No creada
 * Integrantes del grupo:
   * [Alejandro Cabrera](https://github.com/alcabmo) 
   * [Guillermo Bernal](https://github.com/gbernalr)  
