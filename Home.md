@@ -181,7 +181,7 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
   * [Guillermo Bernal](https://github.com/gbernalr)  
   * [Jose Manuel Tostado](https://github.com/Josetost) 
 
-(TODO: Foto) 
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/Curso-2022-2023/GT8-Tractor.jpg)
 
 ### Grupo 6
 * **Hora**: 
@@ -195,7 +195,7 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
   * [Benjamín Pilo](https://github.com/benjapm) 
   * [Carlos Iglesias](https://github.com/ciglesias1995)  
  
-(TODO: Foto) 
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/Curso-2022-2023/GT6-BeerBot.jpg)
 
 # Autor
 
