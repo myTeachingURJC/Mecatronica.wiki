@@ -24,7 +24,7 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 * [Unai Sanz](https://github.com/USanz)  
 * [Javier de la Canóniga](https://github.com/javi-dbgr)  
 * [Jorge Rando](https://github.com/jorgerando) 
-* Placa FPGA pestada (Préstamos ampliado a Jorge Rando)
+* Placa FPGA pestada (Préstamo ampliado a Jorge Rando)
 
 ### (GT4) Grupo de trabajo 4
 * [Víctor de la torre](https://github.com/vdelatorre2019) 
