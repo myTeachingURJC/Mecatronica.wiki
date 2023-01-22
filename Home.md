@@ -12,47 +12,48 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 ### (GT1) Grupo de trabajo 1
 * [Luis Miguel López](https://github.com/chuismiguel)
 * [Juan Camilo](https://github.com/camilo-0715)  
-* Placa Entregada
+* Placa FPGA prestada
 
 ### (GT2) Grupo de trabajo 2
 * [Juan Fernández](https://github.com/JuanFernandezEva)   
 * [Rodrigo Rodas](https://github.com/Rodri4s) 
 * [Walter Humphrey](https://github.com/WalterHumphrey)   
-* Placa FPGA Entregada. Placa FPGA Devuelta (13-Dic-2022)   
+* Placa FPGA prestada. Placa FPGA Devuelta (13-Dic-2022)   
 
 ### (GT3) Grupo de trabajo 3
 * [Unai Sanz](https://github.com/USanz)  
 * [Javier de la Canóniga](https://github.com/javi-dbgr)  
 * [Jorge Rando](https://github.com/jorgerando) 
-* Placa entregada
+* Placa FPGA pestada (Préstamos ampliado a Jorge Rando)
 
 ### (GT4) Grupo de trabajo 4
 * [Víctor de la torre](https://github.com/vdelatorre2019) 
 * [Rubén Montilla](https://github.com/RubiMonti) 
 * [Blanca Soria](https://github.com/Blancasr) 
-* Placa entregada. Placa FPGA Devuelta (20-Dic-2022)   
+* Placa FPGA prestada. Placa FPGA Devuelta (20-Dic-2022)   
 
 ### (GT5) Grupo de trabajo 5
 * [Patricia Colmenar](https://github.com/patricia241) 
 * [Vidal Pérez](https://github.com/vidalperezbohoyo)  
-* Placa entregada
+* Placa FPGA prestada
 
 ### (GT6) Grupo de trabajo 6
 * [Cristian Sánchez](https://github.com/csanrod)  
 * [Benjamín Pilo](https://github.com/benjapm) 
 * [Carlos Iglesias](https://github.com/ciglesias1995)  
-* Placa entrega. Placa FPGA Devuelta (20-Dic-2022)   
+* Placa prestada. Placa FPGA Devuelta (20-Dic-2022)   
 
 ### (GT7) Grupo de trabajo 7
 * [Angelo Barra](https://github.com/angelobarra)  
 * [Bárbara](https://github.com/bb6698) (Delegada) 
-* Placa entregada
+* Placa FPGA prestada
 
 ### (GT8) Grupo de trabajo 8
 
 * [Alejandro Cabrera](https://github.com/alcabmo) 
 * [Guillermo Bernal](https://github.com/gbernalr)  
 * [Jose Manuel Tostado](https://github.com/Josetost) 
+* Placa FPGA prestada
 
 **Total**: 21
 
