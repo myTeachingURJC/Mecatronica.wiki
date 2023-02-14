@@ -46,7 +46,7 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 ### (GT7) Grupo de trabajo 7
 * [Angelo Barra](https://github.com/angelobarra)  
 * [Bárbara](https://github.com/bb6698) (Delegada) 
-* Placa FPGA prestada
+* Placa FPGA prestada. Placa FPGA devuelta
 
 ### (GT8) Grupo de trabajo 8
 
