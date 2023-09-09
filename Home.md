@@ -59,7 +59,7 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
 * Cada presentación tiene asignado un **tiempo máximo de 20 minutos**. Habrá 10 minutos adicionales para preguntas
 * El día de su presentación, deben estar **TODOS los miembros del grupo** al que le toque la presentación
 * Durante las presentaciones, debe haber **al menos un miembro** de los grupos que NO presentan ese día
-* La **documentación final del proyecto** se puede completar/finalizar hasta el día **16-Enero-2021** (hasta las 23:59h)
+* La **documentación final del proyecto** se puede completar/finalizar hasta el día **16-Enero-2024** (hasta las 23:59h)
 
 # Autor
 
