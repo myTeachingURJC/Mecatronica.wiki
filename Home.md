@@ -29,26 +29,12 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 * VEGA PÉREZ, GONZALO
 * WIESENBERG BUSTILLO, MARINA
 
-
-### (GT1) Grupo de trabajo 1
-
-### (GT2) Grupo de trabajo 2
-
-### (GT3) Grupo de trabajo 3
-
-### (GT4) Grupo de trabajo 4  
-
-### (GT5) Grupo de trabajo 5
-
-### (GT6) Grupo de trabajo 6
-
-### (GT7) Grupo de trabajo 7
-
-### (GT8) Grupo de trabajo 8
-
 **Total**: 19
 
-## Horario de acceso al Laboratorio L3-104
+## Grupos de trabajo
+### (GTx) Grupo de trabajo x
+
+# Horario de acceso al Laboratorio L3-104
 
 De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)  
 
@@ -62,7 +48,6 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
 * La **documentación final del proyecto** se puede completar/finalizar hasta el día **16-Enero-2024** (hasta las 23:59h)
 
 # Autor
-
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/Portada/logos-urjc-gsyc-peloto.png)
