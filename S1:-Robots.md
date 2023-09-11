@@ -188,6 +188,9 @@ En la asignatura de Mecatrónica nos centraremos en los **robots terrestres**. S
 * **Orugas**: Permiten moverse por terrenos más abruptos
 * **Patas**: Mayor versatilidad
 
+TODO:
+* Clasificaciń: Locomoción estáticament estable - dinámicamente estable
+
 # Resumen
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S01/Intro-04.png)
