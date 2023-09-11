@@ -190,6 +190,7 @@ En la asignatura de Mecatrónica nos centraremos en los **robots terrestres**. S
 
 TODO:
 * Clasificaciń: Locomoción estáticament estable - dinámicamente estable
+* Clasificación: Bioinspirados (Dentro de patas y otros)
 
 # Resumen
 
