@@ -3,7 +3,6 @@
 # Sesión Laboratorio 1
 
 * **Tiempo**: 2h
-* **Fecha**: Martes, 21 de Septiembre de 2021
 * **Objetivos de la sesión**: 
   * Puesta en marcha del repositorio de Github
   * Instalación de VSCode
