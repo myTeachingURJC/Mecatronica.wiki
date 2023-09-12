@@ -3,7 +3,6 @@
 # Sesión 0: Presentación
 
 * **Tiempo**: 20 Minutos 
-* **Fecha**: Lunes, 11 de Septiembre de 2023
 * **Objetivos de la sesión**:
   * Presentación de la asignatura
   * Introducción a la mecatrónica
