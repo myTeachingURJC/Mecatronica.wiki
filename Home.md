@@ -9,20 +9,16 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 
 # Estudiantes
 
-* [Alvaro Alonso](https://github.com/aaalvarito)  
-* [Francisco Gómez](https://github.com/p4golo)  
-* [Jaime Avilleira](https://github.com/avilleira)  
+## Sin grupo de trabajo
 * [Santiago Fenés](https://github.com/santtfg)
 * [Adrián Cobo](https://github.com/AdrianCobo)  
 * [Adrián Madinabeitia](https://github.com/madinabeip)   
 * [Juan Miguel Valverde](https://github.com/jmvalverde2020)  
-* [Vega Pérez, Gonzalo](https://github.com/Fasero11)  
-* [Julia López](https://github.com/jlopeza2020)  
 * [Juan Simó](https://github.com/JSA02)  
 * [Óscar Martínez](https://github.com/OscarMrZ)  
 * [Alberto León](https://github.com/aleon2020)  
 
-## Pendientes de enviar usuario github
+## Sin grupo de trabajo y pendientes de enviar usuario github
 * DURO ARAGONES, DAVID
 * LÓPEZ AUGUSTO, JULIA
 * MAYORGA CARO, JAVIER
@@ -35,7 +31,14 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 **Total**: 19
 
 ## Grupos de trabajo
-### (GTx) Grupo de trabajo x
+### (GT1) Grupo de trabajo 1 ✅️
+* [Alvaro Alonso](https://github.com/aaalvarito)  
+* [Julia López](https://github.com/jlopeza2020)  
+* [Gonzalo Vega](https://github.com/Fasero11)  
+
+### (GT2) Grupo de trabajo 2 ✅️
+* [Francisco Gómez](https://github.com/p4golo)  
+* [Jaime Avilleira](https://github.com/avilleira)  
 
 # Horario de acceso al Laboratorio L3-104
 
