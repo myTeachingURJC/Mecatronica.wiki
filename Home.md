@@ -15,6 +15,7 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 * [Santiago Fenés](https://github.com/santtfg)
 * [Adrián Cobo](https://github.com/AdrianCobo)  
 
+## Pendiente de procesar
 * DURO ARAGONES, DAVID
 * LEÓN LUENGO, ALBERTO
 * LÓPEZ AUGUSTO, JULIA
