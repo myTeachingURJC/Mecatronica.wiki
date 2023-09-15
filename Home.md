@@ -20,10 +20,10 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 * [Julia López](https://github.com/jlopeza2020)  
 * [Juan Simó](https://github.com/JSA02)  
 * [Óscar Martínez](https://github.com/OscarMrZ)  
+* [Alberto León](https://github.com/aleon2020)  
 
-## Pendiente de procesar
+## Pendientes de enviar usuario github
 * DURO ARAGONES, DAVID
-* LEÓN LUENGO, ALBERTO
 * LÓPEZ AUGUSTO, JULIA
 * MAYORGA CARO, JAVIER
 * MONTES VILLALBA, RUBÉN
