@@ -9,12 +9,13 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 
 # Estudiantes
 
-* ALONSO ALOSETE, ALVARO
-* AVILLEIRA GARCÍA, JAIME
-* COBO MERINO, ADRIÁN
+* [Alvaro Alonso](https://github.com/aaalvarito)  
+* [Francisco Gómez](https://github.com/p4golo)  
+* [Jaime Avilleira](https://github.com/avilleira)  
+* [Santiago Fenés](https://github.com/santtfg)
+* [Adrián Cobo](https://github.com/AdrianCobo)  
+
 * DURO ARAGONES, DAVID
-* FENÉS GUARDIA, SANTIAGO
-* GÓMEZ LÓPEZ, FRANCISCO
 * LEÓN LUENGO, ALBERTO
 * LÓPEZ AUGUSTO, JULIA
 * MADINABEITIA PORTANOVA, ADRIÁN
