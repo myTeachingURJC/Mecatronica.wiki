@@ -20,7 +20,6 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 
 ## Sin grupo de trabajo y pendientes de enviar usuario github
 * DURO ARAGONES, DAVID
-* LÓPEZ AUGUSTO, JULIA
 * MAYORGA CARO, JAVIER
 * MONTES VILLALBA, RUBÉN
 * NAVAJAS QUIJANO, SAÚL
