@@ -14,12 +14,14 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 * [Jaime Avilleira](https://github.com/avilleira)  
 * [Santiago Fenés](https://github.com/santtfg)
 * [Adrián Cobo](https://github.com/AdrianCobo)  
+* [Adrián Madinabeitia](https://github.com/madinabeip)   
+* [Juan Miguel Valverde](https://github.com/jmvalverde2020)  
+ 
 
 ## Pendiente de procesar
 * DURO ARAGONES, DAVID
 * LEÓN LUENGO, ALBERTO
 * LÓPEZ AUGUSTO, JULIA
-* MADINABEITIA PORTANOVA, ADRIÁN
 * MARTÍNEZ MARTÍNEZ, ÓSCAR
 * MAYORGA CARO, JAVIER
 * MONTES VILLALBA, RUBÉN
@@ -27,7 +29,6 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 * PORRAS ESTÉBANEZ, IVÁN
 * QUINGA LÓPEZ, DANIEL ALEJANDRO
 * SIMÓ ÁLVAREZ, JUAN
-* VALVERDE GARCÍA, JUAN MIGUEL
 * VEGA PÉREZ, GONZALO
 * WIESENBERG BUSTILLO, MARINA
 
