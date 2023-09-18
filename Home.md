@@ -19,11 +19,11 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 * [Alberto León](https://github.com/aleon2020)  
 * [Daniel Alejandro Quinga](https://github.com/daquinga2020)  
 * [Javier Mayorga](https://github.com/javioled)  
+* [Saul Navajas](https://github.com/SaulN99)  
 
 ## Sin grupo de trabajo y pendientes de enviar usuario github
 * DURO ARAGONES, DAVID
 * MONTES VILLALBA, RUBÉN
-* NAVAJAS QUIJANO, SAÚL
 * PORRAS ESTÉBANEZ, IVÁN
 * WIESENBERG BUSTILLO, MARINA
 
