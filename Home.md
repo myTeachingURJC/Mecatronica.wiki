@@ -22,10 +22,10 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 * [Saul Navajas](https://github.com/SaulN99)  
 * [Ivan Porras](https://github.com/porrasp8)  
 * [Marina Wiesenberg](https://github.com/mwiesenberg2020)   
+* [Rubén Montes](https://github.com/rmontes2020)  
 
 ## Sin grupo de trabajo y pendientes de enviar usuario github
 * DURO ARAGONES, DAVID
-* MONTES VILLALBA, RUBÉN
 
 **Total**: 19
 
