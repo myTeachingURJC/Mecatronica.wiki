@@ -41,7 +41,7 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 * [Óscar Martínez](https://github.com/OscarMrZ)  
 * [Juan Simó](https://github.com/JSA02)  
 
-## (GT6) Grupo de trabajo 6
+### (GT6) Grupo de trabajo 6
 * [Marina Wiesenberg](https://github.com/mwiesenberg2020)   
 * [Rubén Montes](https://github.com/rmontes2020)  (Pendiente de envío de confirmación)  
 
