@@ -3,7 +3,6 @@
 # Sesión 1: Robots
 
 * **Tiempo**: 2h 
-* **Fecha**: Lunes, 26 de Septiembre de 2022
 * **Objetivos de la sesión**:
   * Aprender/repasar la terminología
   * Breve recapitulación de las ideas centrales sobre robots
