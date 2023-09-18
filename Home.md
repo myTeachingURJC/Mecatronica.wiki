@@ -11,19 +11,9 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 
 ## Sin grupo de trabajo
 * [Santiago Fenés](https://github.com/santtfg)
-* [Adrián Cobo](https://github.com/AdrianCobo)  
-* [Adrián Madinabeitia](https://github.com/madinabeip)   
 * [Juan Miguel Valverde](https://github.com/jmvalverde2020)  
-* [Juan Simó](https://github.com/JSA02)  
-* [Óscar Martínez](https://github.com/OscarMrZ)  
 * [Alberto León](https://github.com/aleon2020)  
-* [Daniel Alejandro Quinga](https://github.com/daquinga2020)  
 * [Javier Mayorga](https://github.com/javioled)  
-* [Saul Navajas](https://github.com/SaulN99)  
-* [Ivan Porras](https://github.com/porrasp8)  
-* [Marina Wiesenberg](https://github.com/mwiesenberg2020)   
-* [Rubén Montes](https://github.com/rmontes2020)  
-* [David Duro](https://github.com/dduro2020)  
 
 **Total**: 19
 
@@ -36,6 +26,24 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 ### (GT2) Grupo de trabajo 2 ✅️
 * [Francisco Gómez](https://github.com/p4golo)  
 * [Jaime Avilleira](https://github.com/avilleira)  
+
+### (GT3) Grupo de trabajo 3 ✅️
+* [Saul Navajas](https://github.com/SaulN99)  
+* [Ivan Porras](https://github.com/porrasp8)  
+* [Adrián Madinabeitia](https://github.com/madinabeip)  
+
+### (GT4) Grupo de trabajo 4
+* [Daniel Alejandro Quinga](https://github.com/daquinga2020)  (Pendiente de confirmación)
+* [David Duro](https://github.com/dduro2020)  
+* [Adrián Cobo](https://github.com/AdrianCobo)   
+
+### (GT5) Grupo de trabajo 5 (**ROSD2**) ✅️
+* [Óscar Martínez](https://github.com/OscarMrZ)  
+* [Juan Simó](https://github.com/JSA02)  
+
+## (GT6) Grupo de trabajo 6
+* [Marina Wiesenberg](https://github.com/mwiesenberg2020)   
+* [Rubén Montes](https://github.com/rmontes2020)  (Pendiente de envío de confirmación)  
 
 # Horario de acceso al Laboratorio L3-104
 
