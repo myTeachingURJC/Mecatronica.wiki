@@ -15,8 +15,6 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 * [Alberto León](https://github.com/aleon2020)  
 * [Javier Mayorga](https://github.com/javioled)  
 
-**Total**: 19
-
 ## Grupos de trabajo
 ### (GT1) Grupo de trabajo 1 ✅️
 * [Alvaro Alonso](https://github.com/aaalvarito)  
@@ -44,6 +42,8 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 ### (GT6) Grupo de trabajo 6
 * [Marina Wiesenberg](https://github.com/mwiesenberg2020)   
 * [Rubén Montes](https://github.com/rmontes2020)  (Pendiente de envío de confirmación)  
+
+## **Total**: 19
 
 # Horario de acceso al Laboratorio L3-104
 
