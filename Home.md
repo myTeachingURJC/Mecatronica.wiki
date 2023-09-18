@@ -21,11 +21,11 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 * [Javier Mayorga](https://github.com/javioled)  
 * [Saul Navajas](https://github.com/SaulN99)  
 * [Ivan Porras](https://github.com/porrasp8)  
+* [Marina Wiesenberg](https://github.com/mwiesenberg2020)   
 
 ## Sin grupo de trabajo y pendientes de enviar usuario github
 * DURO ARAGONES, DAVID
 * MONTES VILLALBA, RUBÉN
-* WIESENBERG BUSTILLO, MARINA
 
 **Total**: 19
 
