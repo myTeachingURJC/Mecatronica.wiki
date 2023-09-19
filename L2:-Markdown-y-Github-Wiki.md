@@ -3,7 +3,6 @@
 # Sesión Laboratorio 2
 
 * **Tiempo**: 2h
-* **Fecha**: Martes, 20 de Septiembre de 2022
 * **Objetivos de la sesión**: 
   * Familiarzarse con el formato Markdown
   * Manejo de la wiki de github
@@ -14,7 +13,7 @@
 * [Introducción](#introducci%C3%B3n)  
 * [Repositorios de trabajo](#repositorios-de-trabajo)  
   * [Repositorio del grupo: Mecatronica-Proyecto](#repositorio-del-grupo-mecatronica-proyecto)  
-  * [Repositorio Personal: Mecatronica-2022-2023](#repositorio-personal-mecatronica-2022-2023)  
+  * [Repositorio Personal: Mecatronica-2023-2024](#repositorio-personal-mecatronica-2023-2024)  
 * [Parte I: Introducción a los lenguajes de marcado](#parte-i-introducci%C3%B3n-a-los-lenguajes-de-marcado)  
   * [Lenguajes y metalenguajes](#lenguajes-y-metalenguajes)  
   * [Metalenguajes](#metalenguajes)  
@@ -412,9 +411,9 @@ Es el momento de practicar. Primero practicaremos con el markdown, usando el **V
 
 ## Practicando con Markdown en el VSCode
 
-Todas las prácticas las haremos en nuestro repositorio personal, que **debes crear en tu cuenta de github**. Usa como nombre `Mecatronica-2022-2023`. Si no tienes el repositorio creado, aprovecha para crearlo ahora mismo
+Todas las prácticas las haremos en nuestro repositorio personal, que **debes crear en tu cuenta de github**. Usa como nombre `Mecatronica-2023-2024`. Si no tienes el repositorio creado, aprovecha para crearlo ahora mismo
 
-* **Crea el repositorio** `Mecatronica-2022-2023`
+* **Crea el repositorio** `Mecatronica-2023-2024`
 
 La creación de repositorios la vimos en la [sesión de laboratorio L1](https://github.com/myTeachingURJC/Mecatronica/wiki/L1:-Github-y-VSCode). Pon un texto en la **descripción** y pincha en la casilla de verificación corespondiente para que **se cree un fichero README.md** inicial
 
@@ -472,7 +471,7 @@ En esta wiki es donde deberás escribir tu **Bitácora personal** mostrando todo
 
 ### Crear la wiki
 
-Empezamos creando primero la wiki. Ve a la **página principal** de **tu repositorio personal** (`Mecatronica-2022-2023`). En mi caso se ve así:
+Empezamos creando primero la wiki. Ve a la **página principal** de **tu repositorio personal** (`Mecatronica-2023-2024`). En mi caso se ve así:
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L02/Wiki-01.png)
 
@@ -486,7 +485,7 @@ Pinchamos en el botón verde que dice **Create the first page**. Nos aparecerá 
 
 Ya podemos introducir los datos de la nueva página. El título que tiene por defecto es **Home**. Lo podemos cambiar al que más nos guste (página principal, documentación, etc...)
 
-Por defecto la página está configurada para admitir **markdown**, que es el que usaremos, pero son válidos otros formatos. En la parte central es donde introducimos el texto. Por defecto se ha inicializado con el mensaje **Welcome to the Mecatronica-2022-2023 wiki!**
+Por defecto la página está configurada para admitir **markdown**, que es el que usaremos, pero son válidos otros formatos. En la parte central es donde introducimos el texto. Por defecto se ha inicializado con el mensaje **Welcome to the Mecatronica-2023-2024 wiki!**
 
 En la parte inferior podemos añadir (opcionalmente) **comentarios** a los cambios realizados. Pinchamos en el botón **Save Page** para crear y almacenar la página
 
@@ -581,8 +580,8 @@ Piensa en cómo organizar tu bitácora. Esta es la segunda sesión de Laboratori
 
 ## Resumen de tareas a realizar
 
-- [ ] Créate el repositorio **Mecatronica-2022-2023** en tu cuenta personal de github
-- [ ] Créate una **wiki** en el repositorio **Mecatrónica-2022-2023**. Ahí estará tu bitácora personal
+- [ ] Créate el repositorio **Mecatronica-2023-2024** en tu cuenta personal de github
+- [ ] Créate una **wiki** en el repositorio **Mecatrónica-2023-2024**. Ahí estará tu bitácora personal
 - [ ] Elige un responsable de tu grupo de trabajo
 - [ ] El responsable debe crear el repositorio **Mecatronica-Proyectos**
 - [ ] El responsable dede crear la wiki en el repositorio **Mecatronica-Proyectos**
