@@ -58,9 +58,9 @@ Usaremos la wiki con **dos propósitos**:
 
 En la asignatura trabajaremos con **dos repositorios**: Un **repositorio personal** (uno por estudiante) y un **repositorio del proyecto** (uno por grupo de trabajo). Ambos serán **públicos**
 
-### Repositorio personal: Mecatronica-2022-2023
+### Repositorio personal: Mecatronica-2023-2024
 
-Cada estudiante, a título individual, deberá **crear un repositorio personal** llamado **Mecatronica-2022-2023**. Este repositorio será **público**, y en él se irán subiendo todos los archivos relativos a las pruebas/experimentos que cada uno realiza para aprender o practicar
+Cada estudiante, a título individual, deberá **crear un repositorio personal** llamado **Mecatronica-2023-2024**. Este repositorio será **público**, y en él se irán subiendo todos los archivos relativos a las pruebas/experimentos que cada uno realiza para aprender o practicar
 
 En este repositorio se debe crear una **wiki** que alojará la **bitácora de trabajo personal** de cada uno: dibujos, diseños, ... en general la **evolución personal** dentro de la asignatura. Las bitácoras son **documentos personales** y por tanto el lenguaje puede ser coloquial y poco preciso. Dan una idea cómo has ido **evolucionando** en la asignatura: qué cosas estás aprendiendo, qué diseños estás haciendo, qué errores has cometido y cómo los has solucionado. Todo esto a título personal
 
