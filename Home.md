@@ -10,9 +10,7 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 # Estudiantes
 
 ## Sin grupo de trabajo
-* [Santiago Fenés](https://github.com/santtfg)
 * [Juan Miguel Valverde](https://github.com/jmvalverde2020)  
-* [Alberto León](https://github.com/aleon2020)  
 * [Javier Mayorga](https://github.com/javioled)  
 
 ## Grupos de trabajo
@@ -42,6 +40,11 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 ### (GT6) Grupo de trabajo 6
 * [Marina Wiesenberg](https://github.com/mwiesenberg2020)   
 * [Rubén Montes](https://github.com/rmontes2020)  (Pendiente de envío de confirmación)  
+
+### (GT7) Grupo de trabajo 7. (**Los Ultramarines 3.0**)
+* [Alberto León](https://github.com/aleon2020)  
+* [Santiago Fenés](https://github.com/santtfg)
+* [Jorge Rando](https://github.com/jorgerando) (Asignatura aprobada el año pasado) 
 
 ## **Total**: 19
 
