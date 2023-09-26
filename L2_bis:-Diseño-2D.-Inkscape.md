@@ -339,11 +339,9 @@ Los rectángulos que tenemos en nuestro dibujo los podemos **escalar**. Para ell
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-25-scale.gif)  
 
-TODO
+## Reto 1: Dibujar un robot con rectángulos
 
-### Reto 1: Dibujar un robot con rectángulos
-
-* Practicar con rectángulos: movimiento, escalado y cambio de color
+Dibujo un boceto de un robot usando sólo **rectángulos**. Para ello los tendrás que **mover**, **escalar** y **cambiar de color**. Guárdalo en un fichero y súbelo a tu repositorio personal de mecatrónica
 
 ## TODO
 
