@@ -30,6 +30,7 @@
   * [Estableciendo el color del fondo de los rectángulos](#estableciendo-el-color-del-fondo-de-los-rect%C3%A1ngulos)  
   * [Moviendo objetos](#moviendo-objetos)  
   * [Escalando objetos](#escalando-objetos)  
+  * [Reto 1: Dibujar un robot con rectángulos](#reto-1-dibujar-un-robot-con-rect%C3%A1ngulos)   
 * [¡A practicar!](#a-practicar) 
   * [Reto 1: Cabeza de un robot](#reto-1-cabeza-de-un-robot)  
   * [Reto 2: Dibuja un eslabón utilizando guías y ajustes a elementos](#reto-2-dibuja-un-eslab%C3%B3n-utilizando-gu%C3%ADas-y-ajustes-a-elementos)  
