@@ -38,6 +38,7 @@
   * [Reto 2: Cadena de eslabones rectangulares](#reto-2-cadena-de-eslabones-rectangulares)  
   * [Rectángulos con esquinas redondeadas](#rect%C3%A1ngulos-con-esquinas-redondeadas)  
   * [Propiedades de los objetos: Trazo y relleno](#propiedades-de-los-objetos-trazo-y-relleno)  
+  * [Activar / Cambiar el color del trazo](#activar--cambiar-el-color-del-trazo)  
 * [¡A practicar!](#a-practicar) 
   * [Reto 1: Cabeza de un robot](#reto-1-cabeza-de-un-robot)  
   * [Reto 2: Dibuja un eslabón utilizando guías y ajustes a elementos](#reto-2-dibuja-un-eslab%C3%B3n-utilizando-gu%C3%ADas-y-ajustes-a-elementos)  
