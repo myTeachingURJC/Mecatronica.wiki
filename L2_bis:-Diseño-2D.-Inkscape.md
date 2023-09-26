@@ -475,6 +475,16 @@ Otra forma es apretar **el botón derecho** del ratón sobre el color y seleccio
 
 ## Cambiando el grosor del trazo
 
+Para cambiar el **grosor del trazo** seleccionamos el rectángulo y accedemos a la **ventana de propiedades de relleno y borde**, pinchando en el icono indicado. En la parte derecha nos aparecerá la **nueva ventana** con las propiedades distribuidas en pestañas
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-45-fill-properties.png)
+
+Dentro de esta ventana hay 3 pestañas: **Relleno**, **Color del trazo** y **Estilo del trazo**. Pinchamos en esta última pestaña. En la priera fila está la propiedad para cambiar el ancho del trazo. Cambiamos las **unidades a píxeles** (px) y establecemos un ancho, de por ejemplo **5 píxeles**:
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-46-fill-properties.png)    
+
+
+
 TODO
 
 ## TODO
