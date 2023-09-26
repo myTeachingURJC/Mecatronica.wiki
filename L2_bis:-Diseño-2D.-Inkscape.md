@@ -423,7 +423,17 @@ El punto con forma de X nos indica el **centro** del rectángulo. Es un nodo que
 
 Si arrastramos este nodo, vemos cómo las 4 esquinas se redondean:
 
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-35-nodos-rect.png)  
 
+Aparece un nuevo nodo circular, debajo del anterior. La distancia entre ello indica el **radio de curvatura**
+
+La **curvatura máxima** es la que hace que unos de los lados se transforme en un arco circular de 180 grados. En esta imagen se muestra un rectángulo con la curvatura máxima:
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-36-nodos-rect.png)  
+
+En esta **animación** se muestra el funcionamiento de los nodos de los rectángulos:
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-37-nodos-rect.gif)  
 
 TODO
 
