@@ -508,6 +508,25 @@ El reto es modificar la cadena de eslabones del reto 2 para **eliminar el rellen
 
 ## Usando formas: Círculos/elipses
 
+Vamos a aprender nuestra segundo forma: Círculos/elipses. Pinchamos en el icono correspondiente de la izquierda. El cursor nos cambia mostrando un círculo del color seleccionado (azul en nuestro caso)
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-50-circulo.png)  
+
+Si ahora arrastramos el cursor empieza el dibujo del círculo/elipse. Cuando lo soltamos se completa. Aparece con la configuración actual de fondo y trazo (en nuestro ejemplo trazo negro y fondo azul)
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-51-circulo.png)  
+
+Para dibujar un círculo, el desplazamiento horizontal debe ser igual al vertical. Si apretamos la tecla **CTRL** mientras arraastramos el cursor, los saltos son discretos (y más grandes) y es más sencillo crear los círculos
+
+En esta **animación** se crean diferentes formas elípticas/circulares
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-52-stroke.gif)  
+
+
+
+
+
+
 
 ## TODO
 
