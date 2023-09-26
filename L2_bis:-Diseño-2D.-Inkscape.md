@@ -360,6 +360,24 @@ Dibujo un boceto de un robot usando sólo **rectángulos**. Para ello los tendr�
 
 ## Rotando objetos
 
+Los objetos se pueden rotar. Primero pinchamos en ellos para seleccionarlos. Entramos en el modo de escalado. Si pinchamos una segunda vez, pasamos al **modo de rotación**. En este modo veremos que en las esquinas aparecen unas **flechas curvadas**
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-28-rot1.png)  
+
+Si **arrastramos** una de estas flechas y luego soltamos, realizamos la **rotación del objeto**
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-28-rot2.png)  
+
+El proceso se muestra en la siguiente animación:
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-29-rot.gif)  
+
+En el modo rotación vemos que aparece una **cruceta**: nos indica el **centro de rotación**. La podemos arrastrar hacia donde queramos para cambiarlo. En esta animación lo vemos en funcionamiento
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-30-rot-centro.gif)  
+
+## Deshaciendo cambios
+
 TODO
 
 ## TODO
