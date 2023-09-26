@@ -340,9 +340,21 @@ Los rectángulos que tenemos en nuestro dibujo los podemos **escalar**. Para ell
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-25-scale.gif)  
 
+## Seleccionando objetos
+
+Tanto los **desplazamientos** como los **escalados** los podemos aplicar a **varios objetos** a la vez. Activamos la herramienta de selección, pinchamos en la esquina superior izquierda de la **región a seleccionar** y arrastramos el cursor. Durante el proceso nos aparece un **rectángulo** que limita la zona de selección. Al soltar el botón todos los elementos que estaban totalmente contenidos en esta zona aparecerán seleccionados. Veremos que aparecen las **flechas de escalado** en el perímetro
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-26-multiple-select.gif)  
+
+Ahora ya podemos bien escalar ambas figuras o bien desplazarlas, de la misma forma que lo hacemos con un objeto individual:
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-27-multiple-move-scale.gif)  
+
 ## Reto 1: Dibujar un robot con rectángulos
 
-Dibujo un boceto de un robot usando sólo **rectángulos**. Para ello los tendrás que **mover**, **escalar** y **cambiar de color**. Guárdalo en un fichero y súbelo a tu repositorio personal de mecatrónica
+Dibujo un boceto de un robot usando sólo **rectángulos**. Para ello los tendrás que **mover**, **escalar** y **cambiar de color**. Guárdalo en un fichero y súbelo a tu repositorio personal de mecatrónica. Da rienda suelta a tu creatividad. No pasa nada si el dibujo es muy básico. Recuerda que somos ingenieros, no artistas 😉️
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/tut-reto-1-robot-rectangulos.png)  
 
 ## TODO
 
@@ -374,7 +386,7 @@ Dibujo un boceto de un robot usando sólo **rectángulos**. Para ello los tendr�
 
 Para practicar las diferentes técnicas de dibujo te propongo estos retos. Aprovecha además, para subirlos al repositorio **Mecatrónica-2022-2023**, e incluirlos en tu bitácora (en la wiki)
 
-### Reto 1: Cabeza de un robot
+### Reto 2: Cabeza de un robot
 
 Dibuja esta cabeza de robot, lo más parecida posible (sin usar la técnica de calcado). El dibujo es un boceto, por lo que las dimensiones no importan. Hazlo lo más parecido que puedas, pero las proporciones pueden cambiar
 
@@ -383,7 +395,7 @@ Dibuja esta cabeza de robot, lo más parecida posible (sin usar la técnica de c
 Para hacer las **antenas** dibuja primero una en **posición vertical** a partir de la **unión** de un **rectángulo** y un **círculo**. Luego **rótalo**, **cópialo** y aplica una **simetría en el eje y**
 
 
-### Reto 2: Dibuja un eslabón utilizando guías y ajustes a elementos
+### Reto 3: Dibuja un eslabón utilizando guías y ajustes a elementos
 
 Dibuja un eslabón similar a este. Las dimensiones pueden variar, y las proporciones, pero el eslabón debe ser geométricamente perfecto, compuesto por la **unión** de **dos círculos** en los extremos y un **rectángulo** central
 
@@ -399,19 +411,19 @@ La clave están en usar **las guías** y **los ajustes a elementos** (snap). Cre
 
 Aplica una **operación Booleana de Unión**. Coloca dos nuevos círculos encima, que hacen de alojamientos para el eje. **Agrúpalo** todo para que sea un único eslabón
 
-### Reto 3: Eslabón con medidas
+### Reto 4: Eslabón con medidas
 
 Haz este eslabón, de medidas exactas. Añade también las dimensiones y las líneas auxiliares, en una **capa** diferente
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L02/Reto-3-1.png)
 
-### Reto 4: Cadena cinemática
+### Reto 5: Cadena cinemática
 
 Dibuja esta cadena cinemática, compuesta por los eslabones del reto 3 (mismas dimensiones). Une unos eslabones con otros utilizando los ajustes a elementos. Coloca el texto en una capa separada
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L02/Reto-4-1.png)
 
-### Reto 5: Calcando a Peper
+### Reto 6: Calcando a Peper
 
 En este reto te propongo que crees tu propio robot Peper, usando la técnica de calcado. Esta es la imagen de cómo me ha quedado a mí. Yo no sé dibujar apenas, pero gracias al calcado puedo hacer cosas dignas 😀️
 
@@ -428,7 +440,7 @@ Esta es la imagen original para utilizar en el calcado:
 - [ ] Instálate Inkscape
 - [ ] Haz los ejemplos de la sesión presencial
 - [ ] ¡Haz los retos!
-- [ ] Mete todo tu trabajo en el repositorio Mecatronica-2022-2023 y en tu bitácora persona (¡Cuantos más commits, mejor!)  
+- [ ] Mete todo tu trabajo en el repositorio Mecatronica-2023-2024 y en tu bitácora persona (¡Cuantos más commits, mejor!)  
 
 
 ## Conclusiones
