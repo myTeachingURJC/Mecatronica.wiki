@@ -512,7 +512,6 @@ El reto es modificar la cadena de eslabones del reto 2 para **eliminar el rellen
 ## TODO
 
 * Tutorial sobre el uso de Inkscape
-  * **Objeto**: Círculo
   * **Concepto**: Operaciones booleanas
   * **Concepto** Capas!!
   * **Conepto**: Agrupar/desagrupar
