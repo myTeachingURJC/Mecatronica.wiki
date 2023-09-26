@@ -505,6 +505,9 @@ El reto es modificar la cadena de eslabones del reto 2 para **eliminar el rellen
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/tut-reto-3.png)   
 
+## Usando formas: Círculos/elipses
+
+
 ## TODO
 
 * Tutorial sobre el uso de Inkscape
