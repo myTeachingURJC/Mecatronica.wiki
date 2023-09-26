@@ -483,7 +483,7 @@ Dentro de esta ventana hay 3 pestañas: **Relleno**, **Color del trazo** y **Est
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-46-fill-properties.png)    
 
-
+## Elimando el relleno
 
 TODO
 
