@@ -41,6 +41,7 @@
   * [Activar / Cambiar el color del trazo](#activar--cambiar-el-color-del-trazo)  
   * [Cambiando el grosor del trazo](#cambiando-el-grosor-del-trazo)  
   * [Eliminando el relleno](#eliminando-el-relleno)  
+  * [Reto 3: Cadena de eslabones y redondeados y sin relleno](#reto-3-cadena-de-eslabones-redondeados-y-sin-relleno)  
 * [¡A practicar!](#a-practicar) 
   * [Reto 1: Cabeza de un robot](#reto-1-cabeza-de-un-robot)  
   * [Reto 2: Dibuja un eslabón utilizando guías y ajustes a elementos](#reto-2-dibuja-un-eslab%C3%B3n-utilizando-gu%C3%ADas-y-ajustes-a-elementos)  
