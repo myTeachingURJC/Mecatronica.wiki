@@ -522,11 +522,9 @@ En esta **animación** se crean diferentes formas elípticas/circulares
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-52-stroke.gif)  
 
+El color del fondo y del trazo funciona igual que con los rectángulos
 
-
-
-
-
+## Elipse completa, sector, arco abierto, arco cerrado
 
 ## TODO
 
