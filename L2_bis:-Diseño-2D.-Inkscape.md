@@ -405,14 +405,17 @@ Para practicar la **rotación**, la **duplicación** de objetos y en general tod
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/tut-reto-2.png)  
 
+## Propiedades de los objetos: Trazos y relleno
+
+TODO
+
 ## TODO
 
 * Tutorial sobre el uso de Inkscape
+  * Cambiando el color del trazo y del fondo
   * Dibujando líneas
   * Viendo los nodos de una línea
   * Multilineas
-  * **Figuras**: **Trazos** y **relleno**
-  * Cambiando el color del trazo y del fondo
   * Figuras abiertas y cerradas
   * Editando puntos
   * Práctica: Dibuja un tornillo plano
