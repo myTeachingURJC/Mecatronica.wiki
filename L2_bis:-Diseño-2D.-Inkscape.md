@@ -461,6 +461,14 @@ En esta **animación** lo vemos en funcionamiento:
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-42-stroke-fill.gif)  
 
+## Activar / Cambiar el color del trazo
+
+Para **activar el trazo** basta seleccionar el rectángulo y **asignar un color al trazo**. Lo podemos hacer de muchas formas. La más rápida es pinchar en el color en la zona inferior de la ventana a la vez que se aprieta la tecla **Shift**. En esta **animación** lo vemos en funcionamiento
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-43-stroke-fill.gif)  
+
+
+
 ## TODO
 
 * Tutorial sobre el uso de Inkscape
