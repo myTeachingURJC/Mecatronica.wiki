@@ -409,6 +409,22 @@ Para practicar la **rotación**, la **duplicación** de objetos y en general tod
 
 ## Rectángulos con esquinas redondeadas
 
+Los rectángulos que dibujamos, o cualquiera de las otras formas disponibles (que veremos más adelante) tienen unos **puntos especiales** o **nodos** que permiten cambiar parámetros de su geometría
+
+Para acceder a estos puntos pinchamos en el icono de la izquierda que dice **Herramienta Nodo**
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-33-nodo-tool.png)  
+
+Si ahora pinchamos en uno de los rectángulos de nuestro dibujo, por ejemplo en el rojo, nos aparecen sus puntos principales (nodos)
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-34-nodos-rect.png)  
+
+El punto con forma de X nos indica el **centro** del rectángulo. Es un nodo que NO podemos cambiar. Los nodos cuadros situados en las esquinas superior izquierda e inferior derecha nos determinan la altura y la anchura del rectángulo. Por último, el **nodo circular** de la esquina superior derecha nos establece el radio de redondeo para las esquinas. Por defecto este radio es de 0 (esquinas NO redondeadas)
+
+Si arrastramos este nodo, vemos cómo las 4 esquinas se redondean:
+
+
+
 TODO
 
 ## Propiedades de los objetos: Trazo y relleno
