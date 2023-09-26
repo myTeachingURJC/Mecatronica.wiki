@@ -406,7 +406,15 @@ Para practicar la **rotación**, la **duplicación** de objetos y en general tod
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/tut-reto-2.png)  
 
+## Rectángulos con esquinas redondeadas
+
+TODO
+
 ## Propiedades de los objetos: Trazo y relleno
+
+Todos los objetos que dibujamos tienen dos propiedades muy importante: el **trazo** y **el relleno**:
+
+
 
 TODO
 
