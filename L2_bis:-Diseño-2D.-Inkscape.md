@@ -335,7 +335,7 @@ En esta **animación** lo vemos en acción:
 
 ## Escalando objetos
 
-Los rectángulos que tenemos en nuestro dibujo los podemos **escalar**. Para ello basta con seleccionarlos y arrastras las flechas que aparecen en los perímetros. Con ellas podemos cambiar las dimensiones horizontales, verticales o ambas. El proceso lo puedes ver en esta animación
+Los rectángulos que tenemos en nuestro dibujo los podemos **escalar**. Para ello basta con seleccionarlos y **arrastras las flechas** que aparecen en los **perímetros**. Con ellas podemos cambiar las dimensiones horizontales, verticales o ambas. El proceso lo puedes ver en esta animación
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-25-scale.gif)  
 
