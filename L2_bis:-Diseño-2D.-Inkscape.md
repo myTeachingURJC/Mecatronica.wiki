@@ -357,6 +357,10 @@ Dibujo un boceto de un robot usando sólo **rectángulos**. Para ello los tendr�
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/tut-reto-1-robot-rectangulos.png)  
 
+## Rotando objetos
+
+TODO
+
 ## TODO
 
 * Tutorial sobre el uso de Inkscape
