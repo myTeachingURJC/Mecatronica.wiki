@@ -468,14 +468,17 @@ Para **activar el trazo** basta seleccionar el rectángulo y **asignar un color 
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-43-stroke-fill.gif)  
 
-Otra forma es apretar el botón derecho del ratón sobre el color y seleccionar la opción **fijar trazo**
+Otra forma es apretar **el botón derecho** del ratón sobre el color y seleccionar la opción **fijar trazo**
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-44-stroke.gif)  
+
+## Cambiando el grosor del trazo
+
+TODO
 
 ## TODO
 
 * Tutorial sobre el uso de Inkscape
-  * Cambiando el color del trazo y del fondo
   * Dibujando líneas
   * Viendo los nodos de una línea
   * Multilineas
