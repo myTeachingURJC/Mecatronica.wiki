@@ -36,6 +36,7 @@
   * [Deshaciendo cambios](#deshaciendo-cambios)  
   * [Duplicando objetos](#duplicando-objetos)  
   * [Reto 2: Cadena de eslabones rectangulares](#reto-2-cadena-de-eslabones-rectangulares)  
+  * [Rectángulos con esquinas redondeadas](#rect%C3%A1ngulos-con-esquinas-redondeadas)  
   * [Propiedades de los objetos: Trazo y relleno](#propiedades-de-los-objetos-trazo-y-relleno)  
 * [¡A practicar!](#a-practicar) 
   * [Reto 1: Cabeza de un robot](#reto-1-cabeza-de-un-robot)  
