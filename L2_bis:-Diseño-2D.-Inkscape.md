@@ -439,7 +439,27 @@ En esta **animación** se muestra el funcionamiento de los nodos de los rectáng
 
 Todos los objetos que dibujamos tienen dos propiedades muy importante: el **trazo** y **el relleno**:
 
-TODO
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-38-stroke-fill.png)  
+
+Ambas se pueden activar/desactivar. Los rectángulos que hemos creado hasta ahora tenían el relleno activado y el trazo desactivado. Cuando el relleno está desactivado el objeto está hueco (y se ve lo hay debajo)
+
+Tanto el trazo como el relleno tienen asociado un color, en caso de estar activos. Esto se puede ver rápidamente en la esquina inferior izquierda
+
+En este pantallazo se muestran tres rectángulos en el Inkscape. El de la parte superior está seleccionado. En la parte inferior izquierda vemos el color del relleno (cyan) y el del trazo (negro)
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-39-stroke-fill.png)  
+
+Ahora seleccionamos el rectángulo rojo. No tiene trazo, sólo relleno. En la parte inferior nos indica que NO TIENE TRAZO (está desactivado), y que el relleno es rojo
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-40-stroke-fill.png)  
+
+Por último seleccionamos el rectángulo de trazo azul, que no tiene relleno. En la parte inferior izquierda se indica que el trazo es azul y que NO hay relleno
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-41-stroke-fill.png)  
+
+En esta **animación** lo vemos en funcionamiento:
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-42-stroke-fill.gif)  
 
 ## TODO
 
