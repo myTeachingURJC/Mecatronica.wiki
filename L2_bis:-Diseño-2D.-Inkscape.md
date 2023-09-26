@@ -435,13 +435,9 @@ En esta **animación** se muestra el funcionamiento de los nodos de los rectáng
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-37-nodos-rect.gif)  
 
-TODO
-
 ## Propiedades de los objetos: Trazo y relleno
 
 Todos los objetos que dibujamos tienen dos propiedades muy importante: el **trazo** y **el relleno**:
-
-
 
 TODO
 
