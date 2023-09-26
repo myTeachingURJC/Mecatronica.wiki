@@ -486,6 +486,20 @@ Dentro de esta ventana hay 3 pestañas: **Relleno**, **Color del trazo** y **Est
 
 ## Eliminando el relleno
 
+Para eliminar el relleno accedemos también a las **Propiedades de relleno y borde** y dentro de la ventana a la **pestaña de relleno**. Ahí pinchamos en el icono que tiene una **X**
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-47-fill-properties.png)  
+
+Esto elimina el relleno:
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-48-fill-properties.png)  
+
+También se puede hacer directamente pinchando en el icono con la **X** en la parte inferior izquierda:
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-49-fill-properties.png)  
+
+## Reto 3: Cadena de eslabones redondeados y sin relleno
+
 TODO
 
 ## TODO
