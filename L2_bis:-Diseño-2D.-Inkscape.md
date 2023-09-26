@@ -133,7 +133,7 @@ El [Inkscape](https://inkscape.org/) es un programa de **dibujo 2D**, para crear
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L2-bis/Inkscape-01.png)
 
-Es un programa **libre y multiplataforma**, por lo que pertenece al **patrimonio tecnológico de la humanidad**. Esto significa que está diponible para que cualquiera lo pueda **estudiar**, **usar**, **modificar**... El código está disponible en su repositorio de **GitLab**:
+Es un programa **libre y multiplataforma**, por lo que pertenece al **patrimonio tecnológico de la humanidad**. Esto significa que está diponible para que cualquiera lo pueda **estudiar**, **usar**, **modificar**... El código está disponible en [su repositorio de GitLab](https://gitlab.com/inkscape/inkscape):
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L2-bis/Inkscape-02.png)
 
