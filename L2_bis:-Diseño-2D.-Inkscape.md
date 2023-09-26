@@ -468,7 +468,9 @@ Para **activar el trazo** basta seleccionar el rectángulo y **asignar un color 
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-43-stroke-fill.gif)  
 
+Otra forma es apretar el botón derecho del ratón sobre el color y seleccionar la opción **fijar trazo**
 
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-44-stroke.gif)  
 
 ## TODO
 
