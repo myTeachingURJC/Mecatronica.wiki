@@ -501,7 +501,9 @@ También se puede hacer directamente pinchando en el icono con la **X** en la pa
 
 ## Reto 3: Cadena de eslabones redondeados y sin relleno
 
-TODO
+El reto es modificar la cadena de eslabones del reto 2 para **eliminar el relleno**, **activar el trazo** con el color del relleno del eslabón ,establecer la anchura del trazo a **3 píxeles** y redondear los bordes a su máxima curvatura. Así es como deben quedar:
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/tut-reto-3.png)   
 
 ## TODO
 
@@ -530,7 +532,7 @@ TODO
 
 Para practicar las diferentes técnicas de dibujo te propongo estos retos. Aprovecha además, para subirlos al repositorio **Mecatrónica-2023-2024**, e incluirlos en tu bitácora (en la wiki)
 
-### Reto 3: Cabeza de un robot
+### Reto 4: Cabeza de un robot
 
 Dibuja esta cabeza de robot, lo más parecida posible (sin usar la técnica de calcado). El dibujo es un boceto, por lo que las dimensiones no importan. Hazlo lo más parecido que puedas, pero las proporciones pueden cambiar
 
@@ -539,7 +541,7 @@ Dibuja esta cabeza de robot, lo más parecida posible (sin usar la técnica de c
 Para hacer las **antenas** dibuja primero una en **posición vertical** a partir de la **unión** de un **rectángulo** y un **círculo**. Luego **rótalo**, **cópialo** y aplica una **simetría en el eje y**
 
 
-### Reto 4: Dibuja un eslabón utilizando guías y ajustes a elementos
+### Reto 5: Dibuja un eslabón utilizando guías y ajustes a elementos
 
 Dibuja un eslabón similar a este. Las dimensiones pueden variar, y las proporciones, pero el eslabón debe ser geométricamente perfecto, compuesto por la **unión** de **dos círculos** en los extremos y un **rectángulo** central
 
@@ -555,19 +557,19 @@ La clave están en usar **las guías** y **los ajustes a elementos** (snap). Cre
 
 Aplica una **operación Booleana de Unión**. Coloca dos nuevos círculos encima, que hacen de alojamientos para el eje. **Agrúpalo** todo para que sea un único eslabón
 
-### Reto 5: Eslabón con medidas
+### Reto 6: Eslabón con medidas
 
 Haz este eslabón, de medidas exactas. Añade también las dimensiones y las líneas auxiliares, en una **capa** diferente
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L02/Reto-3-1.png)
 
-### Reto 6: Cadena cinemática
+### Reto 7: Cadena cinemática
 
 Dibuja esta cadena cinemática, compuesta por los eslabones del reto 3 (mismas dimensiones). Une unos eslabones con otros utilizando los ajustes a elementos. Coloca el texto en una capa separada
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L02/Reto-4-1.png)
 
-### Reto 7: Calcando a Peper
+### Reto 8: Calcando a Peper
 
 En este reto te propongo que crees tu propio robot Peper, usando la técnica de calcado. Esta es la imagen de cómo me ha quedado a mí. Yo no sé dibujar apenas, pero gracias al calcado puedo hacer cosas dignas 😀️
 
