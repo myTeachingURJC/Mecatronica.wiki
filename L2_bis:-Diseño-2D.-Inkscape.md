@@ -379,6 +379,20 @@ En el modo rotación vemos que aparece una **cruceta**: nos indica el **centro d
 
 ## Deshaciendo cambios
 
+En cualquier momento podemos **deshacer** los últimos cambios. Por ejemplo, nos puede ocurrir que al rotar una figura no lo hagamos correctamente, y queramos volver a la situación inicial para repetir esta rotación. Basta con apretar el icono de **deshacer** (undo) en la parte superior
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-31-undo.png)  
+
+Obtenemos el mismo efecto si apretamos las teclas **Ctrl-Z**. En ambos casos nos volverá a la situación anterior, previa a la rotación:
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-31-undo-2.png)  
+
+En esta **animación** lo vemos en funcionamiento:
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-32-undo.gif)  
+
+## Duplicando objetos
+
 TODO
 
 ## TODO
