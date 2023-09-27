@@ -531,6 +531,8 @@ El color del fondo y del trazo funciona igual que con los rectángulos
 ## TODO
 
 * Tutorial sobre el uso de Inkscape
+  * Borrar objetos
+  * Duplicar: Añadir la opcion del menu contextual: Botón derecho-duplicar
   * **Concepto**: Operaciones booleanas
   * **Concepto** Capas!!
   * **Conepto**: Agrupar/desagrupar
