@@ -6,8 +6,9 @@
 * **Fecha**: Martes, 27 de Septiembre de 2022
 * **Objetivos de la sesión**: 
   * Introducción al diseño 2D
-  * Primeros diseños con Inkscape
   * Formato SVG
+  * Tutorial de Inkscape
+  * Primeros diseños con Inkscape
   * ¡Practicar!
 
 ## Contenido 
