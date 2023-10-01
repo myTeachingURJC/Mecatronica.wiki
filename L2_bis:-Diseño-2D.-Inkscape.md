@@ -367,6 +367,8 @@ Ahora ya podemos bien escalar ambas figuras o bien desplazarlas, de la misma for
 
 ## Borrando objetos
 
+Cualquier objeto seleccionado se borra pulsando la tecla `del`, `supr` o bien ....
+
 TODO
 
 ## Reto 1: Dibujar un robot con rectángulos
