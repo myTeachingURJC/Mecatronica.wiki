@@ -633,7 +633,9 @@ En esta **animación** se elimina un nodo, y luego se seleccionan y eliminan dos
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-68-path.gif)  
 
+Si se pincha en un segmento se seleccionan automáticamente los dos nodos que une:
 
+(TODO: Animación)
 
 ## TODO
 
@@ -657,7 +659,6 @@ En esta **animación** se elimina un nodo, y luego se seleccionan y eliminan dos
 ## Notas para la clase
 * Trayectos
   * Si seleccionamos dos nodos contiguos podemos añadir un nodo nuevo entre medias
-  * También podemos pinchar en cada segmento y se seleccionan los dos nodos de sus extremos
   * Si hay muchos nodos seleccionados se añaden nodos en sus puntos medios
   * Para añadir nodos en los extremos se usa la pluma
   * Trayectos abiertos/cerrados: 
