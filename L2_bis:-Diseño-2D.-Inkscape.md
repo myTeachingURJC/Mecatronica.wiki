@@ -364,6 +364,10 @@ Ahora ya podemos bien escalar ambas figuras o bien desplazarlas, de la misma for
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-27-multiple-move-scale.gif)  
 
+## Borrando objetos
+
+TODO
+
 ## Reto 1: Dibujar un robot con rectángulos
 
 Dibujo un boceto de un robot usando sólo **rectángulos**. Para ello los tendrás que **mover**, **escalar** y **cambiar de color**. Guárdalo en un fichero y súbelo a tu repositorio personal de mecatrónica. Da rienda suelta a tu creatividad. No pasa nada si el dibujo es muy básico. Recuerda que somos ingenieros, no artistas 😉️
