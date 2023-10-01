@@ -572,7 +572,8 @@ El color del fondo y del trazo funciona igual que con los rectángulos
   * Ejemplo: Dibujando una estrella
   * Ejemplo: dibujando flechas
   * Reto 4: Mosaicos con figuras geométricas: Flechas, estrellas, triángulos...
-  * **Trayectos curvos**
+  * **Trayectos curvos**: Las uniciones entre nodos son curvas. Usaremos curvas de bezier
+    * Ej. xxx
 
 
 
