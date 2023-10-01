@@ -539,7 +539,15 @@ Las circunferencias/elipses se hacen por defecto cerradas, pero se pueden abrir 
 
 Al crear un círculo aparecen 3 nodos. Dos de ellos son cuadrados y sirven para establecer las dimensiones del círculo/elipse. El tercer nodo es circular y sirve para abrir el círculo
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-54-arcs.png)  
+
+Al arrastrar el nodo para abrir el círculo, se nos iluminan nuevas opciones en la parte superior, que nos permiten cambiar a cualquiera de los otros modos. En este ejemplo se ha dejado el arco abierto:
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-55-arcs.png)  
+
+En esta **animación** se muestra el proceso completo, abriendo el círculo, mostrando todos los modos y volviendo al círculo inicial
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-56-arc.gif)  
 
 ## TODO
 
