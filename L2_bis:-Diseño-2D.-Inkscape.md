@@ -528,6 +528,19 @@ El color del fondo y del trazo funciona igual que con los rectángulos
 
 ## Elipse completa, sector, arco abierto, arco cerrado
 
+Las circunferencias/elipses se hacen por defecto cerradas, pero se pueden abrir y cambiar el modo en el que se conectan los extremos abiertos. Tenemos estos cuatro tipos:
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-53-arcs.png)  
+
+* **Círculo normal** (cerrado)
+* **Arco**: círculo abierto, con los extremos sin conectar
+* **Arco cerrado**: círculo abierto, con los extremos unidos mediante un segmento recto
+* **Arco cerrado por los radios**: Círculo abierto, con los extremos unidos a través de dos radios
+
+Al crear un círculo aparecen 3 nodos. Dos de ellos son cuadrados y sirven para establecer las dimensiones del círculo/elipse. El tercer nodo es circular y sirve para abrir el círculo
+
+(Dibujo)
+
 ## TODO
 
 * Tutorial sobre el uso de Inkscape
