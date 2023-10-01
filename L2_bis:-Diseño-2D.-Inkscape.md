@@ -582,7 +582,7 @@ El color del fondo y del trazo funciona igual que con los rectángulos
     * **Modo experto**: La herramienta pluma nos permite combinar segmentos rectos y curvos. Es muy potente, pero requiere un poco de práctica. Necesitamos manejarla bien para aplicar la **técnica de calcado**
     * Ej. Hacer el trébol de 4 hojas directamente con la pluma, sin editar los nodos
     * Ej. Hacer una nube
-    * Reto 5: Cielo con nubes
+    * Reto 5: Dibuja los objetos con curvas: nube, flor, mano, cara
 
 
 
@@ -602,7 +602,13 @@ No importa cómo quede. Lo importante es practicar y manejar los trayectos con s
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/tut-reto-4.png)  
 
-### Reto 5: Cabeza de un robot
+### Reto 5: Objetos con curvas
+
+Para practicar la creación de objetos con trayectos curvos (usando curvas de bezier) te propongo que hagas estos dibujos usando la herramienta de la pluma para generar los contornos
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/tut-reto-5.png)  
+
+### Reto 6: Cabeza de un robot
 
 Dibuja esta cabeza de robot, lo más parecida posible (sin usar la técnica de calcado). El dibujo es un boceto, por lo que las dimensiones no importan. Hazlo lo más parecido que puedas, pero las proporciones pueden cambiar
 
@@ -611,7 +617,7 @@ Dibuja esta cabeza de robot, lo más parecida posible (sin usar la técnica de c
 Para hacer las **antenas** dibuja primero una en **posición vertical** a partir de la **unión** de un **rectángulo** y un **círculo**. Luego **rótalo**, **cópialo** y aplica una **simetría en el eje y**
 
 
-### Reto 6: Dibuja un eslabón utilizando guías y ajustes a elementos
+### Reto 7: Dibuja un eslabón utilizando guías y ajustes a elementos
 
 Dibuja un eslabón similar a este. Las dimensiones pueden variar, y las proporciones, pero el eslabón debe ser geométricamente perfecto, compuesto por la **unión** de **dos círculos** en los extremos y un **rectángulo** central
 
@@ -627,19 +633,19 @@ La clave están en usar **las guías** y **los ajustes a elementos** (snap). Cre
 
 Aplica una **operación Booleana de Unión**. Coloca dos nuevos círculos encima, que hacen de alojamientos para el eje. **Agrúpalo** todo para que sea un único eslabón
 
-### Reto 7: Eslabón con medidas
+### Reto 8: Eslabón con medidas
 
 Haz este eslabón, de medidas exactas. Añade también las dimensiones y las líneas auxiliares, en una **capa** diferente
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L02/Reto-3-1.png)
 
-### Reto 8: Cadena cinemática
+### Reto 9: Cadena cinemática
 
 Dibuja esta cadena cinemática, compuesta por los eslabones del reto 3 (mismas dimensiones). Une unos eslabones con otros utilizando los ajustes a elementos. Coloca el texto en una capa separada
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L02/Reto-4-1.png)
 
-### Reto 9: Calcando a Peper
+### Reto 10: Calcando a Peper
 
 En este reto te propongo que crees tu propio robot Peper, usando la técnica de calcado. Esta es la imagen de cómo me ha quedado a mí. Yo no sé dibujar apenas, pero gracias al calcado puedo hacer cosas dignas 😀️
 
