@@ -563,7 +563,8 @@ En esta **animación** se muestra el proceso completo, abriendo el círculo, mos
 ## TODO
 
 * Tutorial sobre el uso de Inkscape
-  * Duplicar: Añadir la opcion del menu contextual: Botón derecho-duplicar
+  * Trayectos
+    * Trayectos con segmentos rectos
   * **Concepto**: Operaciones booleanas
   * **Concepto** Capas!!
   * **Conepto**: Agrupar/desagrupar
