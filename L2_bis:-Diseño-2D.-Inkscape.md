@@ -48,6 +48,7 @@
   * [Elipse completa, sector, arco abierto y arco cerrado](#elipse-completa-sector-arco-abierto-arco-cerrado)  
   * [Trayectos](#trayectos)  
     * [Trayectos rectos](#trayectos-rectos)  
+    * [Creando trayectos cerrados](#creando-trayectos-cerrados)  
     * [Editando los nodos](#editando-los-nodos)  
 * [¡A practicar!](#a-practicar) 
   * [Reto 4: Cabeza de un robot](#reto-4-cabeza-de-un-robot)  
