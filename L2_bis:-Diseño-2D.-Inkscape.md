@@ -367,9 +367,11 @@ Ahora ya podemos bien escalar ambas figuras o bien desplazarlas, de la misma for
 
 ## Borrando objetos
 
-Cualquier objeto seleccionado se borra pulsando la tecla `del`, `supr` o bien ....
+Cualquier objeto seleccionado se borra pulsando la tecla `del`, `supr` o bien abriendo las propiedades con el botón derecho y seleccionando **Eliminar**
 
-TODO
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-57-arc.gif)  
+
+El mecanismos es el mismo para borrar varios objetos. Basta con seleccionarlos todos y pinchar en eliminar
 
 ## Reto 1: Dibujar un robot con rectángulos
 
