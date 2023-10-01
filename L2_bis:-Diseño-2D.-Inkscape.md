@@ -415,6 +415,8 @@ En esta **animación** lo vemos en funcionamiento:
 
 Cuando estamos diseñando y dibujando, muchas veces queremos **reutilizar objetos** que hemos creado previamente y modificarlos. Para ello tenemos que **duplicar** los objetos. Esto se hace **seleccionando el objeto** a duplicar (que pueden ser varios) y pinchando en el icono **Duplicar** (Que también está en el menú Edición/Duplicar). Para ir más rápido, se utiliza el atajo **Ctrl-D**
 
+También está accesible en el menú contextual que aparece al apretar el botón derecho del ratón:
+
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-32-dup.gif)  
 
 ## Reto 2: Cadena de eslabones rectangulares
