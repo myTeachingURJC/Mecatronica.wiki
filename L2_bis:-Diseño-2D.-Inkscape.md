@@ -561,7 +561,6 @@ En esta **animación** se muestra el proceso completo, abriendo el círculo, mos
 ## TODO
 
 * Tutorial sobre el uso de Inkscape
-  * Borrar objetos
   * Duplicar: Añadir la opcion del menu contextual: Botón derecho-duplicar
   * **Concepto**: Operaciones booleanas
   * **Concepto** Capas!!
