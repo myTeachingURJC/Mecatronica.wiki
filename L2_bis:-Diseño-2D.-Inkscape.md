@@ -553,14 +553,44 @@ El color del fondo y del trazo funciona igual que con los rectángulos
   * Vectorización manual de imágenes (copiar)
 
 ## Notas para la clase
-* Trazos: Son trayectos. Formados por PUNTOS (NODOS) unidos
-  * Trazos rectos: Las uniones entre nodos son rectas
+* Trayectos. Formados por NODOS unidos mediante un segmento. Los creamos con la herramienta PLUMA
+  * **Trayectos rectos**: Las uniones entre nodos son rectas
+    * Ej. Letra M. Es un trayecto abierto
+    * Ej. Triángulo. Es un trazo cerrado
+    * Edición de trayectos. Herramienta nodos: se ven los puntos del trayecto (nodos)
+  * Los nodos se pueden arrastrar para modificar el trayecto
+  * Los trayectos tienen **trazo** (o borde) y **relleno**
+  * Los nodos se eliminan con del (o supr)
+  * Si seleccionamos dos nodos contiguos podemos añadir un nodo nuevo entre medias
+  * También podemos pinchar en cada segmento y se seleccionan los dos nodos de sus extremos
+  * Si hay muchos nodos seleccionados se añaden nodos en sus puntos medios
+  * Para añadir nodos en los extremos se usa la pluma
+  * Trayectos abiertos/cerrados: 
+    * Podemos pasar de uno a otro añadiendo o eliminado segmentos
+    * También podemos abrir un trayecto cerrado en un nodo (un nodo se convierte en dos desconectados)
+    * Dos nodos de un mismo segmento se pueden fusionar en uno
+  * Ejemplo: Dibujando una estrella
+  * Ejemplo: dibujando flechas
+  * Reto 4: Mosaicos con figuras geométricas: Flechas, estrellas, triángulos...
+  * **Trayectos curvos**
+
+
+
+
 
 ## ¡A Practicar!
 
 Para practicar las diferentes técnicas de dibujo te propongo estos retos. Aprovecha además, para subirlos al repositorio **Mecatrónica-2023-2024**, e incluirlos en tu bitácora (en la wiki)
 
-### Reto 4: Cabeza de un robot
+### Reto 4: Mosaicos de figuras geométricas
+
+Para practicar la creación de trayectos compuestos de segmentos rectos, vamos a crear mosaicos o grupos de figuras geométricas: estrellas, triǵangulos, pentágonos, flechas...
+
+No importa cómo quede. Lo importante es practicar y manejar los trayectos con soltura
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/tut-reto-4.png)  
+
+### Reto 5: Cabeza de un robot
 
 Dibuja esta cabeza de robot, lo más parecida posible (sin usar la técnica de calcado). El dibujo es un boceto, por lo que las dimensiones no importan. Hazlo lo más parecido que puedas, pero las proporciones pueden cambiar
 
@@ -569,7 +599,7 @@ Dibuja esta cabeza de robot, lo más parecida posible (sin usar la técnica de c
 Para hacer las **antenas** dibuja primero una en **posición vertical** a partir de la **unión** de un **rectángulo** y un **círculo**. Luego **rótalo**, **cópialo** y aplica una **simetría en el eje y**
 
 
-### Reto 5: Dibuja un eslabón utilizando guías y ajustes a elementos
+### Reto 6: Dibuja un eslabón utilizando guías y ajustes a elementos
 
 Dibuja un eslabón similar a este. Las dimensiones pueden variar, y las proporciones, pero el eslabón debe ser geométricamente perfecto, compuesto por la **unión** de **dos círculos** en los extremos y un **rectángulo** central
 
@@ -585,19 +615,19 @@ La clave están en usar **las guías** y **los ajustes a elementos** (snap). Cre
 
 Aplica una **operación Booleana de Unión**. Coloca dos nuevos círculos encima, que hacen de alojamientos para el eje. **Agrúpalo** todo para que sea un único eslabón
 
-### Reto 6: Eslabón con medidas
+### Reto 7: Eslabón con medidas
 
 Haz este eslabón, de medidas exactas. Añade también las dimensiones y las líneas auxiliares, en una **capa** diferente
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L02/Reto-3-1.png)
 
-### Reto 7: Cadena cinemática
+### Reto 8: Cadena cinemática
 
 Dibuja esta cadena cinemática, compuesta por los eslabones del reto 3 (mismas dimensiones). Une unos eslabones con otros utilizando los ajustes a elementos. Coloca el texto en una capa separada
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L02/Reto-4-1.png)
 
-### Reto 8: Calcando a Peper
+### Reto 9: Calcando a Peper
 
 En este reto te propongo que crees tu propio robot Peper, usando la técnica de calcado. Esta es la imagen de cómo me ha quedado a mí. Yo no sé dibujar apenas, pero gracias al calcado puedo hacer cosas dignas 😀️
 
@@ -611,7 +641,7 @@ Esta es la imagen original para utilizar en el calcado:
 
 ## Resumen de tareas a realizar
 
-- [ ] Instálate Inkscape
+- [ ] Instálate Inkscape 1.3
 - [ ] Haz los ejemplos de la sesión presencial
 - [ ] ¡Haz los retos!
 - [ ] Mete todo tu trabajo en el repositorio Mecatronica-2023-2024 y en tu bitácora persona (¡Cuantos más commits, mejor!)  
