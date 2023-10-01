@@ -552,6 +552,10 @@ El color del fondo y del trazo funciona igual que con los rectángulos
   * Guías
   * Vectorización manual de imágenes (copiar)
 
+## Notas para la clase
+* Trazos: Son trayectos. Formados por PUNTOS (NODOS) unidos
+  * Trazos rectos: Las uniones entre nodos son rectas
+
 ## ¡A Practicar!
 
 Para practicar las diferentes técnicas de dibujo te propongo estos retos. Aprovecha además, para subirlos al repositorio **Mecatrónica-2023-2024**, e incluirlos en tu bitácora (en la wiki)
