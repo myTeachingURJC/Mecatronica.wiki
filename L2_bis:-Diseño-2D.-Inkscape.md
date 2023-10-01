@@ -578,6 +578,32 @@ Los trayectos más sencillos son los **rectos**. Se trata de **nodos** unidos me
 
 Para situar el **primer nodo** del trayecto hacemos **click** con el **botón izquierdo** (OJO! NO ARRASTRAR!!)
 
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-60-path.png)  
+
+Ahora posicionamos el ratón en el siguiente nodo y hacemos click. Movemos el ratón para situar el siguiente nodo
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-61-path.png)  
+
+Repetimos el proceso hasta que llegamos al último nodo
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-62-path.png)  
+
+Para finalizar hacemos **doble click**. Nos aparecerá el trayecto seleccionado (con el color del trazo actual)
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-63-path.png)  
+
+Se quedan marcados los **nodos inicial** y **final**
+
+En esta **animación** vemos la creación del trayecto:
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-64-path.gif)  
+
+### Editando los nodos
+
+Para visualizar y modificar los nodos usamos la **herramienta nodo**. Al apretar sobre ella, con el trayecto seleccionado, veremos los nodos como **elementos cuadrados**, unidos por los **segmentos rectos**
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-64-path.png)  
+
 ## TODO
 
 * Tutorial sobre el uso de Inkscape
