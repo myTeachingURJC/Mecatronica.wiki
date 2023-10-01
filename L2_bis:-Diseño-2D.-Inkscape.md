@@ -564,24 +564,32 @@ En esta **animación** se muestra el proceso completo, abriendo el círculo, mos
 
 ## Trayectos
 
-Los trayectos son los **elementos principales** de dibujo. Están formados por **nodos** (puntos) unidos mediante segmentos. Estos segmentos pueden ser **rectos** o **curvos**. Los trayectos pueden ser **abiertos** o **cerrados**.
+Los trayectos son los **elementos principales** de dibujo. Están formados por **nodos** (puntos) unidos mediante segmentos. Estos segmentos pueden ser **rectos** o **curvos**. Los trayectos pueden ser **abiertos** o **cerrados**
+
+Los trayectos los creamos con la **herramienta Pluma**
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-58-path.png)  
 
 ### Trayectos rectos
+
+Los trayectos más sencillos son los **rectos**. Se trata de **nodos** unidos mediante **segmentos rectos**. Como primer ejemplo vamos a crear un trayecto con forma de letra M. Primero seleccionamos la **herramienta Pluma**. El ratón cambia para mostrar la pluma:
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-59-path.png)  
+
+Para situar el **primer nodo** del trayecto hacemos **click** con el **botón izquierdo** (OJO! NO ARRASTRAR!!)
 
 ## TODO
 
 * Tutorial sobre el uso de Inkscape
-  * Trayectos
-    * Trayectos con segmentos rectos
-  * **Concepto**: Operaciones booleanas
-  * **Concepto** Capas!!
-  * **Conepto**: Agrupar/desagrupar
   * Dibujando líneas
   * Viendo los nodos de una línea
   * Multilineas
   * Figuras abiertas y cerradas
   * Editando puntos
   * Práctica: Dibuja un tornillo plano
+  * **Concepto**: Operaciones booleanas
+  * **Concepto** Capas!!
+  * **Conepto**: Agrupar/desagrupar
   * **Concepto**: Eje z (altura)
   * Uso de pag-up, home, end, pag-down
   * Edición de puntos: Añadir. Conectar. Desconectar
@@ -593,8 +601,8 @@ Los trayectos son los **elementos principales** de dibujo. Están formados por *
   * Vectorización manual de imágenes (copiar)
 
 ## Notas para la clase
-* Trayectos. Formados por NODOS unidos mediante un segmento. Los creamos con la herramienta PLUMA
-  * **Trayectos rectos**: Las uniones entre nodos son rectas
+* Trayectos
+  * **Trayectos rectos**
     * Ej. Letra M. Es un trayecto abierto
     * Ej. Triángulo. Es un trazo cerrado
     * Edición de trayectos. Herramienta nodos: se ven los puntos del trayecto (nodos)
