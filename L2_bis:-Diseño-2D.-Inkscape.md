@@ -560,6 +560,12 @@ En esta **animación** se muestra el proceso completo, abriendo el círculo, mos
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-56-arc.gif)  
 
+## Trayectos
+
+Los trayectos son los **elementos principales** de dibujo. Están formados por **nodos** (puntos) unidos mediante segmentos. Estos segmentos pueden ser **rectos** o **curvos**. Los trayectos pueden ser **abiertos** o **cerrados**.
+
+### Trayectos rectos
+
 ## TODO
 
 * Tutorial sobre el uso de Inkscape
