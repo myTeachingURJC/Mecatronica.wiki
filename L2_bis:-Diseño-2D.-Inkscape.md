@@ -594,7 +594,13 @@ El color del fondo y del trazo funciona igual que con los rectángulos
   * Ej. Pupila: Intersección de 2 círcunferencias
   * Ej. Escudo: Intersección de 3 circunferencias
   * Ej. El escudo de la X
-  * **Diferencia**: Eliminar manterial
+  * **Diferencia**: Eliminar manterial. ¡OJO! No conmutativa!! Primer objeto: objeto primitivo. Segundo objeto: taladro
+  * Ej. A un rectángulo quitarle un círculo: Dibujamos primero el rectángulo, luego el círculo y restamos
+  * Ej. A un círculo quitarle un rectángulo
+  * Ej. Luna en cuarto menguante: Diferencia de dos circunferencias
+  * Ej. Micky diablillo: Unir dos cuernos a una circunferencia
+  * Ej. Anillo: Agujero en un círculo mediante diferencia. Esto crea dos trayectos: uno exterior y uno interior. Probara a rellenar. La parte interna no tiene material. Es un vaciado. Si lo pones encima de otro objeto se verá...
+  * **Reto 6**: Dibuja las piezas del Tetris usando geometría constructiva
 
 
 
