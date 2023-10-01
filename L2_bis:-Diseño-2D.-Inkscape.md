@@ -32,6 +32,7 @@
   * [Moviendo objetos](#moviendo-objetos)  
   * [Escalando objetos](#escalando-objetos)  
   * [Seleccionando objetos](#seleccionando-objetos)  
+  * [Borrando objetos](#borrando-objetos)  
   * [Reto 1: Dibujar un robot con rectángulos](#reto-1-dibujar-un-robot-con-rect%C3%A1ngulos)   
   * [Rotando objetos](#rotando-objetos)  
   * [Deshaciendo cambios](#deshaciendo-cambios)  
