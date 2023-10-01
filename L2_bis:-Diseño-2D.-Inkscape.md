@@ -49,6 +49,7 @@
   * [Trayectos](#trayectos)  
     * [Trayectos rectos](#trayectos-rectos)  
     * [Creando trayectos cerrados](#creando-trayectos-cerrados)  
+    * [Bordes y relleno](#bordes-y-relleno)  
     * [Editando los nodos](#editando-los-nodos)  
 * [¡A practicar!](#a-practicar) 
   * [Reto 4: Cabeza de un robot](#reto-4-cabeza-de-un-robot)  
