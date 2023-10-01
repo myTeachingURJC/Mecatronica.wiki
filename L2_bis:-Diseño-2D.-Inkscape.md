@@ -599,20 +599,28 @@ En esta **animación** vemos la creación del trayecto:
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-64-path.gif)  
 
+### Creando trayectos cerrados
+
+Los trayectos cerrados se hacen igual que los abiertos, pero en vez de finalizar con doble click, hay que pinchar en el nodo inicial. En esta animación se muestra un ejemplo de trayecto cerrado: **un triángulo**
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-64-path-triangulo.gif)  
+
 ### Editando los nodos
 
 Para visualizar y modificar los nodos usamos la **herramienta nodo**. Al apretar sobre ella, con el trayecto seleccionado, veremos los nodos como **elementos cuadrados**, unidos por los **segmentos rectos**
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-64-path.png)  
 
+Los nodos se pueden **arrastrar** para colocarlos en una nueva posición
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-65-path.gif)  
+
 ## TODO
 
 * Tutorial sobre el uso de Inkscape
-  * Dibujando líneas
-  * Viendo los nodos de una línea
+  * Editando puntos
   * Multilineas
   * Figuras abiertas y cerradas
-  * Editando puntos
   * Práctica: Dibuja un tornillo plano
   * **Concepto**: Operaciones booleanas
   * **Concepto** Capas!!
@@ -630,10 +638,7 @@ Para visualizar y modificar los nodos usamos la **herramienta nodo**. Al apretar
 ## Notas para la clase
 * Trayectos
   * **Trayectos rectos**
-    * Ej. Letra M. Es un trayecto abierto
     * Ej. Triángulo. Es un trazo cerrado
-    * Edición de trayectos. Herramienta nodos: se ven los puntos del trayecto (nodos)
-  * Los nodos se pueden arrastrar para modificar el trayecto
   * Los trayectos tienen **trazo** (o borde) y **relleno**
   * Los nodos se eliminan con del (o supr)
   * Si seleccionamos dos nodos contiguos podemos añadir un nodo nuevo entre medias
