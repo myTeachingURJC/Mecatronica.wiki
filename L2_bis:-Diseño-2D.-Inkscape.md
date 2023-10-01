@@ -602,9 +602,13 @@ En esta **animación** vemos la creación del trayecto:
 
 ### Creando trayectos cerrados
 
-Los trayectos cerrados se hacen igual que los abiertos, pero en vez de finalizar con doble click, hay que pinchar en el nodo inicial. En esta animación se muestra un ejemplo de trayecto cerrado: **un triángulo**
+Los trayectos cerrados se hacen igual que los abiertos, pero en vez de finalizar con doble click, hay que **pinchar en el nodo inicial**. En esta animación se muestra un ejemplo de trayecto cerrado: **un triángulo**
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-64-path-triangulo.gif)  
+
+### Bordes y relleno
+
+TODO
 
 ### Editando los nodos
 
@@ -619,7 +623,6 @@ Los nodos se pueden **arrastrar** para colocarlos en una nueva posición
 ## TODO
 
 * Tutorial sobre el uso de Inkscape
-  * Editando puntos
   * Multilineas
   * Figuras abiertas y cerradas
   * Práctica: Dibuja un tornillo plano
@@ -638,8 +641,6 @@ Los nodos se pueden **arrastrar** para colocarlos en una nueva posición
 
 ## Notas para la clase
 * Trayectos
-  * **Trayectos rectos**
-    * Ej. Triángulo. Es un trazo cerrado
   * Los trayectos tienen **trazo** (o borde) y **relleno**
   * Los nodos se eliminan con del (o supr)
   * Si seleccionamos dos nodos contiguos podemos añadir un nodo nuevo entre medias
