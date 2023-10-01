@@ -609,7 +609,11 @@ Los trayectos cerrados se hacen igual que los abiertos, pero en vez de finalizar
 
 ### Bordes y relleno
 
-TODO
+Igual que con las formas que conocemos: rectángulos y círculos, los trayectos tiene un **relleno** y un **borde** (o trazo). Se activan/cambian/desactivan de la forma que ya conocemos. También se pueden cambiar la anchura del trazo
+
+Los trayectos abiertos se rellenan como si el nodo inicial y final estuviesen unidos, pero en realidad no lo están
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-66-path.png)  
 
 ### Editando los nodos
 
@@ -620,6 +624,16 @@ Para visualizar y modificar los nodos usamos la **herramienta nodo**. Al apretar
 Los nodos se pueden **arrastrar** para colocarlos en una nueva posición
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-65-path.gif)  
+
+Los nodos se eliminan **pinchando sobre ellos** para seleccionarlos y luego pulsando `del`, `supr` o bien el icono superior de **eliminar nodos**
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-67-path.png)  
+
+En esta **animación** se elimina un nodo, y luego se seleccionan y eliminan dos
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-68-path.gif)  
+
+
 
 ## TODO
 
@@ -642,8 +656,6 @@ Los nodos se pueden **arrastrar** para colocarlos en una nueva posición
 
 ## Notas para la clase
 * Trayectos
-  * Los trayectos tienen **trazo** (o borde) y **relleno**
-  * Los nodos se eliminan con del (o supr)
   * Si seleccionamos dos nodos contiguos podemos añadir un nodo nuevo entre medias
   * También podemos pinchar en cada segmento y se seleccionan los dos nodos de sus extremos
   * Si hay muchos nodos seleccionados se añaden nodos en sus puntos medios
