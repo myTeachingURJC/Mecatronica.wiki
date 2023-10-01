@@ -583,6 +583,18 @@ El color del fondo y del trazo funciona igual que con los rectángulos
     * Ej. Hacer el trébol de 4 hojas directamente con la pluma, sin editar los nodos
     * Ej. Hacer una nube
     * Reto 5: Dibuja los objetos con curvas: nube, flor, mano, cara
+* Ténica de diseño: Geometría constructiva
+  * Combinación de formas y objetos usando los operadores booleanos: union, diferencia, intersección
+  * **Unión**: Añadir material
+  * Ej. Unión un rectángulo con un círculo
+  * Ej. Cabeza de mickey mouse: unión de cara con las orejas
+  * Ej. Nube mediante la unión de círculos
+  * Ej. Sección de un tornillo. Comentar problema de la unión de superficies tangentes: deben penetrarse un poco
+  * **Intersección**: Partes comunes
+  * Ej. Pupila: Intersección de 2 círcunferencias
+  * Ej. Escudo: Intersección de 3 circunferencias
+  * Ej. El escudo de la X
+  * **Diferencia**: Eliminar manterial
 
 
 
