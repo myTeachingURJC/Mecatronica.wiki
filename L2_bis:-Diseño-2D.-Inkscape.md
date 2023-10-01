@@ -620,6 +620,7 @@ El color del fondo y del trazo funciona igual que con los rectángulos
 * Conceptos finales:
   * Escribir texto
   * Flechas
+  * Agrupar objetos
 
 
 
