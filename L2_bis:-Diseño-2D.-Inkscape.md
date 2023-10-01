@@ -573,7 +573,18 @@ El color del fondo y del trazo funciona igual que con los rectángulos
   * Ejemplo: dibujando flechas
   * Reto 4: Mosaicos con figuras geométricas: Flechas, estrellas, triángulos...
   * **Trayectos curvos**: Las uniciones entre nodos son curvas. Usaremos curvas de bezier
-    * Ej. xxx
+    * Ej. Trébol de 4 hojas
+      * Dibujar estrella de 4 puntas, que ya lo sabemos hacer
+      * Suavizar los nodos externos: Los segmentos se convierten en curvas
+    * Ahora tenemos dos tipos de nodos: esquinas y suavizados
+    * Los tiradores definen la tangente a la curva y la "amplitud"
+    * Hay muchos parámetros, de momento usaremos nodos suavizados simétricos: los tiradores tienen la misma amplitud en ambos lados
+    * **Modo experto**: La herramienta pluma nos permite combinar segmentos rectos y curvos. Es muy potente, pero requiere un poco de práctica. Necesitamos manejarla bien para aplicar la **técnica de calcado**
+    * Ej. Hacer el trébol de 4 hojas directamente con la pluma, sin editar los nodos
+    * Ej. Hacer una nube
+    * Reto 5: Cielo con nubes
+
+
 
 
 
