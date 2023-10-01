@@ -601,6 +601,20 @@ El color del fondo y del trazo funciona igual que con los rectángulos
   * Ej. Micky diablillo: Unir dos cuernos a una circunferencia
   * Ej. Anillo: Agujero en un círculo mediante diferencia. Esto crea dos trayectos: uno exterior y uno interior. Probara a rellenar. La parte interna no tiene material. Es un vaciado. Si lo pones encima de otro objeto se verá...
   * **Reto 6**: Dibuja las piezas del Tetris usando geometría constructiva
+  * **Piezas y eje z**: Los objetos se colocan en orden, unos encima de otros
+  * Abrimos la ventana de las propiedades del objeto: ahí vemos los objetos dibujados, y su orden
+  * Con página arriba/abajo movemos los objetos
+  * Esto ocurre dentro de cada **CAPA**
+  * Podemos crear "Capas" para hacer más fácil nuestro diseño
+* Técnica de diseño: Calcado de imágenes (vectorización manual)
+  * La idea es usar una imagen png, que puede venir de nuestro móvil, por ejemplo, o de internet en general
+  * Esta imagen la situamos en una capa inferior, y la bloqueamos
+  * En la capa superior usamos la PLUMA para CALCAR los contornos
+  * Ej. Vamos a hacer un Pikachu  
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/pikachu.png)  
+* **Diseño con precisión**: Inkscape NO ES UN PROGRAMA para diseño técnico. Pero incluye algunas técnicas para hacer dibujos con más precisión
+  * **Ajuste** (snap): Nos acceder a puntos concretos: centros, puntos medios... 
+
 
 
 
