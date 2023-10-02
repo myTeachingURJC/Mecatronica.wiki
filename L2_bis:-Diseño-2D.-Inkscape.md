@@ -565,6 +565,14 @@ En esta **animación** se muestra el proceso completo, abriendo el círculo, mos
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-56-arc.gif)  
 
+## Reto 4: Usando las formas circulo/elipse dibuja los siguientes objetos
+
+(TODO)  
+* Comecocos
+* Tarza + pedazo
+* Vista superior de un eje aplanado
+* Arco
+
 ## Trayectos
 
 Los trayectos son los **elementos principales** de dibujo. Están formados por **nodos** (puntos) unidos mediante segmentos. Estos segmentos pueden ser **rectos** o **curvos**. Los trayectos pueden ser **abiertos** o **cerrados**
@@ -727,7 +735,7 @@ Si se pincha en un segmento se seleccionan automáticamente los dos nodos que un
 
 Para practicar las diferentes técnicas de dibujo te propongo estos retos. Aprovecha además, para subirlos al repositorio **Mecatrónica-2023-2024**, e incluirlos en tu bitácora (en la wiki)
 
-### Reto 4: Mosaicos de figuras geométricas
+### Reto 5: Mosaicos de figuras geométricas
 
 Para practicar la creación de trayectos compuestos de segmentos rectos, vamos a crear mosaicos o grupos de figuras geométricas: estrellas, triǵangulos, pentágonos, flechas...
 
@@ -735,19 +743,19 @@ No importa cómo quede. Lo importante es practicar y manejar los trayectos con s
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/tut-reto-4.png)  
 
-### Reto 5: Objetos con curvas
+### Reto 6: Objetos con curvas
 
 Para practicar la creación de objetos con trayectos curvos (usando curvas de bezier) te propongo que hagas estos dibujos usando la herramienta de la pluma para generar los contornos
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/tut-reto-5.png)  
 
-### Reto 6: Piezas del tetris
+### Reto 7: Piezas del tetris
 
 Dibuja las priezas del tetris utilizando la técnica de la **geometría constructiva**. Parte de un cuadrado (de cualquier dimensión) y mediante **duplicado** y **unión** crea las diferentes piezas:
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/tut-reto-6.png)  
 
-### Reto 7: Cabeza de un robot
+### Reto 8: Cabeza de un robot
 
 Dibuja esta cabeza de robot, lo más parecida posible (sin usar la técnica de calcado). El dibujo es un boceto, por lo que las dimensiones no importan. Hazlo lo más parecido que puedas, pero las proporciones pueden cambiar
 
@@ -756,7 +764,7 @@ Dibuja esta cabeza de robot, lo más parecida posible (sin usar la técnica de c
 Para hacer las **antenas** dibuja primero una en **posición vertical** a partir de la **unión** de un **rectángulo** y un **círculo**. Luego **rótalo**, **cópialo** y aplica una **simetría en el eje y**
 
 
-### Reto 8: Dibuja un eslabón utilizando guías y ajustes a elementos
+### Reto 9: Dibuja un eslabón utilizando guías y ajustes a elementos
 
 Dibuja un eslabón similar a este. Las dimensiones pueden variar, y las proporciones, pero el eslabón debe ser geométricamente perfecto, compuesto por la **unión** de **dos círculos** en los extremos y un **rectángulo** central
 
@@ -772,19 +780,19 @@ La clave están en usar **las guías** y **los ajustes a elementos** (snap). Cre
 
 Aplica una **operación Booleana de Unión**. Coloca dos nuevos círculos encima, que hacen de alojamientos para el eje. **Agrúpalo** todo para que sea un único eslabón
 
-### Reto 9: Eslabón con medidas
+### Reto 10: Eslabón con medidas
 
 Haz este eslabón, de medidas exactas. Añade también las dimensiones y las líneas auxiliares, en una **capa** diferente
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L02/Reto-3-1.png)
 
-### Reto 10: Cadena cinemática
+### Reto 11: Cadena cinemática
 
 Dibuja esta cadena cinemática, compuesta por los eslabones del reto 3 (mismas dimensiones). Une unos eslabones con otros utilizando los ajustes a elementos. Coloca el texto en una capa separada
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L02/Reto-4-1.png)
 
-### Reto 11: Calcando a Peper
+### Reto 12: Calcando a Peper
 
 En este reto te propongo que crees tu propio robot Peper, usando la técnica de calcado. Esta es la imagen de cómo me ha quedado a mí. Yo no sé dibujar apenas, pero gracias al calcado puedo hacer cosas dignas 😀️
 
