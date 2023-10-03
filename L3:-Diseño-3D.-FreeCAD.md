@@ -3,11 +3,10 @@
 # Sesión Laboratorio 3
 
 * **Tiempo**: 2h
-* **Fecha**: Lunes, 10 de Oct de 2022
 * **Objetivos de la sesión**: 
   * Introducción al diseño 3D
   * Introducción al programa FreeCAD
-  * Primeros diseños con FreeCAD
+  * Primeros diseños con FreeCAD y Geometría constructiva
   * ¡Practicar!
 
 ## Contenido 
@@ -57,7 +56,7 @@ Para hacer los diseños en 3D hay muchas técnicas. Empezaremos con la técnica 
 ## Introducción a FreeCAD
 
 * [FreeCAD](https://www.freecadweb.org) es un programa de diseño 3D **Libre** y multiplataforma
-* La versión que usaremos en este curso es la última estable: **0.20.1**
+* La versión que usaremos en este curso es la última estable: **0.21.1**
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L03/Intro-1-Freecad-info.png)
 
