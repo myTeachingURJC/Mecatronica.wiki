@@ -3,7 +3,6 @@
 # Sesión 3: Estructuras mecánicas (II)
 
 * **Tiempo**: 2h 
-* **Fecha**: Lunes, 17 de Octubre de 2022
 * **Objetivos de la sesión**:
   * Entender el funcionamiento de estructuras simples
   * Aprender técnicas de implementación de estructuras
