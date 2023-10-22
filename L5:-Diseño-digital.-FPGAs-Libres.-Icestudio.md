@@ -317,7 +317,7 @@ Las instrucciones de instalación está aquí:
 - [ ] Comprobar que pasa el test 1
 - [ ] Comprobar que pasa el test 2
 - [ ] Comprobar que pasa el test 3
-- [ ] Instala las colecciones iceK, iceWires,  iceIO, iceGates, iceMux, iceCoders, iceFF y Jedi en Icestudio del Laboratorio
+- [ ] Instala las colecciones iceK, iceWires,  iceIO, iceGates, iceMux, iceCoders, iceFF, iceRegs y Jedi en Icestudio del Laboratorio
 - [ ] Instala Icestudio en tu portátil (programa + toolchains + colecciones)
 - [ ] Comprueba que el "hola mundo" funciona
 
