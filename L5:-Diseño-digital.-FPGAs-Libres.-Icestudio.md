@@ -273,7 +273,7 @@ Una vez hecho esto, nos vamos al panel izquierdo y pinchamos en el icono del **B
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L05/collection-08.png)
 
-Nos aparece un **panel movible**, que podemos situar en cualquier parte. Veremos que aparece la colección **iceK-main**
+Nos aparece un **panel** en la derecha. Vemos que aparece la colección **iceK-main**
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L05/collection-09.png)
 
