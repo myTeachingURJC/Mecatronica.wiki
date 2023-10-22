@@ -171,7 +171,7 @@ Pulsando el botón **SW1** pasamos al modo **Hola**, que es el que está a conti
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L05/icestudio-10.png)
 
-Si nos ha funciona correctamente, pasamos al **modo de ECO** apretando el botón **SW1** otra vez. Ahora todo lo que escribamos en el terminal se envía a la placa y ésta lo saca por los LEDs y nos lo devuelve (eco), viéndose en el terminal
+Si nos ha funciona correctamente, pasamos al **modo de ECO** apretando el botón **SW1** otra vez. **Desmarcamos** las opciones **Local echo** y **Flush on enter**. Ahora todo lo que escribamos en el terminal se envía a la placa y ésta lo saca por los LEDs y nos lo devuelve (eco), viéndose en el terminal
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L05/icestudio-11.png)
 
