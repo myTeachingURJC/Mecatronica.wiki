@@ -3,7 +3,6 @@
 # Sesión Laboratorio 5
 
 * **Tiempo**: 2h
-* **Fecha**: Martes, 25 de Oct de 2022
 * **Objetivos de la sesión**: 
   * Entregar las placas de las FPGAs
   * Comprobación de los cables USB-microusb
