@@ -295,6 +295,7 @@ Instala las siguientes colecciones. En próximas versiones de icestudio la insta
 * [iceMux](https://github.com/FPGAwars/iceMux/wiki): Multiplexores y demultiplexores
 * [iceCoders](https://github.com/FPGAwars/iceCoders/wiki): Codificadores y decodificaciones binarios  
 * [iceFF](https://github.com/FPGAwars/iceFF/wiki): Biestables
+* [iceRegs](https://github.com/FPGAwars/iceRegs/wiki): Registros    
 * [Jedi](https://github.com/FPGAwars/Collection-Jedi): Todo lo que necesita un buen Jedi del hardware 😎️
 
 Una vez re-arrancado Icestudio, verás todas las nuevas colecciones:
