@@ -53,7 +53,7 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 ### (GT8) Grupo de trabajo 8
 * [Juan Miguel Valverde](https://github.com/jmvalverde2020)  
 * [Javier Mayorga](https://github.com/javioled)  
-* Placa entregada: B07-096. 23-oct-2023
+* Placa entregada: B07-090. 23-oct-2023
 
 ## **Total**: 19
 
