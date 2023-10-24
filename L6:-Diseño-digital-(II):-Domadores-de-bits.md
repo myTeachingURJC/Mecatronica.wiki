@@ -745,8 +745,17 @@ Se copia el circuito
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-02-two-leds-08.png)  
 
 #### Duplicando el circuito
+ 
+Para encender dos leds lo que hacemos es poner **dos circuitos en paralelo**. Esta es una de las ventajas del hardware, que todo funciona en paralelo. Seleccionamos el circuito y lo **duplicamos** pinchando en la opción **Edit/Duplicate** (o con el atacho Ctrl-D)
 
-* Copy & paste del reto 1
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-02-two-leds-09.png)  
+
+Nos aparece la copia del circuito
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-02-two-leds-10.png)  
+
+#### Dos circuitos en paralelo
+
 * NO PUEDE HABER DOS SALIDAS IGUALES!!
 * Tampoco puede tirar dos cables a la misma salida
 * IDEA: Dos circuitos en paralelo
