@@ -42,7 +42,7 @@
     * [Duplicando el circuito](#duplicando-el-circuito)  
     * [Dos circuitos en paralelo](#dos-circuitos-en-paralelo)  
     * [Circuito equivalente](#circuito-equivalente)
-  * [Practicando con el cableado](#practicando-con-el-cableado)    
+    * [Practicando con el cableado](#practicando-con-el-cableado)    
 * [Entradas y pulsadores](#entradas-y-pulsadores)  
 * [Modificando un bit: NOT](#modificando-un-bit-not)  
 * [Buses](#buses)  
