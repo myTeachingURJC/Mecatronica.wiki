@@ -698,7 +698,31 @@ Si ahora lo cargamos en la placa, se encenderá sólo el LED0:
 
 ### Reto 2: Encender dos LEDs
 
-Vamos a crear un circuito para **encender 2 LEDs**. Lo primero es crear un circuito nuevo
+Vamos a crear un circuito para **encender 2 LEDs**
+
+#### Crear un circuito nuevo
+
+Lo primero es crear un circuito nuevo pinchando en la opción **File/New**
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-02-two-leds-01.png)  
+
+Se abre una ventana nueva (pero la anterior se manteniene). Ahora tenemos dos ventanas independientes de Icestudio, cada una para un circuito
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-02-two-leds-02.png) 
+
+#### Guardar el nuevo circuito
+
+Antes de empezar a diseñar el circuito, vamos a guardarlo en el fichero **Reto-02.ice**
+
+Pinchamos en **File/Save as**
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-02-two-leds-03.png)  
+
+Escribimos el nombre del fichero y pinchamos en **save**
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-02-two-leds-04.png)  
+
+
 
 * Copy & paste del reto 1
 * NO PUEDE HABER DOS SALIDAS IGUALES!!
