@@ -779,9 +779,21 @@ Añadimos un poco de documentación y ya tenemos el circuito final:
 
 #### Circuito equivalente
 
-* Borrar bloque 1
-* Tirar un segundo cable
-* Mover el cable
+Un circuito equivalente, que enciende también los dos LEDs **consumiendo los mismos recursos** lo obtenemos uniendo el bloque **Bit-1** a las dos salidas. Para hacerlo borramos uno de los bloques 1:
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-02-two-leds-14.png)  
+
+Y ahora tiramos un nuevo cable. Se tira exactamente igual que cualquier cable: situamos el ratón en la salida del bloque 1 y arrastramos para que aparezca el cable
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-02-two-leds-15.png)  
+
+Una vez colocado el nuevo cable, podemos añadir un nuevo punto para recolocarlo
+
+En esta **animación** se muestra el proceso:
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-02-two-leds-16.gif)  
+
+
 
 #### Practicando con el cableado
 
