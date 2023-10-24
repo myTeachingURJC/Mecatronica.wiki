@@ -44,6 +44,7 @@
     * [Circuito equivalente](#circuito-equivalente)
     * [Practicando con el cableado](#practicando-con-el-cableado)    
   * [Reto 3: Encendiendo un LED con etiquetas](#reto-3-encendiendo-un-led-con-etiquetas)  
+    * [El problema del cableado](#el-problema-del-cableado)  
 * [Entradas y pulsadores](#entradas-y-pulsadores)  
 * [Modificando un bit: NOT](#modificando-un-bit-not)  
 * [Buses](#buses)  
