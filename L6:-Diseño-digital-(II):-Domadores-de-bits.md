@@ -757,9 +757,15 @@ Nos aparece la copia del circuito
 
 #### Dos circuitos en paralelo
 
-* NO PUEDE HABER DOS SALIDAS IGUALES!!
-* Tampoco puede tirar dos cables a la misma salida
-* IDEA: Dos circuitos en paralelo
+Ya tenemos dos circuitos en paralelo, que funcionan de manera independiente. Ahora hay que cambiar la salida de uno de estos circuitos porque tal cual está ahora se está violando una de las normas fundamentales de los circuitos digitales: **DOS SALIDAS NO PUEDEN ESTAR CONECTADAS ENTRE ELLAS**. O en nuestro caso, dos salidas no puede estar conectadas al mismo punto
+
+Seleccionamos un pin distinto, por ejemplo el asociado al **LED0**
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-02-two-leds-11.png)  
+
+Ahora ya podemos cargar nuestro circuito en la FPGA y comprobar cómo los LEDs 7 y 0 se encienden
+
+
 * Colocar un bit 0 sobre un bit a 1
 * Mostrar que se colocan unos bloques sobre otros para sustituir
 * Borrar bloque 0
