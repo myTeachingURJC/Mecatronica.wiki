@@ -769,10 +769,16 @@ Seleccionamos un pin distinto, por ejemplo el asociado al **LED0**
 
 Ahora ya podemos cargar nuestro circuito en la FPGA y comprobar cómo los LEDs 7 y 0 se encienden
 
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-02-two-leds-12.png)  
 
-* Colocar un bit 0 sobre un bit a 1
-* Mostrar que se colocan unos bloques sobre otros para sustituir
-* Borrar bloque 0
+Añadimos un poco de documentación y ya tenemos el circuito final:
+
+([Reto-02-dos-leds.ice](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/Ejemplos/Reto-02-dos-leds.ice))  
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-02-two-leds-13.png)  
+
+#### Circuito equivalente
+
+* Borrar bloque 1
 * Tirar un segundo cable
 * Mover el cable
 
