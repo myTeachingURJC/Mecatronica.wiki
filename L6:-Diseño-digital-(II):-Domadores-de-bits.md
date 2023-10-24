@@ -724,7 +724,11 @@ Escribimos el nombre del fichero y pinchamos en **save**
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-02-two-leds-04.png)  
 
+Ya tenemos el circuito vacío, con el nuevo nombre. ¡Listos para hacer el reto!
 
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-02-two-leds-05.png)
+
+#### Copy & Paste del circuito del reto 1  
 
 * Copy & paste del reto 1
 * NO PUEDE HABER DOS SALIDAS IGUALES!!
