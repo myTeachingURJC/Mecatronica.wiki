@@ -697,6 +697,9 @@ Si ahora lo cargamos en la placa, se encenderá sólo el LED0:
 
 
 ### Reto 2: Encender dos LEDs
+
+Vamos a crear un circuito para **encender 2 LEDs**. Lo primero es crear un circuito nuevo
+
 * Copy & paste del reto 1
 * NO PUEDE HABER DOS SALIDAS IGUALES!!
 * Tampoco puede tirar dos cables a la misma salida
