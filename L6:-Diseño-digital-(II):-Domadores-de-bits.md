@@ -804,6 +804,20 @@ Para practicar con lo aprendido hasta ahora se proponen los siguientes ejercicio
 
 ### Reto 3: Encendiendo un LED con etiquetas
 
+Vamos a ver **circuitos equivalentes** para encender LEDs
+
+#### El problema del cableado
+
+Cuando se trabaja con electrónica, que son sistemas físicos, existe un **problema de cableado**. Los componentes están unidos mediante cables, por donde fluyen los bits. El problema es que ¡HAY MUCHOS CABLES!, y los diseños físicos se convierten en **marañas** de cables
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-02-two-leds-17.png)  
+
+Al dibujar los planos de los circuitos ocurre algo similar: hay que tirar cables. Y cuando los diseños son complejos... ¡Hay muchos cables! Esto complica enormemente su diseño
+
+Para lidiar con este problema, se usan **las etiquetas**. Son cables que no se dibujan, sino que se sustituyen por identificadores
+
+Icestudio permite utilizar **etiquetas**. Vamos a usarlas en el circuito más sencillo posible: encender un LED, que ya conocemos muy bien
+
 * Problema del cableado
 * ¡Usamos etiquetas!
 * Etiqueta entrada - etiqueta de salida
@@ -960,10 +974,10 @@ TODO
 
 # Créditos
 
-TODO
 * Carlos Venegas (Charli)
 * Jesus Arroyo
 * Claire Wolf
+* Imagen del cableado: Dominio público, https://commons.wikimedia.org/w/index.php?curid=2093049
 
 # Enlaces
  
