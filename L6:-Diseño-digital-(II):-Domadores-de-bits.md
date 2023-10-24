@@ -45,6 +45,7 @@
     * [Practicando con el cableado](#practicando-con-el-cableado)    
   * [Reto 3: Encendiendo LEDs con etiquetas](#reto-3-encendiendo-leds-con-etiquetas)  
     * [El problema del cableado](#el-problema-del-cableado)  
+    * [Usando etiquetas](#usando-etiquetas)  
 * [Entradas y pulsadores](#entradas-y-pulsadores)  
 * [Modificando un bit: NOT](#modificando-un-bit-not)  
 * [Buses](#buses)  
