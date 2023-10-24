@@ -755,6 +755,10 @@ Nos aparece la copia del circuito
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-02-two-leds-10.png)  
 
+En esta **animación** se muestra el proceso:
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-02-two-leds-09-bis.gif)  
+
 #### Dos circuitos en paralelo
 
 Ya tenemos dos circuitos en paralelo, que funcionan de manera independiente. Ahora hay que cambiar la salida de uno de estos circuitos porque tal cual está ahora se está violando una de las normas fundamentales de los circuitos digitales: **DOS SALIDAS NO PUEDEN ESTAR CONECTADAS ENTRE ELLAS**. O en nuestro caso, dos salidas no puede estar conectadas al mismo punto
