@@ -41,6 +41,7 @@
     * [Copy & Paste del circuito del reto 1](#copy--paste-del-circuito-del-reto-1)  
     * [Duplicando el circuito](#duplicando-el-circuito)  
     * [Dos circuitos en paralelo](#dos-circuitos-en-paralelo)  
+    * [Circuito equivalente](#circuito-equivalente)  
 * [Entradas y pulsadores](#entradas-y-pulsadores)  
 * [Modificando un bit: NOT](#modificando-un-bit-not)  
 * [Buses](#buses)  
