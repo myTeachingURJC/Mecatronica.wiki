@@ -793,9 +793,9 @@ En esta **animación** se muestra el proceso:
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-02-two-leds-16.gif)  
 
-
-
 #### Practicando con el cableado
+
+Para practicar con lo aprendido hasta ahora se proponen los siguientes ejercicios:
 
 * **Ejercicio 2-1**: Encender 4 LEDs
 * **Ejercicio 2-2**: Encennder 8 LEDs
