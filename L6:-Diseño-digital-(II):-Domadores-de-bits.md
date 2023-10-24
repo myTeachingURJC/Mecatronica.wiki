@@ -825,7 +825,7 @@ Icestudio permite utilizar **etiquetas**. Vamos a usarlas para **sutituir los ca
 ([Reto-03-leds-etiquetas.ice](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/Ejemplos/Reto-03-leds-etiquetas.ice))  
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-03-labels-01.png)  
 
-Hay una etiqueta de inicio, que representa el comienzo del cable, y luego dos etiquetas de final, que representan los dos extremos finales de los dos cables
+Hay una **etiqueta de inicio**, que representa el comienzo del cable, y luego dos **etiquetas de final**, que representan los dos extremos finales de los dos cables
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-03-labels-03.png)  
 
