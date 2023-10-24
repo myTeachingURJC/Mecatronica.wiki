@@ -731,6 +731,20 @@ Ya tenemos el circuito vacío, con el nuevo nombre. ¡Listos para hacer el reto!
 
 #### Copy & Paste del circuito del reto 1  
 
+Seleccionamos el cicuito del reto 1 y lo copiamos pinchando en la opción **Edit/Copy** o el atajo **Ctrl-C**
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-02-two-leds-06.png)  
+
+Ahora nos vamos a la ventana del reto 2 y pinchamos en **Edit/Paste**
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-02-two-leds-07.png)  
+
+Se copia el circuito
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-02-two-leds-08.png)  
+
+#### Duplicando el circuito
+
 * Copy & paste del reto 1
 * NO PUEDE HABER DOS SALIDAS IGUALES!!
 * Tampoco puede tirar dos cables a la misma salida
