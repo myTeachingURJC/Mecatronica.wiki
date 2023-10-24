@@ -860,12 +860,7 @@ Y por último unimos las etiquetas a los bloques que queremos conectar:
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-03-labels-09.png)  
 
-
-
-* Dos etiquetas de salida iguales
-* ¡Cuidado con el nombre etiquetas! si no coinciden: no es un error. Simplemente no hay conexión, igual que si los bloques están separados (En el TODO para versiones futuras)
-* Cambio de color en etiquetas
-
+Para conectar el segundo LED duplicamos la **etiqueta de fin** y la unimos, obteniendo el circuito final
 
 ## Entradas y pulsadores
 
