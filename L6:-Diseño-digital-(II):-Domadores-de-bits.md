@@ -840,6 +840,28 @@ Este circuito es **totalmente equivalente** al anterior. Se usa un par de etique
 
 #### Poniendo etiquetas
 
+Partimos del ejemplo del reto 3 al que hemos **eliminado todas las conexiones**:
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-03-labels-05.png)  
+
+Vamos a encender el primer led usando etiquetas. Para ello pinchamos en la opción **Basic/Paired Labels**
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-03-labels-06.png)
+
+Se abre una ventana para escribir el nombre de la etiqueta (por ejemplo `test`) y opcionalmente elegir el color. Luego pulsamos `OK`
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-03-labels-07.png)
+
+Ahora situamos el par de etiquetas:
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-03-labels-08.png)  
+
+Y por último unimos las etiquetas a los bloques que queremos conectar:
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-03-labels-09.png)  
+
+
+
 * Dos etiquetas de salida iguales
 * ¡Cuidado con el nombre etiquetas! si no coinciden: no es un error. Simplemente no hay conexión, igual que si los bloques están separados (En el TODO para versiones futuras)
 * Cambio de color en etiquetas
