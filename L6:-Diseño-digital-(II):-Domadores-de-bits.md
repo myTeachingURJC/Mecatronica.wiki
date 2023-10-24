@@ -803,7 +803,7 @@ Para practicar con lo aprendido hasta ahora se proponen los siguientes ejercicio
 * **Ejercicio 2-1**: Encender 4 LEDs
 * **Ejercicio 2-2**: Encennder 8 LEDs
 
-### Reto 3: Encendiendo un LED con etiquetas
+### Reto 3: Encendiendo LEDs con etiquetas
 
 Vamos a ver **circuitos equivalentes** para encender LEDs
 
