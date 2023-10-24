@@ -36,6 +36,7 @@
     * [Editando cables](#editando-cables)  
     * [Explorando el ejemplo](#explorando-el-ejemplo)  
   * [Reto 2: Encener dos LEDs](#reto-2-encender-dos-leds)  
+    * [Crear un circuito nuevo](#crear-un-circuito-nuevo)  
 * [Entradas y pulsadores](#entradas-y-pulsadores)  
 * [Modificando un bit: NOT](#modificando-un-bit-not)  
 * [Buses](#buses)  
