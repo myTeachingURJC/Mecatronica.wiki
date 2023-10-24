@@ -812,7 +812,6 @@ Vamos a ver **circuitos equivalentes** para encender LEDs
 
 Cuando se trabaja con electrónica, que son sistemas físicos, existe un **problema de cableado**. Los componentes están unidos mediante cables, por donde fluyen los bits. El problema es que ¡HAY MUCHOS CABLES!, y los diseños físicos se convierten en **marañas** de cables
 
-([Reto-03-leds-etiquetas.ice](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/Ejemplos/Reto-03-leds-etiquetas.ice))  
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-02-two-leds-17.png)  
 
 Al dibujar los planos de los circuitos ocurre algo similar: hay que tirar cables. Y cuando los diseños son complejos... ¡Hay muchos cables! Esto complica enormemente su diseño
@@ -823,6 +822,7 @@ Para lidiar con este problema, se usan **las etiquetas**. Son cables que no se d
 
 Icestudio permite utilizar **etiquetas**. Vamos a usarlas para **sutituir los cables del reto 2**: Encender dos LEDs 
 
+([Reto-03-leds-etiquetas.ice](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/Ejemplos/Reto-03-leds-etiquetas.ice))  
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-03-labels-01.png)  
 
 Hay una etiqueta de inicio, que representa el comienzo del cable, y luego dos etiquetas de final, que representan los dos extremos finales de los dos cables
