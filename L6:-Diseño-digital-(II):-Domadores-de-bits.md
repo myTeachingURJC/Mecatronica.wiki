@@ -38,6 +38,7 @@
   * [Reto 2: Encener dos LEDs](#reto-2-encender-dos-leds)  
     * [Crear un circuito nuevo](#crear-un-circuito-nuevo)  
     * [Guardar el nuevo circuito](#guardar-el-nuevo-circuito)  
+    * [Copy & Paste del circuito del reto 1](#copy--paste-del-circuito-del-reto-1)  
 * [Entradas y pulsadores](#entradas-y-pulsadores)  
 * [Modificando un bit: NOT](#modificando-un-bit-not)  
 * [Buses](#buses)  
