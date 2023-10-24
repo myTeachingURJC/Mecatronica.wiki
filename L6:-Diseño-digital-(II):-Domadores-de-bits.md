@@ -833,7 +833,12 @@ Gracias a las etiquetas podemos **simplificar los diseños**
 
 **¡OJO!**: Las etiquetas nos permite simplicar los diseños en el ordenador, pero luego, cuando se sintetizan y se crean físicamente en la FPGA, los cables están ahí!! con existencia real!!
 
-* Conexión etiqueta de salida a dos LEDs
+Este circuito es **totalmente equivalente** al anterior. Se usa un par de etiquetas para representar un cable. El otro cable se utiliza de forma normal
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-03-labels-04.png)  
+
+#### Poniendo etiquetas
+
 * Dos etiquetas de salida iguales
 * ¡Cuidado con el nombre etiquetas! si no coinciden: no es un error. Simplemente no hay conexión, igual que si los bloques están separados (En el TODO para versiones futuras)
 * Cambio de color en etiquetas
