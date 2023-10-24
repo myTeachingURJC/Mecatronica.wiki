@@ -3,7 +3,6 @@
 # Sesión Laboratorio 6
 
 * **Tiempo**: 2h
-* **Fecha**: Lunes, 31 de Oct de 2022
 * **Objetivos de la sesión**: 
   * Un Primer contacto con sistemas digitales en FPGA
   * Practicar con el diseño de circuitos sencillos en Icestudio
