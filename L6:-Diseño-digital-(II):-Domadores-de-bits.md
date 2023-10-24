@@ -815,13 +815,22 @@ Cuando se trabaja con electrónica, que son sistemas físicos, existe un **probl
 
 Al dibujar los planos de los circuitos ocurre algo similar: hay que tirar cables. Y cuando los diseños son complejos... ¡Hay muchos cables! Esto complica enormemente su diseño
 
+#### Usando etiquetas
+
 Para lidiar con este problema, se usan **las etiquetas**. Son cables que no se dibujan, sino que se sustituyen por identificadores
 
-Icestudio permite utilizar **etiquetas**. Vamos a usarlas en el circuito más sencillo posible: encender un LED, que ya conocemos muy bien
+Icestudio permite utilizar **etiquetas**. Vamos a usarlas para **sutituir los cables del reto 2**: Encender dos LEDs 
 
-* Problema del cableado
-* ¡Usamos etiquetas!
-* Etiqueta entrada - etiqueta de salida
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-03-labels-01.png)  
+
+Hay una etiqueta de inicio, que representa el comienzo del cable, y luego dos etiquetas de final, que representan los dos extremos finales de los dos cables
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-03-labels-03.png)  
+
+Gracias a las etiquetas podemos **simplificar los diseños**
+
+**¡OJO!**: Las etiquetas nos permite simplicar los diseños en el ordenador, pero luego, cuando se sintetizan y se crean físicamente en la FPGA, los cables están ahí!! con existencia real!!
+
 * Conexión etiqueta de salida a dos LEDs
 * Dos etiquetas de salida iguales
 * ¡Cuidado con el nombre etiquetas! si no coinciden: no es un error. Simplemente no hay conexión, igual que si los bloques están separados (En el TODO para versiones futuras)
