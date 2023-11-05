@@ -864,6 +864,10 @@ Para conectar el segundo LED duplicamos la **etiqueta de fin** y la unimos, obte
 
 ## Entradas y pulsadores
 
+La información llega del exterior a través de las **entradas**. En la FPGA hay unos pines que se configuran como entradas y que permiten la entrada de bits. El periférico más sencillo para recibir bits el **el pulsador**. Si se lee `0` significa que el pulsador NO está apretado. Sin embargo, al apretar el pulsador se lee un `1`
+
+Vamos a aprender a hacer circuitos para leer los pulsadores y activar LEDs
+
 ### Reto 4: Pulsador controlando un LED
 
 * Pin de entrada
