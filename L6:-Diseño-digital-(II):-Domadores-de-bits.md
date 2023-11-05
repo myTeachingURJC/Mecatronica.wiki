@@ -1144,8 +1144,11 @@ Esto significa que consumen los mismos recursos en la FPGA. Es totalmente indife
 
 ### Reto 9: Etiquetas y buses
 
-* Los buses se manejan igual que un cable: Conectar el bus de botones a dos grupos de 2 leds
-* Conectar a un bloque usando etiquetas y en el otro cables
+Las etiquetas se usan también con los Buses, igual que con los cables. Lo único es que hay que incluir el sufijo `[N-1:0]` en el nobre de la etiqueta
+
+Este circuito es el mismo que el del reto 8: Dos pulsadores conectados a dos LEDs mediante un bus, pero usando la etiqueta `boton[1:0]`
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-09-label-1.png)  
 
 ### Reto 10: Mostrando un número en los 8 LEDs
 
