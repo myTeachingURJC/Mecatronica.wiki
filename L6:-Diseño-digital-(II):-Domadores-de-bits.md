@@ -1203,10 +1203,16 @@ Si cargamos el circuito, veremos el número 170 en binario en los leds, que es `
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-10-k-12.png)  
 
-#### Constante en Binario
+#### Constante en Binario y Hexadecimal
 
-* Ejemplo de numero en binario: 'b11001010
-* Ejemplo de número en hexadecimal: 
+El número 170 lo podemos expresar en diferentes bases. Típicamente usamos **binario** o **hexadecima**. Esta es la nomenclatura usada
+
+* 170 en Binario: `8'b10101010`
+* 170 en Hexadecimal: `8'hAA`
+
+En esta imagen se ven los valores introducidos en las constantes:
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-10-k-13.png)  
 
 ### Reto 11: Separando y juntando buses
 
