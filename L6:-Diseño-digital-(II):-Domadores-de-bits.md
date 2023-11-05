@@ -1102,7 +1102,15 @@ Nos aparecen dos desplegables. El superior se corresponde con el bit 1, y el inf
 
 #### Bus de dos LEDs de salida
 
-* Bus de 2 LEDs de salida: LED[1:0]
+Ahora hacemos lo mismo pero con los LEDS: Creamos un puerto de salida de 2 bits de anchura. Pinchamos en **Basic/OUtput** y como nombre usamos `LED[1:0]`, para indicar que la anchura es de dos bits
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-08-bus-04.png)  
+
+Lo colocamos en su posición y le asignamos los LEDs a los que va conectados: LED0 y LED1
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-08-bus-05.png)  
+
+TODO
 * Tirar el bus para conectar
 
 ### Reto 9: Etiquetas y buses
