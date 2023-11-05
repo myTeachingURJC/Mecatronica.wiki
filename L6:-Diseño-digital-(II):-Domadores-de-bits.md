@@ -1037,10 +1037,9 @@ Y por último tiramos los cables para unirlo todo:
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-05-not-04.png)  
 
+Este es el resultado: El LED funciona a la inversa que antes
 
-TODO
-
-
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-05-not-06.gif) 
 
 #### Ejercicios
 
