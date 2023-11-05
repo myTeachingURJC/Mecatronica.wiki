@@ -1135,7 +1135,11 @@ Así es como queda el circuito con el BUS pasando por puntos intermedios
 
 #### Circuito equivalente
 
-TODO
+Un bus de 2 bits es equivalente a utilizar 2 cables individuales. Así, estos dos circuitos SON EQUIVALENTES:
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-08-bus-10.png)  
+
+Esto significa que consumen los mismos recursos en la FPGA. Es totalmente indiferente usar un bus de 2 bits, que dos cables separados para unir los componentes
 
 ### Reto 9: Etiquetas y buses
 
