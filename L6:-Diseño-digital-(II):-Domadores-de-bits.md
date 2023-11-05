@@ -63,6 +63,7 @@
     * [Ejercicios](#ejercicios-2)  
 * [Buses](#buses)  
   * [Reto 8: Dos LEDs y dos pulsadores en buses](#reto-8-dos-leds-y-dos-pulsadores-en-buses)  
+    * [Bus de dos pulsadores de Entrada](#bus-de-dos-pulsadores-de-entrada)  
 * [Animaciones en los LEDs](#animaciones-en-los-leds)  
   * [Encendiendo un Pixel](#encendiendo-un-pixel)  
   * [Moviendo el pixel con el pulsador](#moviendo-el-pixel-con-el-pulsador)  
