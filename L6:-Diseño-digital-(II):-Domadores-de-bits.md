@@ -964,6 +964,10 @@ El circuito obtenido es el siguiente
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-04-input-pin-12.png)  
 
+Tenemos dos circuitos **independientes**, que funcionan **EN PARALELO**. En esta animación se muestra su funcionamiento
+
+TODO
+
 * Copy & paste del circuito
 * ¡Dos circuitos en paralelo! ¡Independientes!
 
