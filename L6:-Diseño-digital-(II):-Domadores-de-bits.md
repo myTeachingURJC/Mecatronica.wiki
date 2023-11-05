@@ -1049,7 +1049,22 @@ Este es el resultado: El LED funciona a la inversa que antes
 
 ### Reto 7: Dos LEDs en oposición de fase
 
-* Circuito de un pulsador conectado a dos LEDs. Los LEDs siempre están en estados diferentes: cuando uno encendido, el otro apagado, y vice-versa
+En este reto queremos hacer un circuito que encienda dos LED, pero alternativamente. Mientras uno está encendido, el otro está apagado, y vice-versa. Cuando el pulsador no está apretado, el LED0 está está apagado y el LED1 encendido. Al apretar el pulsador ocurre lo contrario: el LED0 se enciende y el LED1 se apaga
+
+Este comportamiento se muestra en la **tabla de verdad**:
+
+| Pulsador | LED0 | LED 1 |
+|----------|------|-------|
+|   0      |   0  |   1   |
+|   1      |   1  |   0   |
+
+El comportamiento del LED0 es el mismo que el pulsador: tiramos un cable del pulsador al LED0. El comportamiento del LED1 es el inverso: conectamos el pulsador al LED1 mediante una puerta NOT
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-07-leds-oposicion.png)  
+
+Este esta **animación** se muestra el resultado:
+
+TODO
 
 ### Ejercicios
 
