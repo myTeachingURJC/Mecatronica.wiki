@@ -71,6 +71,7 @@
   * [Reto 9: Etiquetas y Buses](#reto-9-etiquetas-y-buses)  
   * [Reto 10: Mostrando un número en los 8 LEDs](#reto-10-mostrando-un-n%C3%BAmero-en-los-8-leds)  
     * [Colocando una constante de 8-bits](#colocando-una-constante-de-8-bits)  
+    * []()  
 * [Animaciones en los LEDs](#animaciones-en-los-leds)  
   * [Encendiendo un Pixel](#encendiendo-un-pixel)  
   * [Moviendo el pixel con el pulsador](#moviendo-el-pixel-con-el-pulsador)  
