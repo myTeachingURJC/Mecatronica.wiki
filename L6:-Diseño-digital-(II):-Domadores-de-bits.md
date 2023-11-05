@@ -964,12 +964,32 @@ El circuito obtenido es el siguiente
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-04-input-pin-12.png)  
 
-Tenemos dos circuitos **independientes**, que funcionan **EN PARALELO**. En esta animación se muestra su funcionamiento
+Tenemos dos circuitos **independientes**, que funcionan **EN PARALELO**. En esta **animación** se muestra su funcionamiento
 
-TODO
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-04-input-pin-13.gif)
 
-* Copy & paste del circuito
-* ¡Dos circuitos en paralelo! ¡Independientes!
+Si programásemos esto en arduino, un posible programa podría ser este:
+
+```c
+void setup() {
+  pinMode(ledPin0, OUTPUT);
+  pinMode(ledPin1, OUTPUT);
+  pinMode(inPin1, INPUT);
+  pinMode(inPin2, INPUT);
+}
+
+void loop() {
+  val1 = digitalRead(inPin1);
+  digitalWrite(ledPin1, val1);
+
+  val2 = digitalRead(inPin2);
+  digitalWrite(ledPin2, val2);
+}
+```
+
+El funcionamiento **NO ES EN PARALELO**. Arduino es una CPU que ejecuta instrucciones secuencialmente. Primero se actualiza el primer led, y luego el segundo. Se hace muy rápido, pero NO EN PARALELO
+
+Si probamos el programa en un arduino, veremos que el comportamiento es similar al de la Alhambra-II. Pero en realidad en el arduino los leds funciona de manera **CONCURRENTE** mientras que en Hardware funcionan EN PARALELO
 
 #### Ejercicios
 * **Ejercicio 5-1**: Conectar un pulsador a los LEDs pares (con la etiqueta Boton1). Conectar el otro pulsador a los LEDs impares (con la etiqueta Boton2)
