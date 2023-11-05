@@ -871,6 +871,15 @@ Vamos a aprender a hacer circuitos para leer los pulsadores y activar LEDs
 
 ### Reto 4: Pulsador controlando un LED
 
+Vamos a hacer un circuito para controlador un LED. Queremos que el LED se encienda al apretar el pulsador y que se apague al soltarlo. Este comportamiento lo podemos describir mediante una **tabla de verdad**. En la izquierda ponemos la entrada y en la derecha la salida
+
+| Entrada (pulsador) | Salida (LED) | Descripcion |
+|--------------------|--------------|-------------|
+| 0 (no pulsado)     | 0 (apagado)  | LED apagado |
+| 1 (pulsado)        | 1 (encendido)| LED encendido |
+
+#### Colocando un pin de entrada  
+
 * Pin de entrada
 * Pulsadores de entrada: SW1 y SW2
 * Control directo del botón al LED
