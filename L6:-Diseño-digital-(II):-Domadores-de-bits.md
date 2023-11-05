@@ -67,6 +67,7 @@
     * [Bus de dos LEDs de salida](#bus-de-dos-leds-de-salida)  
     * [Tirar el bus](#tirar-el-bus)  
     * [Editando buses](#editando-buses)  
+    * [Circuito equivalente](#circuito-equivalente-1)  
 * [Animaciones en los LEDs](#animaciones-en-los-leds)  
   * [Encendiendo un Pixel](#encendiendo-un-pixel)  
   * [Moviendo el pixel con el pulsador](#moviendo-el-pixel-con-el-pulsador)  
