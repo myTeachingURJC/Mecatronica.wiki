@@ -1064,7 +1064,7 @@ El comportamiento del LED0 es el mismo que el pulsador: tiramos un cable del pul
 
 Este esta **animación** se muestra el resultado:
 
-TODO
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-07-leds-oposicion-2.gif)  
 
 ### Ejercicios
 
