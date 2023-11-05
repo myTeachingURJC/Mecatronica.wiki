@@ -924,13 +924,29 @@ Ahora terminamos el circuito colocando un pin de salida asociado al LED0, y tira
 
 El circuito está terminado. El bit que llega del pulsador se lleva directamente al LED. De esta forma, el pulsador controla el LED. En esta aniación se muestra en funcionamiento:
 
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-04-input-pin-10.gif)  
 
+Observamos que se trata de un circuito **SIN MEMORIA**. El LED sigue al pulsador. Es un circuito puramente combinacional: acción-reacción. NO importa lo que haya ocurrido antes
 
-* Control directo del botón al LED
-* No pulsado: entra un 0
-* Pulsado: entra un 1
-* Circuito **sin memoria**: el estado del LED depende del presente
-* ¿Cómo se programaría esto en arduino?. Pensamiento secuencial
+¿Cómo implementaríamos este comportamiento usando un pensamiento software? Por ejemplo, usando un arduino
+
+El código sería algo así (Tomado de [la web de Arduino](https://www.arduino.cc/reference/en/language/functions/digital-io/digitalread/))
+
+```c
+int ledPin = 13;  // LED connected to digital pin 13
+int inPin = 7;    // pushbutton connected to digital pin 7
+int val = 0;      // variable to store the read value
+
+void setup() {
+  pinMode(ledPin, OUTPUT);  // sets the digital pin 13 as output
+  pinMode(inPin, INPUT);    // sets the digital pin 7 as input
+}
+
+void loop() {
+  val = digitalRead(inPin);   // read the input pin
+  digitalWrite(ledPin, val);  // sets the LED to the button's value
+}
+```
 
 ### Reto 5: Dos pulsadores controlando un LED cada uno
 
