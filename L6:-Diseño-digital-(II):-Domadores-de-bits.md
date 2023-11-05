@@ -59,7 +59,7 @@
     * [Colocando la puerta NOT](#colocando-la-puerta-not)  
     * [Cableando el circuito](#cableando-el-circuito)  
     * [Ejercicios](#ejercicios-1)  
-  * [Dos LEDs en oposición de fase](#reto-7-dos-leds-en-oposici%C3%B3n-de-fase)  
+  * [Reto 7: Dos LEDs en oposición de fase](#reto-7-dos-leds-en-oposici%C3%B3n-de-fase)  
 * [Buses](#buses)  
 * [Animaciones en los LEDs](#animaciones-en-los-leds)  
   * [Encendiendo un Pixel](#encendiendo-un-pixel)  
