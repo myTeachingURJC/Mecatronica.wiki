@@ -881,6 +881,34 @@ Vamos a hacer un circuito para controlador un LED. Queremos que el LED se encien
 
 #### Colocando un pin de entrada  
 
+Lo primero que hacemos es insertar un pin de entrada. Pinchamos en **Basic/Input**
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-04-input-pin-01.png)  
+
+Nos aparece una nueva ventana para introducir el nombre de esta entrada. Este nombre es para nosotros, y es opcional. Vamos a llamarlo **BOTON**. Clicamos en **OK** al terminar
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-04-input-pin-02.png)  
+
+Colocamos el componente y apretamos en el botón izquierdo del ratón
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-04-input-pin-03.png)  
+
+Ya tenemos nuestro **pin de entrada**. Por defecto **NO está asociado** a ningún pin físico. Es decir, que está "al aire". Para conectar este pin al pulsador de entrada de la Alhambra-II pinchamos en el desplegable y seleccionamos **SW1**. Este es el nombre del pulsador 1 de esta placa
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-04-input-pin-04.png) 
+
+Para buscar el pulsador **SW1** usamos la rueda del ratón para desplazarnos por todos los pines de entrada. Opcionalmente podemos usar la caja de búsqueda e introducir la cadena `SW1`. Nos llevará automáticamente a ese pin
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-04-input-pin-05.png)  
+
+Ya tenemos el pin de entrada asociado al pulsador SW1:
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-01-Ledon-06.png)
+
+  
+ 
+
+
 * Pin de entrada
 * Pulsadores de entrada: SW1 y SW2
 * Control directo del botón al LED
