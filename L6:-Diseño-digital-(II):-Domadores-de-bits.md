@@ -956,6 +956,14 @@ Sin embargo, este mismo comportamiento **en hardware** se simplementa simplement
 
 ### Reto 5: Dos pulsadores controlando un LED cada uno
 
+Ahora haremos un circuito para controlador dos LEDs mediante dos pulsadores, de manera independiente. Aquí es donde viene la magia del hardware: todos los circuitos funcionan EN PARALELO, a la vez. Así que simplemente basta con duplicar el circuito anterior y cambiarle los pines. En esta **animación** vemos el proceso:
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-04-input-pin-11.gif)  
+
+El circuito obtenido es el siguiente
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-04-input-pin-12.png)  
+
 * Copy & paste del circuito
 * ¡Dos circuitos en paralelo! ¡Independientes!
 
