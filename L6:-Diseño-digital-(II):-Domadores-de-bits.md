@@ -1194,14 +1194,16 @@ Por último introducimos el número que queremos asignar a la constante. Por eje
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-10-k-10.png)  
 
-En esta animación se muestra el proceso:
+En esta **animación** se muestra el proceso:
 
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-10-k-11.gif)  
 
+Si cargamos el circuito, veremos el número 170 en binario en los leds, que es `10101010`
 
-* Constante de 8 bits
-* Nueva entrada: parámetro
-* Conectar la constante a un bus de 8 LEDs
-* Ejemplo de número: 225
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-10-k-12.png)  
+
+#### Constante en Binario
+
 * Ejemplo de numero en binario: 'b11001010
 * Ejemplo de número en hexadecimal: 
 
