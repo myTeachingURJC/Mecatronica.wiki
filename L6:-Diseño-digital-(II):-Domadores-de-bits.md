@@ -1187,11 +1187,11 @@ Colocamos el bloque en el espacio que hay encima del bloque constante
 
 Y los conectamos. Este es el circuito que queda:
 
-![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-09-label-1.png)   
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-10-k-9.png)   
 
 Por último introducimos el número que queremos asignar a la constante. Por ejemplo el **170**
 
-![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-10-k-9.png)  
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-10-k-10.png)  
 
 En esta animación se muestra el proceso:
 
