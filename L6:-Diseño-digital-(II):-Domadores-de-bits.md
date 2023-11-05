@@ -1110,6 +1110,20 @@ Lo colocamos en su posición y le asignamos los LEDs a los que va conectados: LE
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-08-bus-05.png)  
 
+#### Tirar el Bus
+
+Los buses se tiran exactamente igual que los cables. La única diferencia es visual: se ven más gordos. En esta **animación** se muestra el proceso:
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-08-bus-06.gif)  
+
+Así es como queda el circuito:
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-08-bus-07.png)  
+
+#### Editando buses
+
+
+
 TODO
 * Tirar el bus para conectar
 
