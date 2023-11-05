@@ -48,6 +48,7 @@
     * [Usando etiquetas](#usando-etiquetas)  
     * [Poniendo etiquetas](#poniendo-etiquetas)  
 * [Entradas y pulsadores](#entradas-y-pulsadores)  
+  * [Reto 4: Pulsador controlando un LED](#reto-4-pulsador-controlando-un-led)  
 * [Modificando un bit: NOT](#modificando-un-bit-not)  
 * [Buses](#buses)  
 * [Animaciones en los LEDs](#animaciones-en-los-leds)  
