@@ -1018,6 +1018,25 @@ Partimos de un circuito en el que hemos colocado previamente un **pin de entrada
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-05-not-01.png)  
 
+Abrimos el menú de las colecciones y seleccionamos la **puerta not**, que se encuentra en **iceGates/Not**
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-05-not-02.png)  
+
+Colocamos la puerta NOT
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-05-not-03.png)  
+
+En esta **animación** se muestra el proceso:
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-05-not-05.gif)  
+
+#### Cableando el circuito
+
+Y por último tiramos los cables para unirlo todo:
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-05-not-04.png)  
+
+
 TODO
 
 
