@@ -916,8 +916,16 @@ En esta **animación** se muestra el proceso:
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-04-input-pin-08.gif)   
  
+#### Conectando el pulsador al LED
 
-* Pulsadores de entrada: SW1 y SW2
+Ahora terminamos el circuito colocando un pin de salida asociado al LED0, y tirando un cable
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-04-input-pin-09.png)  
+
+El circuito está terminado. El bit que llega del pulsador se lleva directamente al LED. De esta forma, el pulsador controla el LED. En esta aniación se muestra en funcionamiento:
+
+
+
 * Control directo del botón al LED
 * No pulsado: entra un 0
 * Pulsado: entra un 1
