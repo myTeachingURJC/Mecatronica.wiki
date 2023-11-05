@@ -1153,6 +1153,50 @@ Este circuito es el mismo que el del reto 8: Dos pulsadores conectados a dos LED
 
 ### Reto 10: Mostrando un número en los 8 LEDs
 
+En el siguiente circuito vamos a sacar un número constante por los 8 LEDs de la tarjeta Alhambra. Este número se mostrará en binario
+
+Comenzamos colocando un **puerto de salida de 8 bits**, conectado a los LEDs del 0 al 7
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-10-k-1.png)  
+
+#### Colocando una constante de 8 bits
+
+Los números constantes se encuentra en la colección **icek**. Desplegamos la opción **icek/Bus/Bus-08/Generic**
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-10-k-2.png)  
+
+Colocamos una constante genérica de 8 bits
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-10-k-4.png)
+
+Y la conectamos a la salida
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-10-k-5.png)    
+
+Ya tenemos nuestra constante genérica conectada a los LEDs. Ahora sólo nos falta establecer su valor. Esto lo hacemos colocando el elemento  `Constant` situado en el menú **Basic/Constant**
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-10-k-6.png)  
+
+Opcionalmente podemos dar un nombre a la constante. Pero en este ejemplo no lo necesitamos. Así que pinchamos directament en **OK** dejando el nombre en blanco
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-10-k-7.png)  
+
+Colocamos el bloque en el espacio que hay encima del bloque constante
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-10-k-8.png)  
+
+Y los conectamos. Este es el circuito que queda:
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-09-label-1.png)   
+
+Por último introducimos el número que queremos asignar a la constante. Por ejemplo el **170**
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-10-k-9.png)  
+
+En esta animación se muestra el proceso:
+
+
+
 * Constante de 8 bits
 * Nueva entrada: parámetro
 * Conectar la constante a un bus de 8 LEDs
