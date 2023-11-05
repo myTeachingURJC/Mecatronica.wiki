@@ -1074,9 +1074,32 @@ Este esta **animación** se muestra el resultado:
 
 ## Buses
 
+Los circuitos digitales trabajan con números: modificándolos, transportándolos y almacenándolos. Los números se codifican en binario, y se usa **un cable para transportar cada bit**. Aunque esto es lo que sucede físicamente, a la hora de diseñar los circuitos agrupamos todos estos cables en un grupo que llamamos **BUS**
+
+Así, por ejemplo, para transportar números de 8 bits tenemos que tirar 8 cables. Pero en el programa de diseño tiramos un único cable "gordo" de 8 bits de anchura: un BUS de 8 bits
+
 ### Reto 8: Dos leds y dos pulsadores en buses
 
-* Bus de 2 pulsadores de entrada: Boton[1:0]
+En este circuito controlamos dos LEDs con dos pulsadores, pero usando un BUS de dos bits para la conexión. Ahora la entrada la vemos como un número (de 2 bits) y queremos que ese mismo número se transporte al bus de salida donde están los LEDs 
+
+#### Bus de dos pulsadores de entrada 
+
+Primero creamos el **BUS de entrada**, asociado a los dos pulsadores. Lo creamos igual que un pin de entrada normal, pinchando en **Basic/Input**. Pero en el nombre especificamos la **anchura** del bus con la notación **[N-1:0]**, donde N es el número de bits
+
+En nuestro ejemplo, como queremos usar un **número de 2 bits**, creamos el pin de entrada con el nombre `BOTON[1:0]`
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-08-bus-01.png)  
+
+Colocamos el nuevo puerto de entrada de 2 bits:
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-08-bus-02.png)  
+
+Nos aparecen dos desplegables. El superior se corresponde con el bit 1, y el inferior con el bit 0. Los conectamos a los Pulsadores `SW2` y `SW1` respectivamente
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-08-bus-03.png)  
+
+#### Bus de dos LEDs de salida
+
 * Bus de 2 LEDs de salida: LED[1:0]
 * Tirar el bus para conectar
 
