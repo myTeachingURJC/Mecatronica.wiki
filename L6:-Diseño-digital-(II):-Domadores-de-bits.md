@@ -68,6 +68,7 @@
     * [Tirar el bus](#tirar-el-bus)  
     * [Editando buses](#editando-buses)  
     * [Circuito equivalente](#circuito-equivalente-1)  
+  * [Reto 9: Etiquetas y Buses](#reto-9-etiquetas-y-buses)  
 * [Animaciones en los LEDs](#animaciones-en-los-leds)  
   * [Encendiendo un Pixel](#encendiendo-un-pixel)  
   * [Moviendo el pixel con el pulsador](#moviendo-el-pixel-con-el-pulsador)  
