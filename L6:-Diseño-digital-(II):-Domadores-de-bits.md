@@ -60,6 +60,7 @@
     * [Cableando el circuito](#cableando-el-circuito)  
     * [Ejercicios](#ejercicios-1)  
   * [Reto 7: Dos LEDs en oposición de fase](#reto-7-dos-leds-en-oposici%C3%B3n-de-fase)  
+    * [Ejercicios](#ejercicios-2)  
 * [Buses](#buses)  
 * [Animaciones en los LEDs](#animaciones-en-los-leds)  
   * [Encendiendo un Pixel](#encendiendo-un-pixel)  
