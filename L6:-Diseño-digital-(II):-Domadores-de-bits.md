@@ -50,6 +50,7 @@
 * [Entradas y pulsadores](#entradas-y-pulsadores)  
   * [Reto 4: Pulsador controlando un LED](#reto-4-pulsador-controlando-un-led)  
     * [Colocando un pin de entrada](#colocando-un-pin-de-entrada)  
+    * [Asociando el pin de entrada al pulsador 1](#asociando-el-pin-de-entrada-al-pulsador-1)  
 * [Modificando un bit: NOT](#modificando-un-bit-not)  
 * [Buses](#buses)  
 * [Animaciones en los LEDs](#animaciones-en-los-leds)  
