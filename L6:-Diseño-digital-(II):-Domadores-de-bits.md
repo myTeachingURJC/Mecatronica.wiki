@@ -906,7 +906,7 @@ Para buscar el pulsador **SW1** usamos la rueda del ratón para desplazarnos por
 
 Ya tenemos el pin de entrada asociado al pulsador SW1:
 
-![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-01-Ledon-06.png)
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-04-input-pin-06.png)
 
   
  
