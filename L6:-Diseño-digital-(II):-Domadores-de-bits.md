@@ -58,6 +58,7 @@
   * [Reto 6: Pulsador invertido](#reto-6-pulsador-invertido)  
     * [Colocando la puerta NOT](#colocando-la-puerta-not)  
     * [Cableando el circuito](#cableando-el-circuito)  
+    * [Ejercicios](#ejercicios-1)  
 * [Buses](#buses)  
 * [Animaciones en los LEDs](#animaciones-en-los-leds)  
   * [Encendiendo un Pixel](#encendiendo-un-pixel)  
