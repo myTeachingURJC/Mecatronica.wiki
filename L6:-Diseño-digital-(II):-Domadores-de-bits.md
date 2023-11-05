@@ -893,6 +893,8 @@ Colocamos el componente y apretamos en el botón izquierdo del ratón
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-04-input-pin-03.png)  
 
+#### Asociando el pin de entrada al pulsador 1
+
 Ya tenemos nuestro **pin de entrada**. Por defecto **NO está asociado** a ningún pin físico. Es decir, que está "al aire". Para conectar este pin al pulsador de entrada de la Alhambra-II pinchamos en el desplegable y seleccionamos **SW1**. Este es el nombre del pulsador 1 de esta placa
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-04-input-pin-04.png) 
