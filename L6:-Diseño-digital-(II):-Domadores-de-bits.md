@@ -54,6 +54,7 @@
     * [Conectando el pulsador al LED](#conectando-el-pulsador-al-led)  
   * [Reto 5: Dos pulsadores controlando un led cada uno](#reto-5-dos-pulsadores-controlando-un-led-cada-uno)  
     * [Ejercicios](#ejercicios)  
+  * [Reto 6: Pulsador invertido](#reto-6-pulsador-invertido)  
 * [Modificando un bit: NOT](#modificando-un-bit-not)  
 * [Buses](#buses)  
 * [Animaciones en los LEDs](#animaciones-en-los-leds)  
