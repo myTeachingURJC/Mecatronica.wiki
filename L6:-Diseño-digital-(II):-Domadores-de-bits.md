@@ -997,11 +997,28 @@ Si probamos el programa en un arduino, veremos que el comportamiento es similar 
 
 ## Modificando un Bit: NOT
 
-Nuestra primera manipulación de bits: Puerta NOT. Un 1 se convierte en 0. Un 0 se convierte en 1
+En los circuitos que hemos realizado hasta ahora sólo hemos **transportado** bits, usando cables. Los hemos traído del exterior, transportado por el interior de la FPGA, y sacado hacia fuenta para encender LEDs
+
+Lo siguiente que haremos será **MANIPULAR** estos bits. La forma más básica de manipulación es la **OPERACION NOT** que consiste en cambiar de estado los Bits. El funcionamiento de la **puerta NOT** se define mediante **esta tabla de verdad**
+
+| Entrada | Salida |
+|---------|--------|
+|  0      |    1   |
+|  1      |    0   |
 
 ### Reto 6: Pulsador invertido
-* Comportamiento inverso: LED encendido. Al apretar el pulsador se apaga
-* La puerta NOT tiene 1 bit de entrada y 1 bit de salida
+
+En este circuito conectamos el pulsador de entrada al LED a través de una **puerta NOT**, de manera que el comportamiento será el inverso: Mientras el pulsador NO esté apretado, el LED estará encendido. Al apretar el pulsador, el LED se apaga
+
+#### Colocando la puerta NOT
+
+Partimos de un circuito en el que hemos colocado previamente un **pin de entrada** (asociado al pulsador SW1) y un **pin de salida** (asociado al LED0)
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-05-not-01.png)  
+
+TODO
+
+
 
 #### Ejercicios
 
