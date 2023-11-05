@@ -949,6 +949,10 @@ void loop() {
 }
 ```
 
+La CPU ejecuta el código máquina de ese programa de alto nivel (en C): lee el pin de entrada, lo almacena en una variable y luego lo escribe en el puerto de salida. El proceso se repite en un bucle infinito
+
+Sin embargo, este mismo comportamiento **en hardware** se simplementa simplemente con **UN CABLE** que une el pin de entrada con el de salida. Este es un ejemplo en el que se ve cómo **ciertos comportamientos** se implementan **de forma más sencilla** mediante **Hardware** que mediante **Software**
+
 ### Reto 5: Dos pulsadores controlando un LED cada uno
 
 * Copy & paste del circuito
