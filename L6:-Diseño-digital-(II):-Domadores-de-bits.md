@@ -1124,10 +1124,13 @@ Así es como queda el circuito:
 
 #### Editando buses
 
+Los buses se manejan **exactamente igual que los cables**. Los podemos eliminar, añadir puntos intermedios... En esta **animación** se muestran estas acciones:
 
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-08-bus-08.gif)  
 
-TODO
-* Tirar el bus para conectar
+Así es como queda el circuito con el BUS pasando por puntos intermedios
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-08-bus-09.png)  
 
 ### Reto 9: Etiquetas y buses
 
