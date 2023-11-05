@@ -65,6 +65,7 @@
   * [Reto 8: Dos LEDs y dos pulsadores en buses](#reto-8-dos-leds-y-dos-pulsadores-en-buses)  
     * [Bus de dos pulsadores de Entrada](#bus-de-dos-pulsadores-de-entrada)  
     * [Bus de dos LEDs de salida](#bus-de-dos-leds-de-salida)  
+    * [Tirar el bus](#tirar-el-bus)  
 * [Animaciones en los LEDs](#animaciones-en-los-leds)  
   * [Encendiendo un Pixel](#encendiendo-un-pixel)  
   * [Moviendo el pixel con el pulsador](#moviendo-el-pixel-con-el-pulsador)  
