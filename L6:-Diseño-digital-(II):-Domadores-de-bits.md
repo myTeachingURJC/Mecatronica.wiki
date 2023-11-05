@@ -57,6 +57,7 @@
 * [Modificando un bit: NOT](#modificando-un-bit-not)  
   * [Reto 6: Pulsador invertido](#reto-6-pulsador-invertido)  
     * [Colocando la puerta NOT](#colocando-la-puerta-not)  
+    * [Cableando el circuito](#cableando-el-circuito)  
 * [Buses](#buses)  
 * [Animaciones en los LEDs](#animaciones-en-los-leds)  
   * [Encendiendo un Pixel](#encendiendo-un-pixel)  
