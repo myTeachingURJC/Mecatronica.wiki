@@ -1269,16 +1269,24 @@ Ya tenemos a nuestro personaje en una posición fija. ¿Cómo hacemos ahora que 
 * Si cambiamos la velocidad a -1 el led se mueve hacia atrás
 
 ### V5: Contralando el movimiento con un pulsador
+([videojuego-05-pixel-adelante-atras.ice](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/Ejemplos/videojuego-05-pixel-adelante-atras.ice))
 
 * Al apretar el pulsador SW1, el pixel se mueve hacia atrás. Al soltarlo hacia adelante
 * Hay que sumar 1 ó -1 según si se ha apretado el pulsador o no
 
 ### V6: Movimiento adelante/atrás con teclas
+([videojuego-06-pixel-adelante-atras-teclas.ice](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/Ejemplos/videojuego-06-pixel-adelante-atras-teclas.ice))
 
 * Con SW1 el pixel se mueve a la siguiente posicion
 * Con SW2 se mueve a la anterior
 * Hay sumar 3 valores: 0, -1 ó 1 según lo que tenga que hacer el pixel
 * Usamos multiplexores encadenados
+
+### Pixel Gravedad
+
+([Pixel-gravedad.ice](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/Ejemplos/Pixel-gravedad.ice))
+
+Ejemplo más avanzado en el que el pixel "salta" y cae por gravedad
 
 ## Resumen de tareas a realizar
 
