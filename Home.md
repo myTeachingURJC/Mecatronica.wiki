@@ -26,7 +26,7 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 * [Adrián Madinabeitia](https://github.com/madinabeip)
 * Placa entregada: B07-097. 23-Oct-2023  
 
-### (GT4) Grupo de trabajo 4 
+### (GT4) Grupo de trabajo 4 ✅️
 * [Daniel Alejandro Quinga](https://github.com/daquinga2020) 
 * [David Duro](https://github.com/dduro2020)  
 * [Adrián Cobo](https://github.com/AdrianCobo)
@@ -37,18 +37,18 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 * [Juan Simó](https://github.com/JSA02)  
 * Placa entregada: B07-091. 23-OCT-2023
 
-### (GT6) Grupo de trabajo 6
+### (GT6) Grupo de trabajo 6 ✅️
 * [Marina Wiesenberg](https://github.com/mwiesenberg2020)   
 * [Rubén Montes](https://github.com/rmontes2020)  
 * Placa entregada: P01-005. 23-OCT-2023
 
-### (GT7) Grupo de trabajo 7. (**Los Ultramarines 3.0**)
+### (GT7) Grupo de trabajo 7. (**Los Ultramarines 3.0**) ✅️
 * [Alberto León](https://github.com/aleon2020)  
 * [Santiago Fenés](https://github.com/santtfg)
 * [Jorge Rando](https://github.com/jorgerando) (Asignatura aprobada el año pasado)
 * Placa entregada: B09-174. 23-oct-2023 
 
-### (GT8) Grupo de trabajo 8
+### (GT8) Grupo de trabajo 8 ✅️
 * [Juan Miguel Valverde](https://github.com/jmvalverde2020)  
 * [Javier Mayorga](https://github.com/javioled)  
 * Placa entregada: B07-090. 23-oct-2023
