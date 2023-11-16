@@ -9,9 +9,6 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 
 # Estudiantes
 
-## Sin grupo de trabajo
-
-
 ## Grupos de trabajo
 ### (GT1) Grupo de trabajo 1 ✅️
 * [Alvaro Alonso](https://github.com/aaalvarito)  
