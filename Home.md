@@ -20,7 +20,8 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 
 ### (GT2) Grupo de trabajo 2 ✅️
 * [Francisco Gómez](https://github.com/p4golo)  
-* [Jaime Avilleira](https://github.com/avilleira)  
+* [Jaime Avilleira](https://github.com/avilleira)
+* Placa entregada: B07-096. 08-Nov-2023  
 
 ### (GT3) Grupo de trabajo 3 ✅️
 * [Saul Navajas](https://github.com/SaulN99)  
@@ -56,6 +57,8 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 * Placa entregada: B07-090. 23-oct-2023
 
 ## **Total**: 19
+
+* Pendiente: Placa entregada: B07-096
 
 # Horario de acceso al Laboratorio L3-104
 
