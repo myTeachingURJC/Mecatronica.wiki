@@ -53,7 +53,7 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 * [Javier Mayorga](https://github.com/javioled)  
 * Placa entregada: B07-090. 23-oct-2023
 
-### (GT9) Grupo de Trabajo 9
+### (GT9) Grupo de Trabajo 9 ✅️
 * [Galia Balandrano Aguilar](galia-urjc)  
 * [Emilio Hernández Rodríguez](https://github.com/Emilio111101)  
 * [Alan Josué Melgar Fuentes](https://github.com/Stef-282)  
