@@ -56,9 +56,12 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 ### (GT9) Grupo de Trabajo 9 ✅️
 * [Galia Balandrano Aguilar](galia-urjc)  
 * [Emilio Hernández Rodríguez](https://github.com/Emilio111101)  
-* [Alan Josué Melgar Fuentes](https://github.com/Stef-282)  
+* [Stefania Serrano Lopez](https://github.com/Stef-282)
 
-### **Total**: 22
+### Sin grupo  
+* Alan Josué Melgar Fuentes
+
+### **Total**: 23
 
 # Horario de acceso al Laboratorio L3-104
 
