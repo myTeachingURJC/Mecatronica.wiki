@@ -58,9 +58,7 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 * [Emilio Hernández Rodríguez](https://github.com/Emilio111101)  
 * [Alan Josué Melgar Fuentes](https://github.com/Stef-282)  
 
-## **Total**: 22
-
-* Pendiente: Placa entregada: B07-096
+### **Total**: 22
 
 # Horario de acceso al Laboratorio L3-104
 
