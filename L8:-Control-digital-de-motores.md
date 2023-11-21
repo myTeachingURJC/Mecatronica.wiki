@@ -18,7 +18,7 @@
   * [Ejemplo 3: LED a 8 intensidades con tabla](#ejemplo-3-leds-a-8-intensidades-con-tabla)  
 * [Control de servos](#control-de-servos)  
   * [Ejemplo 4: Servo a dos posiciones](#ejemplo-4-servo-a-dos-posiciones)   
-  * [Ejemplo 5: ](#ejemplo-5-servo-a-tres-posiciones)  
+  * [Ejemplo 5: Servo a tres posiciones](#ejemplo-5-servo-a-tres-posiciones)  
 * TODO
 * [Conclusiones](#conclusiones)  
 * [Autores](#autores)
