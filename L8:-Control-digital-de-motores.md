@@ -139,9 +139,7 @@ Para ello basta con dividir esta anchura (Ton) entre el Periodo del reloj del si
 
 Usamos un multiplexor para seleccionar la anchura que queremos, con el pulsador:
 
-(Dibujo circuito)
-
-TODO
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L08/pwm-06.png)  
 
 ## Práctica: Robot diferencial mínimo
 
