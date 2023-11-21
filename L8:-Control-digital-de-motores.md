@@ -112,6 +112,10 @@ El contador direcciona esta tabla y genera el valor del ancho del pulso (intensi
 
 TODO
 
+![](
+![image](https://github.com/myTeachingURJC/Mecatronica/assets/1286062/f3531418-0f11-47c4-ac4b-803d28f5848a)
+
+
 ### Ejemplo 4: Servo a dos posiciones
 
 TODO
