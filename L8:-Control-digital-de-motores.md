@@ -114,9 +114,32 @@ El ancho del pulso es el que determina **la posición** a la que se moverá el s
 
 ![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/Tutorial-10/servo-pwm-02.png)
 
-  
 
 ### Ejemplo 4: Servo a dos posiciones
+
+Vamos a hacer un circuito para que el servo se ponga en 2 posiciones. Por defecto el servo estará en una posición (por ejemplo el centro) y al apretar el pulsador se moverá a otra posición (extremo izquierdo o derecho)
+
+Lo primero que vamos a hacer es calcular **la anchura del pulso en ciclos**. Vamos a calcular los siguientes valores:
+
+* **Centro**: 1.5ms
+* **Extremo derecho**: 2ms
+* **Extremo izquierdo**: 1ms
+
+Para ello basta con dividir esta anchura (Ton) entre el Periodo del reloj del sistema (T). En el caso de la Alhambra II el periodo del sistema es de 1 / 12Mhz. O lo que es lo mismo: Multiplicar **Ton** por la frecuencia: Ton * 12Mhz
+
+* **Centro**: Ton/T = 1.5*1e-3 * 12*1e6 =  18000
+* **Extremo derecho**: 2*1e-3 * 12*1e6 = 24000
+* **Extremo izquierdo**: 1e-3 * 12*1e6 = 12000
+
+|Posicion           | Ton(ms)  | Ton(ciclos) |
+|-------------------|----------|-------------|
+| Extremo izquierdo | 2        | 24000       |
+| Centro            | 1.5      | 18000       |
+| Extremo derecho   | 1        | 12000       |
+
+Usamos un multiplexor para seleccionar la anchura que queremos, con el pulsador:
+
+(Dibujo circuito)
 
 TODO
 
