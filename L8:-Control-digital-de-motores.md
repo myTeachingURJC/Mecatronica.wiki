@@ -109,6 +109,11 @@ Los servos se controlan mediante señales PWM. En este caso, la anchura no se us
 
 ![image](https://github.com/myTeachingURJC/Mecatronica/assets/1286062/f3531418-0f11-47c4-ac4b-803d28f5848a)
 
+El ancho del pulso es el que determina **la posición** a la que se moverá el servo. Los valores dependen del modelo de servo, pero típicamente un pulso de **1ms** lleva el servo al extremo derecho y uno de **2ms** al izquierdo. Valores entre 1ms y 2ms lo posicional linealmente entre 0 y 180 grados
+
+![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/Tutorial-10/servo-pwm-02.png)
+
+  
 
 ### Ejemplo 4: Servo a dos posiciones
 
