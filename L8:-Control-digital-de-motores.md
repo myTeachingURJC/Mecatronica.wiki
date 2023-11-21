@@ -98,6 +98,12 @@ Los valores `W0` y `W1` los introducimos al **comparador**, usando un multiplexo
 
 ### Ejemplo 3: LEDs a 8 intensidades con tabla
 
+Ahora queremos que el LED luzca con 8 intensidades diferentes. Utilizaremos un pulsador para cambiar a la siguiente intensidad. Lo que hacemos ahora es colocar los valores de las anchuras del pulso (en hexadecimal) en **una tabla** de 8 posiciones
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L08/pwm-05.png)  
+
+El contador direcciona esta tabla y genera el valor del ancho del pulso (intensidad del led). Cada vez que apretamos el pulsador se incrementa el contador y se obtiene la siguiente anchura. Al llegar a la última (dirección 7) se vuelve al comienzo (dirección 0)
+
 ## Control de Servos
 
 * Servo a dos posiciones
