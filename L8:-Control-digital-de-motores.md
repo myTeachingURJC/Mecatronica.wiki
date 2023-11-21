@@ -50,15 +50,9 @@ En todos los ejemplos vamos a utilizar una frecuencia de 50Hz (aunque podría se
 T = 12Mhz / 50Hz = 12_000_000 Hz / 50 Hz = 240_000 Ciclos
 ```
 
-El contador tiene que se capaz de contar, al menos, desde **0** hasta **239_000**. Por lo que necesitamos que tenga como mínimo 18 bits
+Esto se realiza con un **contador módulo M** = 240_000. Utilizaremos uno de 32 bits que nos permite implementar muchas frecuencias (y no sólo la de 50Hz)
 
-```
-N = Bits del contador = math.ceil(math.log2(239_000)) = 18 bits
-```
-
-Por supuesto podemos utilizar contadores de más de 18 bits
-
-El **Ciclo de trabajo** (P) nos indica la cantidad de potencia que se transmite. Se expresa en porcentaje. Un ciclo de trabajo del 10% significa que sólo se tranmite el 10% de la potencia
+El **Ciclo de trabajo** (P) nos indica la cantidad de potencia que se transmite. Se expresa en **porcentaje**. Un ciclo de trabajo del 10% significa que sólo se tranmite el 10% de la potencia
 
 La **anchura W** (en ciclos) la calculamos **multiplicando el ciclo de trabajo por el periodo**:
 
@@ -74,7 +68,7 @@ Para comprender el funcionamiento, y ver su implementación, vamos **encender LE
 
 Como no queremos ver el **parpadeo del LED**, necesitamos usar una **frecuecia MAYOR O IGUAL a 50Hz**. Esto ya lo hemos calculado, mi parámetro **T** será de **240_000** ciclos
 
-Para encender el LED al 10%, necesitamos una anchura de pulso de `W = 0.1 * T = 24_000 Ciclos`
+Para encender el **LED al 10%**, necesitamos una anchura de pulso de `W = 0.1 * T = 24_000 Ciclos`
 
 Para comprobar que la señal generada es correcta, además de mostrarla por el **LED0**, la mediremos con el **analizador lógico**
 
