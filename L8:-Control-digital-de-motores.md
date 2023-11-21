@@ -3,12 +3,10 @@
 # Sesión Laboratorio 8
 
 * **Tiempo**: 2h
-* **Fecha**: Martes, 22 de Nov de 2022
 * **Objetivos de la sesión**: 
   * Aprender a generar señales PWM
   * Controlar la intensidad de LEDs
   * Mover Servos
-  * Mover un robot diferencial con dos servos de rotación continua
 
 ## Contenido 
 
@@ -18,6 +16,7 @@
   * [Ejemplo 1: Señal PWM de 50Hz y ciclo de trabajo del 10%](#ejemplo-1-se%C3%B1al-pwm-de-50hz-y-ciclo-de-trabajo-del-10)  
   * [Ejemplo 2: LED a dos intensidades](#ejemplo-2-led-a-dos-intensidades)  
   * [Ejemplo 3: LED a 8 intensidades con tabla](#ejemplo-3-leds-a-8-intensidades-con-tabla)  
+* [Control de servos](#control-de-servos)  
 * TODO
 * [Conclusiones](#conclusiones)  
 * [Autores](#autores)
@@ -106,13 +105,8 @@ El contador direcciona esta tabla y genera el valor del ancho del pulso (intensi
 
 ## Control de Servos
 
-* Servo a dos posiciones
+Los servos se controlan mediante señales PWM. En este caso, la anchura no se usa para transmitir potencia, sino que sirva para especificar la posición del servo. La frecuencia típica es de 50Hz, aunque esto depende del servo utilizado
 
-## Control de Servos
-
-TODO
-
-![](
 ![image](https://github.com/myTeachingURJC/Mecatronica/assets/1286062/f3531418-0f11-47c4-ac4b-803d28f5848a)
 
 
