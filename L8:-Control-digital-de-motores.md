@@ -17,6 +17,7 @@
 * [Generador de señales PWM](#generador-de-se%C3%B1ales-pwm)  
   * [Ejemplo 1: Señal PWM de 50Hz y ciclo de trabajo del 10%](#ejemplo-1-se%C3%B1al-pwm-de-50hz-y-ciclo-de-trabajo-del-10)  
   * [Ejemplo 2: LED a dos intensidades](#ejemplo-2-led-a-dos-intensidades)  
+  * [Ejemplo 3: LED a 8 intensidades con tabla](#ejemplo-3-leds-a-8-intensidades-con-tabla)  
 * TODO
 * [Conclusiones](#conclusiones)  
 * [Autores](#autores)
