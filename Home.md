@@ -18,6 +18,7 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 ### (GT2) Grupo de trabajo 2 ✅️
 * [Francisco Gómez](https://github.com/p4golo)  
 * [Jaime Avilleira](https://github.com/avilleira)
+* [Alan Josué Melgar Fuentes](https://github.com/a01752228)  
 * Placa entregada: B07-096. 08-Nov-2023  
 
 ### (GT3) Grupo de trabajo 3 ✅️
