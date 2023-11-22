@@ -81,6 +81,10 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/Portada/logos-urjc-gsyc-peloto.png)
 
+# Prueba
+
+[Video](https://github.com/aleon2020/Mecatronica-2023-2024/raw/main/Sesi%C3%B3n%20Pr%C3%A1ctica%208:%20Dise%C3%B1o%20digital%20III%20(Se%C3%B1ales%20y%20tiempo)/V%C3%ADdeo%20Soluci%C3%B3n%20Ejemplo%2014.mp4)  
+
 # Licencia
 
 ![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/attribution-share-alike-creative-commons-license.png)
