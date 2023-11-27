@@ -58,6 +58,7 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 * [Galia Balandrano Aguilar](galia-urjc)  
 * [Emilio Hernández Rodríguez](https://github.com/Emilio111101)  
 * [Stefania Serrano Lopez](https://github.com/Stef-282)
+* Placa entregada: Icezum Alhambra (27-Nov-2023). B01-110
 
 ### **Total**: 23
 
@@ -78,7 +79,7 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
 
 | Lunes 4-Dic | Lunes 11-Dic | Miércoles 13-Dic | Lunes 18-Dic | Miércoles 20-Dic |
 |-------------|--------------|------------------|--------------|------------------|
-|             |              |                  |   GT2*, GT4* |  GT5*, GT6*, GT7*|
+|             |              |                  |   GT2*, GT4*, GT9* |  GT5*, GT6*, GT7*|
 
 # Autor
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
