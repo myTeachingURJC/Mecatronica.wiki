@@ -59,9 +59,6 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 * [Emilio Hernández Rodríguez](https://github.com/Emilio111101)  
 * [Stefania Serrano Lopez](https://github.com/Stef-282)
 
-### Sin grupo  
-* Alan Josué Melgar Fuentes
-
 ### **Total**: 23
 
 # Horario de acceso al Laboratorio L3-104
