@@ -74,6 +74,12 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
 * Durante las presentaciones, debe haber **al menos un miembro** de los grupos que NO presentan ese día
 * La **documentación final del proyecto** se puede completar/finalizar hasta el día **16-Enero-2024** (hasta las 23:59h)
 
+## Calendario de presentaciones
+
+| Lunes 4-Dic | Lunes 11-Dic | Miércoles 13-Dic | Lunes 18-Dic | Miércoles 20-Dic |
+|-------------|--------------|------------------|--------------|------------------|
+|             |              |                  |              |                  |
+
 # Autor
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
 
