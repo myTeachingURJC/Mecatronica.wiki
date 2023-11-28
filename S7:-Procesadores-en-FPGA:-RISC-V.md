@@ -3,7 +3,6 @@
 # Sesión 7: Procesadores en FPGA: RISC-V
 
 * **Tiempo**: 2h 
-* **Fecha**: Lunes, 28 de Noviembre de 2021
 * **Objetivos de la sesión**:
   * Aprender a meter un procesador RISCV (RV32I) en la FPGA
   * Entender el funcionamiento del computador FemtoRV
