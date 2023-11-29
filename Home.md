@@ -79,7 +79,7 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
 
 | Lunes 4-Dic | Lunes 11-Dic | Miércoles 13-Dic | Lunes 18-Dic | Miércoles 20-Dic |
 |-------------|--------------|------------------|--------------|------------------|
-|             |              |                  |   GT2*, GT4*, GT9* |  GT5*, GT6*, GT7*|
+|             |              |       *GT3,*GT8  |   GT2*, GT4*, GT9* |  GT5*, GT6*, GT7*|
 
 # Autor
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
