@@ -88,8 +88,8 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
 ### Grupo 1
 * **Hora**: 
   * **Preparación**: 9:10
-  * **Presentación**: 9:10-10:30
-  * **Preguntas/comentarios**: 10:30
+  * **Presentación**: 9:20-10:40
+  * **Preguntas/comentarios**: 10:40
 * Github del proyecto: [EL-VIRTUOSO](https://github.com/Fasero11/Mecatronica-Proyecto)
 * Wiki del proyecto: [EL-VIRTUOSO](https://github.com/Fasero11/Mecatronica-Proyecto/wiki/EL-VIRTUOSO)
 * Integrantes del grupo:
@@ -99,11 +99,19 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
 
 ## Lunes, 11-Dic-2023
 
+TODO
+
 ## Miércoles, 13-Dic-2023
+
+TODO
 
 ## Lunes, 18-Dic-2023
 
+TODO
+
 ## Miércoles, 20-Dic-2023
+
+TODO
 
 # Autor
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
