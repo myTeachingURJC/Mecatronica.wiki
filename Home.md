@@ -97,6 +97,8 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
   * [Julia López](https://github.com/jlopeza2020)  
   * [Gonzalo Vega](https://github.com/Fasero11)  
 
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/Curso-2023-2024/GT1.jpg)  
+
 ## Miércoles, 13-Dic-2023
 
 TODO
