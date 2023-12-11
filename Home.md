@@ -85,7 +85,7 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
 
 ## Lunes, 4-Dic-2023
 
-### Grupo 1
+### Grupo 1 (GT1)
 * **Hora**: 
   * **Preparación**: 9:10
   * **Presentación**: 9:20-9:40
@@ -102,7 +102,28 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
 
 ## Miércoles, 13-Dic-2023
 
-TODO
+### Grupo 3 (GT3)
+* **Hora**: 
+  * **Preparación**: 13:10
+  * **Presentación**: 13:20-13:40
+  * **Preguntas/comentarios**: 13:40
+* Github del proyecto: [Proyecto](https://github.com/Adrimapo/Mecatronica-proyecto)
+* Wiki del proyecto: [wiki](https://github.com/Adrimapo/Mecatronica-proyecto/wiki)  
+* Integrantes del grupo:
+  * [Saul Navajas](https://github.com/SaulN99)  
+  * [Ivan Porras](https://github.com/porrasp8)  
+  * [Adrián Madinabeitia](https://github.com/madinabeip)  
+
+### Grupo 8 (GT8)
+* **Hora**: 
+  * **Preparación**: 13:50
+  * **Presentación**: 14:00-14:20
+  * **Preguntas/comentarios**: 14:30
+* Github del proyecto: [Proyecto](https://github.com/jmvalverde2020/Mecatronica-Proyecto)
+* Wiki del proyecto: [wiki](https://github.com/jmvalverde2020/Mecatronica-Proyecto/wiki)  
+* Integrantes del grupo:
+  * [Juan Miguel Valverde](https://github.com/jmvalverde2020)  
+  * [Javier Mayorga](https://github.com/javioled)  
 
 ## Lunes, 18-Dic-2023
 
