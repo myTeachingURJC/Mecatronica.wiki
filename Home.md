@@ -165,7 +165,39 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
 
 ## Miércoles, 20-Dic-2023
 
-TODO
+### Grupo 5 (GT5)
+* **Hora**: 
+  * **Preparación**: 13:00
+  * **Presentación**: 13:10-13:30
+  * **Preguntas/comentarios**: 13:30
+* Github del proyecto: 
+* Wiki del proyecto: 
+* Integrantes del grupo:
+  * [Óscar Martínez](https://github.com/OscarMrZ)  
+  * [Juan Simó](https://github.com/JSA02)  
+
+### Grupo 6 (GT6)
+* **Hora**: 
+  * **Preparación**: 13:40
+  * **Presentación**: 13:50-14:10
+  * **Preguntas/comentarios**: 14:10
+* Github del proyecto: [PROYECTO](https://github.com/mwiesenberg2020/Mecatronica-Proyecto)  
+* Wiki del proyecto: [Wiki](https://github.com/mwiesenberg2020/Mecatronica-Proyecto/wiki)  
+* Integrantes del grupo:
+  * [Marina Wiesenberg](https://github.com/mwiesenberg2020)   
+  * [Rubén Montes](https://github.com/rmontes2020)  
+
+### Grupo 7 (GT7)
+* **Hora**: 
+  * **Preparación**: 14:20
+  * **Presentación**: 14:30-14:50
+  * **Preguntas/comentarios**: 14:50
+* Github del proyecto: [Proyecto](https://github.com/aleon2020/Mecatronica-Proyecto)  
+* Wiki del proyecto: [wiki](https://github.com/aleon2020/Mecatronica-Proyecto/wiki)  
+* Integrantes del grupo:
+  * [Alberto León](https://github.com/aleon2020)  
+  * [Santiago Fenés](https://github.com/santtfg)
+  * [Jorge Rando](https://github.com/jorgerando)
 
 # Autor
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
