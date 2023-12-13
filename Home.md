@@ -127,7 +127,41 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
 
 ## Lunes, 18-Dic-2023
 
-TODO
+### Grupo 2 (GT2)
+* **Hora**: 
+  * **Preparación**: 9:00
+  * **Presentación**: 9:10-9:30
+  * **Preguntas/comentarios**: 9:30
+* Github del proyecto: [SP1D3R](https://github.com/avilleira/Mecatronica-SP1D3R)
+* Wiki del proyecto: [SP1D3R](https://github.com/avilleira/Mecatronica-SP1D3R/wiki)  
+* Integrantes del grupo:
+  * [Francisco Gómez](https://github.com/p4golo)  
+  * [Jaime Avilleira](https://github.com/avilleira)
+  * [Alan Josué Melgar Fuentes](https://github.com/a01752228)  
+
+### Grupo 4 (GT4)
+* **Hora**: 
+  * **Preparación**: 9:40
+  * **Presentación**: 9:50-10:10
+  * **Preguntas/comentarios**: 10:10
+* Github del proyecto: 
+* Wiki del proyecto: 
+* Integrantes del grupo:
+  * [Daniel Alejandro Quinga](https://github.com/daquinga2020) 
+  * [David Duro](https://github.com/dduro2020)  
+  * [Adrián Cobo](https://github.com/AdrianCobo)
+
+### Grupo 9 (GT9)
+* **Hora**: 
+  * **Preparación**: 10:20
+  * **Presentación**: 10:30-10:50
+  * **Preguntas/comentarios**: 10:50
+* Github del proyecto: 
+* Wiki del proyecto: 
+* Integrantes del grupo:
+  * [Galia Balandrano Aguilar](https://github.com/galia-urjc)  
+  * [Emilio Hernández Rodríguez](https://github.com/Emilio111101)  
+  * [Stefania Serrano Lopez](https://github.com/Stef-282)
 
 ## Miércoles, 20-Dic-2023
 
