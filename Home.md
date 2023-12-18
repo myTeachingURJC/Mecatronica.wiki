@@ -114,6 +114,9 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
   * [Ivan Porras](https://github.com/porrasp8)  
   * [Adrián Madinabeitia](https://github.com/madinabeip)  
 
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/Curso-2023-2024/GT3.jpg)  
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/Curso-2023-2024/GT3-Taykon.jpg)  
+
 ### Grupo 8 (GT8)
 * **Hora**: 
   * **Preparación**: 13:50
