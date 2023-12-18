@@ -25,7 +25,7 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 * [Saul Navajas](https://github.com/SaulN99)  
 * [Ivan Porras](https://github.com/porrasp8)  
 * [Adrián Madinabeitia](https://github.com/madinabeip)
-* Placa entregada: B07-097. 23-Oct-2023  
+* Placa entregada: B07-097. 23-Oct-2023  (ENTREGADA)
 
 ### (GT4) Grupo de trabajo 4 ✅️
 * [Daniel Alejandro Quinga](https://github.com/daquinga2020) 
@@ -52,7 +52,7 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 ### (GT8) Grupo de trabajo 8 ✅️
 * [Juan Miguel Valverde](https://github.com/jmvalverde2020)  
 * [Javier Mayorga](https://github.com/javioled)  
-* Placa entregada: B07-090. 23-oct-2023
+* Placa entregada: B07-090. 23-oct-2023 (ENTREGADA)
 
 ### (GT9) Grupo de Trabajo 9 ✅️
 * [Galia Balandrano Aguilar](https://github.com/galia-urjc)  
