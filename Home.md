@@ -107,8 +107,8 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
   * **Preparación**: 13:10
   * **Presentación**: 13:20-13:40
   * **Preguntas/comentarios**: 13:40
-* Github del proyecto: [Proyecto](https://github.com/Adrimapo/Mecatronica-proyecto)
-* Wiki del proyecto: [wiki](https://github.com/Adrimapo/Mecatronica-proyecto/wiki)  
+* Github del proyecto: [TAYKON](https://github.com/Adrimapo/Mecatronica-proyecto)
+* Wiki del proyecto: [TAYKON](https://github.com/Adrimapo/Mecatronica-proyecto/wiki)  
 * Integrantes del grupo:
   * [Saul Navajas](https://github.com/SaulN99)  
   * [Ivan Porras](https://github.com/porrasp8)  
@@ -122,8 +122,8 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
   * **Preparación**: 13:50
   * **Presentación**: 14:00-14:20
   * **Preguntas/comentarios**: 14:30
-* Github del proyecto: [Proyecto](https://github.com/jmvalverde2020/Mecatronica-Proyecto)
-* Wiki del proyecto: [wiki](https://github.com/jmvalverde2020/Mecatronica-Proyecto/wiki)  
+* Github del proyecto: [POCKET-WALLE](https://github.com/jmvalverde2020/Mecatronica-Proyecto)
+* Wiki del proyecto: [POCKET-WALLE](https://github.com/jmvalverde2020/Mecatronica-Proyecto/wiki)  
 * Integrantes del grupo:
   * [Juan Miguel Valverde](https://github.com/jmvalverde2020)  
   * [Javier Mayorga](https://github.com/javioled)  
