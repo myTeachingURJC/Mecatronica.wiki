@@ -31,7 +31,7 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 * [Daniel Alejandro Quinga](https://github.com/daquinga2020) 
 * [David Duro](https://github.com/dduro2020)  
 * [Adrián Cobo](https://github.com/AdrianCobo)
-* Placa entregada: B07-099. 23-Oct-2023
+* Placa entregada: B07-099. 23-Oct-2023 (ENTREGADA) 
 
 ### (GT5) Grupo de trabajo 5 (**ROSD2**) ✅️
 * [Óscar Martínez](https://github.com/OscarMrZ)  
