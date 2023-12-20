@@ -165,12 +165,15 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
   * **Preparación**: 10:20
   * **Presentación**: 10:30-10:50
   * **Preguntas/comentarios**: 10:50
-* Github del proyecto: 
-* Wiki del proyecto: 
+* Github del proyecto: [Jugue Truck-Bot](https://github.com/galia-urjc/Mecatronica-Proyecto)  
+* Wiki del proyecto: [Jugue Truck-Bot](https://github.com/galia-urjc/Mecatronica-Proyecto/wiki)  
 * Integrantes del grupo:
   * [Galia Balandrano Aguilar](https://github.com/galia-urjc)  
   * [Emilio Hernández Rodríguez](https://github.com/Emilio111101)  
   * [Stefania Serrano Lopez](https://github.com/Stef-282)
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/Curso-2023-2024/GT9.png)  
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/Curso-2023-2024/GT9-jugue-truck-bot.png)  
 
 ## Miércoles, 20-Dic-2023
 
