@@ -142,6 +142,9 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
   * [Jaime Avilleira](https://github.com/avilleira)
   * [Alan Josué Melgar Fuentes](https://github.com/a01752228)  
 
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/Curso-2023-2024/GT2.png)  
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/Curso-2023-2024/GT2-sp1d3r.png)  
+
 ### Grupo 4 (GT4)
 * **Hora**: 
   * **Preparación**: 9:40
