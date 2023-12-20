@@ -157,6 +157,9 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
   * [David Duro](https://github.com/dduro2020)  
   * [Adrián Cobo](https://github.com/AdrianCobo)
 
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/Curso-2023-2024/GT4.png)  
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/Curso-2023-2024/GT4-mybot.png)    
+
 ### Grupo 9 (GT9)
 * **Hora**: 
   * **Preparación**: 10:20
