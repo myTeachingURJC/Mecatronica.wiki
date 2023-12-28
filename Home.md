@@ -217,6 +217,9 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
   * [Santiago Fenés](https://github.com/santtfg)
   * [Jorge Rando](https://github.com/jorgerando)
 
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/Curso-2023-2024/GT7.png)  
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/Curso-2023-2024/GT7-Hovercraft.png)  
+
 # Autor
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
 
