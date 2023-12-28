@@ -188,6 +188,9 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
   * [Óscar Martínez](https://github.com/OscarMrZ)  
   * [Juan Simó](https://github.com/JSA02)  
 
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/Curso-2023-2024/GT5.png)  
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/Curso-2023-2024/GT5-R2D3-Drone.png)  
+
 ### Grupo 6 (GT6)
 * **Hora**: 
   * **Preparación**: 13:40
