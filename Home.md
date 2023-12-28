@@ -202,6 +202,9 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
   * [Marina Wiesenberg](https://github.com/mwiesenberg2020)   
   * [Rubén Montes](https://github.com/rmontes2020)  
 
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/Curso-2023-2024/GT6.png)  
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/Curso-2023-2024/GT6-KIKT.png)  
+
 ### Grupo 7 (GT7)
 * **Hora**: 
   * **Preparación**: 14:20
