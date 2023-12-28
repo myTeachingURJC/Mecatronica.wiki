@@ -182,8 +182,8 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
   * **Preparación**: 13:00
   * **Presentación**: 13:10-13:30
   * **Preguntas/comentarios**: 13:30
-* Github del proyecto: 
-* Wiki del proyecto: 
+* Github del proyecto: [R2D3-Drone](https://github.com/JSA02/r2d3-drone)  
+* Wiki del proyecto: [R2D3-Drone](https://github.com/JSA02/r2d3-drone/wiki)  
 * Integrantes del grupo:
   * [Óscar Martínez](https://github.com/OscarMrZ)  
   * [Juan Simó](https://github.com/JSA02)  
