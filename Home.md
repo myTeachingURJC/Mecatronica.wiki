@@ -128,6 +128,9 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
   * [Juan Miguel Valverde](https://github.com/jmvalverde2020)  
   * [Javier Mayorga](https://github.com/javioled)  
 
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/Curso-2023-2024/GT8.jpg)  
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/Curso-2023-2024/GT8-Pocket-WALLE.jpg)  
+
 ## Lunes, 18-Dic-2023
 
 ### Grupo 2 (GT2)
