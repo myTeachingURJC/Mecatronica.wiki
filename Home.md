@@ -10,12 +10,12 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 # Estudiantes
 
 ## Grupos de trabajo
-### (GT1) Grupo de trabajo 1 ✅️
+### (GT1) Grupo de trabajo 1 
 * [Alvaro Alonso](https://github.com/aaalvarito)  
 * [Julia López](https://github.com/jlopeza2020)  
 * [Gonzalo Vega](https://github.com/Fasero11)  
 
-### (GT2) Grupo de trabajo 2 ✅️
+### (GT2) Grupo de trabajo 2 
 * [Francisco Gómez](https://github.com/p4golo)  
 * [Jaime Avilleira](https://github.com/avilleira)
 * [Alan Josué Melgar Fuentes](https://github.com/a01752228)  
@@ -25,25 +25,25 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 * [Saul Navajas](https://github.com/SaulN99)  
 * [Ivan Porras](https://github.com/porrasp8)  
 * [Adrián Madinabeitia](https://github.com/madinabeip)
-* Placa entregada: B07-097. 23-Oct-2023  (ENTREGADA)
+* Placa entregada: B07-097. 23-Oct-2023  (DEVUELTA)
 
 ### (GT4) Grupo de trabajo 4 ✅️
 * [Daniel Alejandro Quinga](https://github.com/daquinga2020) 
 * [David Duro](https://github.com/dduro2020)  
 * [Adrián Cobo](https://github.com/AdrianCobo)
-* Placa entregada: B07-099. 23-Oct-2023 (ENTREGADA) 
+* Placa entregada: B07-099. 23-Oct-2023 (DEVUELTA) 
 
-### (GT5) Grupo de trabajo 5 (**ROSD2**) ✅️
+### (GT5) Grupo de trabajo 5 (**ROSD2**) 
 * [Óscar Martínez](https://github.com/OscarMrZ)  
 * [Juan Simó](https://github.com/JSA02)  
 * Placa entregada: B07-091. 23-OCT-2023
 
-### (GT6) Grupo de trabajo 6 ✅️
+### (GT6) Grupo de trabajo 6 
 * [Marina Wiesenberg](https://github.com/mwiesenberg2020)   
 * [Rubén Montes](https://github.com/rmontes2020)  
 * Placa entregada: P01-005. 23-OCT-2023
 
-### (GT7) Grupo de trabajo 7. (**Los Ultramarines 3.0**) ✅️
+### (GT7) Grupo de trabajo 7. (**Los Ultramarines 3.0**) 
 * [Alberto León](https://github.com/aleon2020)  
 * [Santiago Fenés](https://github.com/santtfg)
 * [Jorge Rando](https://github.com/jorgerando) (Asignatura aprobada el año pasado)
@@ -52,13 +52,14 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 ### (GT8) Grupo de trabajo 8 ✅️
 * [Juan Miguel Valverde](https://github.com/jmvalverde2020)  
 * [Javier Mayorga](https://github.com/javioled)  
-* Placa entregada: B07-090. 23-oct-2023 (ENTREGADA)
+* Placa entregada: B07-090. 23-oct-2023 (DEVUELTA)
 
 ### (GT9) Grupo de Trabajo 9 ✅️
 * [Galia Balandrano Aguilar](https://github.com/galia-urjc)  
 * [Emilio Hernández Rodríguez](https://github.com/Emilio111101)  
 * [Stefania Serrano Lopez](https://github.com/Stef-282)
 * Placa entregada: Icezum Alhambra (27-Nov-2023). B01-110
+* Placa FPGA devuelta. Recogida el 23-Enero-2024
 
 ### **Total**: 23
 
