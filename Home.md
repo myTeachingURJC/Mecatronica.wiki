@@ -47,7 +47,7 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 * [Alberto León](https://github.com/aleon2020)  
 * [Santiago Fenés](https://github.com/santtfg)
 * [Jorge Rando](https://github.com/jorgerando) (Asignatura aprobada el año pasado)
-* Placa entregada: B09-174. 23-oct-2023 
+* Placa entregada: B09-174. 23-oct-2023 (DEVUELTA)
 
 ### (GT8) Grupo de trabajo 8 ✅️
 * [Juan Miguel Valverde](https://github.com/jmvalverde2020)  
