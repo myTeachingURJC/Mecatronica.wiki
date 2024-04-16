@@ -36,7 +36,7 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 ### (GT5) Grupo de trabajo 5 (**ROSD2**) 
 * [Óscar Martínez](https://github.com/OscarMrZ)  
 * [Juan Simó](https://github.com/JSA02)  
-* Placa entregada: B07-091. 23-OCT-2023
+* Placa entregada: B07-091. 23-OCT-2023 (❌️ PENDIENTE DEVOLUCION)
 
 ### (GT6) Grupo de trabajo 6 
 * [Marina Wiesenberg](https://github.com/mwiesenberg2020)   
