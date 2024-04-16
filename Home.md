@@ -52,13 +52,13 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 ### (GT8) Grupo de trabajo 8 ✅️
 * [Juan Miguel Valverde](https://github.com/jmvalverde2020)  
 * [Javier Mayorga](https://github.com/javioled)  
-* Placa entregada: B07-090. 23-oct-2023 (DEVUELTA)
+* Placa entregada: B07-090. 23-oct-2023 (**DEVUELTA**)
 
 ### (GT9) Grupo de Trabajo 9 ✅️
 * [Galia Balandrano Aguilar](https://github.com/galia-urjc)  
 * [Emilio Hernández Rodríguez](https://github.com/Emilio111101)  
 * [Stefania Serrano Lopez](https://github.com/Stef-282)
-* Placa entregada: Icezum Alhambra (27-Nov-2023). B01-110
+* Placa entregada: Icezum Alhambra (27-Nov-2023). B01-110 (**DEVUELTA**)
 * Placa FPGA devuelta. Recogida el 23-Enero-2024
 
 ### **Total**: 23
