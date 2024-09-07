@@ -9,7 +9,7 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 
 # Estudiantes
 
-* ACOSTA JOAQUIM, ORIANA
+* ACOSTA JOAQUIM, ORIANA  
 * ALCOCER QUESADA, GUILLERMO
 * BÁRCENA MENA, VÍCTOR
 * BAUTISTA BARAJAS, RUBÉN
