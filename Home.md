@@ -48,7 +48,7 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
 
 ## Calendario de presentaciones
 
-| Lunes 4-Dic | Lunes 11-Dic | Miércoles 13-Dic | Lunes 18-Dic | Miércoles 20-Dic |
+| Miércoles 4-Dic | Lunes 09-Dic | Miércoles 11-Dic | Lunes 16-Dic | Miércoles 18-Dic |
 |-------------|--------------|------------------|--------------|------------------|
 |    X        |  X           |        X         |   X          |  X               |
 
