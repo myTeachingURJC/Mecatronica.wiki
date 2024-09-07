@@ -9,7 +9,7 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 
 # Estudiantes
 
-* **Total**: 35
+* **Total**: 37
 
 ## Grupos de trabajo
 ### (GTx) Grupo de trabajo x
