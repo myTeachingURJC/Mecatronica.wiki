@@ -9,29 +9,11 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 
 # Estudiantes
 
+* **Total**: 35
+
 ## Grupos de trabajo
-### (GT1) Grupo de trabajo 1 
+### (GTx) Grupo de trabajo x
 
-### (GT2) Grupo de trabajo 2 
-
-### (GT3) Grupo de trabajo 3 
-
-### (GT4) Grupo de trabajo 4 
-
-### (GT5) Grupo de trabajo 5 
-
-### (GT6) Grupo de trabajo 6 
-
-### (GT7) Grupo de trabajo 7
-
-
-### (GT8) Grupo de trabajo 8 
-
-
-### (GT9) Grupo de Trabajo 9 
-
-
-### **Total**: 35
 
 # Horario de acceso al Laboratorio L3-104
 
