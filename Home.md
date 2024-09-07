@@ -11,10 +11,6 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 
 * ACOSTA JOAQUIM, ORIANA  
 * ALCOCER QUESADA, GUILLERMO
-
-
------
-
 * BÁRCENA MENA, VÍCTOR
 * BAUTISTA BARAJAS, RUBÉN
 * CEBALLOS MORALES, DANIEL (Visitante)  
@@ -50,7 +46,7 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 * SABORIDO SUEIRO, LIAM
 * SÁNCHEZ DENEGRI, REBECA
 * SÁNCHEZ FERNÁNDEZ, PABLO
-
+-----
 * **Total**: 37
 
 ## Grupos de trabajo
