@@ -9,43 +9,44 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 
 # Estudiantes
 
-* ACOSTA JOAQUIM, ORIANA  
-* ALCOCER QUESADA, GUILLERMO
-* BÁRCENA MENA, VÍCTOR
-* BAUTISTA BARAJAS, RUBÉN
-* CEBALLOS MORALES, DANIEL (Visitante)  
-* CRUZ RODRÍGUEZ, ALBA
-* DE LA TORRE AVALOS, JIMENA
-* DELICADO DIAZ, MARIO
-* ESCARCENA GALÁN, CARLOS
-* FERNÁNDEZ DE LA CRUZ, EVA
-* FISHER DEL RÍO, JONATHAN
-* GARCÍA BENÍTEZ, ARANTXA
-* GARCÍA MONCHO, NICOLÁS
-* IZQUIERDO HERNÁNDEZ, JAVIER
-* JIMÉNEZ GARCÍA, JOSÉ MIGUEL
-* JIMÉNEZ TRUEBA, VÍCTOR
-* LOZANO TORRALBO, JAVIER
-* MARÍ MARÍ, TONI
-* MARTÍN MÍNGUEZ, JORGE
-* MARTÍNEZ ALBENDEA, ANA
-* MATOS JUÁREZ, ELISA JAZMÍN
-* MAYORQUÍN POSADAS, SEBASTIÁN ANDRÉS
-* MORENO GARCÍA, LUIS
-* MUÑOZ SUÁREZ, MOISÉS
-* ORTEGA TRIGUEROS, MARÍA TERESA
-* PANCRACIO MANSO, MARVIN
-* PASCA , IOANA CARMEN
-* PASCUAL GUIJARRO, VERA TERESA
-* PERAL DEL PINO, IKER
-* PERALES DÍEZ, SOFÍA
-* PRIETO NÚÑEZ, SANTIAGO
-* ROA FERNÁNDEZ, LAURA
-* ROBLEDO SARRIÓN, SERGIO
-* ROLDAN SANDUA, ANTONIO
-* SABORIDO SUEIRO, LIAM
-* SÁNCHEZ DENEGRI, REBECA
-* SÁNCHEZ FERNÁNDEZ, PABLO
+* Acosta Joaquim, Oriana
+* Alcocer quesada, guillermo
+* Bárcena mena, víctor
+* Bautista barajas, rubén
+* Ceballos morales, daniel
+* Cruz rodríguez, alba
+* De la torre avalos, jimena
+* Delicado diaz, mario
+* Escarcena galán, carlos
+* Fernández de la cruz, eva
+* Fisher del río, jonathan
+* García benítez, arantxa
+* García moncho, nicolás
+* Izquierdo hernández, javier
+* Jiménez garcía, josé miguel
+* Jiménez trueba, víctor
+* Lozano torralbo, javier
+* Marí marí, toni
+* Martín mínguez, jorge
+* Martínez albendea, ana
+* Matos juárez, elisa jazmín
+* Mayorquín posadas, sebastián andrés
+* Moreno garcía, luis
+* Muñoz suárez, moisés
+* Ortega trigueros, maría teresa
+* Pancracio manso, marvin
+* Pasca , ioana carmen
+* Pascual guijarro, vera teresa
+* Peral del pino, iker
+* Perales díez, sofía
+* Prieto núñez, santiago
+* Roa fernández, laura
+* Robledo sarrión, sergio
+* Roldan sandua, antonio
+* Saborido sueiro, liam
+* Sánchez denegri, rebeca
+* Sánchez fernández, pablo
+
 
 🔵 **Total**: 37
 
