@@ -4,64 +4,34 @@
 
 Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software](https://www.urjc.es/estudios/grado/3099-ingenieria-de-robotica-software). 4º curso. 1er cuatrimestre (Q1). 6 créditos
 
-* Curso 2023-2024
-* **Lugar**: Laboratorio L3207
+* Curso 2024-2025
+* **Lugar**: Laboratorio L3208
 
 # Estudiantes
 
 ## Grupos de trabajo
 ### (GT1) Grupo de trabajo 1 
-* [Alvaro Alonso](https://github.com/aaalvarito)  
-* [Julia López](https://github.com/jlopeza2020)  
-* [Gonzalo Vega](https://github.com/Fasero11)  
 
 ### (GT2) Grupo de trabajo 2 
-* [Francisco Gómez](https://github.com/p4golo)  
-* [Jaime Avilleira](https://github.com/avilleira)
-* [Alan Josué Melgar Fuentes](https://github.com/a01752228)  
-* Placa entregada: B07-096. 08-Nov-2023 (**DEVUELTA**) 
 
-### (GT3) Grupo de trabajo 3 ✅️
-* [Saul Navajas](https://github.com/SaulN99)  
-* [Ivan Porras](https://github.com/porrasp8)  
-* [Adrián Madinabeitia](https://github.com/madinabeip)
-* Placa entregada: B07-097. 23-Oct-2023  (**DEVUELTA**)
+### (GT3) Grupo de trabajo 3 
 
-### (GT4) Grupo de trabajo 4 ✅️
-* [Daniel Alejandro Quinga](https://github.com/daquinga2020) 
-* [David Duro](https://github.com/dduro2020)  
-* [Adrián Cobo](https://github.com/AdrianCobo)
-* Placa entregada: B07-099. 23-Oct-2023 (**DEVUELTA**) 
+### (GT4) Grupo de trabajo 4 
 
 ### (GT5) Grupo de trabajo 5 (**ROSD2**) 
-* [Óscar Martínez](https://github.com/OscarMrZ)  
-* [Juan Simó](https://github.com/JSA02)  
-* Placa entregada: B07-091. 23-OCT-2023 (❌️ PENDIENTE DEVOLUCION)
 
 ### (GT6) Grupo de trabajo 6 
-* [Marina Wiesenberg](https://github.com/mwiesenberg2020)   
-* [Rubén Montes](https://github.com/rmontes2020)  
-* Placa entregada: P01-005. 23-OCT-2023 (**DEVUELTA**)
 
 ### (GT7) Grupo de trabajo 7. (**Los Ultramarines 3.0**) 
-* [Alberto León](https://github.com/aleon2020)  
-* [Santiago Fenés](https://github.com/santtfg)
-* [Jorge Rando](https://github.com/jorgerando) (Asignatura aprobada el año pasado)
-* Placa entregada: B09-174. 23-oct-2023 (**DEVUELTA**)
+
 
 ### (GT8) Grupo de trabajo 8 ✅️
-* [Juan Miguel Valverde](https://github.com/jmvalverde2020)  
-* [Javier Mayorga](https://github.com/javioled)  
-* Placa entregada: B07-090. 23-oct-2023 (**DEVUELTA**)
+
 
 ### (GT9) Grupo de Trabajo 9 ✅️
-* [Galia Balandrano Aguilar](https://github.com/galia-urjc)  
-* [Emilio Hernández Rodríguez](https://github.com/Emilio111101)  
-* [Stefania Serrano Lopez](https://github.com/Stef-282)
-* Placa entregada: Icezum Alhambra (27-Nov-2023). B01-110 (**DEVUELTA**)
-* Placa FPGA devuelta. Recogida el 23-Enero-2024
 
-### **Total**: 23
+
+### **Total**: 35
 
 # Horario de acceso al Laboratorio L3-104
 
@@ -74,13 +44,13 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
 * Cada presentación tiene asignado un **tiempo máximo de 20 minutos**. Habrá 10 minutos adicionales para preguntas
 * El día de su presentación, deben estar **TODOS los miembros del grupo** al que le toque la presentación
 * Durante las presentaciones, debe haber **al menos un miembro** de los grupos que NO presentan ese día
-* La **documentación final del proyecto** se puede completar/finalizar hasta el día **16-Enero-2024** (hasta las 23:59h)
+* La **documentación final del proyecto** se puede completar/finalizar hasta el día **9-Enero-2025** (hasta las 23:59h)
 
 ## Calendario de presentaciones
 
 | Lunes 4-Dic | Lunes 11-Dic | Miércoles 13-Dic | Lunes 18-Dic | Miércoles 20-Dic |
 |-------------|--------------|------------------|--------------|------------------|
-|    GT1      |  Lab         |        GT3, GT8  |   GT2 , GT4, GT9 |  GT5, GT6, GT7|
+|    X        |  X           |        X         |   X          |  X               |
 
 # Presentaciones
 
