@@ -144,6 +144,7 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
   * **Preguntas/comentarios**: 9:30
 * Github del proyecto: [SP1D3R](https://github.com/avilleira/Mecatronica-SP1D3R)
 * Wiki del proyecto: [SP1D3R](https://github.com/avilleira/Mecatronica-SP1D3R/wiki)  
+* Descripción: Robot Anfibio. Impreso en 3D
 * Integrantes del grupo:
   * [Francisco Gómez](https://github.com/p4golo)  
   * [Jaime Avilleira](https://github.com/avilleira)
