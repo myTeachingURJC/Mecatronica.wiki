@@ -178,6 +178,7 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
   * **Preguntas/comentarios**: 10:50
 * Github del proyecto: [Jugue Truck-Bot](https://github.com/galia-urjc/Mecatronica-Proyecto)  
 * Wiki del proyecto: [Jugue Truck-Bot](https://github.com/galia-urjc/Mecatronica-Proyecto/wiki)  
+* Descripción: Robot educativo para niños
 * Integrantes del grupo:
   * [Galia Balandrano Aguilar](https://github.com/galia-urjc)  
   * [Emilio Hernández Rodríguez](https://github.com/Emilio111101)  
