@@ -113,6 +113,7 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
   * **Preguntas/comentarios**: 13:40
 * Github del proyecto: [TAYKON](https://github.com/Adrimapo/Mecatronica-proyecto)
 * Wiki del proyecto: [TAYKON](https://github.com/Adrimapo/Mecatronica-proyecto/wiki)  
+* Descripción: Robot Anfibio. Impreso en 3D
 * Integrantes del grupo:
   * [Saul Navajas](https://github.com/SaulN99)  
   * [Ivan Porras](https://github.com/porrasp8)  
@@ -145,7 +146,7 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
   * **Preguntas/comentarios**: 9:30
 * Github del proyecto: [SP1D3R](https://github.com/avilleira/Mecatronica-SP1D3R)
 * Wiki del proyecto: [SP1D3R](https://github.com/avilleira/Mecatronica-SP1D3R/wiki)  
-* Descripción: Robot Anfibio. Impreso en 3D
+* Descripción: Robot araña. Impreso en 3D
 * Integrantes del grupo:
   * [Francisco Gómez](https://github.com/p4golo)  
   * [Jaime Avilleira](https://github.com/avilleira)
