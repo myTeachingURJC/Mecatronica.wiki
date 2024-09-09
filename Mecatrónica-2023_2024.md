@@ -95,6 +95,7 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
   * **Preguntas/comentarios**: 9:40
 * Github del proyecto: [EL-VIRTUOSO](https://github.com/Fasero11/Mecatronica-Proyecto)
 * Wiki del proyecto: [EL-VIRTUOSO](https://github.com/Fasero11/Mecatronica-Proyecto/wiki/EL-VIRTUOSO)
+* Descripción: Robot que toca la flauta. Diseño impreso en 3D
 * Integrantes del grupo:
   * [Alvaro Alonso](https://github.com/aaalvarito)  
   * [Julia López](https://github.com/jlopeza2020)  
