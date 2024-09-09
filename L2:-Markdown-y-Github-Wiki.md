@@ -47,7 +47,7 @@
 
 ## Introducción
 
-En esta sesión aprenderemos a manejar la **Wiki de Github** usando el lenguaje de markado **Markdown**
+En esta sesión aprenderemos a manejar la **Wiki de Github** usando el lenguaje de marcado **Markdown**
 
 Usaremos la wiki con **dos propósitos**:
 * La creación de tu **Bitácora personal**: Es con la que se evaluará tu trabajo personal en la asignatura, junto con el repositorio
