@@ -581,7 +581,7 @@ Piensa en cómo organizar tu bitácora. Esta es la segunda sesión de Laboratori
 ## Resumen de tareas a realizar
 
 - [ ] Créate el repositorio **Mecatronica-2023-2024** en tu cuenta personal de github
-- [ ] Créate una **wiki** en el repositorio **Mecatrónica-2023-2024**. Ahí estará tu bitácora personal
+- [ ] Créate una **wiki** en el repositorio **Mecatrónica-2024-2025**. Ahí estará tu bitácora personal
 - [ ] Elige un responsable de tu grupo de trabajo
 - [ ] El responsable debe crear el repositorio **Mecatronica-Proyectos**
 - [ ] El responsable dede crear la wiki en el repositorio **Mecatronica-Proyectos**
