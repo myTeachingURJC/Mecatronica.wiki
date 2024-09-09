@@ -162,6 +162,7 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
   * **Preguntas/comentarios**: 10:10
 * Github del proyecto: [My_Bot](https://github.com/AdrianCobo/my_bot)  
 * Wiki del proyecto: [My_Bot](https://github.com/AdrianCobo/my_bot/wiki)  
+* Descripción: Robot diferencial controlado y simulador por ROS
 * Integrantes del grupo:
   * [Daniel Alejandro Quinga](https://github.com/daquinga2020) 
   * [David Duro](https://github.com/dduro2020)  
