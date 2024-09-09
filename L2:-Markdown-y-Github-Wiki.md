@@ -13,7 +13,7 @@
 * [Introducción](#introducci%C3%B3n)  
 * [Repositorios de trabajo](#repositorios-de-trabajo)  
   * [Repositorio del grupo: Mecatronica-Proyecto](#repositorio-del-grupo-mecatronica-proyecto)  
-  * [Repositorio Personal: Mecatronica-2023-2024](#repositorio-personal-mecatronica-2023-2024)  
+  * [Repositorio Personal: Mecatronica-2024-2025](#repositorio-personal-Mecatronica-2024-2025)  
 * [Parte I: Introducción a los lenguajes de marcado](#parte-i-introducci%C3%B3n-a-los-lenguajes-de-marcado)  
   * [Lenguajes y metalenguajes](#lenguajes-y-metalenguajes)  
   * [Metalenguajes](#metalenguajes)  
@@ -57,9 +57,9 @@ Usaremos la wiki con **dos propósitos**:
 
 En la asignatura trabajaremos con **dos repositorios**: Un **repositorio personal** (uno por estudiante) y un **repositorio del proyecto** (uno por grupo de trabajo). Ambos serán **públicos**
 
-### Repositorio personal: Mecatronica-2023-2024
+### Repositorio personal: Mecatronica-2024-2025
 
-Cada estudiante, a título individual, deberá **crear un repositorio personal** llamado **Mecatronica-2023-2024**. Este repositorio será **público**, y en él se irán subiendo todos los archivos relativos a las pruebas/experimentos que cada uno realiza para aprender o practicar
+Cada estudiante, a título individual, deberá **crear un repositorio personal** llamado **Mecatronica-2024-2025**. Este repositorio será **público**, y en él se irán subiendo todos los archivos relativos a las pruebas/experimentos que cada uno realiza para aprender o practicar
 
 En este repositorio se debe crear una **wiki** que alojará la **bitácora de trabajo personal** de cada uno: dibujos, diseños, ... en general la **evolución personal** dentro de la asignatura. Las bitácoras son **documentos personales** y por tanto el lenguaje puede ser coloquial y poco preciso. Dan una idea cómo has ido **evolucionando** en la asignatura: qué cosas estás aprendiendo, qué diseños estás haciendo, qué errores has cometido y cómo los has solucionado. Todo esto a título personal
 
@@ -411,9 +411,9 @@ Es el momento de practicar. Primero practicaremos con el markdown, usando el **V
 
 ## Practicando con Markdown en el VSCode
 
-Todas las prácticas las haremos en nuestro repositorio personal, que **debes crear en tu cuenta de github**. Usa como nombre `Mecatronica-2023-2024`. Si no tienes el repositorio creado, aprovecha para crearlo ahora mismo
+Todas las prácticas las haremos en nuestro repositorio personal, que **debes crear en tu cuenta de github**. Usa como nombre `Mecatronica-2024-2025`. Si no tienes el repositorio creado, aprovecha para crearlo ahora mismo
 
-* **Crea el repositorio** `Mecatronica-2023-2024`
+* **Crea el repositorio** `Mecatronica-2024-2025`
 
 La creación de repositorios la vimos en la [sesión de laboratorio L1](https://github.com/myTeachingURJC/Mecatronica/wiki/L1:-Github-y-VSCode). Pon un texto en la **descripción** y pincha en la casilla de verificación corespondiente para que **se cree un fichero README.md** inicial
 
@@ -471,7 +471,7 @@ En esta wiki es donde deberás escribir tu **Bitácora personal** mostrando todo
 
 ### Crear la wiki
 
-Empezamos creando primero la wiki. Ve a la **página principal** de **tu repositorio personal** (`Mecatronica-2023-2024`). En mi caso se ve así:
+Empezamos creando primero la wiki. Ve a la **página principal** de **tu repositorio personal** (`Mecatronica-2024-2025`). En mi caso se ve así:
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L02/Wiki-01.png)
 
@@ -485,7 +485,7 @@ Pinchamos en el botón verde que dice **Create the first page**. Nos aparecerá 
 
 Ya podemos introducir los datos de la nueva página. El título que tiene por defecto es **Home**. Lo podemos cambiar al que más nos guste (página principal, documentación, etc...)
 
-Por defecto la página está configurada para admitir **markdown**, que es el que usaremos, pero son válidos otros formatos. En la parte central es donde introducimos el texto. Por defecto se ha inicializado con el mensaje **Welcome to the Mecatronica-2023-2024 wiki!**
+Por defecto la página está configurada para admitir **markdown**, que es el que usaremos, pero son válidos otros formatos. En la parte central es donde introducimos el texto. Por defecto se ha inicializado con el mensaje **Welcome to the Mecatronica-2024-2025 wiki!**
 
 En la parte inferior podemos añadir (opcionalmente) **comentarios** a los cambios realizados. Pinchamos en el botón **Save Page** para crear y almacenar la página
 
@@ -580,7 +580,7 @@ Piensa en cómo organizar tu bitácora. Esta es la segunda sesión de Laboratori
 
 ## Resumen de tareas a realizar
 
-- [ ] Créate el repositorio **Mecatronica-2023-2024** en tu cuenta personal de github
+- [ ] Créate el repositorio **Mecatronica-2024-2025** en tu cuenta personal de github
 - [ ] Créate una **wiki** en el repositorio **Mecatrónica-2024-2025**. Ahí estará tu bitácora personal
 - [ ] Elige un responsable de tu grupo de trabajo
 - [ ] El responsable debe crear el repositorio **Mecatronica-Proyectos**
