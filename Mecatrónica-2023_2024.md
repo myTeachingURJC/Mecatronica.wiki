@@ -128,6 +128,7 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
   * **Preguntas/comentarios**: 14:30
 * Github del proyecto: [POCKET-WALLE](https://github.com/jmvalverde2020/Mecatronica-Proyecto)
 * Wiki del proyecto: [POCKET-WALLE](https://github.com/jmvalverde2020/Mecatronica-Proyecto/wiki)  
+* Descripción: Robot WALLE en minuatura
 * Integrantes del grupo:
   * [Juan Miguel Valverde](https://github.com/jmvalverde2020)  
   * [Javier Mayorga](https://github.com/javioled)  
