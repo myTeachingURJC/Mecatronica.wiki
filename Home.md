@@ -35,7 +35,7 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 * Muñoz suárez, moisés
 * Ortega trigueros, maría teresa
 * Pancracio manso, marvin
-* Pasca , ioana carmen
+* Pasca , ioana carmen ⭐
 * Pascual guijarro, vera teresa
 * Peral del pino, iker
 * Perales díez, sofía
