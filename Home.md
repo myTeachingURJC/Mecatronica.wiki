@@ -15,7 +15,7 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 * Bautista barajas, rubén
 * Ceballos morales, daniel 🌎  
 * Cruz rodríguez, alba
-* [De la torre avalos, jimena](https://github.com/jimenade)  
+* [De la Torre Avalos, Jimena](https://github.com/jimenade)  
 * Delicado diaz, mario
 * Escarcena galán, carlos
 * Fernández de la cruz, eva
@@ -45,7 +45,7 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 * Roldan sandua, antonio
 * Saborido sueiro, liam
 * Sánchez denegri, rebeca
-* Sánchez fernández, pablo
+* [Sánchez Fernández, Pablo](https://github.com/psanchezf2021)
 
 
 🔵 **Total**: 37
