@@ -28,7 +28,7 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 * Lozano torralbo, javier
 * ✅[Marí Marí, Toni](https://github.com/ToniLMM)  
 * Martín mínguez, jorge
-* Martínez albendea, ana
+* ✅[Martínez Albendea, Ana](https://github.com/ana-martinezal2021)  
 * Matos juárez, elisa jazmín
 * Mayorquín posadas, sebastián andrés
 * Moreno garcía, luis
