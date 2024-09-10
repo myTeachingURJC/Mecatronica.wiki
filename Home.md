@@ -21,7 +21,7 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 * Fernández de la cruz, eva
 * Fisher del río, jonathan
 * García benítez, arantxa
-* García moncho, nicolás
+* ✅[García Moncho, Nicolás](https://github.com/nicogmon)  
 * ✅[Izquierdo Hernández, Javier](https://github.com/javizqh)  
 * Jiménez garcía, josé miguel
 * Jiménez trueba, víctor
