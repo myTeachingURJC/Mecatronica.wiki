@@ -12,7 +12,7 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 * Acosta Joaquim, Oriana
 * Alcocer quesada, guillermo
 * Bárcena mena, víctor
-* Bautista barajas, rubén
+* ✅[Bautista Barajas, Rubén](https://github.com/Ruben249)  
 * Ceballos morales, daniel 🌎  
 * Cruz rodríguez, alba
 * ✅[De la Torre Avalos, Jimena](https://github.com/jimenade)  
