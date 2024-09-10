@@ -12,7 +12,6 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 * Acosta Joaquim, Oriana
 * Alcocer quesada, guillermo
 * Bárcena mena, víctor
-* ✅[Bautista Barajas, Rubén](https://github.com/Ruben249)  
 * ✅[Ceballos Morales, Daniel](https://github.com/cebaldan5) 🌎  
 * Cruz rodríguez, alba
 * ✅[De la Torre Avalos, Jimena](https://github.com/jimenade)  
@@ -52,7 +51,11 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 
 ## Grupos de trabajo
 
-### (GTx) Grupo de trabajo x
+### (GT1) Grupo de trabajo 1
+
+* [Bautista Barajas, Rubén](https://github.com/Ruben249)✅✅
+* Mario Delicado Díaz✒️
+* Víctor Jiménez Trueba✒️
 
 # Horario de acceso al Laboratorio L3-104
 
