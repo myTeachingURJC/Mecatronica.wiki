@@ -42,7 +42,7 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 * ✅[Roa Fernández, Laura](https://github.com/lroa2019)
 * ✅[Robledo Sarrión, Sergio](https://github.com/srobledo2021)  
 * Roldan sandua, antonio
-* ✅[Saborido sueiro, liam](https://github.com/LiamSaboridoSueiro)  
+* ✅[Saborido Sueiro, Liam](https://github.com/LiamSaboridoSueiro)  
 * Sánchez denegri, rebeca
 * ✅[Sánchez Fernández, Pablo](https://github.com/psanchezf2021)
 
