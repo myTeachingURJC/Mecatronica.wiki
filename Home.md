@@ -11,7 +11,6 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 
 * ✅[Acosta Joaquim, Oriana](https://github.com/ori1710)
 * Alcocer quesada, guillermo
-* ✅[Bárcena Mena, Víctor](https://github.com/vbarcena2020)  
 * ✅[Ceballos Morales, Daniel](https://github.com/cebaldan5) 🌎  
 * Cruz rodríguez, alba
 * ✅[De la Torre Avalos, Jimena](https://github.com/jimenade)  
@@ -31,9 +30,7 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 * ✅[Matos Juárez, Elisa Jazmín](https://github.com/Elisajmj)  
 * Mayorquín posadas, sebastián andrés
 * Moreno garcía, luis
-* ✅[Muñoz Suárez, Moisés](https://github.com/mmunozs2020)  
 * Ortega trigueros, maría teresa
-* ✅[Pancracio Manso, Marvin](https://github.com/mpancracio2020)  
 * ✅[Pasca , Ioana Carmen](https://github.com/ioana-pasca) ⭐
 * Pascual guijarro, vera teresa
 * Peral del pino, iker
@@ -56,6 +53,12 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 * [Bautista Barajas, Rubén](https://github.com/Ruben249)✅✅
 * Mario Delicado Díaz✒️
 * Víctor Jiménez Trueba✒️
+
+### (GT2) Grupo de trabajo 2
+
+* [Pancracio Manso, Marvin](https://github.com/mpancracio2020)✅ ✅
+* [Muñoz Suárez, Moisés](https://github.com/mmunozs2020)✅ ✒️ 
+* [Bárcena Mena, Víctor](https://github.com/vbarcena2020)✅ ✒️ 
 
 # Horario de acceso al Laboratorio L3-104
 
