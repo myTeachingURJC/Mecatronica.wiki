@@ -33,7 +33,7 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 * Moreno garcía, luis
 * Muñoz suárez, moisés
 * Ortega trigueros, maría teresa
-* Pancracio manso, marvin
+* ✅[Pancracio Manso, Marvin](https://github.com/mpancracio2020)  
 * Pasca , ioana carmen ⭐
 * Pascual guijarro, vera teresa
 * Peral del pino, iker
