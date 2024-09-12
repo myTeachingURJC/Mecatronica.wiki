@@ -13,28 +13,21 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 * Alcocer quesada, guillermo
 * ✅[Ceballos Morales, Daniel](https://github.com/cebaldan5) 🌎  
 * Cruz rodríguez, alba
-* ✅[De la Torre Avalos, Jimena](https://github.com/jimenade)  
-* Delicado diaz, mario
 * Escarcena galán, carlos
 * ✅[Fernández de la Cruz, Eva](https://github.com/evafc003)  
 * Fisher del río, jonathan
-* García benítez, arantxa
 * ✅[García Moncho, Nicolás](https://github.com/nicogmon)  
 * ✅[Izquierdo Hernández, Javier](https://github.com/javizqh)  
 * Jiménez garcía, josé miguel
-* Jiménez trueba, víctor
 * ✅[Lozano Torralbo, Javier](https://github.com/jlozanot2021)  
 * ✅[Marí Marí, Toni](https://github.com/ToniLMM)  
 * Martín mínguez, jorge
 * ✅[Martínez Albendea, Ana](https://github.com/ana-martinezal2021)  
-* Mayorquín posadas, sebastián andrés
 * Moreno garcía, luis
-* Ortega trigueros, maría teresa
 * ✅[Pasca , Ioana Carmen](https://github.com/ioana-pasca) ⭐
 * Pascual guijarro, vera teresa
 * Peral del pino, iker
 * ✅[Roa Fernández, Laura](https://github.com/lroa2019)
-* ✅[Robledo Sarrión, Sergio](https://github.com/srobledo2021)  
 * Roldan sandua, antonio
 * ✅[Saborido Sueiro, Liam](https://github.com/LiamSaboridoSueiro)  
 * Sánchez denegri, rebeca
@@ -48,8 +41,8 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 ### (GT1) Grupo de trabajo 1
 
 * [Bautista Barajas, Rubén](https://github.com/Ruben249)✅ ✅
-* Mario Delicado Díaz✒️
-* Víctor Jiménez Trueba✒️
+* Mario Delicado Díaz ❌ ✒️
+* Víctor Jiménez Trueba ❌ ✒️
 
 ### ✅(GT2) Grupo de trabajo 2 
 
@@ -57,11 +50,23 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 * [Muñoz Suárez, Moisés](https://github.com/mmunozs2020)
 * [Bárcena Mena, Víctor](https://github.com/vbarcena2020)
 
-### (GT3) Grupo de trabajo 3
+### ✅(GT3) Grupo de trabajo 3
 
-* [Perales Díez, Sofía](https://github.com/sperales2020) ✅ ✅
-* [Matos Juárez, Elisa Jazmín](https://github.com/Elisajmj) ✅ ✒️  
-* [Prieto Núñez, Santiago](https://github.com/sprieton)  ✅ ✅ 
+* [Perales Díez, Sofía](https://github.com/sperales2020)
+* [Prieto Núñez, Santiago](https://github.com/sprieton)
+* [Matos Juárez, Elisa Jazmín](https://github.com/Elisajmj)
+
+
+### (GT4) Grupo de trabajo 4
+
+* [De la Torre Avalos, Jimena](https://github.com/jimenade) ✅ ✅
+* María Teresa Ortega Trigueros ❌ ✅
+* García benítez, Arantxa ❌ ✒️
+* Mayorquín Posadas, Sebastián Andrés ❌ ✒️
+
+### (GT5) Grupo de trabajo 5
+
+* [Robledo Sarrión, Sergio](https://github.com/srobledo2021) ✅✅
 
 # Horario de acceso al Laboratorio L3-104
 
