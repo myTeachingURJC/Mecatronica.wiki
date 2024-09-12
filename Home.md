@@ -13,13 +13,11 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 * Alcocer quesada, guillermo
 * ✅[Ceballos Morales, Daniel](https://github.com/cebaldan5) 🌎  
 * Cruz rodríguez, alba
-* Escarcena galán, carlos
 * ✅[Fernández de la Cruz, Eva](https://github.com/evafc003)  
 * Fisher del río, jonathan
 * ✅[García Moncho, Nicolás](https://github.com/nicogmon)  
 * ✅[Izquierdo Hernández, Javier](https://github.com/javizqh)  
 * Jiménez garcía, josé miguel
-* ✅[Lozano Torralbo, Javier](https://github.com/jlozanot2021)  
 * ✅[Marí Marí, Toni](https://github.com/ToniLMM)  
 * Martín mínguez, jorge
 * ✅[Martínez Albendea, Ana](https://github.com/ana-martinezal2021)  
@@ -66,7 +64,9 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 
 ### (GT5) Grupo de trabajo 5
 
-* [Robledo Sarrión, Sergio](https://github.com/srobledo2021) ✅✅
+* [Robledo Sarrión, Sergio](https://github.com/srobledo2021) ✅ ✅
+* [Lozano Torralbo, Javier](https://github.com/jlozanot2021) ✅ ✒️ 
+* Carlos Escarcena ❌ ✒️
 
 # Horario de acceso al Laboratorio L3-104
 
