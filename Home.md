@@ -38,7 +38,7 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 * Pascual guijarro, vera teresa
 * Peral del pino, iker
 * ✅[Perales Díez, Sofía](https://github.com/sperales2020)  
-* Prieto núñez, santiago
+* ✅[Prieto núñez, santiago](https://github.com/sprieton)  
 * ✅[Roa Fernández, Laura](https://github.com/lroa2019)
 * Robledo sarrión, sergio
 * Roldan sandua, antonio
