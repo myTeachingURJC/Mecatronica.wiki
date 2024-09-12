@@ -61,7 +61,7 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 
 * [Perales Díez, Sofía](https://github.com/sperales2020) ✅ ✅
 * [Matos Juárez, Elisa Jazmín](https://github.com/Elisajmj) ✅ ✒️  
-* [Prieto Núñez, Santiago](https://github.com/sprieton)  ✅ ✒️ 
+* [Prieto Núñez, Santiago](https://github.com/sprieton)  ✅ ✅ 
 
 # Horario de acceso al Laboratorio L3-104
 
