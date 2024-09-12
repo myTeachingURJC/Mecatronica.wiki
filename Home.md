@@ -50,7 +50,7 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 
 ### (GT1) Grupo de trabajo 1
 
-* [Bautista Barajas, Rubén](https://github.com/Ruben249)✅✅
+* [Bautista Barajas, Rubén](https://github.com/Ruben249)✅ ✅
 * Mario Delicado Díaz✒️
 * Víctor Jiménez Trueba✒️
 
