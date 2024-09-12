@@ -10,27 +10,26 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 # Estudiantes
 
 * ✅[Acosta Joaquim, Oriana](https://github.com/ori1710)
-* Alcocer quesada, guillermo
 * ✅[Ceballos Morales, Daniel](https://github.com/cebaldan5) 🌎  
-* Cruz rodríguez, alba
 * ✅[Fernández de la Cruz, Eva](https://github.com/evafc003)  
-* Fisher del río, jonathan
 * ✅[García Moncho, Nicolás](https://github.com/nicogmon)  
 * ✅[Izquierdo Hernández, Javier](https://github.com/javizqh)  
-* Jiménez garcía, josé miguel
 * ✅[Marí Marí, Toni](https://github.com/ToniLMM)  
-* Martín mínguez, jorge
 * ✅[Martínez Albendea, Ana](https://github.com/ana-martinezal2021)  
-* Moreno garcía, luis
 * ✅[Pasca , Ioana Carmen](https://github.com/ioana-pasca) ⭐
-* Pascual guijarro, vera teresa
-* Peral del pino, iker
 * ✅[Roa Fernández, Laura](https://github.com/lroa2019)
-* Roldan sandua, antonio
 * ✅[Saborido Sueiro, Liam](https://github.com/LiamSaboridoSueiro)  
-* Sánchez denegri, rebeca
 * ✅[Sánchez Fernández, Pablo](https://github.com/psanchezf2021)
-
+* Alcocer Quesada, Guillermo
+* Cruz Rodríguez, Alba
+* Fisher del Río, Jonathan
+* Jiménez García, José Miguel
+* Martín Mínguez, Jorge
+* Moreno García, Luis
+* Pascual Guijarro, Vera Teresa
+* Peral del Pino, Iker
+* Roldan sandua, antonio
+* Sánchez denegri, rebeca
 
 🔵 **Total**: 37
 
