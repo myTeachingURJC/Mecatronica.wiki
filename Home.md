@@ -54,7 +54,7 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 ### (GT2) Grupo de trabajo 2
 
 * [Pancracio Manso, Marvin](https://github.com/mpancracio2020)✅ ✅
-* [Muñoz Suárez, Moisés](https://github.com/mmunozs2020)✅ ✒️ 
+* [Muñoz Suárez, Moisés](https://github.com/mmunozs2020)✅ ✅
 * [Bárcena Mena, Víctor](https://github.com/vbarcena2020)✅ ✒️ 
 
 ### (GT3) Grupo de trabajo 3
