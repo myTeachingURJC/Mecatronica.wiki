@@ -9,6 +9,10 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 
 # Estudiantes
 
+🔵 **Total**: 37
+
+## Sin grupo asignado todavía
+
 * ✅[Acosta Joaquim, Oriana](https://github.com/ori1710)
 * ✅[Ceballos Morales, Daniel](https://github.com/cebaldan5) 🌎  
 * ✅[Fernández de la Cruz, Eva](https://github.com/evafc003)  
@@ -31,7 +35,6 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 * Roldan sandua, antonio
 * Sánchez denegri, rebeca
 
-🔵 **Total**: 37
 
 ## Grupos de trabajo
 
