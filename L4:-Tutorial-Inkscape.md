@@ -57,7 +57,7 @@ Vamos a practicar con el Inkscape, aprendiendo las **acciones básicas**
 
 ## Comenzamos: Crear un documento nuevo
 
-Partimos del documento actual, en el que hemos cargado el **Tutorial básico**. Vamos a crear un documento nuevo donde empezaremos a crear nuestros propios dibujos. Pinchamos en el icono indicado, o bien en **Archivo/Nuevo**
+Partimos del documento actual, en el que hemos cargado el **Tutorial básico** (en la sesión anterior). Vamos a crear un documento nuevo donde empezaremos a crear nuestros propios dibujos. Pinchamos en el icono indicado, o bien en **Archivo/Nuevo**
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L2-bis/Tut-01-nuevo-doc.png)
 
