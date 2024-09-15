@@ -218,6 +218,18 @@ Ejemplo de polígono: un triángulo
 </svg> 
 ```
 
+## Ejemplo 8: Texto
+
+```svg
+ <svg height="200" width="200" xmlns="http://www.w3.org/2000/svg">
+
+    <!-- * Escritura de texto
+      * x,y: Coordenadas de la parte superior izquierda del texto 
+    -->
+  <text x="50" y="100" fill="green">¡SVG a tope!</text>
+</svg> 
+```
+
 ## Ejemplos del w3school
 
 En esta página se pueden encontrar más ejemplos, y aprender sobre los atributos de cada elemento: [Tutorial básico de SVG, del w3school](https://www.w3schools.com/graphics/svg_intro.asp)
