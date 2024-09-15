@@ -1,4 +1,4 @@
-![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S00/Portada/portada.png)  
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/S00/Portada/portada.svg)  
 
 # Sesión 0: Presentación
 
