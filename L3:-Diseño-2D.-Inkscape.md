@@ -23,6 +23,7 @@
   * [Ejemplo 5: Línea recta](#ejemplo-5-l%C3%ADnea-recta)  
   * [Ejemplo 6: Triángulo](#ejemplo-6-tri%C3%A1ngulo)  
   * [Ejemplo 7: Polilínea](#ejemplo-7-polil%C3%ADnea)  
+  * [Ejemplo 8: Texto](#ejemplo-8-texto)  
   * [Ejemplos del w3school](#ejemplos-del-w3school)  
 * [El programa Inkscape](#el-programa-inkscape)  
   * [Arrancando el Inkscape la primera vez](#arrancando-el-inkscape-la-primera-vez)  
