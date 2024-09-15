@@ -160,6 +160,18 @@ Para tener algo de intuición sobre el SVG, y practicar, vamos a hacer algunos d
 </svg> 
 ```
 
+## Ejemplo 4: Elipse
+
+```svg
+<svg height="100" width="100" xmlns="http://www.w3.org/2000/svg">
+  <!-- Dibujar un círculo amarillo -->
+  <!-- Atributos:                   -->
+  <!-- * cx,cy: Centro del circulo  -->
+  <!-- * r: Radio                   -->
+  <circle r="45" cx="50" cy="50" fill="yellow" />
+</svg> 
+```
+
 ## Ejemplos del w3school
 
 En esta página se pueden encontrar más ejemplos, y aprender sobre los atributos de cada elemento: [Tutorial básico de SVG, del w3school](https://www.w3schools.com/graphics/svg_intro.asp)
