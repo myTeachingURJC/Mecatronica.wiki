@@ -3,7 +3,6 @@
 # Sesión Laboratorio 2-bis
 
 * **Tiempo**: 2h
-* **Fecha**: Martes, 27 de Septiembre de 2022
 * **Objetivos de la sesión**: 
   * Introducción al diseño 2D
   * Formato SVG
