@@ -115,7 +115,7 @@ NO HAY EXAMEN. La nota final de la asignatura será determinada por la **realiza
 
 # Licencia
 
-![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/attribution-share-alike-creative-commons-license.png)
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/Common/Logo-cc-by-sa.svg)  
 
 # Créditos
 
