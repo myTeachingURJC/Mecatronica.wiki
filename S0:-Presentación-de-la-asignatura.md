@@ -64,13 +64,13 @@ Para aprender los principios de diseño utilizaremos **Herramientas Libres**, qu
 
 Nuestro objetivo es **diseñar un robot educativo** para aprender los principios de diseño. Al mismo tiempo que nosotros aprendemos, otras personas, de cualquier parte del mundo también lo podrán hacer. Podrán estudiar nuestro diseño, mejorarlo, modificarlo, adaptarlo y compartirlo. Para lograrlo hay que diseñarlo con **Software Libre**
 
-* **Diseño 2D**: [Inkscape](https://inkscape.org/es/). Última versión: 1.2
-* **Diseño 3D**: [FreeCAD](https://www.freecadweb.org/)
-* **Diseño de PCBs**: [KiCAD](https://www.kicad.org)
-* **Diseño de Circuitos Digitales con FPGA**: [Icestudio](https://icestudio.io/)
+* **Diseño 2D**: [Inkscape](https://inkscape.org/es/). Última versión: 1.4Beta3
+* **Diseño 3D**: [FreeCAD](https://www.freecadweb.org/). Última versión: 1.0-RC1
+* **Diseño de PCBs**: [KiCAD](https://www.kicad.org). Última versión: 8.0.5
+* **Diseño de Circuitos Digitales con FPGA**: [Icestudio](https://icestudio.io/). Última vesión: 0.12
 * **Desarrollo de proyectos**
-  * **Git**
-  * **VSCode**
+  * **Git**: Última versión: 2.43.0
+  * **VSCode**: Última versión: 1.93.0
 
 El objetivo final de la asignatura es que dejeis un **legado**, que les sirve a otros estudiantes/ingenieros/adicionados para aprender
 
