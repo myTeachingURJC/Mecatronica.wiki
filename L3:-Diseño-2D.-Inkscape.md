@@ -111,7 +111,14 @@ También se puede ver **directamente desde el navegador**:
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L2-bis/svg-03.png)
 
-# Practicando con vscode y svg
+# Practicando con VSCODE y SVG
+
+TODO 🚧
+
+* Tutorial basico de SVG, del w3school:
+
+https://www.w3schools.com/graphics/svg_intro.asp
+
 
 # El programa Inkscape
 
@@ -125,11 +132,6 @@ Es un programa **libre y multiplataforma**, por lo que pertenece al **patrimonio
 
 Pasemos unos minutos **cotilleando el código**, y viendo los **últimos commits**. ¿Por qué?. Porque podemos 😎️
 
-TODO 🚧
-
-* Tutorial basico de SVG, del w3school:
-
-https://www.w3schools.com/graphics/svg_intro.asp
 
 ## Arrancando el inkscape la primera vez
 
