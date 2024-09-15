@@ -19,6 +19,7 @@
   * [Ejemplo 1: Rectángulo](#ejemplo-1-rect%C3%A1ngulo)  
   * [Ejemplo 2: Rectángulo con bordes redondeados](#ejemplo-2-rect%C3%A1ngulo-con-bordes-redondeados)  
   * [Ejemplo 3: Círculo](#ejemplo-3-c%C3%ADrculo)  
+  * [Ejemplo 4: Elipse](#ejemplo-4-elipse)  
   * [Ejemplos del w3school](#ejemplos-del-w3school)  
 * [El programa Inkscape](#el-programa-inkscape)  
   * [Arrancando el Inkscape la primera vez](#arrancando-el-inkscape-la-primera-vez)  
