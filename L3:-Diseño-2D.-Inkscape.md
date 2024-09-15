@@ -195,10 +195,9 @@ Al navegar por un dibujo solemos utilizar esos dos movimiento: **Zoom para acerc
 
 ## Resumen de tareas a realizar
 
-- [ ] Instálate Inkscape 1.3
+- [ ] Instálate Inkscape 1.4-Beta3
 - [ ] Haz los ejemplos de la sesión presencial
-- [ ] ¡Haz los retos!
-- [ ] Mete todo tu trabajo en tu repositorio personal y en la bitácora (¡Cuantos más commits, mejor!)  
+- [ ] Mete tu trabajo en tu repositorio personal y en la bitácora (¡Cuantos más commits, mejor!)  
 
 
 ## Conclusiones
