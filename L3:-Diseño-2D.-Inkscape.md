@@ -14,7 +14,7 @@
   * [Gráficos generados por ordenador](#gr%C3%A1ficos-generados-por-ordenador)  
     * [Mapa de bits](#mapa-de-bits)
     * [Gráficos vectoriales](#graficos-vectoriales)  
-  * [El formato SVG](#el-formato-svg-scalable-vector-graphics)  
+* [El formato SVG](#el-formato-svg-scalable-vector-graphics)  
 * [El programa Inkscape](#el-programa-inkscape)  
   * [Arrancando el Inkscape la primera vez](#arrancando-el-inkscape-la-primera-vez)  
   * [Ficheros de configuración](#ficheros-de-configuraci%C3%B3n)  
@@ -79,7 +79,7 @@ Pero en el caso de las **imágenes verctoriales** hay que hacer un **procesado**
 
 En esta figura se muestra un **ejemplo** en el que se dibuja una circunferencia. Vectorialmente está definida mediante **4 parámetros**: La posición del centro *(x,y)*, el radio (*r*), y el grosor del trazo (*th*). La imagen que se muestra en la pantalla del ordenador se **recalcula** según la vista. Así, en la **vista 1**, se muestra la figura completa. Sin embargo, en la **vista 2** se visualiza sólo un segmento de la circunferencia. En ambos casos la imagen correspondiente se **recalcula** a partir de los parámetros 
 
-## El formato SVG: Scalable Vector Graphics
+# El formato SVG: Scalable Vector Graphics
 
 El [formato SVG](https://es.wikipedia.org/wiki/Gr%C3%A1ficos_vectoriales_escalables) es un estándar internacional abierto, creado por el W3C, para la definición de **gráficos 2D vectoriales**
 
@@ -122,6 +122,12 @@ Es un programa **libre y multiplataforma**, por lo que pertenece al **patrimonio
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L2-bis/Inkscape-02.png)
 
 Pasemos unos minutos **cotilleando el código**, y viendo los **últimos commits**. ¿Por qué?. Porque podemos 😎️
+
+TODO 🚧
+
+* Tutorial basico de SVG, del w3school:
+
+https://www.w3schools.com/graphics/svg_intro.asp
 
 ## Arrancando el inkscape la primera vez
 
