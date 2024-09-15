@@ -134,6 +134,20 @@ Para tener algo de intuición sobre el SVG, y practicar, vamos a hacer algunos d
 </svg> 
 ```
 
+## Ejemplo 2: Rectángulo con bordes redondeados
+
+```svg
+<!-- Comienzo del documento  -->
+ <svg width="300" height="130" xmlns="http://www.w3.org/2000/svg">
+
+  <!-- Dibujar un rectángulo verde, con bordes redondeados -->
+  <!-- Atributos:  -->
+  <!-- * rx="20": Radio de redondeo de las esquinas -->
+  <rect width="200" height="100" x="10" y="10" rx="20" fill="green" />
+</svg> 
+```
+
+
 ## Ejemplos del w3school
 
 En esta página se pueden encontrar más ejemplos, y aprender sobre los atributos de cada elemento: [Tutorial básico de SVG, del w3school](https://www.w3schools.com/graphics/svg_intro.asp)
