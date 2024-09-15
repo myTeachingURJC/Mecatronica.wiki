@@ -281,7 +281,7 @@ Ejemplo de polígono: un triángulo
 
 ## Ejemplos del w3school
 
-En esta página se pueden encontrar más ejemplos, y aprender sobre los atributos de cada elemento: [Tutorial básico de SVG, del w3school](https://www.w3schools.com/graphics/svg_intro.asp)
+En esta página se pueden encontrar **más ejemplos**, y aprender sobre los atributos de cada elemento: [Tutorial básico de SVG, del w3school](https://www.w3schools.com/graphics/svg_intro.asp)
 
 
 
