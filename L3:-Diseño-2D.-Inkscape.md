@@ -147,7 +147,17 @@ Para tener algo de intuición sobre el SVG, y practicar, vamos a hacer algunos d
   <rect width="200" height="100" x="10" y="10" rx="20" fill="green" />
 </svg> 
 ```
+## Ejemplo 3: Círculo
 
+```svg
+<svg height="100" width="100" xmlns="http://www.w3.org/2000/svg">
+  <!-- Dibujar un círculo amarillo -->
+  <!-- Atributos:                   -->
+  <!-- * cx,cy: Centro del circulo  -->
+  <!-- * r: Radio                   -->
+  <circle r="45" cx="50" cy="50" fill="yellow" />
+</svg> 
+```
 
 ## Ejemplos del w3school
 
