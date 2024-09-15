@@ -16,6 +16,7 @@
     * [Gráficos vectoriales](#graficos-vectoriales)  
   * [El formato SVG](#el-formato-svg-scalable-vector-graphics)  
 * [Practicando con VSCODE y SVG](#practicando-con-vscode-y-svg)  
+  * [Ejemplo 1: Rectángulo](#ejemplo-1-rect%C3%A1ngulo)  
 * [El programa Inkscape](#el-programa-inkscape)  
   * [Arrancando el Inkscape la primera vez](#arrancando-el-inkscape-la-primera-vez)  
   * [Ficheros de configuración](#ficheros-de-configuraci%C3%B3n)  
