@@ -114,12 +114,9 @@ También se puede ver **directamente desde el navegador**:
 
 # Practicando con VSCODE y SVG
 
-TODO 🚧
+Para tener algo de intuición sobre el SVG, y practicar, vamos a hacer algunos de los **ejemplos** del [Tutorial básico de SVG, del w3school](https://www.w3schools.com/graphics/svg_intro.asp)
 
-* Tutorial basico de SVG, del w3school:
-
-https://www.w3schools.com/graphics/svg_intro.asp
-
+Utilizamos el **VSCode** para editar los **ficheros SVG**, y los visualizamos en el navegador
 
 # El programa Inkscape
 
@@ -207,9 +204,9 @@ Al navegar por un dibujo solemos utilizar esos dos movimiento: **Zoom para acerc
 ## Resumen de tareas a realizar
 
 - [ ] Instálate Inkscape 1.4-Beta3
-- [ ] Haz los ejemplos de la sesión presencial
-- [ ] Mete tu trabajo en tu repositorio personal y en la bitácora (¡Cuantos más commits, mejor!)  
-
+- [ ] Experimenta con el [Tutorial básico de SVG, del w3school](https://www.w3schools.com/graphics/svg_intro.asp)  
+- [ ] Experimenta con el Inkscape
+- [ ] Guarda los ejemplos y ejercicios que hagas en tu repositorio personal. Descríbelos en la bitácora (¡Cuantos más commits, mejor!)  
 
 ## Conclusiones
 
