@@ -190,6 +190,20 @@ Para tener algo de intuición sobre el SVG, y practicar, vamos a hacer algunos d
 </svg> 
 ```
 
+## Ejemplo 6: Triángulo
+
+Ejemplo de polígono: un triángulo
+
+```svg
+<svg height="220" width="500" xmlns="http://www.w3.org/2000/svg">
+
+  <!-- * Dibujo de un triángulo azul, con trazo negro
+    * points: Secuencia de puntos x,y del poligono 
+  -->
+  <polygon points="10,10 100,10 50,150" fill="blue" stroke="black" />
+</svg> 
+```
+
 ## Ejemplos del w3school
 
 En esta página se pueden encontrar más ejemplos, y aprender sobre los atributos de cada elemento: [Tutorial básico de SVG, del w3school](https://www.w3schools.com/graphics/svg_intro.asp)
