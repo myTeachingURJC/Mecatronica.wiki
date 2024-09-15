@@ -19,6 +19,7 @@
 * [Actividades a Realizar](#actividades-a-realizar)  
 * [Autor](#autor)  
 * [Licencia](#licencia)  
+* [Créditos](#cr%C3%A9ditos)  
 
 
 ## Introducción
