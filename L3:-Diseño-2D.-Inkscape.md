@@ -114,9 +114,29 @@ También se puede ver **directamente desde el navegador**:
 
 # Practicando con VSCODE y SVG
 
-Para tener algo de intuición sobre el SVG, y practicar, vamos a hacer algunos de los **ejemplos** del [Tutorial básico de SVG, del w3school](https://www.w3schools.com/graphics/svg_intro.asp)
+Para tener algo de intuición sobre el SVG, y practicar, vamos a hacer algunos de los **ejemplos**. Utilizamos el **VSCode** para editar los **ficheros SVG**, y los visualizamos en el navegador
 
-Utilizamos el **VSCode** para editar los **ficheros SVG**, y los visualizamos en el navegador
+## Ejemplo 2: Rectángulo
+
+```svg
+<!-- Comienzo del documento  -->
+<!-- Con los atributos `width` y `height` se define el tamaño -->  
+ <svg width="300" height="130" xmlns="http://www.w3.org/2000/svg">
+
+  <!-- Dibujar un rectángulo azul -->
+  <!-- Atributos:  -->
+  <!-- * x,y: Coordenadas del punto superior izquierdo del rectangulo -->
+  <!-- * width, height: Anchura y altura del rectángulo -->
+  <!-- * fill: Color del relleno del rectángulo -->
+  <rect width="200" height="100" x="10" y="10" fill="blue" />
+</svg> 
+```
+
+
+
+En esta página se pueden encontrar más ejemplos, y aprender sobre los atributos de cada elemento: [Tutorial básico de SVG, del w3school](https://www.w3schools.com/graphics/svg_intro.asp)
+
+
 
 # El programa Inkscape
 
