@@ -123,8 +123,6 @@ Es un programa **libre y multiplataforma**, por lo que pertenece al **patrimonio
 
 Pasemos unos minutos **cotilleando el código**, y viendo los **últimos commits**. ¿Por qué?. Porque podemos 😎️
 
-La **versión** que vamos a utilizar en el curso 2022-2023 es **Inkscape 1.2.1**
-
 ## Arrancando el inkscape la primera vez
 
 La **primera vez** que arrancas Inkscape te aparecerá una **ventana** como la siguiente
