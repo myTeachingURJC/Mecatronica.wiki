@@ -27,7 +27,8 @@
 
 La [mecatrónica](https://es.wikipedia.org/wiki/Ingenier%C3%ADa_mecatr%C3%B3nica) es una rama **multidisciplinar** de la ingeniería en la que se combinan la **mecánica**, **electrónica**, **control** e **informática**. En esta asignatura nos centraremos en el **diseño de pequeños robots educativos** para comprender de manera práctica la relación entre todas estas partes, y tener intuición sobre ellas. 
 
-[![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S00/Intro-01.svg)](https://commons.wikimedia.org/w/index.php?curid=7999623)
+[![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S00/Intro-01.svg)](https://commons.wikimedia.org/w/index.php?curid=7999623)  
+(Imagen tomada de [wikipedia](https://commons.wikimedia.org/w/index.php?curid=7999623))
 
 En todo **proceso de diseño** hay dos partes: una determinada por las **especificaciones del proyecto**, que se deben cumplir a rajatabla, y la otra es la **creatividad del ingeniero**: qué soluciones se han empleado para la realización del proyecto
 
