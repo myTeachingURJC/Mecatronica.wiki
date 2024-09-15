@@ -18,6 +18,7 @@
 * [Evaluación](#evaluaci%C3%B3n)  
 * [Actividades a Realizar](#actividades-a-realizar)  
 * [Autor](#autor)  
+* [Licencia](#licencia)  
 
 
 ## Introducción
