@@ -2,9 +2,9 @@
 
 # Sesión Laboratorio 3
 
-* **Tiempo**: 1h
+* **Tiempo**: 40 minutos
 * **Objetivos de la sesión**: 
-  * Introducción al diseño 2D
+  * Introducción a los gráficos por ordenador
   * Formato SVG
   * Puesta en marcha de Inkscape
 
@@ -210,7 +210,7 @@ Al navegar por un dibujo solemos utilizar esos dos movimiento: **Zoom para acerc
 
 ## Conclusiones
 
-TODO
+Para los **dibujos en 2D** utilizaremos el **formato verctorial SVG**. Es un **formato abierto**, y de texto, que podemos editar con cualquier editor, como si se tratase de **código fuente**. Además, este formalo lo podemos utilizar también para **crear programas** que generen como salida SVG, lo que nos permite crear dibujos paramétricos, gráficas, etc.  Para el Diseño 2D vamos a aprender a utilizar el programa **Inkscape**. Tiene la peculiaridad de que utiliza el formato SVG como **formato nativo** para almacenar los dibujos
 
 # Autores
 
