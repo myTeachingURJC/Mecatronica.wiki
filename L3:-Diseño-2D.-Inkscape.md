@@ -173,6 +173,22 @@ Para tener algo de intuición sobre el SVG, y practicar, vamos a hacer algunos d
 </svg> 
 ```
 
+## Ejemplo 5: Línea recta
+
+```svg
+<svg height="200" width="300" xmlns="http://www.w3.org/2000/svg">
+
+   <!--  
+     Dibujar una línea recta:
+     * x1,y1: Punto inicial
+     * x2,y2: Punto final 
+     * Atributos de estilo:
+     * stroke : Color del trazo 
+    -->
+  <line x1="0" y1="0" x2="300" y2="200" stroke="red" />
+</svg> 
+```
+
 ## Ejemplos del w3school
 
 En esta página se pueden encontrar más ejemplos, y aprender sobre los atributos de cada elemento: [Tutorial básico de SVG, del w3school](https://www.w3schools.com/graphics/svg_intro.asp)
