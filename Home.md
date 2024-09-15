@@ -33,7 +33,7 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 * Pascual Guijarro, Vera Teresa
 * Peral del Pino, Iker
 * Roldan sandua, antonio
-* Sánchez denegri, rebeca
+* Sánchez Denegri, Rebeca ⭐
 
 
 ## Grupos de trabajo
