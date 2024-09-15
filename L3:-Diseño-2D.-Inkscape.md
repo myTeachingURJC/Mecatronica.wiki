@@ -21,6 +21,7 @@
   * [Ejemplo 3: Círculo](#ejemplo-3-c%C3%ADrculo)  
   * [Ejemplo 4: Elipse](#ejemplo-4-elipse)  
   * [Ejemplo 5: Línea recta](#ejemplo-5-l%C3%ADnea-recta)  
+  * [Ejemplo 6: Triángulo](#ejemplo-6-tri%C3%A1ngulo)  
   * [Ejemplos del w3school](#ejemplos-del-w3school)  
 * [El programa Inkscape](#el-programa-inkscape)  
   * [Arrancando el Inkscape la primera vez](#arrancando-el-inkscape-la-primera-vez)  
