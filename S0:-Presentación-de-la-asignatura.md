@@ -111,7 +111,7 @@ NO HAY EXAMEN. La nota final de la asignatura será determinada por la **realiza
 
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
 
-![](https://raw.githubusercontent.com/myTeachingURJC/2019-20-LAB-AO/master/wiki/Portada/logos-urjc-gsyc-peloto.png)
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/Common/Logo-urjc-gsyc.svg)
 
 # Licencia
 
