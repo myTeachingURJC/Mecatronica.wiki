@@ -264,8 +264,9 @@ Al navegar por un dibujo solemos utilizar esos dos movimiento: **Zoom para acerc
 
 ## Resumen de tareas a realizar
 
-- [ ] Instálate Inkscape 1.4-Beta3
+- [ ] Prueba los ejemplos de SVG, con vscode y el navegador
 - [ ] Experimenta con el [Tutorial básico de SVG, del w3school](https://www.w3schools.com/graphics/svg_intro.asp)  
+- [ ] Instálate Inkscape 1.4-Beta3
 - [ ] Experimenta con el Inkscape
 - [ ] Guarda los ejemplos y ejercicios que hagas en tu repositorio personal. Descríbelos en la bitácora (¡Cuantos más commits, mejor!)  
 
