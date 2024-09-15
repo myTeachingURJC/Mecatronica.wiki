@@ -4,24 +4,12 @@
 
 * **Tiempo**: 2h
 * **Objetivos de la sesión**: 
-  * Introducción al diseño 2D
-  * Formato SVG
   * Tutorial de Inkscape
   * Primeros diseños con Inkscape
   * ¡Practicar!
 
 ## Contenido 
 
-* [Introducción](#introducci%C3%B3n)  
-  * [Gráficos generados por ordenador](#gr%C3%A1ficos-generados-por-ordenador)  
-    * [Mapa de bits](#mapa-de-bits)
-    * [Gráficos vectoriales](#graficos-vectoriales)  
-  * [El formato SVG](#el-formato-svg-scalable-vector-graphics)  
-* [El programa Inkscape](#el-programa-inkscape)  
-  * [Arrancando el Inkscape la primera vez](#arrancando-el-inkscape-la-primera-vez)  
-  * [Ficheros de configuración](#ficheros-de-configuraci%C3%B3n)  
-  * [Menú de ayuda y tutoriales](#men%C3%BA-de-ayuda-y-tutoriales)  
-  * [Movimientos básicos](#movimientos-b%C3%A1sicos)  
 * [Tutorial de Inkscape](#tutorial-de-inkscape)  
   * [Comenzamos: Crear un documento nuevo](#comenzamos-crear-un-documento-nuevo)  
   * [Configurando la página](#configurando-la-p%C3%A1gina)  
@@ -805,10 +793,9 @@ Esta es la imagen original para utilizar en el calcado:
 
 ## Resumen de tareas a realizar
 
-- [ ] Instálate Inkscape 1.3
 - [ ] Haz los ejemplos de la sesión presencial
 - [ ] ¡Haz los retos!
-- [ ] Mete todo tu trabajo en el repositorio Mecatronica-2023-2024 y en tu bitácora persona (¡Cuantos más commits, mejor!)  
+- [ ] Guarda los ejemplos y ejercicios que hagas en tu repositorio personal. Descríbelos en la bitácora (¡Cuantos más commits, mejor!)  
 
 
 ## Conclusiones
