@@ -1,4 +1,4 @@
-![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L2-bis/Portada/Portada.png)  
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Portada/Portada2.png)  
 
 # Sesión Laboratorio 4
 
