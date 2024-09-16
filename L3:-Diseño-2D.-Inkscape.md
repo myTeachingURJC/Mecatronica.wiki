@@ -219,15 +219,19 @@ Este es el resultado del renderizado:
 
 ## Ejemplo 4: Elipse
 
-```svg
-<svg height="100" width="100" xmlns="http://www.w3.org/2000/svg">
-  <!-- Dibujar un círculo amarillo -->
-  <!-- Atributos:                   -->
-  <!-- * cx,cy: Centro del circulo  -->
-  <!-- * r: Radio                   -->
-  <circle r="45" cx="50" cy="50" fill="yellow" />
+Las **elipses** se dibujan como **círculos**, pero especificando el **radio horizontal** con `rx`  y el **radio vertical** con `ry`
+
+<svg height="140" width="500" xmlns="http://www.w3.org/2000/svg">
+
+  <!-- * Dibujar una elipse
+       * cx,cy: Centro de la elipse
+       * rx: Radio horizontal
+       * ry: Radio vertical 
+  -->
+  <ellipse rx="100" ry="50" cx="120" cy="80" fill="orange"/>
 </svg> 
-```
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/L3-ejemplos/Ex-04-Elipse.svg)  
 
 ## Ejemplo 5: Línea recta
 
