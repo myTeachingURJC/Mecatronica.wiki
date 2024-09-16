@@ -252,8 +252,8 @@ Ejemplo de **línea** que parte del **origen** (0,0) y tiene su extremo en (300,
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/L3-ejemplos/Ex-05-linea.svg)  
 
-<details> 
-<summary>Código SVG (Despliega para verlo) </summary>
+<details open> 
+<summary>Código SVG</summary>
 
 ```svg
  <svg height="200" width="300" xmlns="http://www.w3.org/2000/svg">
