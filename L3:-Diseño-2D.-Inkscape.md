@@ -132,25 +132,31 @@ Para tener algo de intuición sobre el SVG, y practicar, vamos a hacer algunos d
 ## Ejemplo 1: Rectángulo
 
 Para definir un dibujo en SVG utilizamos **etiquetas en XML**. El nombre de estas etiquetas lo define el **estándard SVG**  
-Todo documento SVG está delimitado por las etiquetas `<svg>` y `</svg>`
+Todo documento SVG está delimitado por las etiquetas `<svg>` y `</svg>`. También se pueden incluir **comentario** utilizando las etiquetas especiales `<!--` (Abrir comentario) y `-->` (Cerrar comentario)  
 
 Para que este documento XML se pueda integrar dentro de otros ficheros XML, y **NO haya colisiones** con los nombres de las etiquetas, se define el **espacio de nombres** con el parámetro: `xmlns="http://www.w3.org/2000/svg"`
 
-Se usa un nombre para este espacio que tiene **forma de URL**, pero NO es una URL necesaria para hacer ningún procesamiento del SVG. Ni los programas que gestionan SVGs acceden a esa URL. Es simplemente un **nombre único**, escrito con sintáxis de URL
+Se usa un nombre para este espacio que tiene **forma de URL**, pero NO es una URL necesaria para hacer ningún procesamiento del SVG. Ni los programas que gestionan SVGs acceden a esa URL. Es simplemente un **nombre único**, escrito con sintáxis de URL. Se aprovecha para escribir documentación en esa URL: https://www.w3.org/2000/svg
 
 ```svg
 <!-- Comienzo del documento  -->
-<!-- Con los atributos `width` y `height` se define el tamaño -->  
+<!-- Con los atributos `width` y `height` se define el tamaño de la página 
+     que contiene el dibujo
+-->  
  <svg width="300" height="130" xmlns="http://www.w3.org/2000/svg">
 
-  <!-- Dibujar un rectángulo azul -->
-  <!-- Atributos:  -->
-  <!-- * x,y: Coordenadas del punto superior izquierdo del rectangulo -->
-  <!-- * width, height: Anchura y altura del rectángulo -->
-  <!-- * fill: Color del relleno del rectángulo -->
+  <!-- Dibujar un rectángulo azul 
+   Atributos:  
+     * x,y: Coordenadas del punto superior izquierdo del rectangulo 
+     * width, height: Anchura y altura del rectángulo 
+     * fill: Color del relleno del rectángulo 
+  -->
   <rect width="200" height="100" x="10" y="10" fill="blue" />
 </svg> 
 ```
+
+Como atributos de la etiqueta `<svg>` se puede definir el tamaño de la página que contiene el dibujo
+
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/svg-ej-01-rect.png)  
 
