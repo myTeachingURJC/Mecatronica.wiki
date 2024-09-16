@@ -132,7 +132,7 @@ Para tener algo de intuición sobre el SVG, y practicar, vamos a hacer algunos d
 ## Ejemplo 1: Rectángulo
 
 Para definir un dibujo en SVG utilizamos **etiquetas en XML**. El nombre de estas etiquetas lo define el **estándard SVG**  
-Todo documento SVG está delimitado por las etiquetas `<svg> y </svg`>
+Todo documento SVG está delimitado por las etiquetas `<svg>` y `</svg>`
 
 ```svg
 <!-- Comienzo del documento  -->
