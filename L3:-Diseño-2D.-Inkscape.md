@@ -22,7 +22,7 @@
   * [Ejemplo 4: Elipse](#ejemplo-4-elipse)  
   * [Ejemplo 5: Línea recta](#ejemplo-5-l%C3%ADnea-recta)  
   * [Ejemplo 6: Triángulo](#ejemplo-6-tri%C3%A1ngulo)  
-  * [Ejemplo 7: Polilínea](#ejemplo-7-polil%C3%ADnea)  
+  * [Ejemplo 7: Multilínea](#ejemplo-7-multil%C3%ADnea)  
   * [Ejemplo 8: Texto](#ejemplo-8-texto)  
   * [Ejemplo 9: Varios objetos](#ejemplo-9-varios-objetos)  
   * [Ejemplo 10: Movimiento de una partícula](#ejemplo-10-movimiento-de-una-part%C3%ADcula)  
