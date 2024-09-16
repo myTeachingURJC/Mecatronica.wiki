@@ -366,7 +366,17 @@ En todos los ejemplos anteriores sólo hemos mostrado un único objeto, pero se 
 
 ## Ejemplo 10: Movimiento de una partícula
 
+Con SVG también se pueden crear **animaciones**
+
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/L3-ejemplos/Ex-10-animacion.svg)  
+
+Utilizamos la etiqueta `<animate>` para indicar cómo queremos que varía un parámetro del objeto (posición, radio...)
+* **attributeName**: Nombre del parámetro del objeto a variar en el tiempo
+* **begin**: Tiempo en el que se quiere que comience la animación, tras la carga del SVG
+* **dur**: Duración de la animación
+* **from**: Valor de inicio del parámetro
+* **to**: Valor final del parámetro
+* **repeatCount**: Numero de veces a repetir la animación
 
 <details open>
 <summary>Código SVG</summary>
