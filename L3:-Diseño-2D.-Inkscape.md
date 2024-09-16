@@ -266,8 +266,8 @@ Ejemplo de **línea** que parte del **origen** (0,0) y tiene su extremo en (300,
      * stroke : Color del trazo 
     -->
   <line x1="0" y1="0" x2="300" y2="200" stroke="red" />
-</svg> ```
-
+</svg> 
+```
 </details>
 
 
