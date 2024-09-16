@@ -153,7 +153,6 @@ Se usa un nombre para este espacio que tiene **forma de URL**, pero NO es una UR
   <rect width="200" height="100" x="10" y="10" fill="blue" />
 </svg> 
 ```
-(DEBUG)  
 
 Como atributos de la etiqueta `<svg>` se puede definir el tamaño de la página que contiene el dibujo: `width` y `height`
 
@@ -169,6 +168,8 @@ En el rectángulo se definen los parámetros:
 Esto es lo que aparece si lo abrimos con el navegador:
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/svg-ej-01-rect.png)  
+
+(DEBUG)  
 
 ## Ejemplo 2: Rectángulo con bordes redondeados
 
