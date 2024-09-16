@@ -273,7 +273,15 @@ Ejemplo de **línea** que parte del **origen** (0,0) y tiene su extremo en (300,
 
 ## Ejemplo 6: Triángulo
 
-Ejemplo de polígono: un triángulo
+Con SVG se crean **Polígonos** usando la etiqueta `<polygon>`. Tienen un **parámetro** llamado `points` donde se indican todos los vértices del polígono. Los vértices se especifican como **pares de números** (x,y) separados por un espacio: `x1,y1 x2,y2 x3,y3...`
+
+Los polígonos más sencillos son los **triángulos**. En este ejemplo se muestra un **triángulo azul** con **trazo negro**. El parámetro `stroke` nos permite especificar el **color del trazo** 
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/L3-ejemplos/Ex-06-poligono.svg)  
+
+<details open>
+
+<summary>Código SVG</summary>
 
 ```svg
 <svg height="220" width="500" xmlns="http://www.w3.org/2000/svg">
@@ -284,6 +292,8 @@ Ejemplo de polígono: un triángulo
   <polygon points="10,10 100,10 50,150" fill="blue" stroke="black" />
 </svg> 
 ```
+
+</details>
 
 ## Ejemplo 7: Polilínea
 
