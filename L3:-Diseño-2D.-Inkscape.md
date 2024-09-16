@@ -237,8 +237,6 @@ El renderizado lo vemos en el navegador, PERO ahora en vez de poner una captura,
 
 También puedes incluir el fichero SVG desde tu fichero `.md`, y previsualizarlo desde el VSCODE
 
-(DEBUG)  
-
 ## Ejemplo 5: Línea recta
 
 Para dibujar líneas usamos la etiqueta `<line>`, con los siguientes **parámetros**:
@@ -271,7 +269,7 @@ Ejemplo de **línea** que parte del **origen** (0,0) y tiene su extremo en (300,
 </details>
 
 
-
+(DEBUG)  
 
 ## Ejemplo 6: Triángulo
 
