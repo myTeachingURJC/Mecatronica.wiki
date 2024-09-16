@@ -241,8 +241,18 @@ También puedes incluir el fichero SVG desde tu fichero `.md`, y previsualizarlo
 
 ## Ejemplo 5: Línea recta
 
+Para dibujar líneas usamos la etiqueta `<line>`, con los siguientes **parámetros**:
+* `x1`,`y1`: Punto inicial
+* `x2`, `y2`: Punto final
+* Atributos de estilo:
+  * `stroke`: Color del trazo
+
+* Ejemplo de línea que parte del origen (0,0) y tiene su extremo en (300,200)
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/L3-ejemplos/Ex-05-linea.svg)  
+
 ```svg
-<svg height="200" width="300" xmlns="http://www.w3.org/2000/svg">
+ <svg height="200" width="300" xmlns="http://www.w3.org/2000/svg">
 
    <!--  
      Dibujar una línea recta:
@@ -252,8 +262,7 @@ También puedes incluir el fichero SVG desde tu fichero `.md`, y previsualizarlo
      * stroke : Color del trazo 
     -->
   <line x1="0" y1="0" x2="300" y2="200" stroke="red" />
-</svg> 
-```
+</svg> ```
 
 ## Ejemplo 6: Triángulo
 
