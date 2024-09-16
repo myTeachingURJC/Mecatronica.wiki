@@ -335,8 +335,6 @@ En **SVG** se puede renderizar **texto**, utilizando la etiqueta `<text>`. **Par
 
 </details>
 
-(DEBUG)  
-
 ## Ejemplo 9: Varios objetos
 
 En todos los ejemplos anteriores sólo hemos mostrado un único objeto, pero se pueden añadir a la imagen todos los que quieras. En este ejemplo se muestra texto, un rectángulo y un círculo, en diferentes partes de la pantalla
