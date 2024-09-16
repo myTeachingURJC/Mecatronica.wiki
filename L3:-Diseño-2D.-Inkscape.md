@@ -192,8 +192,6 @@ Este es el renderizado en el navegador:
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/svg-ej-02-rect-redondeo.png)  
 
-(DEBUG)  
-
 ## Ejemplo 3: Círculo
 
 Los círculos se dibujan utilizando la etiquetas `<circle>` y `</circle>`. Como **parámetros** se pasan:
@@ -216,6 +214,8 @@ Los círculos se dibujan utilizando la etiquetas `<circle>` y `</circle>`. Como 
 Este es el resultado del renderizado:
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/svg-ej-03-circulo.png)
+
+(DEBUG)  
 
 ## Ejemplo 4: Elipse
 
