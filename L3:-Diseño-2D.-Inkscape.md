@@ -221,6 +221,7 @@ Este es el resultado del renderizado:
 
 Las **elipses** se dibujan como **círculos**, pero especificando el **radio horizontal** con `rx`  y el **radio vertical** con `ry`
 
+```svg
 <svg height="140" width="500" xmlns="http://www.w3.org/2000/svg">
 
   <!-- * Dibujar una elipse
@@ -230,6 +231,7 @@ Las **elipses** se dibujan como **círculos**, pero especificando el **radio hor
   -->
   <ellipse rx="100" ry="50" cx="120" cy="80" fill="orange"/>
 </svg> 
+```
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/L3-ejemplos/Ex-04-Elipse.svg)  
 
