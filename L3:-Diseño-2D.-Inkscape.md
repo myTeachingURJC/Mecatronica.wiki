@@ -127,7 +127,6 @@ También se puede ver **directamente desde el navegador**:
 
 Para tener algo de intuición sobre el SVG, y practicar, vamos a hacer algunos de los **ejemplos**. Utilizamos el **VSCode** para editar los **ficheros SVG**, y los visualizamos en el navegador
 
-(DEBUG)  
 
 ## Ejemplo 1: Rectángulo
 
@@ -154,8 +153,14 @@ Se usa un nombre para este espacio que tiene **forma de URL**, pero NO es una UR
   <rect width="200" height="100" x="10" y="10" fill="blue" />
 </svg> 
 ```
+(DEBUG)  
 
-Como atributos de la etiqueta `<svg>` se puede definir el tamaño de la página que contiene el dibujo
+Como atributos de la etiqueta `<svg>` se puede definir el tamaño de la página que contiene el dibujo: `width` y `height`
+
+Para dibujar un rectángulo se usan las etiquetas `<rect>` y `</rect>
+
+> [!NOTE]  
+> Si no hay contenido entre las etiquetas de apertura y cierre en XML, se puede utilizar sólo una única etiqueta con la sintaxis <etiqueta />
 
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/svg-ej-01-rect.png)  
