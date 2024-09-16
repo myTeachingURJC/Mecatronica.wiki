@@ -162,6 +162,11 @@ Para dibujar un rectángulo se usan las etiquetas `<rect>` y `</rect>`
 > [!NOTE]  
 > Si no hay contenido entre las etiquetas de apertura y cierre en XML, se puede utilizar sólo una única etiqueta con la sintaxis `<etiqueta />`
 
+En el rectángulo se definen los parámetros:
+* **x**,**y**: Coordenadas de la esquina superior izquierda del rectángulo (en píxeles)
+* **height** y **width**: Altura y anchura del rectángulo (en píxeles)
+
+Esto es lo que aparece si lo abrimos con el navegador:
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/svg-ej-01-rect.png)  
 
