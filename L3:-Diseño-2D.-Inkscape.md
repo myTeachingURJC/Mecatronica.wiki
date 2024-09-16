@@ -244,7 +244,8 @@ También puedes incluir el fichero SVG desde tu fichero `.md`, y previsualizarlo
 Para dibujar líneas usamos la etiqueta `<line>`, con los siguientes **parámetros**:
 * `x1`,`y1`: Punto inicial
 * `x2`, `y2`: Punto final
-* Atributos de estilo:
+
+**Atributos de estilo**:
   * `stroke`: Color del trazo
 
 Ejemplo de **línea** que parte del **origen** (0,0) y tiene su extremo en (300,200)
