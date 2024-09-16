@@ -157,7 +157,7 @@ Se usa un nombre para este espacio que tiene **forma de URL**, pero NO es una UR
 
 Como atributos de la etiqueta `<svg>` se puede definir el tamaño de la página que contiene el dibujo: `width` y `height`
 
-Para dibujar un rectángulo se usan las etiquetas `<rect>` y `</rect>
+Para dibujar un rectángulo se usan las etiquetas `<rect>` y `</rect>`
 
 > [!NOTE]  
 > Si no hay contenido entre las etiquetas de apertura y cierre en XML, se puede utilizar sólo una única etiqueta con la sintaxis `<etiqueta />`
