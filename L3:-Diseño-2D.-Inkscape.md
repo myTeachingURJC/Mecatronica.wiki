@@ -251,6 +251,9 @@ Para dibujar líneas usamos la etiqueta `<line>`, con los siguientes **parámetr
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/L3-ejemplos/Ex-05-linea.svg)  
 
+<details> 
+<summary>Código SVG</summary>
+
 ```svg
  <svg height="200" width="300" xmlns="http://www.w3.org/2000/svg">
 
@@ -263,6 +266,11 @@ Para dibujar líneas usamos la etiqueta `<line>`, con los siguientes **parámetr
     -->
   <line x1="0" y1="0" x2="300" y2="200" stroke="red" />
 </svg> ```
+
+</details>
+
+
+
 
 ## Ejemplo 6: Triángulo
 
