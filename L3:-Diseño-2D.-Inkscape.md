@@ -233,7 +233,7 @@ Las **elipses** se dibujan como **círculos**, pero especificando el **radio hor
 </svg> 
 ```
 
-El renderizado lo vemos en el navegador, PERO ahora en vez de poner una captura, incluyo en esta wiki el fichero SVG directamente. En el formato Markdown se puede incluir imágenes SVG:
+El renderizado lo vemos en el navegador, PERO ahora en vez de poner una captura, incluyo en esta wiki **el fichero SVG directamente**. En el formato Markdown se puede incluir **imágenes SVG**:
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/L3-ejemplos/Ex-04-Elipse.svg)  
 
