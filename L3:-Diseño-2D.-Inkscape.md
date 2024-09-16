@@ -294,7 +294,14 @@ Los polígonos más sencillos son los **triángulos**. En este ejemplo se muestr
 
 (DEBUG)  
 
-## Ejemplo 7: Polilínea
+## Ejemplo 7: Multilínea
+
+El caso más general es utilizar una serie de **puntos unidos mediante rectas**. Si el punto inicial es igual al final, tenemos un polígono. Estos objetos los llamamos **Multilíneas**. Se utiliza la etiqueta `<polyline>`, con el mismo parámetro `points` de los **polígonos**
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/L3-ejemplos/Ex-07-Poli-linea.svg)   
+
+<details open>
+<summary>Código SVG</summary>
 
 ```svg
 <svg height="210" width="500" xmlns="http://www.w3.org/2000/svg">
@@ -305,6 +312,8 @@ Los polígonos más sencillos son los **triángulos**. En este ejemplo se muestr
      fill="none" stroke="green"/>
 </svg> 
 ```
+
+</details>
 
 ## Ejemplo 8: Texto
 
