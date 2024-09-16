@@ -134,6 +134,10 @@ Para tener algo de intuición sobre el SVG, y practicar, vamos a hacer algunos d
 Para definir un dibujo en SVG utilizamos **etiquetas en XML**. El nombre de estas etiquetas lo define el **estándard SVG**  
 Todo documento SVG está delimitado por las etiquetas `<svg>` y `</svg>`
 
+Para que este documento XML se pueda integrar dentro de otros ficheros XML, y **NO haya colisiones** con los nombres de las etiquetas, se define el **espacio de nombres** con el parámetro: `xmlns="http://www.w3.org/2000/svg"`
+
+Se usa un nombre para este espacio que tiene **forma de URL**, pero NO es una URL necesaria para hacer ningún procesamiento del SVG. Ni los programas que gestionan SVGs acceden a esa URL. Es simplemente un **nombre único**, escrito con sintáxis de URL
+
 ```svg
 <!-- Comienzo del documento  -->
 <!-- Con los atributos `width` y `height` se define el tamaño -->  
