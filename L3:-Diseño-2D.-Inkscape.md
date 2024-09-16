@@ -169,9 +169,15 @@ Esto es lo que aparece si lo abrimos con el navegador:
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/svg-ej-01-rect.png)  
 
+Observa que si haces **zoom** en el navegador, la imagen **NO se pixela**, ¡¡Por que es VECTORIAL!! 😃
+
 (DEBUG)  
 
-## Ejemplo 2: Rectángulo con bordes redondeados
+## Ejemplo 2: Rectángulo con esquinas redondeados
+
+Los rectángulos pueden tener las **esquinas redondeadas**. Para definirlo se usa el parámetro `rx`, que especifica **el radio** (en píxeles) del arco del redondeo. Si `rx=0` las esquinas **no tienen redondeo**
+
+En este ejemplo se dibuja un **rectángulo verde** con las esquinas redondeadas, con **radio de 20 píxeles**
 
 ```svg
 <!-- Comienzo del documento  -->
@@ -180,9 +186,14 @@ Esto es lo que aparece si lo abrimos con el navegador:
   <!-- Dibujar un rectángulo verde, con bordes redondeados -->
   <!-- Atributos:  -->
   <!-- * rx="20": Radio de redondeo de las esquinas -->
-  <rect width="200" height="100" x="10" y="10" rx="20" fill="green" />
+  <rect x="10" y="10" width="200" height="100"  rx="20" fill="green" />
 </svg> 
 ```
+
+Este es el renderizado en el navegador:
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/svg-ej-02-rect-redondeo.png)  
+
 ## Ejemplo 3: Círculo
 
 ```svg
