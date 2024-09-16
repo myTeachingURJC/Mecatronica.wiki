@@ -313,8 +313,6 @@ El caso más general es utilizar una serie de **puntos unidos mediante rectas**.
 
 </details>
 
-(DEBUG)  
-
 ## Ejemplo 8: Texto
 
 En **SVG** se puede renderizar **texto**, utilizando la etiqueta `<text>`. **Parámetros**:
@@ -337,7 +335,16 @@ En **SVG** se puede renderizar **texto**, utilizando la etiqueta `<text>`. **Par
 
 </details>
 
+(DEBUG)  
+
 ## Ejemplo 9: Varios objetos
+
+En todos los ejemplos anteriores sólo hemos mostrado un único objeto, pero se pueden añadir a la imagen todos los que quieras
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/L3-ejemplos/Ex-09-varios-objetos.svg)  
+
+<details open>
+<summary>Código SVG</summary>
 
 ```svg
 <svg height="200" width="300" xmlns="http://www.w3.org/2000/svg">
@@ -354,6 +361,8 @@ En **SVG** se puede renderizar **texto**, utilizando la etiqueta `<text>`. **Par
 
 </svg> 
 ```
+
+</details>
 
 ## Ejemplo 10: Movimiento de una partícula
 
