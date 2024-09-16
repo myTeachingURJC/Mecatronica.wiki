@@ -171,8 +171,6 @@ Esto es lo que aparece si lo abrimos con el navegador:
 
 Observa que si haces **zoom** en el navegador, la imagen **NO se pixela**, ¡¡Por que es VECTORIAL!! 😃
 
-(DEBUG)  
-
 ## Ejemplo 2: Rectángulo con esquinas redondeados
 
 Los rectángulos pueden tener las **esquinas redondeadas**. Para definirlo se usa el parámetro `rx`, que especifica **el radio** (en píxeles) del arco del redondeo. Si `rx=0` las esquinas **no tienen redondeo**
@@ -194,17 +192,30 @@ Este es el renderizado en el navegador:
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/svg-ej-02-rect-redondeo.png)  
 
+(DEBUG)  
+
 ## Ejemplo 3: Círculo
+
+Los círculos se dibujan utilizando la etiquetas `<circle>` y `</circle>`. Como **parámetros** se pasan:
+
+* `cx`, `cy`: Coordenadas del centro del círculo
+* `r`: Radio del círculo
 
 ```svg
 <svg height="100" width="100" xmlns="http://www.w3.org/2000/svg">
-  <!-- Dibujar un círculo amarillo -->
-  <!-- Atributos:                   -->
-  <!-- * cx,cy: Centro del circulo  -->
-  <!-- * r: Radio                   -->
-  <circle r="45" cx="50" cy="50" fill="yellow" />
+  <!--
+    Dibujar un círculo amarillo 
+    Atributos:                   
+    * cx,cy: Centro del circulo  
+    * r: Radio                   
+  -->
+  <circle cx="50" cy="50" r="45" fill="yellow" />
 </svg> 
 ```
+
+Este es el resultado del renderizado:
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/svg-ej-03-circulo.png)
 
 ## Ejemplo 4: Elipse
 
