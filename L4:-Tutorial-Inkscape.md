@@ -552,7 +552,7 @@ Si se pincha en un segmento se seleccionan automáticamente los dos nodos que un
 
 ## ¡A Practicar!
 
-Para practicar las diferentes técnicas de dibujo te propongo estos retos. Aprovecha además, para subirlos al repositorio **Mecatrónica-2023-2024**, e incluirlos en tu bitácora (en la wiki)
+Para practicar las diferentes técnicas de dibujo te propongo estos retos. Aprovecha además, para subirlos a tu repositorio de Mecatrónica, e incluirlos en la bitácora (en la wiki)
 
 ### Reto 5: Mosaicos de figuras geométricas
 
