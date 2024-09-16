@@ -127,7 +127,12 @@ También se puede ver **directamente desde el navegador**:
 
 Para tener algo de intuición sobre el SVG, y practicar, vamos a hacer algunos de los **ejemplos**. Utilizamos el **VSCode** para editar los **ficheros SVG**, y los visualizamos en el navegador
 
+(DEBUG)  
+
 ## Ejemplo 1: Rectángulo
+
+Para definir un dibujo en SVG utilizamos **etiquetas en XML**. El nombre de estas etiquetas lo define el **estándard SVG**  
+Todo documento SVG está delimitado por las etiquetas `<svg> y </svg`>
 
 ```svg
 <!-- Comienzo del documento  -->
@@ -142,6 +147,8 @@ Para tener algo de intuición sobre el SVG, y practicar, vamos a hacer algunos d
   <rect width="200" height="100" x="10" y="10" fill="blue" />
 </svg> 
 ```
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/svg-ej-01-rect.png)  
 
 ## Ejemplo 2: Rectángulo con bordes redondeados
 
