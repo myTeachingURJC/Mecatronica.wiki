@@ -339,7 +339,7 @@ En **SVG** se puede renderizar **texto**, utilizando la etiqueta `<text>`. **Par
 
 ## Ejemplo 9: Varios objetos
 
-En todos los ejemplos anteriores sólo hemos mostrado un único objeto, pero se pueden añadir a la imagen todos los que quieras
+En todos los ejemplos anteriores sólo hemos mostrado un único objeto, pero se pueden añadir a la imagen todos los que quieras. En este ejemplo se muestra texto, un rectángulo y un círculo, en diferentes partes de la pantalla
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/L3-ejemplos/Ex-09-varios-objetos.svg)  
 
@@ -366,6 +366,11 @@ En todos los ejemplos anteriores sólo hemos mostrado un único objeto, pero se 
 
 ## Ejemplo 10: Movimiento de una partícula
 
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/L3-ejemplos/Ex-10-animacion.svg)  
+
+<details open>
+<summary>Código SVG</summary>
+
 ```svg
 <svg width="200" height="100" xmlns="http://www.w3.org/2000/svg">
 
@@ -391,6 +396,8 @@ En todos los ejemplos anteriores sólo hemos mostrado un único objeto, pero se 
   </circle>
 </svg> 
 ```
+
+</details>
 
 ## Ejemplos del w3school
 
