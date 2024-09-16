@@ -268,9 +268,6 @@ Ejemplo de **línea** que parte del **origen** (0,0) y tiene su extremo en (300,
 ```
 </details>
 
-
-(DEBUG)  
-
 ## Ejemplo 6: Triángulo
 
 Con SVG se crean **Polígonos** usando la etiqueta `<polygon>`. Tienen un **parámetro** llamado `points` donde se indican todos los vértices del polígono. Los vértices se especifican como **pares de números** (x,y) separados por un espacio: `x1,y1 x2,y2 x3,y3...`
@@ -294,6 +291,8 @@ Los polígonos más sencillos son los **triángulos**. En este ejemplo se muestr
 ```
 
 </details>
+
+(DEBUG)  
 
 ## Ejemplo 7: Polilínea
 
