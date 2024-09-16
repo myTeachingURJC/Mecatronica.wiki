@@ -292,8 +292,6 @@ Los polígonos más sencillos son los **triángulos**. En este ejemplo se muestr
 
 </details>
 
-(DEBUG)  
-
 ## Ejemplo 7: Multilínea
 
 El caso más general es utilizar una serie de **puntos unidos mediante rectas**. Si el punto inicial es igual al final, tenemos un polígono. Estos objetos los llamamos **Multilíneas**. Se utiliza la etiqueta `<polyline>`, con el mismo parámetro `points` de los **polígonos**
@@ -315,7 +313,17 @@ El caso más general es utilizar una serie de **puntos unidos mediante rectas**.
 
 </details>
 
+(DEBUG)  
+
 ## Ejemplo 8: Texto
+
+En **SVG** se puede renderizar **texto**, utilizando la etiqueta `<text>`. **Parámetros**:
+* `x`,`y`: Coordenadas de la parte superior izquierda del texto
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/L3-ejemplos/Ex-08-texto.svg)  
+
+<details open>
+<summary>Código SVG</summary>
 
 ```svg
  <svg height="200" width="200" xmlns="http://www.w3.org/2000/svg">
@@ -326,6 +334,8 @@ El caso más general es utilizar una serie de **puntos unidos mediante rectas**.
   <text x="50" y="100" fill="green">¡SVG a tope!</text>
 </svg> 
 ```
+
+</details>
 
 ## Ejemplo 9: Varios objetos
 
