@@ -35,11 +35,11 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 
 ## Grupos de trabajo
 
-### (GT1) Grupo de trabajo 1
+### ✅(GT1) Grupo de trabajo 1
 
-* [Bautista Barajas, Rubén](https://github.com/Ruben249)✅ ✅
-* [Víctor Jiménez Trueba](https://github.com/vjimenez2021)✅ ✅
-* [Mario Delicado Díaz](https://github.com/mdelicado2021)✅ ✒️
+* [Bautista Barajas, Rubén](https://github.com/Ruben249)
+* [Víctor Jiménez Trueba](https://github.com/vjimenez2021)
+* [Mario Delicado Díaz](https://github.com/mdelicado2021)
 
 
 ### ✅(GT2) Grupo de trabajo 2 
