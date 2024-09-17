@@ -551,6 +551,12 @@ Otra opción para cerrar un trayecto es **fusionar** los dos extremos en uno, y 
 
 ### Ejemplo: Dibujando una estrella de 4 puntas
 
+Vamos a practica la generación de trayectos dibujando una estrella de 4 puntas:
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-85-ejemplo-estrella.png)  
+
+Primero se dibuja un primer boceto, a mano, tirando un trayecto cerrado. Luego se edita y se recolocan los puntos para que sea todo más simétrico. De momento estamos trabajando en **modo artístico**: a mano alzada
+
 ## TODO
 
 * Tutorial sobre el uso de Inkscape
