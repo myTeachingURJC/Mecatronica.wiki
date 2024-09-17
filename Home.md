@@ -69,10 +69,10 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 * [Moreno García, Luis](https://github.com/lmorenog2021) ✅ ✒️
 
 
-### (GT8) Grupo de trabajo 8
-* [Marí Marí, Toni](https://github.com/ToniLMM) ✅ ✅
-* [García Moncho, Nicolás](https://github.com/nicogmon) ✅ ✅  
-* [Martínez Albendea, Ana](https://github.com/ana-martinezal2021) ✅ ✒️  
+### ✅(GT8) Grupo de trabajo 8
+* [Marí Marí, Toni](https://github.com/ToniLMM)  
+* [García Moncho, Nicolás](https://github.com/nicogmon)  
+* [Martínez Albendea, Ana](https://github.com/ana-martinezal2021)  
 
 
 ### ✅(GT8) Grupo de trabajo 9
