@@ -61,7 +61,7 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 
 * [De la Torre Avalos, Jimena](https://github.com/jimenade) ✅ ✅
 * María Teresa Ortega Trigueros ❌ ✅
-* García benítez, Arantxa ❌ ✒️
+* [García benítez, Arantxa](https://github.com/Arantxagb) ✒️
 * Mayorquín Posadas, Sebastián Andrés ❌ ✒️
 
 ### (GT5) Grupo de trabajo 5
