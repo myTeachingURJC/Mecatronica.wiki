@@ -44,6 +44,7 @@
     * [Editando segmentos interiores](#editando-segmentos-interiores)  
     * [Trayecto cerrado/abierto](#trayecto-cerradoabierto)  
     * [Ejemplo: Dibujando una estrella de 4 puntas](#ejemplo-dibujando-una-estrella-de-4-puntas)  
+    * [Ejemplo: Dibujando una flecha](#ejemplo-dibujando-una-flecha)  
 * [¡A practicar!](#a-practicar) 
   * [Reto 4: Cabeza de un robot](#reto-4-cabeza-de-un-robot)  
   * [Reto 5: Dibuja un eslabón utilizando guías y ajustes a elementos](#reto-5-dibuja-un-eslab%C3%B3n-utilizando-gu%C3%ADas-y-ajustes-a-elementos)  
