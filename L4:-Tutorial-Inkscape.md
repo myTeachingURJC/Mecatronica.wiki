@@ -503,9 +503,9 @@ Para terminar hacemos click en el botón de la izquierda y vemos el nuevo trayec
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-75-path.png)  
 
-En esta animación vemos todo el proceso:
+En esta **animación** vemos todo el proceso:
 
- 
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-76-path.gif)   
 
 ## TODO
 
