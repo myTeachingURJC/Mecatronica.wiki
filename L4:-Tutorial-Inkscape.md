@@ -544,9 +544,9 @@ Podemos pasar de un trayecto abierto a uno cerrando **añadiendo un segmento** e
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-83-path.gif)  
 
-Otra opción cerrar un trayecto es **fusionar** los dos extremos en uno, y otra opción para abrir es **separar un nodo en dos**
+Otra opción para cerrar un trayecto es **fusionar** los dos extremos en uno, y otra opción para abrir es **separar un nodo en dos**
 
-(Animación)  
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-84-path.gif)  
 
 
 ## TODO
@@ -567,9 +567,6 @@ Otra opción cerrar un trayecto es **fusionar** los dos extremos en uno, y otra 
 
 ## Notas para la clase
 * Trayectos
-  * Trayectos abiertos/cerrados: 
-    * También podemos abrir un trayecto cerrado en un nodo (un nodo se convierte en dos desconectados)
-    * Dos nodos de un mismo segmento se pueden fusionar en uno
   * Ejemplo: Dibujando una estrella
   * Ejemplo: dibujando flechas
   * Reto 4: Mosaicos con figuras geométricas: Flechas, estrellas, triángulos...
