@@ -13,12 +13,9 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 
 ## Sin grupo asignado todavía
 
-* ✅[Pasca , Ioana Carmen](https://github.com/ioana-pasca) ⭐
 * ✅[Roa Fernández, Laura](https://github.com/lroa2019)
-* ✅[Saborido Sueiro, Liam](https://github.com/LiamSaboridoSueiro)  
 * ✅[Fisher del Río, Jonathan](https://github.com/jfisher2021)  
 * ✅[Pascual Guijarro, Vera Teresa](https://github.com/vtpascual2021)  
-* ✅[Cruz Rodríguez, Alba](https://github.com/acruzr2021)  
 * Alcocer Quesada, Guillermo
 * Jiménez García, José Miguel
 * Martín Mínguez, Jorge
@@ -75,6 +72,12 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 * [Marí Marí, Toni](https://github.com/ToniLMM) ✅ ✅
 * [Martínez Albendea, Ana](https://github.com/ana-martinezal2021) ✅ ✒️  
 * [García Moncho, Nicolás](https://github.com/nicogmon) ✅ ✒️  
+
+### (GT8) Grupo de trabajo 9
+* [Saborido Sueiro, Liam](https://github.com/LiamSaboridoSueiro) ✅ ✅  
+* [Cruz Rodríguez, Alba](https://github.com/acruzr2021) ✅ ✒️
+* [Pasca , Ioana Carmen](https://github.com/ioana-pasca) ✅ ✒️ ⭐
+
 
 
 
