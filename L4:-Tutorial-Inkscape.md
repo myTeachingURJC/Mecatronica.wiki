@@ -489,6 +489,9 @@ Se pueden tener seleccionados varios nodos. En ese caso se insertan nuevos nodos
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-72-path.gif)  
 
+### Añadiendo segmentos
+
+
 
 ## TODO
 
@@ -509,7 +512,6 @@ Se pueden tener seleccionados varios nodos. En ese caso se insertan nuevos nodos
 
 ## Notas para la clase
 * Trayectos
-  * Si hay muchos nodos seleccionados se añaden nodos en sus puntos medios
   * Para añadir nodos en los extremos se usa la pluma
   * Trayectos abiertos/cerrados: 
     * Podemos pasar de uno a otro añadiendo o eliminado segmentos
