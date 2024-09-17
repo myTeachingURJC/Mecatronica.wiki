@@ -47,7 +47,7 @@
     * [Ejemplo: Dibujando una flecha](#ejemplo-dibujando-una-flecha)  
 * [¡A practicar!](#a-practicar) 
   * [Reto 4: Cabeza de un robot](#reto-4-cabeza-de-un-robot)  
-  * [Reto 5: Dibuja un eslabón utilizando guías y ajustes a elementos](#reto-5-dibuja-un-eslab%C3%B3n-utilizando-gu%C3%ADas-y-ajustes-a-elementos)  
+  * [Reto 5: Mosaico de figuras geométricas](#reto-5-mosaicos-de-figuras-geom%C3%A9tricas)  
   * [Reto 6: Dibuja un eslabón con medidas](#reto-6-eslab%C3%B3n-con-medidas)  
   * [Reto 7: Cadena cinemática](#reto-7-cadena-cinem%C3%A1tica)  
   * [Reto 8: Calcando a Pepper](#reto-8-calcando-a-peper)  
