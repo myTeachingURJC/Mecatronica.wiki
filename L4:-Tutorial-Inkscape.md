@@ -497,7 +497,15 @@ Para añdir segmentos a un trayecto primero pasamos a modo edición y luego pinc
 
 Al hacerlo desaparecen los nodos internos y sólo se muestran los de los extremos. Pinchamos en el que queramos y tiramos el nuevo trayecto
 
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-74-path.png) 
 
+Para terminar hacemos click en el botón de la izquierda y vemos el nuevo trayecto
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-75-path.png)  
+
+En esta animación vemos todo el proceso:
+
+ 
 
 ## TODO
 
