@@ -155,7 +155,7 @@ El fichero se ha guardado en **Formato SVG**. Ahora vemos su nombre en la **part
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L2-bis/Tut-16-save.png)
 
-## Estableciendo el color del fondo de los rectángulos
+### Estableciendo el color del fondo de los rectángulos
 
 Con la herramienta de creación de rectángulos seleccionada (apartados anteriores) pinchamos en la parte inferior en el recuadro con el color que queramos. En este ejemplo pinchamos en el **Rojo**. El cursor tendrá forma de **cruz** con un rectángulo del color seleccionado
 
@@ -179,7 +179,7 @@ Si pulsamos **ESC** la selección se elimina, y vemos cómo queda el dibujo:
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L2-bis/Tut-21-rect-color.png)
 
-## Moviendo objetos
+### Moviendo objetos
 
 Los rectángulos creados (así como cualquier otro dibujo que hayamos hecho) se puede cambiar de posición muy fácilmente. Al pasar el cursor por encima de un objeto, su icono cambia y aparecen unas flechas (NO hace falta que esté previamente seleccionado)
 
@@ -193,13 +193,13 @@ En esta **animación** lo vemos en acción:
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L2-bis/Tut-24-move.gif)
 
-## Escalando objetos
+### Escalando objetos
 
 Los rectángulos que tenemos en nuestro dibujo los podemos **escalar**. Para ello basta con seleccionarlos y **arrastras las flechas** que aparecen en los **perímetros**. Con ellas podemos cambiar las dimensiones horizontales, verticales o ambas. El proceso lo puedes ver en esta animación
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-25-scale.gif)  
 
-## Seleccionando objetos
+### Seleccionando objetos
 
 Tanto los **desplazamientos** como los **escalados** los podemos aplicar a **varios objetos** a la vez. Activamos la herramienta de selección, pinchamos en la esquina superior izquierda de la **región a seleccionar** y arrastramos el cursor. Durante el proceso nos aparece un **rectángulo** que limita la zona de selección. Al soltar el botón todos los elementos que estaban totalmente contenidos en esta zona aparecerán seleccionados. Veremos que aparecen las **flechas de escalado** en el perímetro
 
@@ -209,7 +209,7 @@ Ahora ya podemos bien escalar ambas figuras o bien desplazarlas, de la misma for
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-27-multiple-move-scale.gif)  
 
-## Borrando objetos
+### Borrando objetos
 
 Cualquier objeto seleccionado se borra pulsando la tecla `del`, `supr` o bien abriendo las propiedades con el botón derecho y seleccionando **Eliminar**
 
@@ -217,7 +217,7 @@ Cualquier objeto seleccionado se borra pulsando la tecla `del`, `supr` o bien ab
 
 El mecanismos es el mismo para borrar varios objetos. Basta con seleccionarlos todos y pinchar en eliminar
 
-## Haz el reto 1
+### Haz el reto 1
 
 Para practar lo aprendido hasta ahora haz este reto:
 
