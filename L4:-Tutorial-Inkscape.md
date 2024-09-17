@@ -8,7 +8,7 @@
   * Primeros diseños con Inkscape
   * ¡Practicar!
 
-## Contenido 
+# Contenido 
 
 * [Tutorial de Inkscape](#tutorial-de-inkscape)  
   * [Comenzamos](#comenzamos)  
@@ -110,7 +110,11 @@ Así es como nos queda:
 
 Volvemos a cambiar al tamaño por defecto: **Din A4** para continuar con el tutorial
 
-## Usando formas: Rectángulo
+## Usando formas: El rectángulo
+
+Las formas son **Objetos paramétricos**. No están definidas por sus puntos, sino por sus **parámetros**. La primera forma que vamos a utilizar es el **rectángulo**
+
+### Creando un rectángulo 
 
 Vamos a crear nuestra primera **forma**: Un objeto rectangular. Se denomina **forma** porque NO ES UN OBJETO SIMPLE, sino que es paramétrico. No está definido por su puntos, sino por sus **parámetros**
 
