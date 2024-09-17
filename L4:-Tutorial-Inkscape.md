@@ -15,7 +15,7 @@
     * [Crear un documento nuevo](#crear-un-documento-nuevo)  
     * [Configurando la página](#configurando-la-p%C3%A1gina)  
   * [Usando fórmulas: El rectángulo](#usando-formas-el-rect%C3%A1ngulo)  
-  * [Usando formas: Rectángulo](#usando-formas-rect%C3%A1ngulo)  
+    * [Creando un rectángulo](#creando-un-rect%C3%A1ngulo)  
   * [Guardando el dibujo](#guardando-el-dibujo)  
   * [Estableciendo el color del fondo de los rectángulos](#estableciendo-el-color-del-fondo-de-los-rect%C3%A1ngulos)  
   * [Moviendo objetos](#moviendo-objetos)  
