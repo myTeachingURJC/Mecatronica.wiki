@@ -42,7 +42,7 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 
 * [Bautista Barajas, Rubén](https://github.com/Ruben249)✅ ✅
 * Mario Delicado Díaz ❌ ✒️
-* Víctor Jiménez Trueba ❌ ✒️
+* [Víctor Jiménez Trueba](https://github.com/vjimenez2021) ✒️
 
 ### ✅(GT2) Grupo de trabajo 2 
 
