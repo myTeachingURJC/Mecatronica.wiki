@@ -20,7 +20,7 @@
   * [Escalando objetos](#escalando-objetos)  
   * [Seleccionando objetos](#seleccionando-objetos)  
   * [Borrando objetos](#borrando-objetos)  
-  * [Reto 1: Dibuja un robot con rectángulos](#reto-1-dibuja-un-robot-con-rect%C3%A1ngulos-1)   
+  * [Reto 1: Dibuja un robot con rectángulos](#reto-1-dibujar-un-robot-con-rect%C3%A1ngulos)   
   * [Rotando objetos](#rotando-objetos)  
   * [Deshaciendo cambios](#deshaciendo-cambios)  
   * [Duplicando objetos](#duplicando-objetos)  
