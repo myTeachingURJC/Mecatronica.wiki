@@ -63,7 +63,11 @@
 
 Vamos a practicar con el Inkscape, aprendiendo las **acciones básicas**
 
-## Comenzamos: Crear un documento nuevo
+## Comenzamos
+
+Lo primero es crear un **documento nuevo** y **configurar** el tamaño de **la página** (opcional)
+
+### Crear un documento nuevo
 
 Partimos del documento actual, en el que hemos cargado el **Tutorial básico** (en la sesión anterior). Vamos a crear un documento nuevo donde empezaremos a crear nuestros propios dibujos. Pinchamos en el icono indicado, o bien en **Archivo/Nuevo**
 
