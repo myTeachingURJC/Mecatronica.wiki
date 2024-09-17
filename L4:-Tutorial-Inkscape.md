@@ -542,7 +542,7 @@ En esta **animación** vemos el funcionamiento
 
 Podemos pasar de un trayecto abierto a uno cerrando **añadiendo un segmento** entre los **nodos de los extremos**. Y pasamos de uno cerrado a otro abierto simplemente borrando uno de los segmentos
 
-(Animación)  
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-83-path.gif)  
 
 
 ## TODO
@@ -564,7 +564,6 @@ Podemos pasar de un trayecto abierto a uno cerrando **añadiendo un segmento** e
 ## Notas para la clase
 * Trayectos
   * Trayectos abiertos/cerrados: 
-    * Podemos pasar de uno a otro añadiendo o eliminado segmentos
     * También podemos abrir un trayecto cerrado en un nodo (un nodo se convierte en dos desconectados)
     * Dos nodos de un mismo segmento se pueden fusionar en uno
   * Ejemplo: Dibujando una estrella
