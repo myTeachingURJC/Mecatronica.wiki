@@ -33,7 +33,7 @@
   * [Reto 3: Cadena de eslabones y redondeados y sin relleno](#reto-3-cadena-de-eslabones-redondeados-y-sin-relleno)  
   * [Usando formas: Círculo/elipse](#usando-formas-c%C3%ADrculoselipses)  
   * [Elipse completa, sector, arco abierto y arco cerrado](#elipse-completa-sector-arco-abierto-arco-cerrado)  
-  * [Reto 4: Dibujo estos objetos con círculos y sus variantes]()  
+  * [Reto 4: Dibujo estos objetos con círculos y sus variantes](#reto-4-dibuja-estos-objetos-con-c%C3%ADrculos-y-sus-variantes)  
   * [Trayectos](#trayectos)  
     * [Trayectos rectos](#trayectos-rectos)  
     * [Creando trayectos cerrados](#creando-trayectos-cerrados)  
