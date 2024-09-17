@@ -544,6 +544,10 @@ Podemos pasar de un trayecto abierto a uno cerrando **añadiendo un segmento** e
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-83-path.gif)  
 
+Otra opción cerrar un trayecto es **fusionar** los dos extremos en uno, y otra opción para abrir es **separar un nodo en dos**
+
+(Animación)  
+
 
 ## TODO
 
