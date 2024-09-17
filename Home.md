@@ -41,8 +41,8 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 ### (GT1) Grupo de trabajo 1
 
 * [Bautista Barajas, Rubén](https://github.com/Ruben249)✅ ✅
-* Mario Delicado Díaz ❌ ✒️
-* [Víctor Jiménez Trueba](https://github.com/vjimenez2021) ✒️
+* [Mario Delicado Díaz](https://github.com/mdelicado2021)✅ ✒️
+* [Víctor Jiménez Trueba](https://github.com/vjimenez2021)✅ ✒️
 
 ### ✅(GT2) Grupo de trabajo 2 
 
@@ -61,7 +61,7 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 
 * [De la Torre Avalos, Jimena](https://github.com/jimenade) ✅ ✅
 * María Teresa Ortega Trigueros ❌ ✅
-* [García benítez, Arantxa](https://github.com/Arantxagb) ✒️
+* [García benítez, Arantxa](https://github.com/Arantxagb)✅ ✒️
 * Mayorquín Posadas, Sebastián Andrés ❌ ✒️
 
 ### (GT5) Grupo de trabajo 5
