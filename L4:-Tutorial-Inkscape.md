@@ -12,6 +12,7 @@
 
 * [Tutorial de Inkscape](#tutorial-de-inkscape)  
   * [Comenzamos](#comenzamos)  
+    * [Crear un documento nuevo](#crear-un-documento-nuevo)  
   * [Comenzamos: Crear un documento nuevo](#comenzamos-crear-un-documento-nuevo)  
   * [Configurando la página](#configurando-la-p%C3%A1gina)  
   * [Usando formas: Rectángulo](#usando-formas-rect%C3%A1ngulo)  
