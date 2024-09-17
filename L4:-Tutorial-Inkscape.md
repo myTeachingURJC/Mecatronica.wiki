@@ -387,11 +387,16 @@ En esta **animación** se muestra el proceso completo, abriendo el círculo, mos
 
 ## Reto 4: Dibuja estos objetos con círculos y sus variantes
 
-(TODO)  
-* Comecocos
-* Tarza + pedazo
-* Vista superior de un eje aplanado
+Dibuja estos objetos, lo más parecidos posible al dibujo dado:
+
+* Un comecocos
+* Una tarta al que se le ha cortado un trozo
+* Sección de un eje aplanado
 * Arco
+* Cara sonriente (smily)
+* Cara triste
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/tut-reto-4-circulos.svg)  
 
 ## Trayectos
 
