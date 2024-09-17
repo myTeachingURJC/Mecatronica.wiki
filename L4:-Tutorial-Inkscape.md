@@ -209,7 +209,7 @@ El mecanismos es el mismo para borrar varios objetos. Basta con seleccionarlos t
 
 Para practar lo aprendido hasta ahora haz este reto:
 
-* []()   
+* [Reto 1: Dibuja un Robot con rectángulos](#reto-1-dibuja-un-robot-con-rect%C3%A1ngulos)   
 
 ## Rotando objetos
 
