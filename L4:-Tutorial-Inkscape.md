@@ -22,10 +22,8 @@
     * [Escalando objetos](#escalando-objetos)  
     * [Seleccionando objetos](#seleccionando-objetos)  
     * [Borrando objetos](#borrando-objetos)  
-    * [Haz el reto 1](#haz-el-reto-1)   
-
-
-----
+    * [Haz el reto 1: Robot con rectángulos](#haz-el-reto-1-robot-con-rect%C3%A1ngulos)   
+-----
   * [Rotando objetos](#rotando-objetos)  
   * [Deshaciendo cambios](#deshaciendo-cambios)  
   * [Duplicando objetos](#duplicando-objetos)  
