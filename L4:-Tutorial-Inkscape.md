@@ -548,6 +548,7 @@ Otra opción para cerrar un trayecto es **fusionar** los dos extremos en uno, y 
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-84-path.gif)  
 
+### Ejemplo: Dibujando una estrella de 4 puntas
 
 ## TODO
 
