@@ -527,7 +527,6 @@ En esta **animación** vemos todo el proceso:
 
 ## Notas para la clase
 * Trayectos
-  * Para añadir nodos en los extremos se usa la pluma
   * Trayectos abiertos/cerrados: 
     * Podemos pasar de uno a otro añadiendo o eliminado segmentos
     * También podemos abrir un trayecto cerrado en un nodo (un nodo se convierte en dos desconectados)
