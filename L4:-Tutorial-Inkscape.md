@@ -537,6 +537,10 @@ En esta **animación** vemos el funcionamiento
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-82-path.gif)  
 
+### Trayecto cerrado/abierto
+
+
+
 ## TODO
 
 * Tutorial sobre el uso de Inkscape
