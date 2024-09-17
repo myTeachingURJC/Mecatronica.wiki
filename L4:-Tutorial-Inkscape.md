@@ -647,11 +647,17 @@ Practica con los trayectos. Haz el reto 5:
 
 
 
-## ¡A Practicar!
+# ¡A Practicar!
 
 Para practicar las diferentes técnicas de dibujo te propongo estos retos. Aprovecha además, para subirlos a tu repositorio de Mecatrónica, e incluirlos en la bitácora (en la wiki)
 
-### Reto 5: Mosaicos de figuras geométricas
+## Reto 1: Dibujar un robot con rectángulos
+
+Dibujo un boceto de un robot usando sólo **rectángulos**. Para ello los tendrás que **mover**, **escalar** y **cambiar de color**. Guárdalo en un fichero y súbelo a tu repositorio personal de mecatrónica. Da rienda suelta a tu creatividad. No pasa nada si el dibujo es muy básico. Recuerda que somos ingenieros, no artistas 😉️
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/tut-reto-1-robot-rectangulos.png)  
+
+## Reto 5: Mosaicos de figuras geométricas
 
 Para practicar la creación de trayectos compuestos de segmentos rectos, vamos a crear mosaicos o grupos de figuras geométricas: estrellas, triǵangulos, pentágonos, flechas...
 
