@@ -65,13 +65,15 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 ### (GT7) Grupo de trabajo 7
 * [Sánchez Fernández, Pablo](https://github.com/psanchezf2021) ✅ ✅
 * [Izquierdo Hernández, Javier](https://github.com/javizqh) ✅ ✅
+* [Peral del Pino, Iker](https://github.com/iperal2021) ✅ ✅
 * [Moreno García, Luis](https://github.com/lmorenog2021) ✅ ✒️
-* [Peral del Pino, Iker](https://github.com/iperal2021) ✅ ✒️
+
 
 ### (GT8) Grupo de trabajo 8
 * [Marí Marí, Toni](https://github.com/ToniLMM) ✅ ✅
+* [García Moncho, Nicolás](https://github.com/nicogmon) ✅ ✅  
 * [Martínez Albendea, Ana](https://github.com/ana-martinezal2021) ✅ ✒️  
-* [García Moncho, Nicolás](https://github.com/nicogmon) ✅ ✒️  
+
 
 ### (GT8) Grupo de trabajo 9
 * [Saborido Sueiro, Liam](https://github.com/LiamSaboridoSueiro) ✅ ✅  
