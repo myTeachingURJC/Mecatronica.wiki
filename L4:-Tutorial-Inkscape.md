@@ -33,6 +33,7 @@
   * [Reto 3: Cadena de eslabones y redondeados y sin relleno](#reto-3-cadena-de-eslabones-redondeados-y-sin-relleno)  
   * [Usando formas: Círculo/elipse](#usando-formas-c%C3%ADrculoselipses)  
   * [Elipse completa, sector, arco abierto y arco cerrado](#elipse-completa-sector-arco-abierto-arco-cerrado)  
+  * [Reto 4: Dibujo estos objetos con círculos y sus variantes]()  
   * [Trayectos](#trayectos)  
     * [Trayectos rectos](#trayectos-rectos)  
     * [Creando trayectos cerrados](#creando-trayectos-cerrados)  
@@ -384,7 +385,7 @@ En esta **animación** se muestra el proceso completo, abriendo el círculo, mos
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-56-arc.gif)  
 
-## Reto 4: Usando las formas circulo/elipse dibuja los siguientes objetos
+## Reto 4: Dibuja estos objetos con círculos y sus variantes
 
 (TODO)  
 * Comecocos
