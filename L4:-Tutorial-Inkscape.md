@@ -470,11 +470,23 @@ Si se pincha en un segmento se seleccionan automáticamente los dos nodos que un
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-69-path.gif)  
 
+### Añadiendo nodos
+
+Para **añadir nodos** hay que seleccionar un segmento (o dos nodos contiguos) y apretar el icono de **insertar nodos** (O apretar la tecla de **insert**)
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-70-path.png)  
+
+Se inserta un nuevo nodo justo en la **mitad** del segmento
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-71-path.png)  
+
+En esta animación se muestra el funcionamiento
+
+
 
 ## TODO
 
 * Tutorial sobre el uso de Inkscape
-  * Figuras abiertas y cerradas
   * Práctica: Dibuja un tornillo plano
   * **Concepto**: Operaciones booleanas
   * **Concepto** Capas!!
