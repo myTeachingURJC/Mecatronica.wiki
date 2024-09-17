@@ -13,9 +13,6 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 
 ## Sin grupo asignado todavía
 
-* ✅[Acosta Joaquim, Oriana](https://github.com/ori1710)
-* ✅[Ceballos Morales, Daniel](https://github.com/cebaldan5) 🌎  
-* ✅[Fernández de la Cruz, Eva](https://github.com/evafc003)  
 * ✅[García Moncho, Nicolás](https://github.com/nicogmon)  
 * ✅[Izquierdo Hernández, Javier](https://github.com/javizqh)  
 * ✅[Marí Marí, Toni](https://github.com/ToniLMM)  
@@ -64,12 +61,18 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 * [Mayorquín Posadas, Sebastián Andrés](https://github.com/SamthinkGit) ✅ ✅
 * [García benítez, Arantxa](https://github.com/Arantxagb)✅ ✒️
 
-
 ### (GT5) Grupo de trabajo 5
 
 * [Robledo Sarrión, Sergio](https://github.com/srobledo2021) ✅ ✅
 * [Lozano Torralbo, Javier](https://github.com/jlozanot2021) ✅ ✒️ 
 * [Carlos Escarcena](https://github.com/cescarcena2021) ✅ ✒️
+
+### (GT5) Grupo de trabajo 6
+* [Acosta Joaquim, Oriana](https://github.com/ori1710) ✅ ✅
+* [Ceballos Morales, Daniel](https://github.com/cebaldan5) ✅ ✒️ 🌎 
+* [Fernández de la Cruz, Eva](https://github.com/evafc003) ✅ ✒️  
+
+
 
 # Horario de acceso al Laboratorio L3-104
 
