@@ -14,16 +14,12 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 ## Sin grupo asignado todavía
 
 * ✅[García Moncho, Nicolás](https://github.com/nicogmon)  
-* ✅[Izquierdo Hernández, Javier](https://github.com/javizqh)  
 * ✅[Marí Marí, Toni](https://github.com/ToniLMM)  
 * ✅[Martínez Albendea, Ana](https://github.com/ana-martinezal2021)  
 * ✅[Pasca , Ioana Carmen](https://github.com/ioana-pasca) ⭐
 * ✅[Roa Fernández, Laura](https://github.com/lroa2019)
 * ✅[Saborido Sueiro, Liam](https://github.com/LiamSaboridoSueiro)  
-* ✅[Sánchez Fernández, Pablo](https://github.com/psanchezf2021)
 * ✅[Fisher del Río, Jonathan](https://github.com/jfisher2021)  
-* ✅[Peral del Pino, Iker](https://github.com/iperal2021)  
-* ✅[Moreno García, Luis](https://github.com/lmorenog2021)  
 * ✅[Pascual Guijarro, Vera Teresa](https://github.com/vtpascual2021)  
 * ✅[Cruz Rodríguez, Alba](https://github.com/acruzr2021)  
 * Alcocer Quesada, Guillermo
@@ -67,10 +63,17 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 * [Lozano Torralbo, Javier](https://github.com/jlozanot2021) ✅ ✒️ 
 * [Carlos Escarcena](https://github.com/cescarcena2021) ✅ ✒️
 
-### (GT5) Grupo de trabajo 6
+### (GT6) Grupo de trabajo 6
 * [Acosta Joaquim, Oriana](https://github.com/ori1710) ✅ ✅
 * [Ceballos Morales, Daniel](https://github.com/cebaldan5) ✅ ✒️ 🌎 
 * [Fernández de la Cruz, Eva](https://github.com/evafc003) ✅ ✒️  
+
+### (GT7) Grupo de trabajo 7
+* [Sánchez Fernández, Pablo](https://github.com/psanchezf2021) ✅ ✅
+* [Moreno García, Luis](https://github.com/lmorenog2021) ✅ ✒️
+* [Peral del Pino, Iker](https://github.com/iperal2021) ✅ ✒️
+* [Izquierdo Hernández, Javier](https://github.com/javizqh) ✅ ✒️
+
 
 
 
