@@ -218,7 +218,7 @@ Cualquier objeto seleccionado se borra pulsando la tecla `del`, `supr` o bien ab
 
 El mecanismos es el mismo para borrar varios objetos. Basta con seleccionarlos todos y pinchar en eliminar
 
-### Haz el reto 1
+### Haz el reto 1: Robot con rectángulos
 
 Para practar lo aprendido hasta ahora haz este reto:
 
