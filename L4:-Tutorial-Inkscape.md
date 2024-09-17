@@ -490,7 +490,7 @@ Se pueden tener seleccionados varios nodos. En ese caso se insertan nuevos nodos
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-72-path.gif)  
 
-### Añadiendo segmentos
+### Añadiendo segmentos en los extremos
 
 Para añdir segmentos a un trayecto primero pasamos a modo edición y luego pinchamos en el icono de la Pluma
 
