@@ -205,7 +205,7 @@ Cualquier objeto seleccionado se borra pulsando la tecla `del`, `supr` o bien ab
 
 El mecanismos es el mismo para borrar varios objetos. Basta con seleccionarlos todos y pinchar en eliminar
 
-## Reto 1: Dibujar un robot con rectángulos
+## Reto 1: Dibuja un robot con rectángulos
 
 Dibujo un boceto de un robot usando sólo **rectángulos**. Para ello los tendrás que **mover**, **escalar** y **cambiar de color**. Guárdalo en un fichero y súbelo a tu repositorio personal de mecatrónica. Da rienda suelta a tu creatividad. No pasa nada si el dibujo es muy básico. Recuerda que somos ingenieros, no artistas 😉️
 
