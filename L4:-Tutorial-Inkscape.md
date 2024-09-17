@@ -17,14 +17,15 @@
   * [Usando fórmulas: El rectángulo](#usando-formas-el-rect%C3%A1ngulo)  
     * [Creando un rectángulo](#creando-un-rect%C3%A1ngulo)  
     * [Guardando el dibujo](#guardando-el-dibujo)  
+    * [Estableciendo el color del fondo de los rectángulos](#estableciendo-el-color-del-fondo-de-los-rect%C3%A1ngulos)  
+    * [Moviendo objetos](#moviendo-objetos)  
+    * [Escalando objetos](#escalando-objetos)  
+    * [Seleccionando objetos](#seleccionando-objetos)  
+    * [Borrando objetos](#borrando-objetos)  
+    * [Haz el reto 1](#haz-el-reto-1)   
 
---------
-  * [Estableciendo el color del fondo de los rectángulos](#estableciendo-el-color-del-fondo-de-los-rect%C3%A1ngulos)  
-  * [Moviendo objetos](#moviendo-objetos)  
-  * [Escalando objetos](#escalando-objetos)  
-  * [Seleccionando objetos](#seleccionando-objetos)  
-  * [Borrando objetos](#borrando-objetos)  
-  * [Haz el reto 1](#haz-el-reto-1)   
+
+----
   * [Rotando objetos](#rotando-objetos)  
   * [Deshaciendo cambios](#deshaciendo-cambios)  
   * [Duplicando objetos](#duplicando-objetos)  
