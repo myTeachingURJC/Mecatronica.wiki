@@ -27,13 +27,11 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 * ✅[Fisher del Río, Jonathan](https://github.com/jfisher2021)  
 * ✅[Peral del Pino, Iker](https://github.com/iperal2021)  
 * ✅[Moreno García, Luis](https://github.com/lmorenog2021)  
+* ✅[Pascual Guijarro, Vera Teresa](https://github.com/vtpascual2021)  
 * Alcocer Quesada, Guillermo
 * Cruz Rodríguez, Alba
 * Jiménez García, José Miguel
 * Martín Mínguez, Jorge
-
-* Pascual Guijarro, Vera Teresa
-
 * Roldan sandua, antonio
 * Sánchez Denegri, Rebeca ⭐
 
