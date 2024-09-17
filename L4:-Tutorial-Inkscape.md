@@ -564,6 +564,13 @@ En este ejemplo dibujamos una flecha. Lo hacemos igual: la dibujamos a mano alza
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-86-ejemplo-flecha.png)  
 
+### ¡Haz el Reto 5!
+
+Practica con los trayectos. Haz el reto 5:
+
+* [Reto 5: Mosaico de figuras geométricas](#reto-5-mosaicos-de-figuras-geom%C3%A9tricas)  
+
+
 ## TODO
 
 * Tutorial sobre el uso de Inkscape
