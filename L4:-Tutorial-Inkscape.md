@@ -540,6 +540,9 @@ En esta **animación** vemos el funcionamiento
 
 ### Trayecto cerrado/abierto
 
+Podemos pasar de un trayecto abierto a uno cerrando **añadiendo un segmento** entre los **nodos de los extremos**. Y pasamos de uno cerrado a otro abierto simplemente borrando uno de los segmentos
+
+(Animación)  
 
 
 ## TODO
