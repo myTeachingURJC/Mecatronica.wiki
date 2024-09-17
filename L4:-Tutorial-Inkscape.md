@@ -535,7 +535,7 @@ Los dos nodos quedan unidos
 
 En esta **animación** vemos el funcionamiento
 
-
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-82-path.gif)  
 
 ## TODO
 
@@ -546,7 +546,6 @@ En esta **animación** vemos el funcionamiento
   * **Conepto**: Agrupar/desagrupar
   * **Concepto**: Eje z (altura)
   * Uso de pag-up, home, end, pag-down
-  * Edición de puntos: Añadir. Conectar. Desconectar
   * Puntos y pendientes: Curvas
   * Unir puntos/separarlos
   * Ajuste de puntos (Snap!)
