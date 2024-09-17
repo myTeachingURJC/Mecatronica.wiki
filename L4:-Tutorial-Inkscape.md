@@ -557,6 +557,12 @@ Vamos a practica la generación de trayectos dibujando una estrella de 4 puntas:
 
 Primero se dibuja un primer boceto, a mano, tirando un trayecto cerrado. Luego se edita y se recolocan los puntos para que sea todo más simétrico. De momento estamos trabajando en **modo artístico**: a mano alzada
 
+### Ejemplo: Dibujando una flecha
+
+En este ejemplo dibujamos una flecha. Lo hacemos igual: la dibujamos a mano alzada, aproximadamente. Luego la editamos y movemos los nodos para ajustarlos
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-86-ejemplo-flecha.png)  
+
 ## TODO
 
 * Tutorial sobre el uso de Inkscape
