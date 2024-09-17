@@ -77,8 +77,9 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 
 ### (GT8) Grupo de trabajo 9
 * [Saborido Sueiro, Liam](https://github.com/LiamSaboridoSueiro) ✅ ✅  
+* [Pasca , Ioana Carmen](https://github.com/ioana-pasca) ✅ ✅ ⭐
 * [Cruz Rodríguez, Alba](https://github.com/acruzr2021) ✅ ✒️
-* [Pasca , Ioana Carmen](https://github.com/ioana-pasca) ✅ ✒️ ⭐
+
 
 
 
