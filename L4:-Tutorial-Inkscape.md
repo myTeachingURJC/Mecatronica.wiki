@@ -13,8 +13,7 @@
 * [Tutorial de Inkscape](#tutorial-de-inkscape)  
   * [Comenzamos](#comenzamos)  
     * [Crear un documento nuevo](#crear-un-documento-nuevo)  
-  * [Comenzamos: Crear un documento nuevo](#comenzamos-crear-un-documento-nuevo)  
-  * [Configurando la página](#configurando-la-p%C3%A1gina)  
+    * [Configurando la página](#configurando-la-p%C3%A1gina)  
   * [Usando formas: Rectángulo](#usando-formas-rect%C3%A1ngulo)  
   * [Guardando el dibujo](#guardando-el-dibujo)  
   * [Estableciendo el color del fondo de los rectángulos](#estableciendo-el-color-del-fondo-de-los-rect%C3%A1ngulos)  
@@ -79,7 +78,7 @@ Se abre una ventana nueva donde podemos ver una zona blanca: Es la **página** d
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L2-bis/Tut-02-nuevo-doc.png)
 
-## Configurando la página
+### Configurando la página
 
 La página por defecto es una **Din A4**. Para verlo o modificarlo pinchamos en el icono de la parte inferior izquierda, y luego, en la parte superior podemos ver la **página actual**
 
