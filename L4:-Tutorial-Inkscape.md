@@ -20,7 +20,7 @@
   * [Escalando objetos](#escalando-objetos)  
   * [Seleccionando objetos](#seleccionando-objetos)  
   * [Borrando objetos](#borrando-objetos)  
-  * [Reto 1: Dibuja un robot con rectángulos](#reto-1-dibujar-un-robot-con-rect%C3%A1ngulos)   
+  * [Haz el reto 1](#reto-1-dibujar-un-robot-con-rect%C3%A1ngulos)   
   * [Rotando objetos](#rotando-objetos)  
   * [Deshaciendo cambios](#deshaciendo-cambios)  
   * [Duplicando objetos](#duplicando-objetos)  
@@ -205,11 +205,11 @@ Cualquier objeto seleccionado se borra pulsando la tecla `del`, `supr` o bien ab
 
 El mecanismos es el mismo para borrar varios objetos. Basta con seleccionarlos todos y pinchar en eliminar
 
-## Reto 1: Dibuja un robot con rectángulos
+## Haz el reto 1
 
-Dibujo un boceto de un robot usando sólo **rectángulos**. Para ello los tendrás que **mover**, **escalar** y **cambiar de color**. Guárdalo en un fichero y súbelo a tu repositorio personal de mecatrónica. Da rienda suelta a tu creatividad. No pasa nada si el dibujo es muy básico. Recuerda que somos ingenieros, no artistas 😉️
+Para practar lo aprendido hasta ahora haz este reto:
 
-![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/tut-reto-1-robot-rectangulos.png)  
+* []()   
 
 ## Rotando objetos
 
@@ -651,7 +651,7 @@ Practica con los trayectos. Haz el reto 5:
 
 Para practicar las diferentes técnicas de dibujo te propongo estos retos. Aprovecha además, para subirlos a tu repositorio de Mecatrónica, e incluirlos en la bitácora (en la wiki)
 
-## Reto 1: Dibujar un robot con rectángulos
+## Reto 1: Dibuja un robot con rectángulos
 
 Dibujo un boceto de un robot usando sólo **rectángulos**. Para ello los tendrás que **mover**, **escalar** y **cambiar de color**. Guárdalo en un fichero y súbelo a tu repositorio personal de mecatrónica. Da rienda suelta a tu creatividad. No pasa nada si el dibujo es muy básico. Recuerda que somos ingenieros, no artistas 😉️
 
