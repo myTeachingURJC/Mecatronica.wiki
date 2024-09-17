@@ -508,6 +508,8 @@ En esta **animación** vemos todo el proceso:
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-76-path.gif)   
 
+### Añadiendo segmentos interiores
+
 ## TODO
 
 * Tutorial sobre el uso de Inkscape
