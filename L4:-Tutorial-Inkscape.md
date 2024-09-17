@@ -575,7 +575,6 @@ Primero se dibuja un primer boceto, a mano, tirando un trayecto cerrado. Luego s
 
 ## Notas para la clase
 * Trayectos
-  * Ejemplo: Dibujando una estrella
   * Ejemplo: dibujando flechas
   * Reto 4: Mosaicos con figuras geométricas: Flechas, estrellas, triángulos...
   * **Trayectos curvos**: Las uniciones entre nodos son curvas. Usaremos curvas de bezier
