@@ -68,7 +68,7 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 
 * [Robledo Sarrión, Sergio](https://github.com/srobledo2021) ✅ ✅
 * [Lozano Torralbo, Javier](https://github.com/jlozanot2021) ✅ ✒️ 
-* Carlos Escarcena ❌ ✒️
+* [Carlos Escarcena](https://github.com/cescarcena2021) ✅ ✒️
 
 # Horario de acceso al Laboratorio L3-104
 
