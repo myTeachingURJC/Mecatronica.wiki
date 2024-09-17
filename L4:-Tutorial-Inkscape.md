@@ -511,6 +511,32 @@ En esta **animación** vemos todo el proceso:
 
 ### Editando segmentos interiores
 
+Los segmentos interiores los eliminamos de la siguiente manera. Primero seleccionamos el segmentos y después
+pinchamos en el icono de **eliminar segmento**
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-77-path.png)  
+
+El segmento desaparece
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-78-path.png)  
+
+Ahora tenemos un trayecto en el que hay puntos NO unidos
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-79-path.png)  
+
+Si en un trayecto hay dos nodos separados que queremos unir, basta con seleccionarlos y pinchar
+en el icono de unir segmentos
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-80-path.png)  
+
+Los dos nodos quedan unidos
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-81-path.png)  
+
+En esta **animación** vemos el funcionamiento
+
+
+
 ## TODO
 
 * Tutorial sobre el uso de Inkscape
