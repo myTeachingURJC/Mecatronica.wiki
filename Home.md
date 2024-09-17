@@ -13,9 +13,6 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 
 ## Sin grupo asignado todavía
 
-* ✅[García Moncho, Nicolás](https://github.com/nicogmon)  
-* ✅[Marí Marí, Toni](https://github.com/ToniLMM)  
-* ✅[Martínez Albendea, Ana](https://github.com/ana-martinezal2021)  
 * ✅[Pasca , Ioana Carmen](https://github.com/ioana-pasca) ⭐
 * ✅[Roa Fernández, Laura](https://github.com/lroa2019)
 * ✅[Saborido Sueiro, Liam](https://github.com/LiamSaboridoSueiro)  
@@ -57,11 +54,11 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 * [Mayorquín Posadas, Sebastián Andrés](https://github.com/SamthinkGit) 
 * [García benítez, Arantxa](https://github.com/Arantxagb)
 
-### (GT5) Grupo de trabajo 5
+### ✅(GT5) Grupo de trabajo 5
 
-* [Robledo Sarrión, Sergio](https://github.com/srobledo2021) ✅ ✅
-* [Lozano Torralbo, Javier](https://github.com/jlozanot2021) ✅ ✅
-* [Carlos Escarcena](https://github.com/cescarcena2021) ✅ ✒️
+* [Robledo Sarrión, Sergio](https://github.com/srobledo2021)
+* [Lozano Torralbo, Javier](https://github.com/jlozanot2021)
+* [Carlos Escarcena](https://github.com/cescarcena2021)
 
 ### (GT6) Grupo de trabajo 6
 * [Acosta Joaquim, Oriana](https://github.com/ori1710) ✅ ✅
@@ -74,7 +71,10 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 * [Moreno García, Luis](https://github.com/lmorenog2021) ✅ ✒️
 * [Peral del Pino, Iker](https://github.com/iperal2021) ✅ ✒️
 
-
+### (GT8) Grupo de trabajo 8
+* [Marí Marí, Toni](https://github.com/ToniLMM) ✅ ✅
+* [Martínez Albendea, Ana](https://github.com/ana-martinezal2021) ✅ ✒️  
+* [García Moncho, Nicolás](https://github.com/nicogmon) ✅ ✒️  
 
 
 
