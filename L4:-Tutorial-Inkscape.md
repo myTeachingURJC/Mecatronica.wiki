@@ -468,12 +468,12 @@ En esta **animación** se elimina un nodo, y luego se seleccionan y eliminan dos
 
 Si se pincha en un segmento se seleccionan automáticamente los dos nodos que une:
 
-(TODO: Animación)
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-69-path.gif)  
+
 
 ## TODO
 
 * Tutorial sobre el uso de Inkscape
-  * Multilineas
   * Figuras abiertas y cerradas
   * Práctica: Dibuja un tornillo plano
   * **Concepto**: Operaciones booleanas
