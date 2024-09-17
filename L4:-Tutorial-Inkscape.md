@@ -113,7 +113,7 @@ Volvemos a cambiar al tamaño por defecto: **Din A4** para continuar con el tuto
 
 ## Usando formas: El rectángulo
 
-Las formas son **Objetos paramétricos**. No están definidas por sus puntos, sino por sus **parámetros**. La primera forma que vamos a utilizar es el **rectángulo**
+Las formas son **Objetos paramétricos**. No están definidas por sus puntos, sino por sus **parámetros**. La primera forma que vamos a utilizar es el **rectángulo**. Por el camino, además, iremos aprendiendo **acciones básicas** de Inkscape
 
 ### Creando un rectángulo 
 
