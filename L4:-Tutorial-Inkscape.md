@@ -704,6 +704,19 @@ El reto es modificar la cadena de eslabones del reto 2 para **eliminar el rellen
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/tut-reto-3.png)   
 
+### Reto 4: Objetos con círculos y sus variantes
+
+Dibuja estos objetos, lo más parecidos posible al dibujo dado:
+
+* Un comecocos
+* Una tarta al que se le ha cortado un trozo
+* Sección de un eje aplanado
+* Arco
+* Cara sonriente (smily)
+* Cara triste
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/tut-reto-4-circulos.svg)  
+
 ## Reto 5: Mosaicos de figuras geométricas
 
 Para practicar la creación de trayectos compuestos de segmentos rectos, vamos a crear mosaicos o grupos de figuras geométricas: estrellas, triǵangulos, pentágonos, flechas...
