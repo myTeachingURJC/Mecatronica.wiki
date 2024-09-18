@@ -221,7 +221,7 @@ El mecanismos es el mismo para borrar varios objetos. Basta con seleccionarlos t
 
 ### Haz el reto 1: Robot con rectángulos
 
-Para practar lo aprendido hasta ahora haz este reto:
+Para practicar lo aprendido hasta ahora haz este reto:
 
 * [Reto 1: Dibuja un Robot con rectángulos](#reto-1-dibuja-un-robot-con-rect%C3%A1ngulos)   
 
@@ -273,7 +273,9 @@ También está accesible en el menú contextual que aparece al apretar el botón
 
 ### ¡Haz el Reto 2!: Cadena de eslabones rectangulares
 
+Para practicar lo aprendido hasta ahora haz este reto:
 
+* [Reto 2: Cadena de eslabones rectangulares]()  
 
 -----------
 (DEBUG)
