@@ -22,7 +22,7 @@
     * [Escalando objetos](#escalando-objetos)  
     * [Seleccionando objetos](#seleccionando-objetos)  
     * [Borrando objetos](#borrando-objetos)  
-    * [Haz el reto 1: Robot con rectángulos](#haz-el-reto-1-robot-con-rect%C3%A1ngulos)   
+    * [¡Haz el reto 1!: Robot con rectángulos](#haz-el-reto-1-robot-con-rect%C3%A1ngulos)   
   * [Replicando rectángulos](#replicando-rect%C3%A1ngulos)  
     * [Rotando objetos](#rotando-objetos)  
     * [Deshaciendo cambios](#deshaciendo-cambios)  
@@ -372,14 +372,12 @@ También se puede hacer directamente pinchando en el icono con la **X** en la pa
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-49-fill-properties.png)  
 
+### ¡Haz el Reto 3!: Cadena de eslabones redondeados y sin relleno
+
+
+
 -----------
 (DEBUG)
-
-### Reto 3: Cadena de eslabones redondeados y sin relleno
-
-El reto es modificar la cadena de eslabones del reto 2 para **eliminar el relleno**, **activar el trazo** con el color del relleno del eslabón ,establecer la anchura del trazo a **3 píxeles** y redondear los bordes a su máxima curvatura. Así es como deben quedar:
-
-![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/tut-reto-3.png)   
 
 ## Usando formas: Círculos/elipses
 
@@ -692,6 +690,12 @@ Dibujo un boceto de un robot usando sólo **rectángulos**. Para ello los tendr�
 Para practicar la **rotación**, la **duplicación** de objetos y en general todo lo que hemos aprendido hasta ahora te propongo que dibujes la siguiente cadena de eslabones. Hazlo lo más parecido posible. Todos los eslabones tienen las mismas dimensiones. Se diferencian en el color, la posición y la rotación
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/tut-reto-2.png)  
+
+## Reto 3: Cadena de eslabones redondeados y sin relleno
+
+El reto es modificar la cadena de eslabones del reto 2 para **eliminar el relleno**, **activar el trazo** con el color del relleno del eslabón ,establecer la anchura del trazo a **3 píxeles** y redondear los bordes a su máxima curvatura. Así es como deben quedar:
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/tut-reto-3.png)   
 
 ## Reto 5: Mosaicos de figuras geométricas
 
