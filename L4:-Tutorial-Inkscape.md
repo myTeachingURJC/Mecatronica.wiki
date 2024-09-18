@@ -609,7 +609,6 @@ Los **trayectos** son los **elementos fundamentales** de los dibujos. Se utiliza
   * **Concepto**: Eje z (altura)
   * Uso de pag-up, home, end, pag-down
   * Puntos y pendientes: Curvas
-  * Unir puntos/separarlos
   * Ajuste de puntos (Snap!)
   * Relleno con patrón
   * Guías
@@ -617,8 +616,6 @@ Los **trayectos** son los **elementos fundamentales** de los dibujos. Se utiliza
 
 ## Notas para la clase
 * Trayectos
-  * Ejemplo: dibujando flechas
-  * Reto 4: Mosaicos con figuras geométricas: Flechas, estrellas, triángulos...
   * **Trayectos curvos**: Las uniciones entre nodos son curvas. Usaremos curvas de bezier
     * Ej. Trébol de 4 hojas
       * Dibujar estrella de 4 puntas, que ya lo sabemos hacer
