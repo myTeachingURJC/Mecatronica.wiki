@@ -229,7 +229,7 @@ Para practicar lo aprendido hasta ahora haz este reto:
 
 Al hacer el reto anterior nos damos cuenta de una cosa: **Necesitamos replicar los objetos fácilmente**, y luego **editarlos**, en vez de estar creando rectángulos desde cero
 
-Muchos dibujos están formados por las mismas formas básicas, pero **trasladadas** y **rotadas**. Además, al realizar estas traslaciones y rotaciones nos podemos equivocar: es neceario deshacer los cambios. Vamos a aprender estas habilidades en este apartado, para poder hacer el **reto 2**
+Muchos dibujos están formados por las mismas formas básicas, con **las mismas dimensiones**, pero **trasladadas** y **rotadas**. Además, al realizar estas traslaciones y rotaciones nos podemos equivocar: es neceario deshacer los cambios. Vamos a aprender estas habilidades en este apartado, para poder hacer el **reto 2**
 
 ### Rotando objetos
 
@@ -273,9 +273,9 @@ También está accesible en el menú contextual que aparece al apretar el botón
 
 ### ¡Haz el Reto 2!: Cadena de eslabones rectangulares
 
-Para practicar lo aprendido hasta ahora haz este reto:
+Vamos a practicar haciendo un dibujo con rectángulos con las **mismas dimensiones**, pero **trasladados** y **rotados**:
 
-* [Reto 2: Cadena de eslabones rectangulares]()  
+* [Reto 2: Cadena de eslabones rectangulares](#reto-2-cadena-de-eslabones-rectangulares)  
 
 -----------
 (DEBUG)
