@@ -35,7 +35,7 @@
     * [Activar / Cambiar el color del trazo](#activar--cambiar-el-color-del-trazo)  
     * [Cambiando el grosor del trazo](#cambiando-el-grosor-del-trazo)  
     * [Eliminando el relleno](#eliminando-el-relleno)  
-    * [Reto 3: Cadena de eslabones y redondeados y sin relleno](#reto-3-cadena-de-eslabones-redondeados-y-sin-relleno)  
+    * [¡Haz el Reto 3!: Cadena de eslabones redondeados y sin relleno](#haz-el-reto-3-cadena-de-eslabones-redondeados-y-sin-relleno)  
 
 -------  
   * [Usando formas: Círculo/elipse](#usando-formas-c%C3%ADrculoselipses)  
