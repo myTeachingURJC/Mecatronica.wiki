@@ -28,6 +28,7 @@
     * [Deshaciendo cambios](#deshaciendo-cambios)  
     * [Duplicando objetos](#duplicando-objetos)  
     * [¡Haz el Reto 2!: Cadena de eslabones rectangulares](#haz-el-reto-2-cadena-de-eslabones-rectangulares)  
+  * [Propiedades de los rectángulos]()  
 -------  
   * [Rectángulos con esquinas redondeadas](#rect%C3%A1ngulos-con-esquinas-redondeadas)  
   * [Propiedades de los objetos: Trazo y relleno](#propiedades-de-los-objetos-trazo-y-relleno)  
@@ -276,6 +277,8 @@ También está accesible en el menú contextual que aparece al apretar el botón
 Vamos a practicar haciendo un dibujo con rectángulos con las **mismas dimensiones**, pero **trasladados** y **rotados**:
 
 * [Reto 2: Cadena de eslabones rectangulares](#reto-2-cadena-de-eslabones-rectangulares)  
+
+## Propiedades de los rectángulos
 
 -----------
 (DEBUG)
