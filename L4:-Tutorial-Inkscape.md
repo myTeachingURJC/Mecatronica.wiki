@@ -51,6 +51,7 @@
     * [Ejemplo: Dibujando una flecha](#ejemplo-dibujando-una-flecha)  
     * [¡Haz el reto 5!](#haz-el-reto-5)  
 * [¡A practicar!](#a-practicar) 
+  * [Reto 1: Dibuja un Robot con rectángulos](#reto-1-dibuja-un-robot-con-rect%C3%A1ngulos)  
   * [Reto 4: Cabeza de un robot](#reto-4-cabeza-de-un-robot)  
   * [Reto 5: Mosaico de figuras geométricas](#reto-5-mosaicos-de-figuras-geom%C3%A9tricas)  
   * [Reto 6: Dibuja un eslabón con medidas](#reto-6-eslab%C3%B3n-con-medidas)  
