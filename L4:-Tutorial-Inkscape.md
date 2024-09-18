@@ -426,19 +426,12 @@ En esta **animación** se muestra el proceso completo, abriendo el círculo, mos
 
 ### ¡Haz el Reto 4!: Objetos con círculos y sus variantes
 
+Practiquemos con los círculos, arcos, circunferencias y elipses:
+
+* [Reto 4: Objetos con círculos y sus variantes](#reto-4-objetos-con-c%C3%ADrculos-y-sus-variantes)  
+
 -----------
 (DEBUG)
-
-Dibuja estos objetos, lo más parecidos posible al dibujo dado:
-
-* Un comecocos
-* Una tarta al que se le ha cortado un trozo
-* Sección de un eje aplanado
-* Arco
-* Cara sonriente (smily)
-* Cara triste
-
-![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/tut-reto-4-circulos.svg)  
 
 ## Trayectos
 
