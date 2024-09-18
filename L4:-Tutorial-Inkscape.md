@@ -39,8 +39,7 @@
   * [Usando formas: Círculo/elipse](#usando-formas-c%C3%ADrculoselipses)  
     * [Creando círculos/elipses](#creando-c%C3%ADrculoselipses)  
     * [Elipse completa, sector, arco abierto y arco cerrado](#elipse-completa-sector-arco-abierto-arco-cerrado)  
-    * [¡Haz el Reto 4!: Objetos con círculos y sus variantes](#haz-el-reto-4-objetos-con-c%C3%ADrculos-y-sus-variantes)  
-------  
+    * [¡Haz el Reto 4!: Objetos con círculos y sus variantes](#haz-el-reto-4-objetos-con-c%C3%ADrculos-y-sus-variantes)    
   * [Trayectos](#trayectos)  
     * [Trayectos rectos](#trayectos-rectos)  
     * [Creando trayectos cerrados](#creando-trayectos-cerrados)  
@@ -52,7 +51,7 @@
     * [Trayecto cerrado/abierto](#trayecto-cerradoabierto)  
     * [Ejemplo: Dibujando una estrella de 4 puntas](#ejemplo-dibujando-una-estrella-de-4-puntas)  
     * [Ejemplo: Dibujando una flecha](#ejemplo-dibujando-una-flecha)  
-    * [¡Haz el reto 5!](#haz-el-reto-5)  
+    * [¡Haz el reto 5!: Mosaico de figuras geométricas](#haz-el-reto-5-mosaicos-de-figuras-geom%C3%A9tricas)  
 * [¡A practicar!](#a-practicar) 
   * [Reto 1: Dibuja un Robot con rectángulos](#reto-1-dibuja-un-robot-con-rect%C3%A1ngulos)  
   * [Reto 2: Cadena de eslabones rectangulares](#reto-2-cadena-de-eslabones-rectangulares)  
