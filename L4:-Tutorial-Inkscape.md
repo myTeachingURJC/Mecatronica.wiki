@@ -311,9 +311,6 @@ En esta **animación** se muestra el funcionamiento de los nodos de los rectáng
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-37-nodos-rect.gif)  
 
------------
-(DEBUG)
-
 ### Propiedades de los objetos: Trazo y relleno
 
 Todos los objetos que dibujamos tienen dos propiedades muy importante: el **trazo** y **el relleno**:
@@ -340,7 +337,7 @@ En esta **animación** lo vemos en funcionamiento:
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-42-stroke-fill.gif)  
 
-## Activar / Cambiar el color del trazo
+### Activar / Cambiar el color del trazo
 
 Para **activar el trazo** basta seleccionar el rectángulo y **asignar un color al trazo**. Lo podemos hacer de muchas formas. La más rápida es pinchar en el color en la zona inferior de la ventana a la vez que se aprieta la tecla **Shift**. En esta **animación** lo vemos en funcionamiento
 
@@ -350,7 +347,7 @@ Otra forma es apretar **el botón derecho** del ratón sobre el color y seleccio
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-44-stroke.gif)  
 
-## Cambiando el grosor del trazo
+### Cambiando el grosor del trazo
 
 Para cambiar el **grosor del trazo** seleccionamos el rectángulo y accedemos a la **ventana de propiedades de relleno y borde**, pinchando en el icono indicado. En la parte derecha nos aparecerá la **nueva ventana** con las propiedades distribuidas en pestañas
 
@@ -360,7 +357,7 @@ Dentro de esta ventana hay 3 pestañas: **Relleno**, **Color del trazo** y **Est
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-46-fill-properties.png)    
 
-## Eliminando el relleno
+### Eliminando el relleno
 
 Para eliminar el relleno accedemos también a las **Propiedades de relleno y borde** y dentro de la ventana a la **pestaña de relleno**. Ahí pinchamos en el icono que tiene una **X**
 
@@ -374,7 +371,10 @@ También se puede hacer directamente pinchando en el icono con la **X** en la pa
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-49-fill-properties.png)  
 
-## Reto 3: Cadena de eslabones redondeados y sin relleno
+-----------
+(DEBUG)
+
+### Reto 3: Cadena de eslabones redondeados y sin relleno
 
 El reto es modificar la cadena de eslabones del reto 2 para **eliminar el relleno**, **activar el trazo** con el color del relleno del eslabón ,establecer la anchura del trazo a **3 píxeles** y redondear los bordes a su máxima curvatura. Así es como deben quedar:
 
