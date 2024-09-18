@@ -14,7 +14,7 @@
   * [Comenzamos](#comenzamos)  
     * [Crear un documento nuevo](#crear-un-documento-nuevo)  
     * [Configurando la página](#configurando-la-p%C3%A1gina)  
-  * [Usando fórmulas: El rectángulo](#usando-formas-el-rect%C3%A1ngulo)  
+  * [Usando formas: El rectángulo](#usando-formas-el-rect%C3%A1ngulo)  
     * [Creando un rectángulo](#creando-un-rect%C3%A1ngulo)  
     * [Guardando el dibujo](#guardando-el-dibujo)  
     * [Estableciendo el color del fondo de los rectángulos](#estableciendo-el-color-del-fondo-de-los-rect%C3%A1ngulos)  
@@ -23,11 +23,12 @@
     * [Seleccionando objetos](#seleccionando-objetos)  
     * [Borrando objetos](#borrando-objetos)  
     * [Haz el reto 1: Robot con rectángulos](#haz-el-reto-1-robot-con-rect%C3%A1ngulos)   
------
-  * [Rotando objetos](#rotando-objetos)  
-  * [Deshaciendo cambios](#deshaciendo-cambios)  
-  * [Duplicando objetos](#duplicando-objetos)  
-  * [Reto 2: Cadena de eslabones rectangulares](#reto-2-cadena-de-eslabones-rectangulares)  
+  * [Replicando rectángulos]()  
+    * [Rotando objetos](#rotando-objetos)  
+    * [Deshaciendo cambios](#deshaciendo-cambios)  
+    * [Duplicando objetos](#duplicando-objetos)  
+    * [Reto 2: Cadena de eslabones rectangulares](#reto-2-cadena-de-eslabones-rectangulares)
+-------  
   * [Rectángulos con esquinas redondeadas](#rect%C3%A1ngulos-con-esquinas-redondeadas)  
   * [Propiedades de los objetos: Trazo y relleno](#propiedades-de-los-objetos-trazo-y-relleno)  
   * [Activar / Cambiar el color del trazo](#activar--cambiar-el-color-del-trazo)  
@@ -222,7 +223,13 @@ Para practar lo aprendido hasta ahora haz este reto:
 
 * [Reto 1: Dibuja un Robot con rectángulos](#reto-1-dibuja-un-robot-con-rect%C3%A1ngulos)   
 
-## Rotando objetos
+## Replicando rectángulos
+
+Al hacer el reto anterior nos damos cuenta de una cosa: **Necesitamos replicar los objetos fácilmente**, y luego **editarlos**, en vez de estar creando rectángulos desde cero
+
+Muchos dibujos están formados por las mismas formas básicas, pero **trasladadas** y **rotadas**. Además, al realizar estas traslaciones y rotaciones nos podemos equivocar: es neceario deshacer los cambios. Vamos a aprender estas habilidades en este apartado, para poder hacer el **reto 2**
+
+### Rotando objetos
 
 Los objetos se pueden rotar. Primero pinchamos en ellos para seleccionarlos. Entramos en el modo de escalado. Si pinchamos una segunda vez, pasamos al **modo de rotación**. En este modo veremos que en las esquinas aparecen unas **flechas curvadas**
 
