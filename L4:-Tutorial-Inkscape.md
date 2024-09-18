@@ -430,9 +430,6 @@ Practiquemos con los círculos, arcos, circunferencias y elipses:
 
 * [Reto 4: Objetos con círculos y sus variantes](#reto-4-objetos-con-c%C3%ADrculos-y-sus-variantes)  
 
------------
-(DEBUG)
-
 ## Trayectos
 
 Los trayectos son los **elementos principales** de dibujo. Están formados por **nodos** (puntos) unidos mediante segmentos. Estos segmentos pueden ser **rectos** o **curvos**. Los trayectos pueden ser **abiertos** o **cerrados**
@@ -594,6 +591,9 @@ En este ejemplo dibujamos una flecha. Lo hacemos igual: la dibujamos a mano alza
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-86-ejemplo-flecha.png)  
 
 ### ¡Haz el Reto 5!
+
+-----------
+(DEBUG)
 
 Practica con los trayectos. Haz el reto 5:
 
