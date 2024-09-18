@@ -383,12 +383,9 @@ Vamos a practicar la **modificación** de las **propiedades de los rectángulos*
 
 Vamos a aprender sobre la siguiente **forma fundamental**: Círculos, circunferencias y elipses
 
------------
-(DEBUG)
+### Creando círculos/elipses
 
-### Usando formas: 
-
-Vamos a aprender nuestra segundo forma: Círculos/elipses. Pinchamos en el icono correspondiente de la izquierda. El cursor nos cambia mostrando un círculo del color seleccionado (azul en nuestro caso)
+Vamos a aprender nuestra segunda forma: Círculos/elipses. Pinchamos en el icono correspondiente de la izquierda. El cursor nos cambia mostrando un círculo del color seleccionado (azul en nuestro caso)
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-50-circulo.png)  
 
@@ -403,6 +400,9 @@ En esta **animación** se crean diferentes formas elípticas/circulares
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-52-stroke.gif)  
 
 El color del fondo y del trazo funciona igual que con los rectángulos
+
+-----------
+(DEBUG)
 
 ## Elipse completa, sector, arco abierto, arco cerrado
 
