@@ -379,11 +379,14 @@ Vamos a practicar la **modificación** de las **propiedades de los rectángulos*
 
 * [Reto 3: Cadena de eslabones redondeados y sin relleno](#reto-3-cadena-de-eslabones-redondeados-y-sin-relleno)  
 
+## Usando formas: Círculos/elipses
+
+Vamos a aprender sobre la siguiente **forma fundamental**: Círculos, circunferencias y elipses
 
 -----------
 (DEBUG)
 
-## Usando formas: Círculos/elipses
+### Usando formas: 
 
 Vamos a aprender nuestra segundo forma: Círculos/elipses. Pinchamos en el icono correspondiente de la izquierda. El cursor nos cambia mostrando un círculo del color seleccionado (azul en nuestro caso)
 
