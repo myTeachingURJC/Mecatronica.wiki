@@ -401,10 +401,7 @@ En esta **animación** se crean diferentes formas elípticas/circulares
 
 El color del fondo y del trazo funciona igual que con los rectángulos
 
------------
-(DEBUG)
-
-## Elipse completa, sector, arco abierto, arco cerrado
+### Elipse completa, sector, arco abierto, arco cerrado
 
 Las circunferencias/elipses se hacen por defecto cerradas, pero se pueden abrir y cambiar el modo en el que se conectan los extremos abiertos. Tenemos estos cuatro tipos:
 
@@ -427,7 +424,10 @@ En esta **animación** se muestra el proceso completo, abriendo el círculo, mos
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-56-arc.gif)  
 
-## Reto 4: Dibuja estos objetos con círculos y sus variantes
+### ¡Haz el Reto 4!: Objetos con círculos y sus variantes
+
+-----------
+(DEBUG)
 
 Dibuja estos objetos, lo más parecidos posible al dibujo dado:
 
