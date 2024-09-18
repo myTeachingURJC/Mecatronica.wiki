@@ -39,7 +39,7 @@
   * [Usando formas: Círculo/elipse](#usando-formas-c%C3%ADrculoselipses)  
     * [Creando círculos/elipses](#creando-c%C3%ADrculoselipses)  
     * [Elipse completa, sector, arco abierto y arco cerrado](#elipse-completa-sector-arco-abierto-arco-cerrado)  
-    * [Reto 4: Dibujo estos objetos con círculos y sus variantes](#reto-4-dibuja-estos-objetos-con-c%C3%ADrculos-y-sus-variantes)  
+    * [¡Haz el Reto 4!: Objetos con círculos y sus variantes](#haz-el-reto-4-objetos-con-c%C3%ADrculos-y-sus-variantes)  
 ------  
   * [Trayectos](#trayectos)  
     * [Trayectos rectos](#trayectos-rectos)  
