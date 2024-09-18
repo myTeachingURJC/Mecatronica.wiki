@@ -57,7 +57,7 @@
   * [Reto 1: Dibuja un Robot con rectángulos](#reto-1-dibuja-un-robot-con-rect%C3%A1ngulos)  
   * [Reto 2: Cadena de eslabones rectangulares](#reto-2-cadena-de-eslabones-rectangulares)  
   * [Reto 3: Cadena de eslabones redondeados y sin relleno](#reto-3-cadena-de-eslabones-redondeados-y-sin-relleno)  
-  * [Reto 4: Cabeza de un robot](#reto-4-cabeza-de-un-robot)  
+  * [Reto 4: Objetos con círculos y sus variantes](#reto-4-objetos-con-c%C3%ADrculos-y-sus-variantes)  
   * [Reto 5: Mosaico de figuras geométricas](#reto-5-mosaicos-de-figuras-geom%C3%A9tricas)  
   * [Reto 6: Dibuja un eslabón con medidas](#reto-6-eslab%C3%B3n-con-medidas)  
   * [Reto 7: Cadena cinemática](#reto-7-cadena-cinem%C3%A1tica)  
