@@ -271,9 +271,7 @@ También está accesible en el menú contextual que aparece al apretar el botón
 
 ### ¡Haz el Reto 2!: Cadena de eslabones rectangulares
 
-Para practicar la **rotación**, la **duplicación** de objetos y en general todo lo que hemos aprendido hasta ahora te propongo que dibujes la siguiente cadena de eslabones. Hazlo lo más parecido posible. Todos los eslabones tienen las mismas dimensiones. Se diferencian en el color, la posición y la rotación
 
-![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/tut-reto-2.png)  
 
 -----------
 (DEBUG)
@@ -677,6 +675,12 @@ Para practicar las diferentes técnicas de dibujo te propongo estos retos. Aprov
 Dibujo un boceto de un robot usando sólo **rectángulos**. Para ello los tendrás que **mover**, **escalar** y **cambiar de color**. Guárdalo en un fichero y súbelo a tu repositorio personal de mecatrónica. Da rienda suelta a tu creatividad. No pasa nada si el dibujo es muy básico. Recuerda que somos ingenieros, no artistas 😉️
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/tut-reto-1-robot-rectangulos.png)  
+
+## Reto 2: Cadena de eslabones rectangulares
+
+Para practicar la **rotación**, la **duplicación** de objetos y en general todo lo que hemos aprendido hasta ahora te propongo que dibujes la siguiente cadena de eslabones. Hazlo lo más parecido posible. Todos los eslabones tienen las mismas dimensiones. Se diferencian en el color, la posición y la rotación
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/tut-reto-2.png)  
 
 ## Reto 5: Mosaicos de figuras geométricas
 
