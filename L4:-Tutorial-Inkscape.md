@@ -27,7 +27,7 @@
     * [Rotando objetos](#rotando-objetos)  
     * [Deshaciendo cambios](#deshaciendo-cambios)  
     * [Duplicando objetos](#duplicando-objetos)  
-    * [Reto 2: Cadena de eslabones rectangulares](#reto-2-cadena-de-eslabones-rectangulares)
+    * [¡Haz el Reto 2!: Cadena de eslabones rectangulares](#haz-el-reto-2-cadena-de-eslabones-rectangulares)  
 -------  
   * [Rectángulos con esquinas redondeadas](#rect%C3%A1ngulos-con-esquinas-redondeadas)  
   * [Propiedades de los objetos: Trazo y relleno](#propiedades-de-los-objetos-trazo-y-relleno)  
