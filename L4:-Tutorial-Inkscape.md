@@ -704,7 +704,7 @@ El reto es modificar la cadena de eslabones del reto 2 para **eliminar el rellen
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/tut-reto-3.png)   
 
-### Reto 4: Objetos con círculos y sus variantes
+## Reto 4: Objetos con círculos y sus variantes
 
 Dibuja estos objetos, lo más parecidos posible al dibujo dado:
 
