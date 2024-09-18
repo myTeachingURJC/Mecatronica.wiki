@@ -280,10 +280,12 @@ Vamos a practicar haciendo un dibujo con rectángulos con las **mismas dimension
 
 ## Propiedades de los rectángulos
 
+Los rectángulos tienen **propiedades específicas**, como el **redondeo**. Son sólo aplicables a las **formas rectangulares**. Pero también tienen **propiedades generales**, que se aplican a **otras formas**. Ejemplo de propiedades generales son el **relleno**, y **el estilo del trazo**
+
+### Redondeando esquinas
+
 -----------
 (DEBUG)
-
-## Rectángulos con esquinas redondeadas
 
 Los rectángulos que dibujamos, o cualquiera de las otras formas disponibles (que veremos más adelante) tienen unos **puntos especiales** o **nodos** que permiten cambiar parámetros de su geometría
 
