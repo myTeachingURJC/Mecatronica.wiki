@@ -247,7 +247,7 @@ En el modo rotación vemos que aparece una **cruceta**: nos indica el **centro d
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-30-rot-centro.gif)  
 
-## Deshaciendo cambios
+### Deshaciendo cambios
 
 En cualquier momento podemos **deshacer** los últimos cambios. Por ejemplo, nos puede ocurrir que al rotar una figura no lo hagamos correctamente, y queramos volver a la situación inicial para repetir esta rotación. Basta con apretar el icono de **deshacer** (undo) en la parte superior
 
@@ -261,7 +261,7 @@ En esta **animación** lo vemos en funcionamiento:
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-32-undo.gif)  
 
-## Duplicando objetos
+### Duplicando objetos
 
 Cuando estamos diseñando y dibujando, muchas veces queremos **reutilizar objetos** que hemos creado previamente y modificarlos. Para ello tenemos que **duplicar** los objetos. Esto se hace **seleccionando el objeto** a duplicar (que pueden ser varios) y pinchando en el icono **Duplicar** (Que también está en el menú Edición/Duplicar). Para ir más rápido, se utiliza el atajo **Ctrl-D**
 
@@ -269,11 +269,14 @@ También está accesible en el menú contextual que aparece al apretar el botón
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-32-dup.gif)  
 
-## Reto 2: Cadena de eslabones rectangulares
+### ¡Haz el Reto 2!: Cadena de eslabones rectangulares
 
 Para practicar la **rotación**, la **duplicación** de objetos y en general todo lo que hemos aprendido hasta ahora te propongo que dibujes la siguiente cadena de eslabones. Hazlo lo más parecido posible. Todos los eslabones tienen las mismas dimensiones. Se diferencian en el color, la posición y la rotación
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/tut-reto-2.png)  
+
+-----------
+(DEBUG)
 
 ## Rectángulos con esquinas redondeadas
 
