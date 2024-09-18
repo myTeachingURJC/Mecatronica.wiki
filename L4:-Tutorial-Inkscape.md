@@ -375,6 +375,9 @@ También se puede hacer directamente pinchando en el icono con la **X** en la pa
 
 ### ¡Haz el Reto 3!: Cadena de eslabones redondeados y sin relleno
 
+Vamos a practicar la **modificación** de las **propiedades de los rectángulos** 
+
+* [Reto 3: Cadena de eslabones redondeados y sin relleno](#reto-3-cadena-de-eslabones-redondeados-y-sin-relleno)  
 
 
 -----------
