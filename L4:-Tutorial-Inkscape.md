@@ -590,14 +590,14 @@ En este ejemplo dibujamos una flecha. Lo hacemos igual: la dibujamos a mano alza
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-86-ejemplo-flecha.png)  
 
-### ¡Haz el Reto 5!
+### ¡Haz el Reto 5!: Mosaicos de figuras geométricas
+
+Los **trayectos** son los **elementos fundamentales** de los dibujos. Se utilizan muchísimo, y es muy importante tener soltura con ellos. Practica todo lo que pueda con ellos. Haz este reto:
+
+* [Reto 5: Mosaico de figuras geométricas](#reto-5-mosaicos-de-figuras-geom%C3%A9tricas)  
 
 -----------
 (DEBUG)
-
-Practica con los trayectos. Haz el reto 5:
-
-* [Reto 5: Mosaico de figuras geométricas](#reto-5-mosaicos-de-figuras-geom%C3%A9tricas)  
 
 
 ## TODO
