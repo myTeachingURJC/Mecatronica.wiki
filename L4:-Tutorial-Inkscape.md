@@ -285,9 +285,6 @@ Los rectángulos tienen **propiedades específicas**, como el **redondeo**. Son 
 
 ### Redondeando esquinas
 
------------
-(DEBUG)
-
 Los rectángulos que dibujamos, o cualquiera de las otras formas disponibles (que veremos más adelante) tienen unos **puntos especiales** o **nodos** que permiten cambiar parámetros de su geometría
 
 Para acceder a estos puntos pinchamos en el icono de la izquierda que dice **Herramienta Nodo**
@@ -314,7 +311,10 @@ En esta **animación** se muestra el funcionamiento de los nodos de los rectáng
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-37-nodos-rect.gif)  
 
-## Propiedades de los objetos: Trazo y relleno
+-----------
+(DEBUG)
+
+### Propiedades de los objetos: Trazo y relleno
 
 Todos los objetos que dibujamos tienen dos propiedades muy importante: el **trazo** y **el relleno**:
 
