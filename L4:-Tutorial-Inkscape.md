@@ -632,6 +632,14 @@ En esta **animación** vemos el proceso completo:
 
 ### Dibujando un trébol de 4 hojas
 
+Empezamos primero dibujando una **estrella de 4 puntas**, que ya lo sabemos hacer. Al terminar **visualizamos los nodos**. En total tenemos 8, de los cuales 4 están en el interior y 4 en el exterior
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-93-trebol.png)  
+
+Seleccionamos el nodo de la punta superior, lo convertimos a curva y arrastramos los tiradores para crear la hoja superior del trébol
+
+
+
 
 
 -----------
