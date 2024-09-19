@@ -660,8 +660,8 @@ Practica con los trayectos curvos y la conversión de nodo recto a curvo haciend
 (DEBUG)
 
 * Nodos esquina
-* Nodos curvos
-* Nodos curvos simétricos
+* Nodos suaves
+* Nodos suaves simétricos
 
 ## TODO
 
