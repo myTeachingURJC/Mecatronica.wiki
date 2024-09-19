@@ -883,13 +883,13 @@ Para practicar con la creación de trayectos curvos, haz esta margarita. Usa pri
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-97-reto-6-margarita.png)  
 
+### Reto 7: Objetos con curvas
+
+Dibuja esta **nube** y esta **mano**, usando la herramienta pluma. Intenta hacerlas "del tirón", en modo experto, con un único trayecto. No te preocupes si no queda bien. Luego edita los nodos para recolocarlos y ajustar sus tiradores
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/tut-reto7.svg)  
+
 -----
-
-### Reto 6: Objetos con curvas
-
-Para practicar la creación de objetos con trayectos curvos (usando curvas de bezier) te propongo que hagas estos dibujos usando la herramienta de la pluma para generar los contornos
-
-![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/tut-reto-5.png)  
 
 ### Reto 7: Piezas del tetris
 
