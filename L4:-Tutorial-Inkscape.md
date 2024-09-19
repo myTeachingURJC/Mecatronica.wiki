@@ -677,6 +677,18 @@ En esta otra figura se muestran los **nodos esquina** (no derivables). El de la 
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-100-nodos.png)  
 
+## Conversiones entre nodos
+
+Los nodos los podemos **modificar** para **pasar de un tipo a otro**. Esto ya lo hemos hecho al crear curvas. Partimos de un nodo essquina y pinchamos en el icono de convertir a nodo suave simétrico. Ahora lo vamos a hacer a la inversa
+
+Partir de una curva con un **nodo suave simétrico** y pinchamos en el icono **nodo esquina**. El nodo se convierte a **esquina**, pero no apreciamos a simple vista nada porque los dos tiradores siguen iguales. Movemos uno de los tiradores para comprobar que están separados, y que cada uno tiene una tangente diferente
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-101-nodos.png)  
+
+Si ahora volvemos a apretar en el icono de **modo esquina** los tiradores **desaparecen** y los dos segmentos se vuelven **rectos**
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-102-nodos.png)  
+
 -----------
 (DEBUG)
 
