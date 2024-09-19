@@ -617,7 +617,17 @@ El trayecto se convierte en una curva. Sigue teniendo 3 nodos: los dos extramos 
 
 Los tiradores nos permite **cambiar la curva**, definiendo **la tangente** y **la anchura**
 
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-90-curva.png)  
 
+Colocamos la tangente horizontal y cambiamos la anchura para obtener la curva final que queremos, que es una especie de **pétalo**
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-91-curva.png)  
+
+¡Ya tenemos nuestra primera curva! Fíjate que cualquier **Punta recta** que hagamos, la podemos **convertir a curva**. Con esto podemos crear nuestro objetos usando líneas rectas y luego los convertimos a curvas
+
+En esta **animación** vemos el proceso completo:
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-92-curva.gif)  
 
 -----------
 (DEBUG)
