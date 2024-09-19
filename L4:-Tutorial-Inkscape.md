@@ -55,6 +55,7 @@
   * [Trayectos curvos](#trayectos-curvos)  
     * [Mi primera curva](#mi-primera-curva)  
     * [Dibujando un trébol de 4 hojas](#dibujando-un-tr%C3%A9bol-de-4-hojas)  
+    * [¡Haz el reto 6!: Dibuja una margarita](#haz-el-reto-6-dibuja-una-margarita)  
 * [¡A practicar!](#a-practicar) 
   * [Reto 1: Dibuja un Robot con rectángulos](#reto-1-dibuja-un-robot-con-rect%C3%A1ngulos)  
   * [Reto 2: Cadena de eslabones rectangulares](#reto-2-cadena-de-eslabones-rectangulares)  
