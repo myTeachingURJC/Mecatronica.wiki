@@ -59,6 +59,7 @@
   * [Trayectos y nodos](#trayectos-y-nodos)  
     * [Tipos de nodos](#tipos-de-nodos)  
     * [Conversiones entre nodos](#conversiones-entre-nodos)  
+    * [Añadiendo/eliminado tiradores](#a%C3%B1adiendoeliminando-tiradores)  
 * [¡A practicar!](#a-practicar) 
   * [Reto 1: Dibuja un Robot con rectángulos](#reto-1-dibuja-un-robot-con-rect%C3%A1ngulos)  
   * [Reto 2: Cadena de eslabones rectangulares](#reto-2-cadena-de-eslabones-rectangulares)  
