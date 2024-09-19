@@ -740,6 +740,21 @@ Vamos a dibujar un "pétalo" de la margarita del tirón. Para ello **pinchamos**
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-111-curvas.png)  
 
+Pinchamos con botón izquierdo y arrastramos. Nos aparece el nodo con los tiradores. Colocamos el tirador en la posición deseada (sin dejar de apretar el botón izquierdo del ratón)
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-112-curvas.png)  
+
+Ahora **soltamos el botón izquierdo** y movemos el ratón a la posición del siguiente nodo. Nos aparece el segmento curvo
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-113-curvas.png)  
+
+Como de momento no queremos seguir colocando más segmentos, hacemos **doble click** para terminar
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-114-curvas.png)  
+
+En esta **animación** se muestra el proceso:
+
+
 
 -----------
 (DEBUG)
