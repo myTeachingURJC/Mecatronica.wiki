@@ -661,6 +661,12 @@ Los **nodos** son los **puntos de unión** entre **los segmentos** que componen 
 
 ## Tipos de nodos
 
+Hay varios tipos de nodos, que se dividen en **2 categorías**: **Nodos esquina** y **nodos suaves**. Los nodos esquina es lo que en ingeniería denominamos **no derivables**: Es decir, que tienen dos tangentes no contínuas. Hay un "Salto" en las pendientes.  Por contra, **Los nodos suaves** son **derivables**. Sus tangentes con contínuas, lo que **suaviza el trayecto**
+
+Los nodos suaves, a su vez, los dividimos en **normales** y **simétricos**. En ambos nodos hay un segmento curvo en cada lado. En los nodos normales estos segmentos curvos pueden ser cualesquiera. Pero en los **Nodos simétricos** su dos segmentos curvos con simétricos
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-98-nodos.svg)  
+
 -----------
 (DEBUG)
 
