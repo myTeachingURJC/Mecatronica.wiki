@@ -724,13 +724,9 @@ Al hacerlo aparecen los **tiradores interiores**, aunque el segmento se sigue vi
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-109-nodos.png)  
 
-En esta **animación** se muestra todo el proceso: Primero convertimos un segmento recto a curvo y luego de curvo a recto
+En esta **animación** se muestra todo el proceso: Primero convertimos un segmento curvo a recto y luego de recto a curvo
 
-
-
-----
-En esta **animación** se muestra el proceso
-
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-110-nodos.gif)  
 
 
 -----------
