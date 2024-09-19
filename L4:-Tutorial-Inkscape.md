@@ -669,7 +669,10 @@ Los nodos suaves, a su vez, los dividimos en **normales** y **simétricos**. En 
 
 En los **nodos esquina** los sementos pueden ser **ambos curvos**, uno **curvo** y otro **recto** o **ambos rectos**. A simple vista los distinguimos mirando **sus tiradores**
 
-(Dibujo)  
+En esta figura se muestran los **nodos suaves** anteriores, mostrando sus **tiradores**. En el nodo suave, los tiradores izquierdo y derecho **son diferentes**, produciendo curvas diferenets a izquierda y derecha. En el caso del **nodo suave simétrico** los tiradores **son simétricos** y producen curvas similares a izquierda y derecha (No son simétricas porque los puntos extremos inferiores pueden ser distintos)
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-99-nodos.png)  
+
 
 -----------
 (DEBUG)
