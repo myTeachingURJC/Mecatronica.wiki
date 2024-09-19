@@ -629,6 +629,10 @@ En esta **animación** vemos el proceso completo:
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-92-curva.gif)  
 
+### Dibujando un trébol de 4 hojas
+
+
+
 -----------
 (DEBUG)
 
