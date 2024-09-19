@@ -754,6 +754,16 @@ Como de momento no queremos seguir colocando más segmentos, hacemos **doble cli
 
 En esta **animación** se muestra el proceso:
 
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-115-curvas.gif)  
+
+### Ejemplo: Dibujando el trebol de 4 hojas del tirón
+
+Para practicar vamos a volver a dibujar el **trébol de 4 hojas**, pero ahora del tirón. La primera hoja se dibuja como ya sabemos, pero ahora al llegar al tercer punto sólo hacemos **un click** para comenzar la siguiente hoja. En esta segunda hoja colocamos el tirador en vertical, arrastrando hacia abajo
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-116-curvas.png)  
+
+En esta **animación** se muestra el dibujo completo del trébol:
+
 
 
 -----------
