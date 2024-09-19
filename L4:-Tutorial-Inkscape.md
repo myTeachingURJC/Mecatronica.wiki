@@ -782,7 +782,6 @@ Para practicar el **modo experto**, haciendo trayectos curvos del tirón, haz el
 
 * Tutorial sobre el uso de Inkscape
   * Práctica: Dibuja un tornillo plano
-  * **Concepto**: Operaciones booleanas
   * **Concepto** Capas!!
   * **Conepto**: Agrupar/desagrupar
   * **Concepto**: Eje z (altura)
@@ -796,6 +795,7 @@ Para practicar el **modo experto**, haciendo trayectos curvos del tirón, haz el
 ## Notas para la clase
 
 * Ténica de diseño: Geometría constructiva
+  * **Concepto**: Operaciones booleanas
   * Combinación de formas y objetos usando los operadores booleanos: union, diferencia, intersección
   * **Unión**: Añadir material
   * Ej. Unión un rectángulo con un círculo
