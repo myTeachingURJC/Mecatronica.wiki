@@ -771,6 +771,10 @@ En esta **animación** se muestra el dibujo completo del trébol:
 
 ### ¡Haz el reto 7!: Objetos con curvas
 
+Para practicar el **modo experto**, haciendo trayectos curvos del tirón, haz el reto 7:
+
+* [Reto 7: Objetos con curvas](#reto-7-objetos-con-curvas)  
+
 -----------
 (DEBUG)
 
