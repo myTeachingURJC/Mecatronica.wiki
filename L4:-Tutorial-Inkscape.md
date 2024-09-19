@@ -662,7 +662,7 @@ Practica con los trayectos curvos y la conversión de nodo recto a curvo haciend
 
 Los **nodos** son los **puntos de unión** entre **los segmentos** que componen el **trayecto**. Ahora el concepto **segmento** lo tratamos de una manera más amplia: también incluye los **segmentos curvos**
 
-## Tipos de nodos
+### Tipos de nodos
 
 Hay varios tipos de nodos, que se dividen en **2 categorías**: **Nodos esquina** y **nodos suaves**. Los nodos esquina es lo que en ingeniería denominamos **no derivables**: Es decir, que tienen dos tangentes no contínuas. Hay un "Salto" en las pendientes.  Por contra, **Los nodos suaves** son **derivables**. Sus tangentes con contínuas, lo que **suaviza el trayecto**
 
@@ -680,7 +680,7 @@ En esta otra figura se muestran los **nodos esquina** (no derivables). El de la 
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-100-nodos.png)  
 
-## Conversiones entre nodos
+### Conversiones entre nodos
 
 Los nodos los podemos **modificar** para **pasar de un tipo a otro**. Esto ya lo hemos hecho al crear curvas. Partimos de un nodo essquina y pinchamos en el icono de convertir a nodo suave simétrico. Ahora lo vamos a hacer a la inversa
 
@@ -696,7 +696,7 @@ En esta **animación** vemos el proceso completo de pasar de un nodo suave simé
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-103-nodos.gif)  
 
-## Añadiendo/eliminando tiradores
+### Añadiendo/eliminando tiradores
 
 Para añadir **Un tirador** a un nodo esquina apretamos la tecla **shift**, pinchamos en el nodo y lo arrastramos. Aparece el nodo y lo posicionamos. Si repetimos la operación nos aparece el **segundo tirador**
 
@@ -706,7 +706,7 @@ Para eliminar tiradores pulsamos la **tecla Ctrl** y pinchamos en el tirador:
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-105-nodos.gif)  
 
-## Segmentos curvos/rectos
+### Segmentos curvos/rectos
 
 Los **segmentos curvos** se pueden convertir en **rectos**. Primero se pincha en el segmento curvo, con lo que se seleccionan sus dos nodos extremos. Después se pincha en el icono "Hacer segmento curvo"
 
@@ -727,6 +727,13 @@ Al hacerlo aparecen los **tiradores interiores**, aunque el segmento se sigue vi
 En esta **animación** se muestra todo el proceso: Primero convertimos un segmento curvo a recto y luego de recto a curvo
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-110-nodos.gif)  
+
+## Trayectos con curvas y rectas
+
+Los trayectos son colecciones de nodos que están unidos por segmentos. Según cómo sean los nodos de los extremos, estos segmentos pueden ser curvos o rectos. Hasta ahora hemos dibujado primero trayectos compuestos por líneas rectas, y luego modifcamos los nodos para generar las curvas. Sin embargo, con la herramienta de la pluma podemos crear **trayectos rectos y curvos del tirón**: Vamos a aprender **el modo experto**
+
+### Modo experto: Dibujando trayectos curvos del tirón
+
 
 
 -----------
