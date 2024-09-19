@@ -736,6 +736,9 @@ Los trayectos son colecciones de nodos que están unidos por segmentos. Según c
 
 ### Modo experto: Dibujando trayectos curvos del tirón
 
+Vamos a dibujar un "pétalo" de la margarita del tirón. Para ello **pinchamos** en la **herramienta de la pluma**, colocamos el **primer punto** pulsando el botón izquiedo del ratón y movemos el cursor a la parte superior para colocar el siguiente nodo
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-111-curvas.png)  
 
 
 -----------
