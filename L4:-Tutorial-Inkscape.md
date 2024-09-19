@@ -708,7 +708,7 @@ Para eliminar tiradores pulsamos la **tecla Ctrl** y pinchamos en el tirador:
 
 ## Segmentos curvos/rectos
 
-Los **segmentos curvos** se pueden convertir en **rectos**. Primero se pincha en el segmento curvo, con lo que se seleccionan sus dos nodos extremos. Después se pincha en el icono "Hacer segmento recto"
+Los **segmentos curvos** se pueden convertir en **rectos**. Primero se pincha en el segmento curvo, con lo que se seleccionan sus dos nodos extremos. Después se pincha en el icono "Hacer segmento curvo"
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-106-nodos.png)  
 
@@ -716,6 +716,13 @@ Se eliminan los tiradores interiores, y los exteriores quedan alineados, formand
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-107-nodos.png)  
 
+Para convertir los **segmentos rectos** en **curvos**, seleccionamos el segmento, con lo que seleccionan sus nodos extremos, y pinchamos en el icono de **hacer segmento curvo**
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-108-nodos.png)  
+
+Al hacerlo aparecen 
+
+----
 En esta **animación** se muestra el proceso
 
 
