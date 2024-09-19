@@ -603,6 +603,13 @@ Los **trayectos** no sólo están formados por **líneas rectas**, sino también
 
 ### Mi primera curva
 
+Con la herramienta de **creación de trayectos**, dibujamos un **trayecto con dos segmentos** y tres puntos, con el punto central mirando hacia arriba. Es la punta superior de la estrella de cuatro puntas que hicimos en la sección anterior
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-87-curva.png)  
+
+
+
+
 -----------
 (DEBUG)
 
