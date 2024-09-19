@@ -694,12 +694,12 @@ En esta **animación** vemos el proceso completo de pasar de un nodo suave simé
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-103-nodos.gif)  
 
+## Añadiendo/eliminando tiradores
+
+
+
 -----------
 (DEBUG)
-
-* Nodos esquina
-* Nodos suaves
-* Nodos suaves simétricos
 
 ## TODO
 
