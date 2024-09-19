@@ -649,7 +649,9 @@ Lo rellenamos de color verde y ¡Ya lo tenemos! Fácil, ¿No? 😃
 
 ### ¡Haz el reto 6!: Dibuja una margarita
 
+Practica con los trayectos curvos y la conversión de nodo recto a curvo haciendo este reto
 
+* [Reto 6: Dibuja una margarita](#reto-6-dibuja-una-margarita)  
 
 -----------
 (DEBUG)
