@@ -65,6 +65,7 @@
     * [Modo experto: Dibujando trayectos curvos del tirón](#modo-experto-dibujando-trayectos-curvos-del-tir%C3%B3n)  
     * [Ejemplo: Dibujando el trebol de 4 hojas del tirón](#ejemplo-dibujando-el-trebol-de-4-hojas-del-tir%C3%B3n)  
     * [¡Haz el reto 7!: Objetos con curvas](#haz-el-reto-7-objetos-con-curvas)  
+  * [Estrellas y polígonos](#estrellas-y-pol%C3%ADgonos)  
 * [¡A practicar!](#a-practicar) 
   * [Reto 1: Dibuja un Robot con rectángulos](#reto-1-dibuja-un-robot-con-rect%C3%A1ngulos)  
   * [Reto 2: Cadena de eslabones rectangulares](#reto-2-cadena-de-eslabones-rectangulares)  
