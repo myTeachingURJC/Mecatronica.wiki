@@ -768,6 +768,7 @@ En esta **animación** se muestra el dibujo completo del trébol:
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-117-trebol.gif)   
 
+### ¡Haz el reto 7!: Objetos con curvas
 
 -----------
 (DEBUG)
@@ -785,12 +786,10 @@ En esta **animación** se muestra el dibujo completo del trébol:
   * Relleno con patrón
   * Guías
   * Vectorización manual de imágenes (copiar)
+  * Convertir a trayecto!
 
 ## Notas para la clase
-* Trayectos
-  * **Trayectos curvos**
-    * Ej. Hacer una nube
-    * Reto 5: Dibuja los objetos con curvas: nube, flor, mano, cara
+
 * Ténica de diseño: Geometría constructiva
   * Combinación de formas y objetos usando los operadores booleanos: union, diferencia, intersección
   * **Unión**: Añadir material
