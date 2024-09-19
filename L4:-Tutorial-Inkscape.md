@@ -648,6 +648,9 @@ Lo rellenamos de color verde y ¡Ya lo tenemos! Fácil, ¿No? 😃
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-96-trebol.png)  
 
+### ¡Haz el reto 6!: Dibuja una margarita
+
+
 -----------
 (DEBUG)
 
