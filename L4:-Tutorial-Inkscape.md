@@ -775,6 +775,8 @@ Para practicar el **modo experto**, haciendo trayectos curvos del tirón, haz el
 
 * [Reto 7: Objetos con curvas](#reto-7-objetos-con-curvas)  
 
+## Estrellas y polígonos
+
 -----------
 (DEBUG)
 
