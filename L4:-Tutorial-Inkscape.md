@@ -650,6 +650,7 @@ Lo rellenamos de color verde y ¡Ya lo tenemos! Fácil, ¿No? 😃
 ### ¡Haz el reto 6!: Dibuja una margarita
 
 
+
 -----------
 (DEBUG)
 
@@ -767,6 +768,10 @@ No importa cómo quede. Lo importante es practicar y manejar los trayectos con s
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/tut-reto-4.png)  
 
 ### Reto 6: Dibuja una margarita
+
+Para practicar con la creación de trayectos curvos, haz esta margarita. Usa primero un trayecto sólo con rectas. Crea los pétalos como puntas de una estrella. Luego edita los nodos, conviértelos a curvas y ajusta **los tiradores** para configurar cada pétalo
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-97-reto-6-margarita.png)  
 
 -----
 
