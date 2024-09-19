@@ -697,6 +697,16 @@ En esta **animación** vemos el proceso completo de pasar de un nodo suave simé
 
 ## Añadiendo/eliminando tiradores
 
+Para añadir **Un tirador** a un nodo esquina apretamos la tecla **shift**, pinchamos en el nodo y lo arrastramos. Aparece el nodo y lo posicionamos. Si repetimos la operación nos aparece el **segundo tirador**
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-104-nodos.gif)  
+
+Para eliminar tiradores pulsamos la **tecla Ctrl** y pinchamos en el tirador:
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-105-nodos.gif)  
+
+## Segmentos curvos/rectos
+
 
 
 -----------
