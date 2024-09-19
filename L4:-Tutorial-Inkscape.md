@@ -720,7 +720,13 @@ Para convertir los **segmentos rectos** en **curvos**, seleccionamos el segmento
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-108-nodos.png)  
 
-Al hacerlo aparecen 
+Al hacerlo aparecen los **tiradores interiores**, aunque el segmento se sigue viendo recto. Basta con moverlos para ajustar la curva a la que queramos
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-109-nodos.png)  
+
+En esta **animación** se muestra todo el proceso: Primero convertimos un segmento recto a curvo y luego de curvo a recto
+
+
 
 ----
 En esta **animación** se muestra el proceso
