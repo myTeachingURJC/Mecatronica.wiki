@@ -598,6 +598,9 @@ Los **trayectos** son los **elementos fundamentales** de los dibujos. Se utiliza
 
 ## Trayectos curvos
 
+Los **trayectos** no sólo están formados por **líneas rectas**, sino también por **segmentos curvos**, que están parametrizados. Se llaman **Curvas de Bezier**, y son muy intuitivas. Aprenderemos a usarlas mediante **experimentación**
+
+### Mi primera curva
 
 -----------
 (DEBUG)
