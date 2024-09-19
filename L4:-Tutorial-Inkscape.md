@@ -741,7 +741,6 @@ En esta **animación** se muestra todo el proceso: Primero convertimos un segmen
   * **Conepto**: Agrupar/desagrupar
   * **Concepto**: Eje z (altura)
   * Uso de pag-up, home, end, pag-down
-  * Puntos y pendientes: Curvas
   * Ajuste de puntos (Snap!)
   * Relleno con patrón
   * Guías
@@ -750,9 +749,6 @@ En esta **animación** se muestra todo el proceso: Primero convertimos un segmen
 ## Notas para la clase
 * Trayectos
   * **Trayectos curvos**
-    * Ahora tenemos dos tipos de nodos: esquinas y suavizados
-    * Los tiradores definen la tangente a la curva y la "amplitud"
-    * Hay muchos parámetros, de momento usaremos nodos suavizados simétricos: los tiradores tienen la misma amplitud en ambos lados
     * **Modo experto**: La herramienta pluma nos permite combinar segmentos rectos y curvos. Es muy potente, pero requiere un poco de práctica. Necesitamos manejarla bien para aplicar la **técnica de calcado**
     * Ej. Hacer el trébol de 4 hojas directamente con la pluma, sin editar los nodos
     * Ej. Hacer una nube
