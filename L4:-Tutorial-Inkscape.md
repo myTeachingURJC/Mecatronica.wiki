@@ -607,7 +607,9 @@ Con la herramienta de **creación de trayectos**, dibujamos un **trayecto con do
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-87-curva.png)  
 
+Seleccionamos el **nodo superior** y pinchamos en el icono para convertirlo en *curva*
 
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-88-curva.png)  
 
 
 -----------
