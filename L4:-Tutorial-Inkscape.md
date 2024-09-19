@@ -640,6 +640,11 @@ Seleccionamos el **nodo de la punta superior**, lo **convertimos a curva** y **a
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-94-trebol.png)  
 
+Repetimos la misma operación con el resto de puntas, para obtener los **4 pétalos del trébol**
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-95-trebol.png)  
+
+Lo rellenamos de color verde y ¡Ya lo tenemos! Fácil, ¿No? 😃
 
 
 -----------
