@@ -653,6 +653,8 @@ Practica con los trayectos curvos y la conversión de nodo recto a curvo haciend
 
 * [Reto 6: Dibuja una margarita](#reto-6-dibuja-una-margarita)  
 
+## Trayectos y nodos
+
 -----------
 (DEBUG)
 
