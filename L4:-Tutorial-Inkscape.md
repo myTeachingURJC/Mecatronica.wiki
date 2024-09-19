@@ -675,7 +675,7 @@ En esta figura se muestran los **nodos suaves** anteriores, mostrando sus **tira
 
 En esta otra figura se muestran los **nodos esquina** (no derivables). El de la izquierda tiene **2 tiradores**, con pendientes diferentes, lo que provoca **2 segmentos curvos** diferentes. El del centro **NO tiene tirador en la derecha** pero sí en la izquierda. Esto produce un **segmento recto** y otro **curvo**. Finalmente el de la derecha **no tiene tiradores**, y por eso sus dos segmentos **son rectos**
 
-![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-100-nodos.svg)  
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-100-nodos.png)  
 
 -----------
 (DEBUG)
