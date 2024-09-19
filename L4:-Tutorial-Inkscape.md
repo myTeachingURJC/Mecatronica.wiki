@@ -765,6 +765,7 @@ Para practicar vamos a volver a dibujar el **trébol de 4 hojas**, pero ahora de
 
 En esta **animación** se muestra el dibujo completo del trébol:
 
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-117-trebol.gif)   
 
 
 -----------
@@ -787,8 +788,6 @@ En esta **animación** se muestra el dibujo completo del trébol:
 ## Notas para la clase
 * Trayectos
   * **Trayectos curvos**
-    * **Modo experto**: La herramienta pluma nos permite combinar segmentos rectos y curvos. Es muy potente, pero requiere un poco de práctica. Necesitamos manejarla bien para aplicar la **técnica de calcado**
-    * Ej. Hacer el trébol de 4 hojas directamente con la pluma, sin editar los nodos
     * Ej. Hacer una nube
     * Reto 5: Dibuja los objetos con curvas: nube, flor, mano, cara
 * Ténica de diseño: Geometría constructiva
@@ -944,6 +943,7 @@ En este reto te propongo que crees tu propio robot Peper, usando la técnica de 
 Esta es la imagen original para utilizar en el calcado:
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L02/pepper_500x.webp)
+
 
 
 
