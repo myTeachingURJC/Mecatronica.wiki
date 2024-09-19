@@ -712,6 +712,14 @@ Los **segmentos curvos** se pueden convertir en **rectos**. Primero se pincha en
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-106-nodos.png)  
 
+Se eliminan los tiradores interiores, y los exteriores quedan alineados, formando un segmento recto
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-107-nodos.png)  
+
+En esta **animación** se muestra el proceso
+
+
+
 -----------
 (DEBUG)
 
