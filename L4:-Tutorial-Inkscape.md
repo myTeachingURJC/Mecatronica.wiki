@@ -768,6 +768,10 @@ No importa cómo quede. Lo importante es practicar y manejar los trayectos con s
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/tut-reto-4.png)  
 
+### Reto 6: Dibuja una margarita
+
+-----
+
 ### Reto 6: Objetos con curvas
 
 Para practicar la creación de objetos con trayectos curvos (usando curvas de bezier) te propongo que hagas estos dibujos usando la herramienta de la pluma para generar los contornos
