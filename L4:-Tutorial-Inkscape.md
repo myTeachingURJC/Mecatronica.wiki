@@ -646,6 +646,7 @@ Repetimos la misma operación con el resto de puntas, para obtener los **4 péta
 
 Lo rellenamos de color verde y ¡Ya lo tenemos! Fácil, ¿No? 😃
 
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-96-trebol.png)  
 
 -----------
 (DEBUG)
@@ -668,10 +669,7 @@ Lo rellenamos de color verde y ¡Ya lo tenemos! Fácil, ¿No? 😃
 
 ## Notas para la clase
 * Trayectos
-  * **Trayectos curvos**: Las uniciones entre nodos son curvas. Usaremos curvas de bezier
-    * Ej. Trébol de 4 hojas
-      * Dibujar estrella de 4 puntas, que ya lo sabemos hacer
-      * Suavizar los nodos externos: Los segmentos se convierten en curvas
+  * **Trayectos curvos**
     * Ahora tenemos dos tipos de nodos: esquinas y suavizados
     * Los tiradores definen la tangente a la curva y la "amplitud"
     * Hay muchos parámetros, de momento usaremos nodos suavizados simétricos: los tiradores tienen la misma amplitud en ambos lados
