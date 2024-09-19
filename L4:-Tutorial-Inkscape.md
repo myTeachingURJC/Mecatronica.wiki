@@ -611,6 +611,13 @@ Seleccionamos el **nodo superior** y pinchamos en el icono para convertirlo en *
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-88-curva.png)  
 
+El trayecto se convierte en una curva. Sigue teniendo 3 nodos: los dos extramos en la base y el nodo central superior, que ahora es diferentes. Han aparecido 2 elementos nuevos llamados **tiradores**
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-89-curva.png)  
+
+Los tiradores nos permite **cambiar la curva**, definiendo **la tangente** y **la anchura**
+
+
 
 -----------
 (DEBUG)
