@@ -595,6 +595,9 @@ Los **trayectos** son los **elementos fundamentales** de los dibujos. Se utiliza
 
 * [Reto 5: Mosaico de figuras geométricas](#reto-5-mosaicos-de-figuras-geom%C3%A9tricas)  
 
+## Trayectos curvos
+
+
 -----------
 (DEBUG)
 
