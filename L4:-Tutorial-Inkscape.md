@@ -658,6 +658,8 @@ Practica con los trayectos curvos y la conversión de nodo recto a curvo haciend
 
 Los **nodos** son los **puntos de unión** entre **los segmentos** que componen el **trayecto**. Ahora el concepto **segmento** lo tratamos de una manera más amplia: también incluye los **segmentos curvos**
 
+## Tipos de nodos
+
 -----------
 (DEBUG)
 
