@@ -16,10 +16,10 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 * ✅[Fernández de la Cruz, Eva](https://github.com/evafc003)  ✒️  
 * ✅[Fisher del Río, Jonathan](https://github.com/jfisher2021)  
 * ✅[Pascual Guijarro, Vera Teresa](https://github.com/vtpascual2021)  
-* ✅[Alcocer Quesada, Guillermo](https://github.com/GuilleAQ)  
+* ✅[Alcocer Quesada, Guillermo](https://github.com/GuilleAQ) 
+* ✅[Roldan sandua, antonio](https://github.com/andoniroldan)   
 * Jiménez García, José Miguel
 * Martín Mínguez, Jorge
-* Roldan sandua, antonio
 * Sánchez Denegri, Rebeca ⭐
 
 
