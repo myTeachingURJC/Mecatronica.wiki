@@ -14,10 +14,6 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 ## Sin grupo asignado todavía
 
 * ✅[Fernández de la Cruz, Eva](https://github.com/evafc003)  ✒️  
-* ✅[Fisher del Río, Jonathan](https://github.com/jfisher2021)  
-* ✅[Pascual Guijarro, Vera Teresa](https://github.com/vtpascual2021)  
-* ✅[Alcocer Quesada, Guillermo](https://github.com/GuilleAQ) 
-* ✅[Roldan sandua, antonio](https://github.com/andoniroldan)   
 * Jiménez García, José Miguel
 * Martín Mínguez, Jorge
 * Sánchez Denegri, Rebeca ⭐
@@ -76,14 +72,16 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 * [Martínez Albendea, Ana](https://github.com/ana-martinezal2021)  
 
 
-### ✅(GT8) Grupo de trabajo 9
+### ✅(GT9) Grupo de trabajo 9
 * [Saborido Sueiro, Liam](https://github.com/LiamSaboridoSueiro)  
 * [Pasca , Ioana Carmen](https://github.com/ioana-pasca) ⭐  
 * [Cruz Rodríguez, Alba](https://github.com/acruzr2021)  
 
-
-
-
+### (GT10) Grupo de trabajo 10
+* [Alcocer Quesada, Guillermo](https://github.com/GuilleAQ) ✅ ✅  
+* [Pascual Guijarro, Vera Teresa](https://github.com/vtpascual2021) ✅ ✒️
+* [Roldan sandua, antonio](https://github.com/andoniroldan) ✅ ✒️
+* [Fisher del Río, Jonathan](https://github.com/jfisher2021) ✅ ✒️
 
 # Horario de acceso al Laboratorio L3-104
 
