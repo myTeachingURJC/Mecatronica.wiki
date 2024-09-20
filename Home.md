@@ -81,7 +81,7 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 * [Alcocer Quesada, Guillermo](https://github.com/GuilleAQ) ✅ ✅  
 * [Pascual Guijarro, Vera Teresa](https://github.com/vtpascual2021) ✅ ✒️
 * [Roldan sandua, antonio](https://github.com/andoniroldan) ✅ ✅
-* [Fisher del Río, Jonathan](https://github.com/jfisher2021) ✅ ✒️
+* [Fisher del Río, Jonathan](https://github.com/jfisher2021) ✅ ✅
 
 # Horario de acceso al Laboratorio L3-104
 
