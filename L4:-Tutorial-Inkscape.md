@@ -823,7 +823,11 @@ TODO
 * Flechas
 * Relleno con patrón
 * Práctica: Dibuja un tornillo plano
-
+* **Diseño con precisión**: Inkscape NO ES UN PROGRAMA para diseño técnico. Pero incluye algunas técnicas para hacer dibujos con más precisión
+  * **Ajuste** (snap): Nos acceder a puntos concretos: centros, puntos medios... 
+  * Líneas auxiliares
+  * Guías
+  * Rejilla
 
 ## TODO  
 
@@ -860,16 +864,6 @@ TODO
   * En la capa superior usamos la PLUMA para CALCAR los contornos
   * Ej. Vamos a hacer un Pikachu  
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/pikachu.png)  
-* **Diseño con precisión**: Inkscape NO ES UN PROGRAMA para diseño técnico. Pero incluye algunas técnicas para hacer dibujos con más precisión
-  * **Ajuste** (snap): Nos acceder a puntos concretos: centros, puntos medios... 
-  * Líneas auxiliares
-  * Guías
-  * Rejilla
-* Conceptos finales:
-  * Escribir texto
-  * Flechas
-  * Agrupar objetos
-
 
 
 
