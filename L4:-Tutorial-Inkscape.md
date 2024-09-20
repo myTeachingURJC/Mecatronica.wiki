@@ -829,6 +829,15 @@ TODO
   * Guías
   * Rejilla
 
+## Otros
+TODO
+* Cajón desastre...
+* Combinar/separar
+* Relleno radial!
+* Led con brillo
+* Alineación usando snap
+
+
 ## TODO  
 
 ## Notas para la clase
