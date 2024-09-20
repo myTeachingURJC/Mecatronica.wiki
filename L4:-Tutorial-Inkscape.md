@@ -778,22 +778,54 @@ Para practicar el **modo experto**, haciendo trayectos curvos del tirón, haz el
 
 ## Estrellas y polígonos
 
+TODO
+* Ejemplo: Cielo estrellado
+* Ejemplo: Arbol de navidad
+* Ejemplo: Hexagonos: teselación del plano
+* Reto!
 -----------
 (DEBUG)
 
-## TODO
+## Convertir Formas a trayectos
 
-* Tutorial sobre el uso de Inkscape
-  * Práctica: Dibuja un tornillo plano
-  * **Concepto** Capas!!
-  * **Conepto**: Agrupar/desagrupar
-  * **Concepto**: Eje z (altura)
-  * Uso de pag-up, home, end, pag-down
-  * Ajuste de puntos (Snap!)
-  * Relleno con patrón
-  * Guías
-  * Vectorización manual de imágenes (copiar)
-  * Convertir a trayecto!
+TODO
+
+## Elementos de construcción:
+
+TODO
+* guías
+* Líneas auxiliares
+* Objetos auxiliares
+* Estilo de líneas
+
+## El eje Z
+
+* **Concepto**: Eje z (altura)
+* Objetos apilados
+* Subir/bajar
+* Pag-up/pag-down. Inicio. Fin
+
+## Poniendo texto
+
+TODO
+
+## Agrupando objetos
+
+TODO
+
+## Capas
+TODO
+* **Concepto** Capas!! 
+
+## Dibujo con precisión
+* Ajustes (snap!)
+* Dimensiones
+* Flechas
+* Relleno con patrón
+* Práctica: Dibuja un tornillo plano
+
+
+## TODO  
 
 ## Notas para la clase
 
@@ -822,6 +854,7 @@ Para practicar el **modo experto**, haciendo trayectos curvos del tirón, haz el
   * Esto ocurre dentro de cada **CAPA**
   * Podemos crear "Capas" para hacer más fácil nuestro diseño
 * Técnica de diseño: Calcado de imágenes (vectorización manual)
+  * Vectorización manual de imágenes (copiar)
   * La idea es usar una imagen png, que puede venir de nuestro móvil, por ejemplo, o de internet en general
   * Esta imagen la situamos en una capa inferior, y la bloqueamos
   * En la capa superior usamos la PLUMA para CALCAR los contornos
