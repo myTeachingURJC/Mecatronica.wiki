@@ -57,10 +57,10 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 * [Lozano Torralbo, Javier](https://github.com/jlozanot2021)
 * [Carlos Escarcena](https://github.com/cescarcena2021)
 
-### (GT6) Grupo de trabajo 6
-* [Acosta Joaquim, Oriana](https://github.com/ori1710) ✅ ✅
-* [Ceballos Morales, Daniel](https://github.com/cebaldan5) ✅ ✅ 🌎 
-* [Roa Fernández, Laura](https://github.com/lroa2019) ✅ ✒️
+### ✅(GT6) Grupo de trabajo 6
+* [Acosta Joaquim, Oriana](https://github.com/ori1710) 
+* [Ceballos Morales, Daniel](https://github.com/cebaldan5) 🌎 
+* [Roa Fernández, Laura](https://github.com/lroa2019)
 
 
 ### (GT7) Grupo de trabajo 7
