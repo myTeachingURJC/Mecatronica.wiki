@@ -797,7 +797,9 @@ Por defecto se dibuja con el color de relleno establecido. Si queremos otro colo
 
 En esta **animación** se muestra el proceso:
 
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-120-estrella.gif)  
 
+### Editando el número de puntas
 
 TODO
 * Ejemplo: Cielo estrellado
