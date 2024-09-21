@@ -70,7 +70,7 @@
     * [Editando el número de puntas](#editando-el-n%C3%BAmero-de-puntas)  
     * [Estrella: Cambiando los radios](#estrella-cambiando-los-radios)  
     * [¡Haz el reto 8!: Noche estrellada](#haz-el-reto-8-noche-estrellada)  
-  * [Dibujando un pentágono](#dibujando-un-pent%C3%A1gono)  
+    * [Dibujando un pentágono](#dibujando-un-pent%C3%A1gono)  
 * [¡A practicar!](#a-practicar) 
   * [Reto 1: Dibuja un Robot con rectángulos](#reto-1-dibuja-un-robot-con-rect%C3%A1ngulos)  
   * [Reto 2: Cadena de eslabones rectangulares](#reto-2-cadena-de-eslabones-rectangulares)  
