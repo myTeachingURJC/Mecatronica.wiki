@@ -801,6 +801,15 @@ En esta **animación** se muestra el proceso:
 
 ### Editando el número de puntas
 
+Cualquier **estrella** que tengamos dibujada la podemos **modificar** para **añadir o quitar** puntas. Primero seleccionamos la estrella y pinchamos en el **icono de la estrella**. Ahora podemos modificar los parámetros de la estrella. **Incrementamos** el número de puntas a **6** pinchando en el símbolo **+** (o bien escribimos directamente el número de puntas que queremos). La estrella automáticamente cambia
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-121-estrella.png)  
+
+En esta **animación** vemos el proceso completo:
+
+
+
+
 TODO
 * Ejemplo: Cielo estrellado
 * Ejemplo: Arbol de navidad
