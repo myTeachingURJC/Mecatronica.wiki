@@ -988,6 +988,13 @@ Dibuja esta **nube** y esta **mano**, usando la herramienta pluma. Intenta hacer
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/tut-reto7.svg)  
 
+### Reto 8: Noche estrellada
+
+Practica con el dibujo de estrellas de diferentes puntas y con diferentes radios. Dibuja un **cielo estrellado**. Da rienda suelta a tu creatividad, hazlo como más te guste
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-125-estrella.svg)  
+
+
 -----
 
 ### Reto 7: Piezas del tetris
