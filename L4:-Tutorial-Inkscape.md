@@ -780,7 +780,13 @@ Para practicar el **modo experto**, haciendo trayectos curvos del tirón, haz el
 
 Vamos a aprender una última fórma, que nos permite construir **polígonos** y **estrellas**
 
-### Creando una estrella de 4 puntas
+### Creando una estrella de 5 puntas
+
+Para crear una estrella pinchamos en el icono de crear polígonos/estrellas. El cursor cambia su forma y podemos ver una estrellita
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-118-estrella.png)  
+
+
 
 TODO
 * Ejemplo: Cielo estrellado
