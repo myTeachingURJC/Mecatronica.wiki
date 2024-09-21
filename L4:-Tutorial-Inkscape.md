@@ -829,12 +829,14 @@ En esta **animación** se ve muy bien el efecto de los parámetros
 
 ### ¡Haz el reto 8!: Noche estrellada
 
-![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-125-estrella.svg)  
+Practica con el dibujo de estrellas:
 
-(Dibujo)  
+* [Reto 8: Noche estrellada](https://github.com/myTeachingURJC/Mecatronica/wiki/L4:-Tutorial-Inkscape#reto-8-noche-estrellada)  
+
+### Dibujando un pentágono
 
 TODO
-* Ejemplo: Arbol de navidad
+
 * Ejemplo: Hexagonos: teselación del plano
 * Reto!
 -----------
@@ -892,6 +894,7 @@ TODO
 * Led con brillo
 * Alineación usando snap
 * Ajuste del tamaño de la hoja al dibujo
+* Ejemplo: Arbol de navidad
 
 
 ## TODO  
