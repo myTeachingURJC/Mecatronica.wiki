@@ -825,11 +825,13 @@ En esta **animación** se ve muy bien el efecto de los parámetros
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-125-estrella.gif)  
 
+### ¡Haz el reto 8!: Noche estrellada
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-125-estrella.svg)  
 
 (Dibujo)  
 
 TODO
-* Ejemplo: Cielo estrellado
 * Ejemplo: Arbol de navidad
 * Ejemplo: Hexagonos: teselación del plano
 * Reto!
