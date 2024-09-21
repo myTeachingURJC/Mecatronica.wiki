@@ -78,6 +78,7 @@
   * [Reto 5: Mosaico de figuras geométricas](#reto-5-mosaicos-de-figuras-geom%C3%A9tricas)  
   * [Reto 6: Dibuja una margarita](#reto-6-dibuja-una-margarita)  
   * [Reto 7: Objetos con curvas](#reto-7-objetos-con-curvas)  
+  * [Reto 8: Noche estrellada](#reto-8-noche-estrellada)  
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
 * [Conclusiones](#conclusiones)  
 * [Autores](#autores)
