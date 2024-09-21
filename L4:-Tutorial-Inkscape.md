@@ -787,6 +787,16 @@ Para crear una estrella pinchamos en el icono de crear polígonos/estrellas. El 
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-118-estrella.png)  
 
+Ahora **pinchamos en un punto de la pantalla** y **arrastramos**. Aparece el objeto, que puede ser una estrella o un polígono según lo último que hayamos hecho. Al sotar el botón ya tenemos la figura completa. En la parte superior nos aseguramos en pinchar en el **icono de la estrella** y el **número de esquinas** que sea de **5**
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-119-estrella.png)  
+
+Por defecto se dibuja con el color de relleno establecido. Si queremos otro color basta con clicar sobre él. En nuestro ejemplo lo hemos dejado en amarillo
+
+¡Ya tenemos nuestra estrella!
+
+En esta **animación** se muestra el proceso:
+
 
 
 TODO
