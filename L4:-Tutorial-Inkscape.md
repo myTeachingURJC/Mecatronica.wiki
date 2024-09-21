@@ -69,6 +69,7 @@
     * [Creando una estrella de 5 puntas](#creando-una-estrella-de-5-puntas)  
     * [Editando el número de puntas](#editando-el-n%C3%BAmero-de-puntas)  
     * [Estrella: Cambiando los radios](#estrella-cambiando-los-radios)  
+    * [¡Haz el reto 8!: Noche estrellada](#haz-el-reto-8-noche-estrellada)  
 * [¡A practicar!](#a-practicar) 
   * [Reto 1: Dibuja un Robot con rectángulos](#reto-1-dibuja-un-robot-con-rect%C3%A1ngulos)  
   * [Reto 2: Cadena de eslabones rectangulares](#reto-2-cadena-de-eslabones-rectangulares)  
