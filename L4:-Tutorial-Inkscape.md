@@ -808,8 +808,23 @@ Cualquier **estrella** que tengamos dibujada la podemos **modificar** para **añ
 
 En esta **animación** vemos el proceso completo:
 
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-122-estrella.gif)  
+
+### Estrella: cambiando los radios
+
+Las estrellas tienen **2 radios**. Uno es el de la **base de las puntas**, y el otro el de sus **extremos** 
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-123-estrella.png)  
+
+Cambiándolos conseguimos crear estrellas de difrerentes formas. En esta figura se muestran **estrellas de 5 puntas** con **diferentes valores** de sus parámetros
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-124-estrella.svg)  
+
+En esta animación se ve muy bien el efecto de los parámetros
 
 
+
+(Dibujo)  
 
 TODO
 * Ejemplo: Cielo estrellado
@@ -861,6 +876,7 @@ TODO
   * Líneas auxiliares
   * Guías
   * Rejilla
+ 
 
 ## Otros
 TODO
@@ -869,6 +885,7 @@ TODO
 * Relleno radial!
 * Led con brillo
 * Alineación usando snap
+* Ajuste del tamaño de la hoja al dibujo
 
 
 ## TODO  
