@@ -778,6 +778,10 @@ Para practicar el **modo experto**, haciendo trayectos curvos del tirón, haz el
 
 ## Estrellas y polígonos
 
+Vamos a aprender una última fórma, que nos permite construir **polígonos** y **estrellas**
+
+### Creando una estrella de 4 puntas
+
 TODO
 * Ejemplo: Cielo estrellado
 * Ejemplo: Arbol de navidad
