@@ -820,8 +820,9 @@ Cambiándolos conseguimos crear estrellas de difrerentes formas. En esta figura 
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-124-estrella.svg)  
 
-En esta animación se ve muy bien el efecto de los parámetros
+En esta **animación** se ve muy bien el efecto de los parámetros
 
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-125-estrella.gif)  
 
 
 (Dibujo)  
