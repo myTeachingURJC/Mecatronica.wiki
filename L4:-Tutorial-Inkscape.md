@@ -879,7 +879,7 @@ Practica con el dibujo de polígonos:
 
 * [Reto 9: Teselación de plano](#reto-9-teselaci%C3%B3n-del-plano)  
 
-## Convertir Formas a trayectos
+## Convertir Objetos a trayectos
 
 TODO
 
