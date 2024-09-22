@@ -78,6 +78,7 @@
     * [Convirtiendo una estrella a un trayecto](#convirtiendo-una-estrella-a-un-trayecto)  
     * [Convirtiendo un círculo a trayecto](#convirtiendo-un-c%C3%ADrculo-a-trayecto)  
     * [Convirtiendo un trazo a trayecto](#convirtiendo-un-trazo-a-trayecto)  
+  * [El eje Z](#el-eje-z)    
 * [¡A practicar!](#a-practicar) 
   * [Reto 1: Dibuja un Robot con rectángulos](#reto-1-dibuja-un-robot-con-rect%C3%A1ngulos)  
   * [Reto 2: Cadena de eslabones rectangulares](#reto-2-cadena-de-eslabones-rectangulares)  
