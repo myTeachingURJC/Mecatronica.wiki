@@ -932,6 +932,22 @@ En esta **animación** se muestra el proceso
 
 ### Convirtiendo un trazo a trayecto
 
+No sólo se pueden convertir los objetos a trayecto, sino también los **trazos**. Para probarlo creamos un **rectángulo** con un **trazo gordo** (lo he hecho de 10px)
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-142-conversion.png)  
+
+Ahora pinchamos en el icono de **ver nodos** y luego en el de **convertir trazo a trayecto**. También tenemos esta opción en el menú **Path/Stroke to path**. Nos aparecen los nodos correspondiente al contorno del trazo
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-143-conversion.png)  
+
+Los nodos los podemos mover y cambiar
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-144-conversion.png)  
+
+En esta **animación** se muestra el proceso
+
+
+
 TODO
 
 -----------
