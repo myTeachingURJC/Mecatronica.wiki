@@ -859,6 +859,8 @@ En esta **animación** se muestra el proceso
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-130-poligono.gif)  
 
+### Polígono: Cambiando el radio
+
 TODO
 
 * Ejemplo: Hexagonos: teselación del plano
