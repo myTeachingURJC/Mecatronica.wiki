@@ -948,6 +948,12 @@ En esta **animación** se muestra el proceso
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-145-conversion.gif)  
 
+## El eje Z
+
+* **Concepto**: Eje z (altura)
+* Objetos apilados
+* Subir/bajar
+* Pag-up/pag-down. Inicio. Fin
 
 TODO
 
@@ -962,13 +968,6 @@ TODO
 * Líneas auxiliares
 * Objetos auxiliares
 * Estilo de líneas
-
-## El eje Z
-
-* **Concepto**: Eje z (altura)
-* Objetos apilados
-* Subir/bajar
-* Pag-up/pag-down. Inicio. Fin
 
 ## Poniendo texto
 
