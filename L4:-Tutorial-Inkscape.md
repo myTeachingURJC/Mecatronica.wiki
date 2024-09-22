@@ -76,6 +76,7 @@
     * [¡Haz el reto 9!: Reselación del plano](#haz-el-reto-9-teselaci%C3%B3n-del-plano)  
   * [Convertir objetos a trayectos](#convertir-objetos-a-trayectos)   
     * [Convirtiendo una estrella a un trayecto](#convirtiendo-una-estrella-a-un-trayecto)  
+    * [Convirtiendo un círculo a trayecto](#convirtiendo-un-c%C3%ADrculo-a-trayecto)  
 * [¡A practicar!](#a-practicar) 
   * [Reto 1: Dibuja un Robot con rectángulos](#reto-1-dibuja-un-robot-con-rect%C3%A1ngulos)  
   * [Reto 2: Cadena de eslabones rectangulares](#reto-2-cadena-de-eslabones-rectangulares)  
