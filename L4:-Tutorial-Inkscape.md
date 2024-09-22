@@ -966,6 +966,12 @@ Las **propiedades del rectángulo** nos aparece en la derecha
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-147-objetos.png)  
 
+TODO
+
+* Describir las propiedades
+* Mostrar las propiedades del resto de objeto
+* Propiedad id: Nombre del objeto (identificador)
+
 ## El eje Z
 
 * **Concepto**: Eje z (altura)
