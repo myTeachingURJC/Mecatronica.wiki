@@ -874,6 +874,10 @@ En esta **animación** lo vemos en acción
 
 ### ¡Haz el reto 9!: Teselación del plano
 
+Practica con el dibujo de polígonos:
+
+* [Reto 9: Teselación de plano](#reto-9-teselaci%C3%B3n-del-plano)  
+
 TODO
 
 -----------
