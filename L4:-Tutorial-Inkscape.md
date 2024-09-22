@@ -871,10 +871,10 @@ En esta **animación** lo vemos en acción
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-132-poligono.gif)  
 
+### ¡Haz el reto 9!: Teselación del plano
+
 TODO
 
-* Ejemplo: Hexagonos: teselación del plano
-* Reto!
 -----------
 (DEBUG)
 
