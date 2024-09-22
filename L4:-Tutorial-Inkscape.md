@@ -862,6 +862,14 @@ En esta **animación** se muestra el proceso
 
 ### Polígono: Cambiando el radio
 
+En los polígonos sólo tenemos un parámetro: **el radio de las esquinas** (Distancia del centro a la esquina). Arrastrando ese punto cambiamos el radio, para aumentarlo o disminuirlo
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-131-poligono.png)  
+
+En esta **animación** lo vemos en acción
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-132-poligono.gif)  
+
 TODO
 
 * Ejemplo: Hexagonos: teselación del plano
