@@ -72,6 +72,7 @@
     * [¡Haz el reto 8!: Noche estrellada](#haz-el-reto-8-noche-estrellada)  
     * [Dibujando un pentágono](#dibujando-un-pent%C3%A1gono)  
     * [Polígono: Editando el número de esquinas](#pol%C3%ADgono-editando-el-n%C3%BAmero-de-esquinas)  
+    * [Polígono: Cambiando el radio](#pol%C3%ADgono-cambiando-el-radio)  
 * [¡A practicar!](#a-practicar) 
   * [Reto 1: Dibuja un Robot con rectángulos](#reto-1-dibuja-un-robot-con-rect%C3%A1ngulos)  
   * [Reto 2: Cadena de eslabones rectangulares](#reto-2-cadena-de-eslabones-rectangulares)  
