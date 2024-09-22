@@ -946,6 +946,7 @@ Los nodos los podemos mover y cambiar
 
 En esta **animación** se muestra el proceso
 
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-145-conversion.gif)  
 
 
 TODO
