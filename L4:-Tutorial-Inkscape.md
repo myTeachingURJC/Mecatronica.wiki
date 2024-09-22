@@ -909,6 +909,26 @@ En esta **animación** se muestra el proceso
 
 ### Convirtiendo un círculo a trayecto
 
+Creamos un círculo. Vemos sus nodos expeciales
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-137-conversion.png)  
+
+Ahora pinchamos en el icono de **ver nodos** y en el de convertir de **objeto a nodo**
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-138-conversion.png)  
+
+El círculo está formado por **4 nodos**, con **trayectos curvos**. Si seleccionamos todos los nodos vemos **los tiradores**
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-139-conversion.png)  
+
+Ahora podemos **editar** cualquiera de **los nodos** para cambiar la forma del círculo:
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-140-conversion.png)  
+
+En esta **animación** se muestra el proceso
+
+
+
 TODO
 
 -----------
