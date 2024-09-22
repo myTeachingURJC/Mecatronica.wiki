@@ -846,6 +846,7 @@ Ahora **pinchamos** y **arrastramos** para dibujar el **pentágono**
 
 En esta **animación** vemos el proceso
 
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-128-poligono.gif)  
 
 
 TODO
