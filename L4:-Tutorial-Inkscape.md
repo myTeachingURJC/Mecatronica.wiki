@@ -881,6 +881,32 @@ Practica con el dibujo de polígonos:
 
 ## Convertir Objetos a trayectos
 
+Las formas que hemos visto hasta ahora: **rectángulos**, **círculos**, **estrellas** y **polígonos**, tienen **sus propios nodos especiales**. Con ellos generamos diferentes variedades de estas formas.
+
+Estos objetos se pueden **convertir a trayectos**. Lo que se obtiene es una colección de puntos (nodos) unidos mediante segmentos. Tenemos la posibilidad de modificar la posición de cada uno de estos nodos. 
+
+Una vez que convertimos un objeto a su trayecto correspondiente, ya **no podemos recuperar el original**: perdemos sus parámetros origianles. Ahora sólo nos quedan los puntos (nodos) y los segmentos (curvos o rectos)
+
+### Convirtiendo una estrella a un trayecto
+
+Como ejemplo vamos a experimentar con una **estrella de 6 puntas**. Primero creamos la estrella, como ya sabemos. Al editarla vemos los dos nodos especiales, que nos permiten cambiar el tipo de estrella
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-133-conversion.png)  
+
+Para **convertila a trayecto** pinchamos en el icono de **ver los nodos** y luego en el icono **Objeto a trayecto**. También se puede invocar desde el menú **Path/Objeto to Path**. Desaparecen los **nodos especiales**, y el objeto se convierte en un **trayecto**, del que podmeos ver sus **nodos normales**
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-134-conversion.png)  
+
+Al ser nodos normales los podemos **trasladar** y **modificar**
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-135-conversion.png)  
+
+En esta **animación** se muestra el proceso
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-136-conversion.gif)  
+
+### Convirtiendo un círculo a trayecto
+
 TODO
 
 -----------
