@@ -851,6 +851,13 @@ En esta **animación** vemos el proceso
 
 ### Polígono: Editando el número de esquinas
 
+Si queremos cambiar el número de esquinas del polígono (que es igual al número de lados), seleccionamos el polígono, pinchamos en el icono **estrella/polígono** y cambiamos el número de esquinas, bien utilizando los botones **+** y **-**, o bien escribiendo el nuevo valor
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-129-poligono.png)  
+
+En esta **animación** se muestra el proceso
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-130-poligono.gif)  
 
 TODO
 
