@@ -73,6 +73,7 @@
     * [Dibujando un pentágono](#dibujando-un-pent%C3%A1gono)  
     * [Polígono: Editando el número de esquinas](#pol%C3%ADgono-editando-el-n%C3%BAmero-de-esquinas)  
     * [Polígono: Cambiando el radio](#pol%C3%ADgono-cambiando-el-radio)  
+    * [¡Haz el reto 9!: Reselación del plano](#haz-el-reto-9-teselaci%C3%B3n-del-plano)  
 * [¡A practicar!](#a-practicar) 
   * [Reto 1: Dibuja un Robot con rectángulos](#reto-1-dibuja-un-robot-con-rect%C3%A1ngulos)  
   * [Reto 2: Cadena de eslabones rectangulares](#reto-2-cadena-de-eslabones-rectangulares)  
