@@ -1033,6 +1033,13 @@ Practica con el dibujo de estrellas de diferentes puntas y con diferentes radios
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-125-estrella.svg)  
 
+### Reto 9: Teselación del plano
+
+Construye un hexágono y úsalo para **teselar** el plano. Haz un dibujo como este
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/tut-reto9.svg)  
+
+**NOTA**: La colocación de los hexágonos de momento la hacemos "manual", por lo que no tiene que quedar perfecto. Todavía estamos en **modo artístico**, sin utilizar precisión
 
 -----
 
