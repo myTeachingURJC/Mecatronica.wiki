@@ -927,7 +927,9 @@ Ahora podemos **editar** cualquiera de **los nodos** para cambiar la forma del c
 
 En esta **animación** se muestra el proceso
 
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-141-conversion.gif)  
 
+### Convirtiendo un trazo a trayecto
 
 TODO
 
