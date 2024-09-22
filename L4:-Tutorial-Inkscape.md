@@ -949,6 +949,22 @@ En esta **animación** se muestra el proceso
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-145-conversion.gif)  
 
+## Objetos y propiedades
+
+Los objetos tiene propiedades y parámetros, que podemos modificar. Las podemos ver seleccionando el objeto y pinchando en el menú **Object/Object properties**. En la derecha se nos abre una pestaña nueva con las propiedades del objeto
+
+Para practicar vamos a situar varios objetos: Un **rectángulo**, un **círculo**, una **estrella**, un **trayecto** y un **círculo convertido a trayecto**
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-146-objetos.png)  
+
+Seleccionamos el **rectángulo** y mostramos sus propiedades, pinchando en el menú **Object/Object properties**
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-148-objetos.png)  
+
+Las **propiedades del rectángulo** nos aparece en la derecha
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-147-objetos.png)  
+
 ## El eje Z
 
 * **Concepto**: Eje z (altura)
