@@ -984,15 +984,6 @@ TODO
 -----------
 (DEBUG)
 
-
-## Elementos de construcción:
-
-TODO
-* guías
-* Líneas auxiliares
-* Objetos auxiliares
-* Estilo de líneas
-
 ## Poniendo texto
 
 TODO
@@ -1004,6 +995,14 @@ TODO
 ## Capas
 TODO
 * **Concepto** Capas!! 
+
+## Elementos de construcción:
+
+TODO
+* guías
+* Líneas auxiliares
+* Objetos auxiliares
+* Estilo de líneas
 
 ## Dibujo con precisión
 * Ajustes (snap!)
