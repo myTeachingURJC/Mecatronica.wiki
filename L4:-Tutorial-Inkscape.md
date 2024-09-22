@@ -836,6 +836,18 @@ Practica con el dibujo de estrellas:
 
 ### Dibujando un pentágono
 
+Para dibujar un **pentágono**, o en general un **polígono regular**, pinchamos en el icono **estrella/polígono**, y luego en el icono del **polígono**. Nos aseguramos de poner el **número de esquinas**: 5. El cursor tiene forma de **estrella**, para indicar el modo en el que está, pero se dibujará un **pentágono**
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-126-poligono.png)  
+
+Ahora **pinchamos** y **arrastramos** para dibujar el **pentágono**
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-127-poligono.png)  
+
+En esta **animación** vemos el proceso
+
+
+
 TODO
 
 * Ejemplo: Hexagonos: teselación del plano
