@@ -848,6 +848,8 @@ En esta **animación** vemos el proceso
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Tut-128-poligono.gif)  
 
+### Polígono: Editando el número de esquinas
+
 
 TODO
 
