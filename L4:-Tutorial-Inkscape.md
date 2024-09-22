@@ -82,6 +82,7 @@
   * [Reto 6: Dibuja una margarita](#reto-6-dibuja-una-margarita)  
   * [Reto 7: Objetos con curvas](#reto-7-objetos-con-curvas)  
   * [Reto 8: Noche estrellada](#reto-8-noche-estrellada)  
+  * [Reto 9: Teselación de plano](#reto-9-teselaci%C3%B3n-del-plano)  
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
 * [Conclusiones](#conclusiones)  
 * [Autores](#autores)
