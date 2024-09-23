@@ -19,7 +19,7 @@
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
 
-# Dibujo con precisión: Técnica de ajuste (snap)
+# Dibujo con precisión
 
 TODO
 * Ajustes (snap!)
