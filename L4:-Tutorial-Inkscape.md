@@ -996,16 +996,6 @@ TODO
 TODO
 * **Concepto** Capas!! 
 
-## Elementos de construcción:
-
-TODO
-* guías
-* Líneas auxiliares
-* Objetos auxiliares
-* Estilo de líneas
-
-
- 
 
 ## Otros
 TODO
@@ -1017,12 +1007,14 @@ TODO
 * Ajuste del tamaño de la hoja al dibujo
 * Ejemplo: Arbol de navidad
 
-
-## TODO  
-
-## Notas para la clase
+## Elementos de construcción:
 
 TODO
+* guías
+* Líneas auxiliares
+* Objetos auxiliares
+* Estilo de líneas
+
 
 # ¡A Practicar!
 
