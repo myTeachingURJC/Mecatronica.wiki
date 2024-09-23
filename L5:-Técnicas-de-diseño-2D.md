@@ -1,11 +1,12 @@
-![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Portada/Portada2.png)  
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Portada/Portada3.png)  
 
 # Sesión Laboratorio 5
 
 * **Tiempo**: 2h
 * **Objetivos de la sesión**: 
   * Diseño con precisión: Tecnicas de ajuste (Snap)
-  * 
+  * Técnica de diseño: Geometría constructiva
+  * Técnica de diseño: Calcado vectorial de imágenes
   * ¡Practicar!
 
 # Contenido
