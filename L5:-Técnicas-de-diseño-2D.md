@@ -33,6 +33,7 @@ TODO
   * Guías
   * Rejilla
 
+---
 * Ténica de diseño: Geometría constructiva
   * **Concepto**: Operaciones booleanas
   * Combinación de formas y objetos usando los operadores booleanos: union, diferencia, intersección
@@ -57,6 +58,8 @@ TODO
   * Con página arriba/abajo movemos los objetos
   * Esto ocurre dentro de cada **CAPA**
   * Podemos crear "Capas" para hacer más fácil nuestro diseño
+
+---
 * Técnica de diseño: Calcado de imágenes (vectorización manual)
   * Vectorización manual de imágenes (copiar)
   * La idea es usar una imagen png, que puede venir de nuestro móvil, por ejemplo, o de internet en general
