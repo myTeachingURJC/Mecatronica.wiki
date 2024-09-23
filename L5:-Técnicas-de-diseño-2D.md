@@ -32,6 +32,13 @@ TODO
   * Líneas auxiliares
   * Guías
   * Rejilla
+* Conexión de los líneas extremo a extremo (en total 3 líneas)
+* Conexión de una línea de punto medio a punto medio
+* Conexión de dos objetos de centro a centro
+* Tangente.... 
+* Perpendiculares
+
+
 
 # Técnica de diseño: Geometría constructiva
 
