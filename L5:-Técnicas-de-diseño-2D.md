@@ -33,52 +33,51 @@ TODO
   * Guías
   * Rejilla
 
----
-* Ténica de diseño: Geometría constructiva
-  * **Concepto**: Operaciones booleanas
-  * Combinación de formas y objetos usando los operadores booleanos: union, diferencia, intersección
-  * **Unión**: Añadir material
-  * Ej. Unión un rectángulo con un círculo
-  * Ej. Cabeza de mickey mouse: unión de cara con las orejas
-  * Ej. Nube mediante la unión de círculos
-  * Ej. Sección de un tornillo. Comentar problema de la unión de superficies tangentes: deben penetrarse un poco
-  * **Intersección**: Partes comunes
-  * Ej. Pupila: Intersección de 2 círcunferencias
-  * Ej. Escudo: Intersección de 3 circunferencias
-  * Ej. El escudo de la X
-  * **Diferencia**: Eliminar manterial. ¡OJO! No conmutativa!! Primer objeto: objeto primitivo. Segundo objeto: taladro
-  * Ej. A un rectángulo quitarle un círculo: Dibujamos primero el rectángulo, luego el círculo y restamos
-  * Ej. A un círculo quitarle un rectángulo
-  * Ej. Luna en cuarto menguante: Diferencia de dos circunferencias
-  * Ej. Micky diablillo: Unir dos cuernos a una circunferencia
-  * Ej. Anillo: Agujero en un círculo mediante diferencia. Esto crea dos trayectos: uno exterior y uno interior. Probara a rellenar. La parte interna no tiene material. Es un vaciado. Si lo pones encima de otro objeto se verá...
-  * **Reto 6**: Dibuja las piezas del Tetris usando geometría constructiva
-  * **Piezas y eje z**: Los objetos se colocan en orden, unos encima de otros
-  * Abrimos la ventana de las propiedades del objeto: ahí vemos los objetos dibujados, y su orden
-  * Con página arriba/abajo movemos los objetos
-  * Esto ocurre dentro de cada **CAPA**
-  * Podemos crear "Capas" para hacer más fácil nuestro diseño
+# Técnica de diseño: Geometría constructiva
 
----
-* Técnica de diseño: Calcado de imágenes (vectorización manual)
-  * Vectorización manual de imágenes (copiar)
-  * La idea es usar una imagen png, que puede venir de nuestro móvil, por ejemplo, o de internet en general
-  * Esta imagen la situamos en una capa inferior, y la bloqueamos
-  * En la capa superior usamos la PLUMA para CALCAR los contornos
-  * Ej. Vamos a hacer un Pikachu  
+* **Concepto**: Operaciones booleanas
+* Combinación de formas y objetos usando los operadores booleanos: union, diferencia, intersección
+* **Unión**: Añadir material
+* Ej. Unión un rectángulo con un círculo
+* Ej. Cabeza de mickey mouse: unión de cara con las orejas
+* Ej. Nube mediante la unión de círculos
+* Ej. Sección de un tornillo. Comentar problema de la unión de superficies tangentes: deben penetrarse un poco
+* **Intersección**: Partes comunes
+* Ej. Pupila: Intersección de 2 círcunferencias
+* Ej. Escudo: Intersección de 3 circunferencias
+* Ej. El escudo de la X
+* **Diferencia**: Eliminar manterial. ¡OJO! No conmutativa!! Primer objeto: objeto primitivo. Segundo objeto: taladro
+* Ej. A un rectángulo quitarle un círculo: Dibujamos primero el rectángulo, luego el círculo y restamos
+* Ej. A un círculo quitarle un rectángulo
+* Ej. Luna en cuarto menguante: Diferencia de dos circunferencias
+* Ej. Micky diablillo: Unir dos cuernos a una circunferencia
+* Ej. Anillo: Agujero en un círculo mediante diferencia. Esto crea dos trayectos: uno exterior y uno interior. Probara a rellenar. La parte interna no tiene material. Es un vaciado. Si lo pones encima de otro objeto se verá...
+* **Reto 6**: Dibuja las piezas del Tetris usando geometría constructiva
+* **Piezas y eje z**: Los objetos se colocan en orden, unos encima de otros
+* Abrimos la ventana de las propiedades del objeto: ahí vemos los objetos dibujados, y su orden
+* Con página arriba/abajo movemos los objetos
+* Esto ocurre dentro de cada **CAPA**
+* Podemos crear "Capas" para hacer más fácil nuestro diseño
+
+# Técnica de diseño: Calcado vectorial de imágenes
+
+* Vectorización manual de imágenes (copiar)
+* La idea es usar una imagen png, que puede venir de nuestro móvil, por ejemplo, o de internet en general
+* Esta imagen la situamos en una capa inferior, y la bloqueamos
+* En la capa superior usamos la PLUMA para CALCAR los contornos
+* Ej. Vamos a hacer un Pikachu  
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/pikachu.png)  
 
------
 
 # ¡A Practicar!
 
-### Reto 7: Piezas del tetris
+### Reto 1: Piezas del tetris
 
 Dibuja las priezas del tetris utilizando la técnica de la **geometría constructiva**. Parte de un cuadrado (de cualquier dimensión) y mediante **duplicado** y **unión** crea las diferentes piezas:
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/tut-reto-6.png)  
 
-### Reto 8: Cabeza de un robot
+### Reto 2: Cabeza de un robot
 
 Dibuja esta cabeza de robot, lo más parecida posible (sin usar la técnica de calcado). El dibujo es un boceto, por lo que las dimensiones no importan. Hazlo lo más parecido que puedas, pero las proporciones pueden cambiar
 
@@ -87,7 +86,7 @@ Dibuja esta cabeza de robot, lo más parecida posible (sin usar la técnica de c
 Para hacer las **antenas** dibuja primero una en **posición vertical** a partir de la **unión** de un **rectángulo** y un **círculo**. Luego **rótalo**, **cópialo** y aplica una **simetría en el eje y**
 
 
-### Reto 9: Dibuja un eslabón utilizando guías y ajustes a elementos
+### Reto 3: Dibuja un eslabón utilizando guías y ajustes a elementos
 
 Dibuja un eslabón similar a este. Las dimensiones pueden variar, y las proporciones, pero el eslabón debe ser geométricamente perfecto, compuesto por la **unión** de **dos círculos** en los extremos y un **rectángulo** central
 
@@ -103,19 +102,19 @@ La clave están en usar **las guías** y **los ajustes a elementos** (snap). Cre
 
 Aplica una **operación Booleana de Unión**. Coloca dos nuevos círculos encima, que hacen de alojamientos para el eje. **Agrúpalo** todo para que sea un único eslabón
 
-### Reto 10: Eslabón con medidas
+### Reto 4: Eslabón con medidas
 
 Haz este eslabón, de medidas exactas. Añade también las dimensiones y las líneas auxiliares, en una **capa** diferente
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L02/Reto-3-1.png)
 
-### Reto 11: Cadena cinemática
+### Reto 5: Cadena cinemática
 
 Dibuja esta cadena cinemática, compuesta por los eslabones del reto 3 (mismas dimensiones). Une unos eslabones con otros utilizando los ajustes a elementos. Coloca el texto en una capa separada
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L02/Reto-4-1.png)
 
-### Reto 12: Calcando a Peper
+### Reto 6: Calcando a Peper
 
 En este reto te propongo que crees tu propio robot Peper, usando la técnica de calcado. Esta es la imagen de cómo me ha quedado a mí. Yo no sé dibujar apenas, pero gracias al calcado puedo hacer cosas dignas 😀️
 
@@ -124,9 +123,6 @@ En este reto te propongo que crees tu propio robot Peper, usando la técnica de 
 Esta es la imagen original para utilizar en el calcado:
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L02/pepper_500x.webp)
-
-
-
 
 
 # Resumen de tareas a realizar
