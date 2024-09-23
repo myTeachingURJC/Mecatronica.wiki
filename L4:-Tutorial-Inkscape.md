@@ -1003,7 +1003,6 @@ TODO
 * Combinar/separar
 * Relleno radial!
 * Led con brillo
-* Alineación usando snap
 * Ajuste del tamaño de la hoja al dibujo
 * Ejemplo: Arbol de navidad
 
