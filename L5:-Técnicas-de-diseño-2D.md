@@ -11,6 +11,7 @@
 
 # Contenido
 
+* [Dibujo con precisión](#dibujo-con-precisi%C3%B3n)  
 * [¡A practicar!](#a-practicar) 
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
 * [Conclusiones](#conclusiones)  
@@ -18,7 +19,7 @@
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
 
-# Dibujo con precisión
+# Dibujo con precisión: Técnica de ajuste (snap)
 
 TODO
 * Ajustes (snap!)
