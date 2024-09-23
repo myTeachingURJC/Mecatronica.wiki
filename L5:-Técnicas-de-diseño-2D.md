@@ -18,10 +18,9 @@
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
 
+# Dibujo con precisión
 
 TODO
-
-# Dibujo con precisión
 * Ajustes (snap!)
 * Dimensiones
 * Flechas
