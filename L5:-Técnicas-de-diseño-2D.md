@@ -1,6 +1,6 @@
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L2-bis/Portada/Portada2.png)  
 
-# Sesión Laboratorio 4
+# Sesión Laboratorio 5
 
 * **Tiempo**: 2h
 * **Objetivos de la sesión**: 
