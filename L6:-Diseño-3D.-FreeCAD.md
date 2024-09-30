@@ -99,7 +99,7 @@ Nos aparece esta pantalla. Aquí ya podríamos empezar a diseñar
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L03/configuracion-01-4.png)  
 
-#### Organizando los paneles
+#### Configurando los paneles
 
 Vamos a configurar los paneles de diseño para organizarlos de una manera que sea más cómoda. Esto depende de cada diseñar. Yo lo voy a configurar como yo creo que resulta más sencillo
 
