@@ -101,6 +101,36 @@ Nos aparece esta pantalla. Aquí ya podríamos empezar a diseñar
 
 #### Organizando los paneles
 
+Vamos a configurar los paneles de diseño para organizarlos de una manera que sea más cómoda. Esto depende de cada diseñar. Yo lo voy a configurar como yo creo que resulta más sencillo
+
+Por defecto Nos aparece un **panel** en la izquierda, que tiene dos pestañas en la parte superior: **Model** y **Tasks**. Pinchamos en la pestaña **Model** para verla
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L03/configuracion-01-5.png)  
+
+El panel **Model** está dividio en dos partes: la superior y la inferior. En la superior pone **Unnamed**: Esto es el nombre del documento actual. Aquí es donde se irá creando **el árbol** de operaciones. Es el equivalente a las **Fuentes** de nuestro diseño: Se indica qué operaciones se han hecho para crear el diseño final
+
+En la parte inferior se muestran las **Propiedades** de los objetos. Tiene dos pestañas **Data** y **View**, que nos sirven para mostrar las propiedades de los objetos (Data) y sus atributos de visualización (View)  
+
+Resulta más cómodo si estas dos partes las tenemos por separado: Un panel independiente para el **árbol** y otro para sus **propiedades**. Para configurarlo así nos vamos al menú  **Edit/Preferences**
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L03/configuracion-01-6.png)  
+
+Se nos abre la **pantalla de configuración**. Hay muchísimas cosas que se pueden configurar. Nosotros lo dejaremos todo con sus opciones por defecto, salvo la separación de los paneles de árbol y propiedades. Esto lo hacemos marchando la opción **Independent** en la propiedad **Tree view and Property view mode**, dentro de la configuración **general**
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L03/configuracion-01-7.png)  
+
+Pinchamos en **OK**. Nos pedirá que reiniciemos Freecad. Pulsamos en **Restart Now**:
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L03/configuracion-01-8.png)  
+
+Esta es la nueva pantalla que nos aparece al arrancar:
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L03/configuracion-01-9.png)  
+
+Volvemos a pinchar en **Crear un documento nuevo**
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L03/configuracion-01-10.png)  
+
 ----
 Lo primero que hacemos es configurar FreeCAD. Nos vamos a **Edit/Preferences**:
 
