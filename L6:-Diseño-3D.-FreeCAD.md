@@ -87,6 +87,12 @@ Seleccionamos el **idioma**. Yo normalmente lo dejo en **Inglés**. Elegimos el 
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L03/configuracion-01-2.png)  
 
+Nos aparece la **pantalla de inicio** de FreeCAD. Pinchamos en **Crear un fichero nuevo**
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L03/configuracion-01-3.png)  
+
+> [!Note]
+> Si se ha cambiado el tema, puede que esta pantalla salga con colores diferentes. Para que se cargue correctamente el tema cierra Freecad y vuelve a arrancarlo. Aparecerá esta pantalla con los colores correctos
 
 ----
 Lo primero que hacemos es configurar FreeCAD. Nos vamos a **Edit/Preferences**:
