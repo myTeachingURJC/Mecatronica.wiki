@@ -15,6 +15,7 @@
 * [Introducción a FreeCAD](#introducci%C3%B3n-a-freecad)  
   * [Tutoriales de FreeCAD](#tutoriales-freecad)  
   * [Configuración de FreeCAD la primera vez](#configuraci%C3%B3n-de-freecad-la-primera-vez)  
+    * [Organizando los paneles](#organizando-los-paneles)  
     * [General](#general)  
     * [Mostrar](#mostrar)  
     * [Start](#start)  
