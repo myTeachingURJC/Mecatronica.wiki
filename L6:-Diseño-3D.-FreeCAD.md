@@ -142,6 +142,8 @@ Así es como nos debe quedar:
 
 El proceso lo realizamos **arastrando** primero la ventana de **Tree View** a la izquierda (y poniéndolo apilado con la ventana de Task), y luego moviendo el panel **Tasks** a la derecha, apilándolo con el del  **Property**
 
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L03/configuracion-01-12.gif)  
+
 
 
 ----
