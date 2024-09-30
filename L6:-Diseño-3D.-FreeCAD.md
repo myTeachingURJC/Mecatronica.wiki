@@ -144,6 +144,32 @@ El proceso lo realizamos **arastrando** primero la ventana de **Tree View** a la
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L03/configuracion-01-12.gif)  
 
+### Activando el modo overlay de los paneles
+
+Los paneles los estamos viendo en el **modo clásico**. Sin embargo es posible activa el **modo overlay** para que los paneles no tengan bordes. Para ello primero pinchamos en el el botón de **Toggle overlay** del panel **Tree View**
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L03/configuracion-01-13.png)  
+
+Al hacerlo **los bordes desaparecen**:
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L03/configuracion-01-14.png)  
+
+Si pasamos con el ratón por encima vemos que cambia a un color más oscuro. En la parte superior pinchamos en el icono para **activar el modo transparente**
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L03/configuracion-01-15.png)  
+
+Así es como nos queda. La ventana es transparente, pero queda visible la barra superior
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L03/configuracion-01-16.png)  
+
+¡Ya tenemos el entorno listo!
+
+En esta **animación** se muestra el proceso:
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L03/configuracion-01-17.gif)  
+
+
+
 
 
 ----
