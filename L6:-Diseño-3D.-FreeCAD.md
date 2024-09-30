@@ -61,7 +61,7 @@ Para hacer los diseños en 3D hay muchas técnicas. Empezaremos con la técnica 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L03/Intro-1-Freecad-info.png)
 
 > [!Note]
-> Hola
+> La versión instalada en los laboratorios es la última estable: 0.21. Pero nosotros usaremos la que será la próxima estable
 
 * [FreeCAD en el github](https://github.com/FreeCAD)
 
