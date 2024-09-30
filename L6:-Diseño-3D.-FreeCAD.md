@@ -83,6 +83,12 @@ La **primera vez** que ejecutamos FreeCAD, recién instalado, nos aparecerá una
 
 Los ficheros de configuración se encuentran en el directorio: **.config/FreeCAD** en el directorio home. Basta con **Borrar** esta carpeta para volver al **estado inicial**
 
+Seleccionamos el **idioma**. Yo normalmente lo dejo en **Inglés**. Elegimos el **sistema de navegación**. Yo suelo usar el de **blender**. También escogemos el tema. En mi caso prefiero los temas **oscuros** (Dark). Por último pinchamos en `done`
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L03/configuracion-01-2.png)  
+
+
+----
 Lo primero que hacemos es configurar FreeCAD. Nos vamos a **Edit/Preferences**:
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L03/configuracion-02.png)  
