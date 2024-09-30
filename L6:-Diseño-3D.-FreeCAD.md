@@ -98,6 +98,8 @@ Nos aparece esta pantalla. Aquí ya podríamos empezar a diseñar
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L03/configuracion-01-4.png)  
 
+#### Organizando los paneles
+
 ----
 Lo primero que hacemos es configurar FreeCAD. Nos vamos a **Edit/Preferences**:
 
