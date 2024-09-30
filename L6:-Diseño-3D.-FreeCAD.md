@@ -94,6 +94,10 @@ Nos aparece la **pantalla de inicio** de FreeCAD. Pinchamos en **Crear un ficher
 > [!Note]
 > Si se ha cambiado el tema, puede que esta pantalla salga con colores diferentes. Para que se cargue correctamente el tema cierra Freecad y vuelve a arrancarlo. Aparecerá esta pantalla con los colores correctos
 
+Nos aparece esta pantalla. Aquí ya podríamos empezar a diseñar
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L03/configuracion-01-4.png)  
+
 ----
 Lo primero que hacemos es configurar FreeCAD. Nos vamos a **Edit/Preferences**:
 
