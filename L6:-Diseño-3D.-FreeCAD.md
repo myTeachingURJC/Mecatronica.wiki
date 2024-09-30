@@ -60,6 +60,9 @@ Para hacer los diseños en 3D hay muchas técnicas. Empezaremos con la técnica 
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L03/Intro-1-Freecad-info.png)
 
+> [!Note]
+> Hola
+
 * [FreeCAD en el github](https://github.com/FreeCAD)
 
 Las fuentes de FreeCAD están en el repositorio en Github. Echemos un vistazo, a ver qué se cuece
