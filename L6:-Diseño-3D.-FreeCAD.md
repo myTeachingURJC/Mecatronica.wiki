@@ -17,6 +17,7 @@
   * [Configuración de FreeCAD la primera vez](#configuraci%C3%B3n-de-freecad-la-primera-vez)  
     * [Configurando los paneles](#configurando-los-paneles)  
     * [Organizando los paneles](#organizando-los-paneles)  
+    * [Activando el modo overlay de los paneles](#activando-el-modo-overlay-de-los-paneles)  
     * [General](#general)  
     * [Mostrar](#mostrar)  
     * [Start](#start)  
@@ -144,7 +145,7 @@ El proceso lo realizamos **arastrando** primero la ventana de **Tree View** a la
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L03/configuracion-01-12.gif)  
 
-### Activando el modo overlay de los paneles
+#### Activando el modo overlay de los paneles
 
 Los paneles los estamos viendo en el **modo clásico**. Sin embargo es posible activa el **modo overlay** para que los paneles no tengan bordes. Para ello primero pinchamos en el el botón de **Toggle overlay** del panel **Tree View**
 
