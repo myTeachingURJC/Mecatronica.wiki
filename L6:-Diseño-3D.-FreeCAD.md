@@ -132,6 +132,18 @@ Volvemos a pinchar en **Crear un documento nuevo**
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L03/configuracion-01-10.png)  
 
+#### Organizando los paneles
+
+Tenemos 3 paneles: **Task**, **Property** y **Tree view**. En la izquierda colocamos el **Tree View** y en la derecha **Task** y **Property**. Pero los dos paneles de la derecha los **apilaremos** para que ocupen el mismo espacio. Cambiaremos de uno a otro mediante sus pestañas correspondientes
+
+Así es como nos debe quedar:
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L03/configuracion-01-11.png)  
+
+El proceso lo realizamos **arastrando** primero la ventana de **Tree View** a la izquierda (y poniéndolo apilado con la ventana de Task), y luego moviendo el panel **Tasks** a la derecha, apilándolo con el del  **Property**
+
+
+
 ----
 Lo primero que hacemos es configurar FreeCAD. Nos vamos a **Edit/Preferences**:
 
