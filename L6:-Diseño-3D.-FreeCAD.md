@@ -170,62 +170,6 @@ En esta **animación** se muestra el proceso:
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L03/configuracion-01-17.gif)  
 
 
-
-
-
-----
-Lo primero que hacemos es configurar FreeCAD. Nos vamos a **Edit/Preferences**:
-
-![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L03/configuracion-02.png)  
-
-Se nos abre la **ventana de configuración**:
-
-![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L03/configuracion-03.png)  
-
-#### General
-
-Hacemos los cambios indicados en esta figura:
-
-![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L03/configuracion-04.png)
-
-* **Selección del idioma**
-* **Selección del tema de la interfaz**. A mí personalmente me gustan los **temas oscuros**, por eso selecciono el tema **Behave-dark**
-
-Pinchamos en **Apply** y automáticamente se aplicarán los cambios. El tema pasará a oscuro:
-
-![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L03/configuracion-05.png)  
-
-Ahora pasamos a la pestaña de **Documento**
-
-![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L03/configuracion-06.png)
-
-* Seleccionamos **Guardar miniatura en el archivo del proyecto al guardar el documento**. En algunos sistemas operativos, como Linux, las minuaturas aparecerán en el explorador de archivos
-* Escribirmos la autoraría y la licencia, por defecto. En mi caso pongo mi nombre **Obijuan** y mi licencia por defecto es la **Creative commons Attribution-Sharealike**
-
-Ahora **aplicamos los cambios**
-
-#### Mostrar
-
-Seleccionamos ahora el **Menú Mostrar** en la parte de la izquierda, y la pestaña de **Vista 3D**
-
-![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L03/configuracion-07.png)
-
-En la pestaña **Navegación** activamos estas opciones
-
-![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L03/configuracion-08.png)
-
-#### Start
-
-Ahora configuramos los colores del banco de trabajo **Start**, para que sea un tema oscuro
-
-![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L03/configuracion-09.png)
-
-#### Part
-
-También cambiamos las configuraciones del banco de trabajo **Part**. Para ello activamos este banco de trabajo y nos vamos a las preferencias (**Editar/Preferencias**)
-
-![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L03/configuracion-10.png)
-
 ### Navegación básica
 
 ¡Empezamos con FreeCAD! Vamos a navegar por algunos **proyectos ya hechos**, para familiarizarnos con la interfaz gráfica y la navegación en 3D
