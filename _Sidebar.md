@@ -21,10 +21,9 @@
 * [L4: Tutorial Inkscape](https://github.com/myTeachingURJC/Mecatronica/wiki/L4:-Tutorial-Inkscape)  
 * [L5: Técnicas de diseño 2D](https://github.com/myTeachingURJC/Mecatronica/wiki/L5:-T%C3%A9cnicas-de-dise%C3%B1o-2D)   
 * [L6: Diseño 3D. FreeCAD](https://github.com/myTeachingURJC/Mecatronica/wiki/L6:-Dise%C3%B1o-3D.-FreeCAD)  
-
+* [L7: Diseño 3D. Croquis](https://github.com/myTeachingURJC/Mecatronica/wiki/L7:-Dise%C3%B1o-3D.-Croquis)  
 ----
 
-* [L4: Diseño 3D. Croquis](https://github.com/myTeachingURJC/Mecatronica/wiki/L4:-Dise%C3%B1o-3D.-Croquis)  
 * [L5: Diseño digital. FPGAs Libres. Icestudio](https://github.com/myTeachingURJC/Mecatronica/wiki/L5:-Dise%C3%B1o-digital.-FPGAs-Libres.-Icestudio)  
 * [L6: FPGAs (II). Domadores de bits](https://github.com/myTeachingURJC/Mecatronica/wiki/L6:-Dise%C3%B1o-digital-(II):-Domadores-de-bits)  
 * [L7: FPGAs (III). Señales y tiempo](https://github.com/myTeachingURJC/Mecatronica/wiki/L7:-Dise%C3%B1o-digital-(III):-Se%C3%B1ales-y-tiempo)  
