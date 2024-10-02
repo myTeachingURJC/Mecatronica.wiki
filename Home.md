@@ -14,7 +14,7 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 ## Sin grupo asignado todavía
 
 * ✅[Fernández de la Cruz, Eva](https://github.com/evafc003)  ✒️  
-* Jiménez García, José Miguel
+* ✅[Jiménez García, José Miguel](https://github.com/jmjimenez2020)  ✒️
 
 ## Grupos de trabajo
 
