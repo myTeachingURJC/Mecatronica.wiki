@@ -11,11 +11,6 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 
 🔵 **Total**: 37
 
-## Sin grupo asignado todavía
-
-* ✅[Fernández de la Cruz, Eva](https://github.com/evafc003)  ✒️  
-* ✅[Jiménez García, José Miguel](https://github.com/jmjimenez2020)  ✒️
-
 ## Grupos de trabajo
 
 ### ✅(GT1) Grupo de trabajo 1
@@ -83,6 +78,10 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 ### ✅ (GT11) Grupo de trabajo 11
 * [Martín Mínguez, Jorge](https://github.com/jmartinm2021) 
 * [Sánchez Denegri, Rebeca](https://github.com/rsanchez2021) ⭐
+
+## (GT12) Grupo de trabajo 12 (Virtual)
+* ✅[Fernández de la Cruz, Eva](https://github.com/evafc003)  ✒️  
+* ✅[Jiménez García, José Miguel](https://github.com/jmjimenez2020)  ✒️
 
 # Horario de acceso al Laboratorio L3-104
 
