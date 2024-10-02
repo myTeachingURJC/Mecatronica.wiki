@@ -79,7 +79,7 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 * [Martín Mínguez, Jorge](https://github.com/jmartinm2021) 
 * [Sánchez Denegri, Rebeca](https://github.com/rsanchez2021) ⭐
 
-## (GT12) Grupo de trabajo 12 (Virtual)
+### (GT12) Grupo de trabajo 12 (Virtual)
 * ✅[Fernández de la Cruz, Eva](https://github.com/evafc003)  ✒️  
 * ✅[Jiménez García, José Miguel](https://github.com/jmjimenez2020)  ✒️
 
