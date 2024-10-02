@@ -82,7 +82,7 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 
 ### (GT11) Grupo de trabajo 11
 * [Martín Mínguez, Jorge](https://github.com/jmartinm2021) ✅✅
-* Sánchez Denegri, Rebeca ❌✒️ ⭐
+* [Sánchez Denegri, Rebeca](https://github.com/rsanchez2021)✅ ✒️ ⭐
 
 # Horario de acceso al Laboratorio L3-104
 
