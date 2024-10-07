@@ -1,5 +1,7 @@
 ![]()
 
+🚧
+
 # Sesión Laboratorio 8
 
 * **Tiempo**: 2h
@@ -17,6 +19,11 @@
 
 ## Introducción
 
+🚧 ¡Sesión en construción! 🚧
+
+La documentación está situada en este otro repositorio separado:
+
+[Freecad Mechanical](https://github.com/Obijuan/Freecad-Mechanical/wiki)  
 
 
 ## ¡A practicar!
