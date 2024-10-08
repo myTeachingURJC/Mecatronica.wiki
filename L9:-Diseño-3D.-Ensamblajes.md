@@ -118,9 +118,19 @@ Primero nos aseguramos que el ensamblaje está activo (Assembly en color blanco,
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L09/Exploded-view-01.png)  
 
-Nos aparece una nueva carpeta en el árbol, donde se guardarán las **vistas explosionadas** que generemos. Se abre el panel de **tareas**
+Nos aparece una **nueva carpeta** en el árbol, donde se guardarán las **vistas explosionadas** que generemos. Se abre el panel de **tareas**
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L09/Exploded-view-02.png)   
+
+Para hacerlo rápido, vamos a genenerar un **explosionado radial**, que afecte a **todas las piezas**. Pinchamos en el icono **Explode radially**
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L09/Exploded-view-03.png)  
+
+Se **seleccionan todas las piezas** y aparece el **sistema de ejes** que permite generar desplazamientos y rotaciones
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L09/Exploded-view-04.png)  
+
+
 
 🚧 (DEBUG) 🚧
 
