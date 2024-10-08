@@ -9,7 +9,7 @@
   * Aprender a crear ensamblajes sencillos con FreeCAD
   * ¡Practicar!
 
-## Contenido 
+# Contenido 
 
 * [Introducción](#introducci%C3%B3n) 
 * [Conclusiones](#conclusiones)  
@@ -17,11 +17,13 @@
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
 
-## Introducción
+# Introducción
 
 A partir de la versión **1.0**, **FreeCAD** incorpora un banco de trabajo para hacer **ensamblajes** y **vistas explosionadas**. En esta sesión aprenderemos su funcionamiento básico. Los ensamblajes nos permiten **construir virtualmente** nuestro diseño, y poderlo ver entero, en su conjunto  
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L09/Intro-01.svg)  
+
+## 
 
 
 ## Notas:
