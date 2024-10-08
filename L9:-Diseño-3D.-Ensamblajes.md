@@ -138,6 +138,14 @@ Soltamos el botón y vemos el **diagrama explosionado**
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L09/Exploded-view-06.png)  
 
+En la carpeta **exploded view** aparece un nuevo objeto llamado también **exploded_view**
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L09/Exploded-view-07.png)  
+
+Ahora pinchamos en el **botón OK** del panel de **tareas**. Las piezas vuelve a su lugar, y vemos el ensamblaje original. Si ahora hacemos doble click en el objeto **exploded view**, las piezas se separan y vemos de nuevo el diagrama explosionado
+
+
+
 🚧 (DEBUG) 🚧
 
 ## Notas:
