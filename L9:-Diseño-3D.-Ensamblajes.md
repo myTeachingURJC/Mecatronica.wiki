@@ -81,6 +81,14 @@ En esta **animación** vemos el efecto. El brazo sube o baja:
 
 ### Moviendo el Eje 3: Codo
 
+El siguiente eje que movemos es el que está a continuación: el codo. Repetimos la operación. Pinchamos en la pieza y **la arrastramos**
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L09/Excavadora-08-eje3.png)  
+
+En esta **animación** lo vemos en movimiento. El **codo** sube o baja:
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L09/Excavadora-09-eje3.gif)  
+
 🚧 (DEBUG) 🚧
 
 ## Notas:
