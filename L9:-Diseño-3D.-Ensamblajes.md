@@ -70,6 +70,16 @@ Observa que ese eje **sólo** se puede mover arrastando la pieza verde de la bas
 
 ### Moviendo el Eje 2: Hombro del brazo
 
+Repetimos la operacion con siguiente articulación: La del hombro. Pinchamos en la pieza que está conectada a la base, y la **arrastramos** arriba y abajo para moverla
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L09/Excavadora-06-eje2.png)  
+
+En esta **animación** vemos el efecto. El brazo sube o baja:
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L09/Excavadora-07-eje2.gif)  
+
+### Moviendo el Eje 3: Codo
+
 🚧 (DEBUG) 🚧
 
 ## Notas:
