@@ -89,6 +89,8 @@ En esta **animación** lo vemos en movimiento. El **codo** sube o baja:
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L09/Excavadora-09-eje3.gif)  
 
+### Moviendo el Eje 4: Muñeca
+
 🚧 (DEBUG) 🚧
 
 ## Notas:
