@@ -12,6 +12,7 @@
 # Contenido 
 
 * [Introducción](#introducci%C3%B3n) 
+* [Ensamblaje de ejemplo: Pala de una excavadora](#ensamblaje-de-ejemplo-pala-de-una-excavadora)  
 * [Conclusiones](#conclusiones)  
 * [Autores](#autores)
 * [Licencia](#licencia)
