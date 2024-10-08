@@ -63,6 +63,9 @@ Empezamos primero moviendo la **pieza verde** de **la base**. Al pinchar sobre e
 
 En esta **animación** vemos el proceso
 
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L09/Excavadora-04-eje1.gif)  
+
+Observa que ese eje **sólo** se puede mover arrastando la pieza verde de la base
 
 
 ## Notas:
