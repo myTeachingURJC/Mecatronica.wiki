@@ -21,6 +21,14 @@
 
 🚧 ¡Sesión en construción! 🚧
 
+## Notas:
+* Ensamblaje de algo terminado. Mostrar. Describir...
+* Mesa con patas: Articulaciones rígidas
+* Articulaciones de rotación: Piezas de mecano, con tornillos y tuercas
+* Articulación de rotación: Motor/servo
+* Articulaciones lineales
+* Configuraciones de robots para practicar
+
 
 
 
