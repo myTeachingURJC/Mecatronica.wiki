@@ -43,10 +43,9 @@ Se nos **carga** el ejemplo de la pala de excavadora
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L09/Excavadora-01.png)  
 
-
+### Banco de trabajo Assembly
 
 ## Notas:
-* Ejemplo de freecad: Pala de excavadora
 * Ensamblaje de algo terminado. Mostrar. Describir...
 * Mesa con patas: Articulaciones rígidas
 * Articulaciones de rotación: Piezas de mecano, con tornillos y tuercas
