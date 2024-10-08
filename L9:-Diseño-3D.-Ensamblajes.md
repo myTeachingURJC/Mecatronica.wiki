@@ -98,7 +98,7 @@ Por último vemos la muñeca, que es el cuarto y último eje. Es el más difíci
 
 En esta **animación** vemos cómo se mueve:
 
-
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L09/Excavadora-11-eje4.gif)  
 
 🚧 (DEBUG) 🚧
 
