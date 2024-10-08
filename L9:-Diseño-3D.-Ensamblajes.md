@@ -148,10 +148,15 @@ Ahora pinchamos en el **botón OK** del panel de **tareas**. Las piezas vuelve a
 
 Si ahora hacemos doble click en el objeto **exploded view**, las piezas se separan y vemos de nuevo el diagrama explosionado
 
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L09/Exploded-view-09.png)  
+
+En esta **animación** vemos el proceso completo de **generación de la vista explosionada**, y cómo **cerrarla** y **activarla** de nuevo:
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L09/Exploded-view-10.gif)   
+
 🚧 (DEBUG) 🚧
 
 ## Notas:
-* Ensamblaje de algo terminado. Mostrar. Describir...
 * Mesa con patas: Articulaciones rígidas
 * Articulaciones de rotación: Piezas de mecano, con tornillos y tuercas
 * Articulación de rotación: Motor/servo
