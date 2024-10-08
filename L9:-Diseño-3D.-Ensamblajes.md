@@ -19,6 +19,7 @@
   * [Moviendo el Eje 2: Hombro del brazo](#moviendo-el-eje-2-hombro-del-brazo)  
   * [Moviendo el Eje 3: Codo](#moviendo-el-eje-3-codo)  
   * [Moviendo el Eje 4: Muñeca](#moviendo-el-eje-4-mu%C3%B1eca)  
+  * [Resumen: Animación de todos los ejes](#animaci%C3%B3n-de-todos-los-ejes)  
 * [Conclusiones](#conclusiones)  
 * [Autores](#autores)
 * [Licencia](#licencia)
@@ -100,13 +101,13 @@ En esta **animación** vemos cómo se mueve:
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L09/Excavadora-11-eje4.gif)  
 
-### Animación de todos los ejes
+### Resumen animación de todos los ejes
 
 En esta **animación** movemos todos los ejes, uno por uno, a modo de **resumen**
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L09/Excavadora-12-todos.gif)  
 
-### Animación de todos los ejes
+### Resumen animación de todos los ejes
 
 🚧 (DEBUG) 🚧
 
