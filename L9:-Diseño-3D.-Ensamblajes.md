@@ -92,6 +92,14 @@ En esta **animación** lo vemos en movimiento. El **codo** sube o baja:
 
 ### Moviendo el Eje 4: Muñeca
 
+Por último vemos la muñeca, que es el cuarto y último eje. Es el más difícil, porque su movimiento afecta a otras articulaciones. Pinchamos en **la pala** y **la arrastramos**
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L09/Excavadora-10-eje4.png)  
+
+En esta **animación** vemos cómo se mueve:
+
+
+
 🚧 (DEBUG) 🚧
 
 ## Notas:
