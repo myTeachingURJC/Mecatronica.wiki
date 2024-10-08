@@ -118,7 +118,9 @@ Primero nos aseguramos que el ensamblaje está activo (Assembly en color blanco,
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L09/Exploded-view-01.png)  
 
+Nos aparece una nueva carpeta en el árbol, donde se guardarán las **vistas explosionadas** que generemos. Se abre el panel de **tareas**
 
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L09/Exploded-view-02.png)   
 
 🚧 (DEBUG) 🚧
 
