@@ -161,15 +161,10 @@ Vamos a crear nuestro primer ensamblaje **desde cero**. El objeto elegido es est
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L09/Ejemplo-01-ikea-01-intro.png)  
 (Fuente: [Web de Ikea](https://www.ikea.com/es/es/p/lack-mesa-auxiliar-efecto-roble-tinte-blanco-70319028/))  
 
-
-
 Las patas están **fijadas** a la mesa mediante **articulaciones rígidas**, es decir, que **NO se pueden mover** (0 grados de libertad)
 
 
-
 🚧 (DEBUG) 🚧
-
-https://www.ikea.com/es/es/p/lack-mesa-auxiliar-efecto-roble-tinte-blanco-70319028/#content  
 
 ## Notas:
 * Articulaciones de rotación: Piezas de mecano, con tornillos y tuercas
