@@ -23,7 +23,7 @@ A partir de la versión **1.0**, **FreeCAD** incorpora un banco de trabajo para 
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L09/Intro-01.svg)  
 
-## 
+## Ensamblaje de ejemplo: Pala de una excavadora
 
 
 ## Notas:
