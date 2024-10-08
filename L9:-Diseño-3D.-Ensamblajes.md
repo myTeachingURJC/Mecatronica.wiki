@@ -21,7 +21,7 @@
   * [Moviendo el Eje 4: Muñeca](#moviendo-el-eje-4-mu%C3%B1eca)  
   * [Resumen: Animación de todos los ejes](#resumen-animaci%C3%B3n-de-todos-los-ejes)  
   * [Vista explosionada](#vista-explosionada)  
-* [Ensamblaje desde cero: Mesa simple](#ensamblaje-desde-cero-mesa-simple)  
+* [Ensamblaje desde cero: Mesa de ikea](#ensamblaje-desde-cero-mesa-de-ikea)  
 * [Autores](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
