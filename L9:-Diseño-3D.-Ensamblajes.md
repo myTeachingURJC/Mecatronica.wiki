@@ -55,6 +55,14 @@ Vamos a interactuar con el ensamblaje. Lo primero es activar el **banco de traba
 
 ### Moviendo el Eje 1: Rotación de la pala
 
+Vamos a ir moviendo poco a poco **todas las articulaciones**. Pinchando en las distintas piezas y **arrastrándolas** logramos el movimiento. ¡PERO CON CUIDADO!. Como es un diseño que no hemos creado nosotros, no conocemos las articulaciones. Así que iremos poco a poco
+
+Empezamos primero moviendo la **pieza verde** de **la base**. Al pinchar sobre ella el cursor cambia forma de **mano con dedo**. Al **arrastrar** se mueve toda la pala de la excavadora, y vemos en la pantalla el **sistema de referencia** de **la articulación** que se mueve
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L09/Excavadora-03-eje1.png)  
+
+En esta **animación** vemos el proceso
+
 
 
 ## Notas:
