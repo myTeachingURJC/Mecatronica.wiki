@@ -107,7 +107,7 @@ En esta **animación** movemos todos los ejes, uno por uno, a modo de **resumen*
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L09/Excavadora-12-todos.gif)  
 
-### Resumen animación de todos los ejes
+### Resumen: animación de todos los ejes
 
 🚧 (DEBUG) 🚧
 
