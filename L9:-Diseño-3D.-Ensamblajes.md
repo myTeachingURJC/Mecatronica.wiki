@@ -130,7 +130,9 @@ Se **seleccionan todas las piezas** y aparece el **sistema de ejes** que permite
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L09/Exploded-view-04.png)  
 
+Pinchamos en cualquiera de los ejes, por ejemplo el **eje x** (rojo) y lo **arrastramos**. Las piezas se empiezan a **separar**
 
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L09/Exploded-view-05.png)  
 
 🚧 (DEBUG) 🚧
 
