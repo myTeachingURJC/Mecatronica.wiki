@@ -46,9 +46,9 @@ Se nos **carga** el ejemplo de la pala de excavadora
 
 ### Banco de trabajo Assembly
 
-Vamos a interactuar con el ensamblaje. Lo primero es activar el **banco de trabajo Assembly**
+Vamos a interactuar con el ensamblaje. Lo primero es activar el **banco de trabajo Assembly**. Luego hacemos **doble click++ sobre el icono que pone **Assembly** en el **árbol de operaciones** de la izquierda
 
-(Dibujo)  
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L09/Excavadora-02.png)  
 
 ## Notas:
 * Ensamblaje de algo terminado. Mostrar. Describir...
