@@ -19,7 +19,7 @@
   * [Moviendo el Eje 2: Hombro del brazo](#moviendo-el-eje-2-hombro-del-brazo)  
   * [Moviendo el Eje 3: Codo](#moviendo-el-eje-3-codo)  
   * [Moviendo el Eje 4: Muñeca](#moviendo-el-eje-4-mu%C3%B1eca)  
-  * [Resumen: Animación de todos los ejes](#animaci%C3%B3n-de-todos-los-ejes)  
+  * [Resumen: Animación de todos los ejes](#resumen-animaci%C3%B3n-de-todos-los-ejes)  
   * [Vista explosionada](#vista-explosionada)  
 * [Conclusiones](#conclusiones)  
 * [Autores](#autores)
