@@ -134,6 +134,10 @@ Pinchamos en cualquiera de los ejes, por ejemplo el **eje x** (rojo) y lo **arra
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L09/Exploded-view-05.png)  
 
+Soltamos el botón y vemos el **diagrama explosionado**
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L09/Exploded-view-06.png)  
+
 🚧 (DEBUG) 🚧
 
 ## Notas:
