@@ -67,6 +67,9 @@ En esta **animación** vemos el proceso
 
 Observa que ese eje **sólo** se puede mover arrastando la pieza verde de la base
 
+### Moviendo el Eje 2: Hombro del brazo
+
+🚧 (DEBUG) 🚧
 
 ## Notas:
 * Ensamblaje de algo terminado. Mostrar. Describir...
