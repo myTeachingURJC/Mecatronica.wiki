@@ -22,6 +22,7 @@
 🚧 ¡Sesión en construción! 🚧
 
 ## Notas:
+* Ejemplo de freecad: Pala de excavadora
 * Ensamblaje de algo terminado. Mostrar. Describir...
 * Mesa con patas: Articulaciones rígidas
 * Articulaciones de rotación: Piezas de mecano, con tornillos y tuercas
