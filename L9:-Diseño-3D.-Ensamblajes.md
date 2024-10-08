@@ -1,6 +1,6 @@
 ![]()
 
-🚧
+🚧 ¡Sesión en construción! 🚧
 
 # Sesión Laboratorio 9
 
@@ -19,7 +19,9 @@
 
 ## Introducción
 
-🚧 ¡Sesión en construción! 🚧
+A partir de la versión **1.0**, **FreeCAD** incorpora un banco de trabajo para hacer **ensamblajes** y **vistas explosionadas**. En esta sesión aprenderemos su funcionamiento básico. Los ensamblajes nos permiten **construir virtualmente** nuestro diseño, y poderlo ver entero, en su conjunto
+
+(Dibujo de un ensamblaje)  
 
 ## Notas:
 * Ejemplo de freecad: Pala de excavadora
