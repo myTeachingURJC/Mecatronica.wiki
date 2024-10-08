@@ -15,6 +15,7 @@
 * [Ensamblaje de ejemplo: Pala de una excavadora](#ensamblaje-de-ejemplo-pala-de-una-excavadora)  
   * [Cargando el ejemplo](#cargando-el-ejemplo)  
   * [Banco de trabajo Assembly](#banco-de-trabajo-assembly)  
+  * [Moviendo el Eje 1: Rotación de la pala](#moviendo-el-eje-1-rotaci%C3%B3n-de-la-pala)  
 * [Conclusiones](#conclusiones)  
 * [Autores](#autores)
 * [Licencia](#licencia)
