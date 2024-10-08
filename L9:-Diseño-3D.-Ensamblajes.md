@@ -154,11 +154,15 @@ En esta **animación** vemos el proceso completo de **generación de la vista ex
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L09/Exploded-view-10.gif)   
 
-# Ensamblaje desde cero: Mesa simple
+# Ensamblaje desde cero: Mesa de Ikea
 
-Vamos a crear nuestro primer ensamblaje **desde cero**. El objeto elegido es una **mesa simple**, formada por un **tablero rectangular** y **cuatro patas**. Las patas están **fijadas** a la mesa mediante **articulaciones rígidas**, es decir, que **NO se pueden mover** (0 grados de libertad)
+Vamos a crear nuestro primer ensamblaje **desde cero**. El objeto elegido es esta [mesa de Ikea](https://www.ikea.com/es/es/p/lack-mesa-auxiliar-efecto-roble-tinte-blanco-70319028/) (Modelo Lack), formada por un **tablero rectangular** y **cuatro patas**. Las patas están **fijadas** a la mesa mediante **articulaciones rígidas**, es decir, que **NO se pueden mover** (0 grados de libertad)
+
+
 
 🚧 (DEBUG) 🚧
+
+https://www.ikea.com/es/es/p/lack-mesa-auxiliar-efecto-roble-tinte-blanco-70319028/#content  
 
 ## Notas:
 * Articulaciones de rotación: Piezas de mecano, con tornillos y tuercas
