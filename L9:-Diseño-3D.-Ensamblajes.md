@@ -156,7 +156,14 @@ En esta **animación** vemos el proceso completo de **generación de la vista ex
 
 # Ensamblaje desde cero: Mesa de Ikea
 
-Vamos a crear nuestro primer ensamblaje **desde cero**. El objeto elegido es esta [mesa de Ikea](https://www.ikea.com/es/es/p/lack-mesa-auxiliar-efecto-roble-tinte-blanco-70319028/) (Modelo Lack), formada por un **tablero rectangular** y **cuatro patas**. Las patas están **fijadas** a la mesa mediante **articulaciones rígidas**, es decir, que **NO se pueden mover** (0 grados de libertad)
+Vamos a crear nuestro primer ensamblaje **desde cero**. El objeto elegido es esta [mesa de Ikea](https://www.ikea.com/es/es/p/lack-mesa-auxiliar-efecto-roble-tinte-blanco-70319028/) (Modelo Lack), formada por un **tablero rectangular** y **cuatro patas**. 
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L09/Ejemplo-01-ikea-01-intro.png)  
+(Fuente: [Web de Ikea](https://www.ikea.com/es/es/p/lack-mesa-auxiliar-efecto-roble-tinte-blanco-70319028/))  
+
+
+
+Las patas están **fijadas** a la mesa mediante **articulaciones rígidas**, es decir, que **NO se pueden mover** (0 grados de libertad)
 
 
 
