@@ -26,7 +26,11 @@ A partir de la versión **1.0**, **FreeCAD** incorpora un banco de trabajo para 
 
 ## Ensamblaje de ejemplo: Pala de una excavadora
 
-Antes de hacer nuestros propios ensambles, vamos a experimentar con uno de **ejemplo** que viene con FreeCad: **La pala de una excavadora**. Está accesible desde la pestaña de **Start** que aparece al arrancar FreeCad. Si la hemos cerrado o hemos desactivado la opción de que aparezca nada más arrancar, la podemos volver a activar Pinchando en el menú **Help/Start**
+Antes de hacer nuestros propios ensambles, vamos a experimentar con uno de **ejemplo** que viene con FreeCad: **La pala de una excavadora**. Está accesible desde la pestaña de **Start** que aparece al arrancar FreeCad. 
+
+### Cargando el ejemplo
+
+Accedemos a la ventana de **Start**. Si la hemos cerrado o hemos desactivado la opción de que aparezca nada más arrancar, la podemos volver a activar Pinchando en el menú **Help/Start**
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L09/Intro-02.png)  
 
