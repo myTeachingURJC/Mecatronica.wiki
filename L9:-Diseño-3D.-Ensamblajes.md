@@ -114,6 +114,12 @@ El ensamblaje también los sirve para crear **vistas explosionadas**, en las que
 
 Vamos a generar una **vista explosionada** de la excavadora
 
+Primero nos aseguramos que el ensamblaje está activo (Assembly en color blanco, resaltado y con el fondo azul). Luego pinchamos en el icono de crear una **vista explosionada**
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L09/Exploded-view-01.png)  
+
+
+
 🚧 (DEBUG) 🚧
 
 ## Notas:
