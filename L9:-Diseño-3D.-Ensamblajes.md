@@ -16,6 +16,7 @@
   * [Cargando el ejemplo](#cargando-el-ejemplo)  
   * [Banco de trabajo Assembly](#banco-de-trabajo-assembly)  
   * [Moviendo el Eje 1: Rotación de la pala](#moviendo-el-eje-1-rotaci%C3%B3n-de-la-pala)  
+  * [Moviendo el Eje 2: Hombro del brazo](#moviendo-el-eje-2-hombro-del-brazo)  
 * [Conclusiones](#conclusiones)  
 * [Autores](#autores)
 * [Licencia](#licencia)
