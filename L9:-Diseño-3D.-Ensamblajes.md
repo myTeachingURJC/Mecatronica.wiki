@@ -19,9 +19,10 @@
 
 ## Introducción
 
-A partir de la versión **1.0**, **FreeCAD** incorpora un banco de trabajo para hacer **ensamblajes** y **vistas explosionadas**. En esta sesión aprenderemos su funcionamiento básico. Los ensamblajes nos permiten **construir virtualmente** nuestro diseño, y poderlo ver entero, en su conjunto
+A partir de la versión **1.0**, **FreeCAD** incorpora un banco de trabajo para hacer **ensamblajes** y **vistas explosionadas**. En esta sesión aprenderemos su funcionamiento básico. Los ensamblajes nos permiten **construir virtualmente** nuestro diseño, y poderlo ver entero, en su conjunto  
 
-(Dibujo de un ensamblaje)  
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L09/Intro-01.svg)  
+
 
 ## Notas:
 * Ejemplo de freecad: Pala de excavadora
