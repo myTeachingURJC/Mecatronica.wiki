@@ -30,6 +30,10 @@
 * [L6: FreeCAD](https://github.com/myTeachingURJC/Mecatronica/wiki/L6:-Dise%C3%B1o-3D.-FreeCAD)  
 * [L7: Croquis](https://github.com/myTeachingURJC/Mecatronica/wiki/L7:-Dise%C3%B1o-3D.-Croquis)  
 * [L8: Dibujo técnico: Planos](https://github.com/myTeachingURJC/Mecatronica/wiki/L8:-Dise%C3%B1o-3D.-Dibujo-t%C3%A9cnico.-Planos)
+
+### Diseñando estructuras mecánicas
+
+
 ----
 
 * [L5: Diseño digital. FPGAs Libres. Icestudio](https://github.com/myTeachingURJC/Mecatronica/wiki/L5:-Dise%C3%B1o-digital.-FPGAs-Libres.-Icestudio)  
