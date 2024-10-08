@@ -110,6 +110,10 @@ En esta **animación** movemos todos los ejes, uno por uno, a modo de **resumen*
 
 ### Vista explosionada
 
+El ensamblaje también los sirve para crear **vistas explosionadas**, en las que se muestran todos los componentes separados, para ver todas las piezas y saber dónde encaja cada una
+
+Vamos a generar una **vista explosionada** de la excavadora
+
 🚧 (DEBUG) 🚧
 
 ## Notas:
