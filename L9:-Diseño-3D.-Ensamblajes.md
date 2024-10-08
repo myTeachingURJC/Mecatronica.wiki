@@ -32,11 +32,11 @@ A partir de la versión **1.0**, **FreeCAD** incorpora un banco de trabajo para 
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L09/Intro-01.svg)  
 
-## Ensamblaje de ejemplo: Pala de una excavadora
+# Ensamblaje de ejemplo: Pala de una excavadora
 
 Antes de hacer nuestros propios ensambles, vamos a experimentar con uno de **ejemplo** que viene con FreeCad: **La pala de una excavadora**. Está accesible desde la pestaña de **Start** que aparece al arrancar FreeCad. 
 
-### Cargando el ejemplo
+## Cargando el ejemplo
 
 Accedemos a la ventana de **Start**. Si la hemos cerrado o hemos desactivado la opción de que aparezca nada más arrancar, la podemos volver a activar Pinchando en el menú **Help/Start**
 
@@ -50,7 +50,7 @@ Se nos **carga** el ejemplo de la pala de excavadora
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L09/Excavadora-01.png)  
 
-### Banco de trabajo Assembly
+## Banco de trabajo Assembly
 
 Vamos a interactuar con el ensamblaje. Lo primero es activar el **banco de trabajo Assembly**. Luego hacemos **doble click+** sobre el icono que pone **Assembly** en el **árbol de operaciones** de la izquierda
 
@@ -58,7 +58,7 @@ Vamos a interactuar con el ensamblaje. Lo primero es activar el **banco de traba
 
 ¡Ya tenemos el banco activado! Ahora podemos **interactuar** con el ensamblaje
 
-### Moviendo el Eje 1: Rotación de la pala
+## Moviendo el Eje 1: Rotación de la pala
 
 Vamos a ir moviendo poco a poco **todas las articulaciones**. Pinchando en las distintas piezas y **arrastrándolas** logramos el movimiento. ¡PERO CON CUIDADO!. Como es un diseño que no hemos creado nosotros, no conocemos las articulaciones. Así que iremos poco a poco
 
@@ -72,7 +72,7 @@ En esta **animación** vemos el proceso
 
 Observa que ese eje **sólo** se puede mover arrastando la pieza verde de la base
 
-### Moviendo el Eje 2: Hombro del brazo
+## Moviendo el Eje 2: Hombro del brazo
 
 Repetimos la operacion con siguiente articulación: La del hombro. Pinchamos en la pieza que está conectada a la base, y la **arrastramos** arriba y abajo para moverla
 
@@ -82,7 +82,7 @@ En esta **animación** vemos el efecto. El brazo sube o baja:
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L09/Excavadora-07-eje2.gif)  
 
-### Moviendo el Eje 3: Codo
+## Moviendo el Eje 3: Codo
 
 El siguiente eje que movemos es el que está a continuación: el codo. Repetimos la operación. Pinchamos en la pieza y **la arrastramos**
 
@@ -92,7 +92,7 @@ En esta **animación** lo vemos en movimiento. El **codo** sube o baja:
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L09/Excavadora-09-eje3.gif)  
 
-### Moviendo el Eje 4: Muñeca
+## Moviendo el Eje 4: Muñeca
 
 Por último vemos la muñeca, que es el cuarto y último eje. Es el más difícil, porque su movimiento afecta a otras articulaciones. Pinchamos en **la pala** y **la arrastramos**
 
@@ -102,13 +102,13 @@ En esta **animación** vemos cómo se mueve:
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L09/Excavadora-11-eje4.gif)  
 
-### Resumen: animación de todos los ejes
+## Resumen: animación de todos los ejes
 
 En esta **animación** movemos todos los ejes, uno por uno, a modo de **resumen**
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L09/Excavadora-12-todos.gif)  
 
-### Vista explosionada
+## Vista explosionada
 
 El ensamblaje también los sirve para crear **vistas explosionadas**, en las que se muestran todos los componentes separados, para ver todas las piezas y saber dónde encaja cada una
 
@@ -154,10 +154,13 @@ En esta **animación** vemos el proceso completo de **generación de la vista ex
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L09/Exploded-view-10.gif)   
 
+# Ensamblaje desde cero: Mesa simple
+
+Vamos a crear nuestro primer ensamblaje **desde cero**. El objeto elegido es una **mesa simple**, formada por un **tablero rectangular** y **cuatro patas**. Las patas están **fijadas** a la mesa mediante **articulaciones rígidas**, es decir, que **NO se pueden mover** (0 grados de libertad)
+
 🚧 (DEBUG) 🚧
 
 ## Notas:
-* Mesa con patas: Articulaciones rígidas
 * Articulaciones de rotación: Piezas de mecano, con tornillos y tuercas
 * Articulación de rotación: Motor/servo
 * Articulaciones lineales
