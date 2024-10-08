@@ -46,6 +46,10 @@ Se nos **carga** el ejemplo de la pala de excavadora
 
 ### Banco de trabajo Assembly
 
+Vamos a interactuar con el ensamblaje. Lo primero es activar el **banco de trabajo Assembly**
+
+(Dibujo)  
+
 ## Notas:
 * Ensamblaje de algo terminado. Mostrar. Describir...
 * Mesa con patas: Articulaciones rígidas
