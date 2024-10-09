@@ -29,7 +29,8 @@
 ### Diseño 3D
 * [L6: FreeCAD](https://github.com/myTeachingURJC/Mecatronica/wiki/L6:-Dise%C3%B1o-3D.-FreeCAD)  
 * [L7: Croquis](https://github.com/myTeachingURJC/Mecatronica/wiki/L7:-Dise%C3%B1o-3D.-Croquis)  
-* [L8: Dibujo técnico: Planos](https://github.com/myTeachingURJC/Mecatronica/wiki/L8:-Dise%C3%B1o-3D.-Dibujo-t%C3%A9cnico.-Planos)
+* [L8: Dibujo técnico: Planos](https://github.com/myTeachingURJC/Mecatronica/wiki/L8:-Dise%C3%B1o-3D.-Dibujo-t%C3%A9cnico.-Planos)  
+* [L9: Ensamblajes](https://github.com/myTeachingURJC/Mecatronica/wiki/L9:-Dise%C3%B1o-3D.-Ensamblajes)  
 
 ### Diseñando estructuras mecánicas
 
