@@ -185,6 +185,11 @@ Las patas están **fijadas** a la mesa mediante **articulaciones rígidas**, es 
 * Haz el ensamblaje
 * Genera los planos de las diferentes piezas que lo componen
 
+* Reto 2: Robot manipulador
+* Modela un robot manipulador de 4 grados de libertad
+* Usa articulaciones de rotación
+* Haz el ensamblaje
+* Genera los planos de las diferentes piezas
 
 # Autores
 
