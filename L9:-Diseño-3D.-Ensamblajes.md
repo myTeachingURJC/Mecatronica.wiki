@@ -163,7 +163,13 @@ Vamos a crear nuestro primer ensamblaje **desde cero**. El objeto elegido es est
 
 Las patas están **fijadas** a la mesa mediante **articulaciones rígidas**, es decir, que **NO se pueden mover** (0 grados de libertad)
 
+* **Plano del tablero de la mesa**:
 
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L09/Ejemplo-01-ikea-02-planos-tablero.svg)  
+
+* **Plano de las patas de la mesa**:
+
+TODO
 🚧 (DEBUG) 🚧
 
 ## Notas:
