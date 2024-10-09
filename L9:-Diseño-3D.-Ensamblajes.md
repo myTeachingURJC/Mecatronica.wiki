@@ -179,6 +179,12 @@ Las patas están **fijadas** a la mesa mediante **articulaciones rígidas**, es 
 
 ## ¡A practicar!
 
+## Reto 1: Mueble de ikea
+* Elige un mueble de Ikea
+* Modelado en 3D
+* Haz el ensamblaje
+* Genera los planos de las diferentes piezas que lo componen
+
 
 # Autores
 
