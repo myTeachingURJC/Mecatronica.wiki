@@ -68,7 +68,10 @@ El **análisis detallado** lo hacemos siguiente estos pasos:
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-01-fotos.svg)  
 
+2. **Dibujar las manos** en Inkscape. Utilizamos la **técnica de calcado vectorial** de imágenes, que ya conocemos. 
+  * Empezamos por la primera foto. Por ejemplo la **pinza cerrada**. Creamos una capa nueva e importamos la foto. Sobre esa capa colocamos otra, y empezamos el **calcado**, utilizando **trayectos** con **curvas de Bezier**
 
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-03-calcado-pinza-cerrada.png)  
 
 -----
 
