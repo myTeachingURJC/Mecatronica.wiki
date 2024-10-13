@@ -62,6 +62,10 @@ Miramos el movimiento de cómo funciona la **pinza de nuestra mano**, y sacamos 
 * El dedo fijo es **el pulgar**
 * El dedo móvil es **el índice**
 
+El **análisis detallado** lo hacemos siguiente estos pasos:
+
+* Hacemos una foto de la mano con la **pinza abierta**
+
 -----
 
 * Foto del escarabajo Lucanus cervus, By Didier Descouens - Own work, CC BY-SA 4.0, https://commons.wikimedia.org/w/index.php?curid=25239625  
