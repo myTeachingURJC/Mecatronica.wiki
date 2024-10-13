@@ -44,7 +44,7 @@ En el caso de una **garra** tenemos muchos **animales** en los que fijarnos. Per
 
 Si te pones a pensar, seguro que se te ocurren muchas maneras de agarrar objetos. La cuestión es... ¿Cómo construir un mesanismo basado en ellos?
 
-## Selección del elemento: Dedos humanos
+## Selección del elemento: Nuestra mano
 
 De todos los elementos, hay uno muy cercano: **nuestra propia mano**. Nuestra mano es una garra muy buena, que nos permite manipular los objetos del mundo real. Pensamos en la manera más **simplificada** que tendríamos para agarrar: Usar **dos dedos**
 
