@@ -64,7 +64,11 @@ Miramos el movimiento de cómo funciona la **pinza de nuestra mano**, y sacamos 
 
 El **análisis detallado** lo hacemos siguiente estos pasos:
 
-1. **Sacar fotos**. Hacemos una **foto** de la mano con la **pinza abierta** y la **pinza cerrada**. Es importante NO cambiar la mano de posición. Lo recomendable sería que alguien otra persona haga las fotos por nosotros
+1. **Sacar fotos**. Hacemos una **foto** de la mano con la **pinza abierta** y la **pinza cerrada**. Es importante NO cambiar la mano de posición. Lo recomendable es que alguien haga las fotos por nosotros (Para no mover la mano con la pinza)
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-01-fotos.svg)  
+
+
 
 -----
 
