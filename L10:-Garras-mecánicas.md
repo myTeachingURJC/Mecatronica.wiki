@@ -12,6 +12,7 @@
 * [Introducción](#introducci%C3%B3n)  
 * [Método de inspiración. Pasos](#m%C3%A9todo-de-inspiraci%C3%B3n-pasos)  
 * [Diseñando mi primera garra](#dise%C3%B1ando-mi-primera-garra)  
+  * [Selección del elemento: Dedos humanos](#selecci%C3%B3n-del-elemento-dedos-humanos)  
 * [Autor](#autor)  
 * [Licencia](#licencia)
 * [Créditos](#cr%C3%A9ditos)
