@@ -105,6 +105,8 @@ El **dedo índice** lo simplificamos al máximo reduciendo el grosor de cada fal
 
 El **dedo gordo** está también unido a la articulación. En el punto de contacto con el índice colocamos su **extremo**, y lo denotamos mediante un punto. Tiramos segmentos que unan los puntos medios de las falanges, y por último tiramos una línea vertical hacia la articulación. Este es nuestro **modelo alámbrico** del **dedo gordo**. El el mismo para la pinza abierta y cerrada, ya que sólo se mueve el dedo índice: 
 
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-10-main-points.svg)  
+
 
 
 -----
