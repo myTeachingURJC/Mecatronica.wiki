@@ -47,5 +47,6 @@ Las pinzas mecánicas más simples son las formadas por **2 dedos** que se abren
 * Foto de la langosta americada. De OAR/National Undersea Research Program (NURP). - NOAA Photo Library: nur01521, Dominio público, https://commons.wikimedia.org/w/index.php?curid=17967759  
 * Animación de la mecánica de la queda de los artrópodos. By Junnn11 - Own work, CC BY-SA 4.0, https://commons.wikimedia.org/w/index.php?curid=116808085
 * Foto de cangrejo: De Patrick Verdier, Free On Line Photos - Photo: http://www.folp.free.fr/Open.php?getTabSigIdeImg=1862&getModeGrdFormat=1Description: http://www.folp.free.fr/AddComment.php?getTabComIdeImg=1862, Copyrighted free use, https://commons.wikimedia.org/w/index.php?curid=5635134  
+* Cocodrilos del Nilo. De Dewet - Trabajo propio, CC BY-SA 2.0, https://commons.wikimedia.org/w/index.php?curid=66978
 
 
