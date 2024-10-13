@@ -9,6 +9,8 @@
 
 # Contenido
 
+* []()  
+* [Método de inspiración. Pasos](#m%C3%A9todo-de-inspiraci%C3%B3n-pasos)  
 * [Diseñando mi primera garra](#dise%C3%B1ando-mi-primera-garra)  
 * [Autor](#autor)  
 * [Licencia](#licencia)
