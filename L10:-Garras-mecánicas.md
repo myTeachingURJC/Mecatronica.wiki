@@ -85,6 +85,10 @@ Repetimos lo mismo con la imagen de la pinza abierta. La calcamos y obtenemos su
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-05-calcado-pinza-abierta-relleno.svg)  
 
+Ponemos las dos imágenes juntas, para verlas mejor:
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-06-calcado-pinza-abierta-relleno.svg)  
+
 
 -----
 
