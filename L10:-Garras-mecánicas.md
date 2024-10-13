@@ -19,7 +19,17 @@
 
 Veremos algunas **estructuras sencillas** que nos permitirán **implementar** nuestras **propias garras**. Además de entender el **funcionamiento** y los **mecanismos implicados**, haremos hincapié en las **técnicas de diseño**. ¿Qué pasos tendría que seguir para implementar mi propia garra?
 
-# Garras pasivas simples
+Comenzamos por las garras más sencillas: las que tienen sólo **2 dedos**
+
+# Diseñando una garra pasiva simple de dos dedos
+
+¿Cómo diseño mi propia garra? ¿Cómo diseño en general **mecanismos** que hagan cosas?. Una técnica de diseño muy efectiva es **la inspiración en el mundo real**. Nos fijamos en algún mecanismo del mundo real que nos resulte intereante. La naturaleza es una gran fuente de inspiración
+
+En el caso de un **garra** tenemos muchos animales en los que fijarnos. 
+
+
+
+
 
 Vamos a estudiar el **mecanismo** de una **garra mecánica simple y pasiva**. Para estudiarlo de una **forma práctica**, y tener **intuición** sobre su cinemática, usaremos el **banco de trabajo Sketcher** de Freecad, que nos permite añadir y quitar restricciones a los diseños, para entender su **cinemática**
 
@@ -29,3 +39,6 @@ Las pinzas mecánicas más simples son las formadas por **2 dedos** que se abren
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/pinza-simple-01.gif)
 
+-----
+
+* Foto del escarabajo Lucanus cervus, By Didier Descouens - Own work, CC BY-SA 4.0, https://commons.wikimedia.org/w/index.php?curid=25239625
