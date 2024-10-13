@@ -52,7 +52,7 @@ Observamos nuestra mano. Apoyamos el **dedo pulgar** sobre una mesa y movemos el
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/pinza-simple-01.gif)  
 
-Si bien los dos dedos **son móviles**, para agarrar podemos dejar **un dedo fijo** (el pulgar) y otro **móvil** el índice
+Si bien los dos dedos **son móviles**, para agarrar podemos dejar **un dedo fijo**, el pulgar y otro **móvil**, el índice
 
 
 -----
