@@ -77,7 +77,7 @@ Sólo calcamos las partes que nos interesan. En este caso sólo los dos dedos: e
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-02-calcado-pinza-cerrada.svg)  
 
-
+Para comprobar que tal nos ha salido la mano, la rellenamos de color "carne" y dibujamos algunas líneas interiores de los dedos. Esto en realidad no lo necesitamos para nuetro análisis, pero así la mano parece más real 😉
 
 -----
 
