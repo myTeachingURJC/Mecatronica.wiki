@@ -81,6 +81,9 @@ Para comprobar que tal nos ha salido la mano, la rellenamos de color "carne" y d
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-04-calcado-pinza-cerrada-relleno.svg)  
 
+Repetimos lo mismo con la imagen de la pinza abierta. La calcamos y obtenemos su imagen vectorial
+
+
 
 
 -----
