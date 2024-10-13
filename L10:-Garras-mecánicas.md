@@ -73,6 +73,12 @@ El **análisis detallado** lo hacemos siguiente estos pasos:
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-03-calcado-pinza-cerrada.png)  
 
+Sólo calcamos las partes que nos interesan. En este caso sólo los dos dedos: el **índice** y el **pulgar**. El resto de dedos los ignoramos
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-02-calcado-pinza-cerrada.svg)  
+
+
+
 -----
 
 * Foto del escarabajo Lucanus cervus, By Didier Descouens - Own work, CC BY-SA 4.0, https://commons.wikimedia.org/w/index.php?curid=25239625  
