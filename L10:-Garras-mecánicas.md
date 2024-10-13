@@ -54,6 +54,9 @@ Observamos nuestra mano. Apoyamos el **dedo pulgar** sobre una mesa y movemos el
 
 Si bien los dos dedos **son móviles**, para agarrar podemos dejar **un dedo fijo**, el pulgar y otro **móvil**, el índice
 
+## Análisis de la pinza humana
+
+
 
 -----
 
