@@ -99,7 +99,7 @@ Para obtener el **centro de rotación** dibujamos líneas rectas que definan las
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-08-superposicion-art.svg)  
 
-El **dedo índice** lo simplificamos al máximo reduciendo el grosor de cada falange al mínimo: una línea recta. La unión entre falanges la representamos por un punto. La articulación la representamos también mediante un círculo. Es el **modelo alámbrico** del dedo índice
+El **dedo índice** lo simplificamos al máximo reduciendo el grosor de cada falange al mínimo: una línea recta. La punta del índice, que entra en contacto con el dedo gordo, la representamos mediante un círculo. La articulación la representamos también mediante un círculo. Es el **modelo alámbrico** del dedo índice
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-09-main-points.svg)  
 
