@@ -89,6 +89,9 @@ Ponemos las dos imágenes juntas, para verlas mejor:
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-06-calcado-pinza-abierta-relleno.svg)  
 
+3. **Obtener los puntos de interés**: Articulación y extremos
+
+Superponemos los dos dibujos
 
 -----
 
