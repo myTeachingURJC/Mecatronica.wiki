@@ -97,6 +97,8 @@ Ponemos las dos imágenes juntas, para verlas mejor:
 
 Para obtener el **centro de rotación** dibujamos líneas rectas que definan las falanges de los dedos, nos quedamos con sus centros y los unimos. Su lugar de **intersección** nos da la posición aproximada de **la articulación** del dedo índice
 
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-08-superposicion-art.svg)  
+
 -----
 
 * Foto del escarabajo Lucanus cervus, By Didier Descouens - Own work, CC BY-SA 4.0, https://commons.wikimedia.org/w/index.php?curid=25239625  
