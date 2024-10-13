@@ -46,29 +46,14 @@ Si te pones a pensar, seguro que se te ocurren muchas maneras de agarrar objetos
 
 ## Selección del elemento: Dedos humanos
 
+De todos los elementos, hay uno muy cercano: **nuestra propia mano**. Nuestra mano es una garra muy buena, que nos permite manipular los objetos del mundo real. Pensamos en la manera más **simplificada** que tendríamos para agarrar: Usar **dos dedos**
 
-Iniciamos este estudio observando una de **nuestras manos**. Apoyamos el **dedo pulgar** sobre una mesa y movemos el **dedo índice** hacia el pulgar, generando un movimiento de pinza
+Observamos nuestra mano. Apoyamos el **dedo pulgar** sobre una mesa y movemos el **dedo índice** hacia el pulgar, generando un movimiento de pinza
 
-![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/pinza-simple-01.gif)
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/pinza-simple-01.gif)  
 
-## Pasos de diseño
+Si bien los dos dedos **son móviles**, para agarrar podemos dejar **un dedo fijo** (el pulgar) y otro **móvil** el índice
 
-
-
-
-
-
-------
-
-
-
-Vamos a estudiar el **mecanismo** de una **garra mecánica simple y pasiva**. Para estudiarlo de una **forma práctica**, y tener **intuición** sobre su cinemática, usaremos el **banco de trabajo Sketcher** de Freecad, que nos permite añadir y quitar restricciones a los diseños, para entender su **cinemática**
-
-## Análisis previo
-
-Las pinzas mecánicas más simples son las formadas por **2 dedos** que se abren y cierran, permitiendo agarrar objetos por **presión**. Iniciamos este estudio observando una de **nuestras manos**. Apoyamos el **dedo pulgar** sobre una mesa y movemos el **dedo índice** hacia el pulgar, generando un movimiento de pinza
-
-![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/pinza-simple-01.gif)
 
 -----
 
