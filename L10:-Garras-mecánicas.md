@@ -35,13 +35,20 @@ Los **pasos de diseño** son:
 
 # Diseñando mi primera garra
 
-¿Cómo diseño mi propia garra? ¿Cómo diseño en general **mecanismos** que hagan cosas?. 
+¿Cómo diseño mi propia garra? Seguiremos el **método de la inspiración**
 
 En el caso de una **garra** tenemos muchos **animales** en los que fijarnos. Pero no sólo en los que tienene pinzas, como los cangrejos, escarabajos, langostas... Las **mandíbulas** también son un ejemplo de un elemento que permite **agarrar**
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/Intro-01-animales-pinzas.svg)  
 
 Si te pones a pensar, seguro que se te ocurren muchas maneras de agarrar objetos. La cuestión es... ¿Cómo construir un mesanismo basado en ellos?
+
+## Selección del elemento: Dedos humanos
+
+
+Iniciamos este estudio observando una de **nuestras manos**. Apoyamos el **dedo pulgar** sobre una mesa y movemos el **dedo índice** hacia el pulgar, generando un movimiento de pinza
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/pinza-simple-01.gif)
 
 ## Pasos de diseño
 
