@@ -53,11 +53,14 @@ Observamos nuestra mano. Apoyamos el **dedo pulgar** sobre una mesa y movemos el
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/pinza-simple-01.gif)  
 
-Si bien los dos dedos **son móviles**, para agarrar podemos dejar **un dedo fijo**, el pulgar y otro **móvil**, el índice
-
 ## Análisis de la pinza humana
 
+Miramos el movimiento de cómo funciona la **pinza de nuestra mano**, y sacamos estas conclusiones:
 
+* Hay una **articulación** que hace que los dos dedos se muevan relativamente, cambiando su **ángulo** para abrirse o cerrarse  
+* Los dos dedos son **móviles**, pero para agarrar podemos dejar **un dedo fijo**, y otro **móvil**  
+* El dedo fijo es **el pulgar**
+* El dedo móvil es **el índice**
 
 -----
 
