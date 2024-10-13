@@ -91,7 +91,11 @@ Ponemos las dos imágenes juntas, para verlas mejor:
 
 3. **Obtener los puntos de interés**: Articulación y extremos
 
-Superponemos los dos dibujos
+**Superponemos** los dos dibujos. En la izquierda están con su color normal. En la derecha se han puesto aplicando una transparencia al de la capa superior para ver los dos superpuesto
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-07-superposicion.svg)  
+
+Para obtener el **centro de rotación** dibujamos líneas rectas que definan las falanges de los dedos, nos quedamos con sus centros y los unimos. Su lugar de **intersección** nos da la posición aproximada de **la articulación** del dedo índice
 
 -----
 
