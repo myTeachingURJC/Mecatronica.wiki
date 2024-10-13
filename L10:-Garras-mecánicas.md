@@ -23,7 +23,9 @@ Veremos algunas **estructuras sencillas** que nos permitirán **implementar** nu
 
 ¿Cómo diseño mi propia garra? ¿Cómo diseño en general **mecanismos** que hagan cosas?. Una técnica de diseño muy efectiva es **la inspiración en el mundo real**. Nos fijamos en algún **mecanismo del mundo real** que nos resulte interesante. La naturaleza es una gran fuente de inspiración. Es lo que llamamos **Bioinspiración**
 
-En el caso de un **garra** tenemos muchos **animales** en los que fijarnos:
+En el caso de una **garra** tenemos muchos **animales** en los que fijarnos. Pero no sólo en los que tienene pinzas, como los cangrejos, escarabajos, langostas... Las mandíbulas también son un ejemplo de un elemento que permite **agarrar**
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/Intro-01-animales-pinzas.svg)  
 
 
 
