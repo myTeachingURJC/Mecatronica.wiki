@@ -64,7 +64,7 @@ Miramos el movimiento de cómo funciona la **pinza de nuestra mano**, y sacamos 
 
 El **análisis detallado** lo hacemos siguiente estos pasos:
 
-* Hacemos una foto de la mano con la **pinza abierta**
+1. **Sacar fotos**. Hacemos una **foto** de la mano con la **pinza abierta** y la **pinza cerrada**. Es importante NO cambiar la mano de posición. Lo recomendable sería que alguien otra persona haga las fotos por nosotros
 
 -----
 
