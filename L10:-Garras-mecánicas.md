@@ -107,7 +107,32 @@ El **dedo gordo** está también unido a la articulación. En el punto de contac
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-10-main-points.svg)  
 
-
+# TODO
+* Modelo alámbrico simplificado de la pinza (abierta y cerrada)
+* Estudio del modelo alámbrico --> Más adelante
+* Fase de síntesis: Diseño de las piezas a partir del modelo alámbrico!
+  * ¡Infinitas piezas!. En nuestro caso el espacio se reduce porque hemos partido de un elemento (la mano) del que nos hemos inspirado
+  * "Rellenamos" el modelo alámbrico con información de la mano --> Dibujo 2D (Inkscape de la pieza Pulgar e índice) 
+    * Tenemos un diseño 2D
+    * Añadimos al menos una medida "Real" para fijar el tamaño (Pinza enorme? Pinza en escala 1:1?)
+  * Pasar el diseño 2D a 3D
+    * Importar la imagen de 2D en Freecad (Por ejemplo en plano xy)
+    * Calibrar la imagen!
+    * Se puede diseñar de muchas formas. Nosotro usaremos Part Design y bocetos, que es lo más canónico
+    * Tip: Situar el origen en la articulación: lo hace más sencillo  
+    * Obtener los bocetos de las piezas, ya con sus medidas. ¡Calcar en Freecad! Pero como es dibujo técnico hay que restringuir el boceto (fijando todos sus grados de libertad!)
+      * Boceto del pulgar
+      * Boce del índice
+    * Los bocetos los extruimos, dando el mismo grosor (Dedos iguales). Por ejemplo 6mm
+    * Problema: Piezas en paralelo. ¡Los extremos nunca se tocan!
+      * Solución: Rebaje en la parte de los ejes
+    * Obtener las piezas con rebaje
+    * Hacer el ensamblaje (Montaje virtual). Ahí es donde vemos los problemas de las coliciones
+      * Con el ensamblaje determinamos qué otras partes necesitamos: Eje de rotación, y topes!
+    * Cuanto todo está ok --> Planos!!!!
+    
+    
+ 
 
 -----
 
