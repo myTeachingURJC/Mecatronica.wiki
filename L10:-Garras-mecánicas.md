@@ -131,8 +131,14 @@ El **dedo gordo** está también unido a la articulación. En el punto de contac
       * Con el ensamblaje determinamos qué otras partes necesitamos: Eje de rotación, y topes!
     * Cuanto todo está ok --> Planos!!!!
     
-    
- 
+ # ¡A practicar!
+
+* A diseñar sólo se aprende diseñando...
+* La herramienta no hace al ingeniero...Lo que te hace diseñar mejor es ¡PENSAR!
+
+## Reto: Diseña tu pinza simple pasiva
+  * ¿Serás capaz de diseñar la pinza basada en tu mano?. El reto se consigue si el diseño es fabricable (CAD, ensamblaje y planos)
+  * Si quieres diseñar otra pinza sencilla, pero inspirada en otro mecanismo que no sea la mano, ¡Adelante! Da rienda suelta a tu imaginación!. ¡Lo importante es practicar!
 
 -----
 
