@@ -165,9 +165,6 @@ La coloreamos para que destaque:
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-22-sintesis.svg)  
 
 # TODO
-  * ¡Infinitas piezas!. En nuestro caso el espacio se reduce porque hemos partido de un elemento (la mano) del que nos hemos inspirado
-  * "Rellenamos" el modelo alámbrico con información de la mano --> Dibujo 2D (Inkscape de la pieza Pulgar e índice) 
-    * Tenemos un diseño 2D
     * Añadimos al menos una medida "Real" para fijar el tamaño (Pinza enorme? Pinza en escala 1:1?)
   * Pasar el diseño 2D a 3D
     * Importar la imagen de 2D en Freecad (Por ejemplo en plano xy)
