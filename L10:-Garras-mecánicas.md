@@ -124,7 +124,9 @@ Comenzamos por el **dedo gordo**, que sabemos que es fijo. Dibujamos una **circu
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-12-sintesis.svg)  
 
-El **diámetro de esta circunferencia** es el que vamos a usar para la anchura de la pieza que hace de **dedo gordo**. Lo desplazamos al **codo** de la "L" y a la **articulación**
+El **diámetro de esta circunferencia** es el que vamos a usar para la anchura de la pieza que hace de **dedo gordo**. Lo desplazamos horizontalmente al **codo** de la "L" y luego verticalmente a la **articulación**
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-13-sintesis.svg)  
 
 # TODO
   * ¡Infinitas piezas!. En nuestro caso el espacio se reduce porque hemos partido de un elemento (la mano) del que nos hemos inspirado
