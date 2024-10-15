@@ -117,6 +117,10 @@ Con esto concluye la **fase de análisis**: con el **modelo alámbrico** de nues
 
 En la **fase de síntesis** creamos nuestra **garra simple** a partir del modelo alámbrico. Nuestro objetivo es diseñar **las piezas** de la garra, de manera que sea **fabricable**
 
+Primero obtendremos las **piezas en 2D**, de forma aproximada, para luego crear **las piezas en 3D**
+
+### Síntesis de las piezas en 2D
+
 Nuestro punto de partida es el **modelo alámbrico**. A partir de él hay que diseñar la geometría de las piezas. ¡Hay infinitas piezas!. Nuestra misión es **encontrar una de las infinitas soluciones**. Habrá que tomar muchas decisiones para acotar el diseño
 
 Como hemos partido de nuestra mano, utilizaremos sus dimensiones para **engordar** los segmentos del modelo alámbrico. Una forma de proceder es la siguiente
