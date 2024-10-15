@@ -162,6 +162,8 @@ La coloreamos para que destaque:
 
 **¡Ya tenemos una maqueta de las piezas en 2D!**
 
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-21-sintesis.svg)  
+
 # TODO
   * ¡Infinitas piezas!. En nuestro caso el espacio se reduce porque hemos partido de un elemento (la mano) del que nos hemos inspirado
   * "Rellenamos" el modelo alámbrico con información de la mano --> Dibujo 2D (Inkscape de la pieza Pulgar e índice) 
