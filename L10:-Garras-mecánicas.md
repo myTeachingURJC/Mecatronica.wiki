@@ -107,13 +107,15 @@ El **dedo gordo** está también unido a la articulación. En el punto de contac
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-10-main-points.svg)  
 
-Con este concluye la **fase de análisis**: con el **modelo alámbrico** de nuestra **garra simple**
+Con esto concluye la **fase de análisis**: con el **modelo alámbrico** de nuestra **garra simple**
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-11-alambrico.svg)  
 
+## Síntesis del diseño
+
+En la **fase de síntesis** creamos nuestra **garra simple** a partir del modelo alámbrico. Nuestro objetivo es diseñar **las piezas** de la garra, de manera que sea **fabricable**
+
 # TODO
-* Modelo alámbrico simplificado de la pinza (abierta y cerrada)
-* Estudio del modelo alámbrico --> Más adelante
 * Fase de síntesis: Diseño de las piezas a partir del modelo alámbrico!
   * ¡Infinitas piezas!. En nuestro caso el espacio se reduce porque hemos partido de un elemento (la mano) del que nos hemos inspirado
   * "Rellenamos" el modelo alámbrico con información de la mano --> Dibujo 2D (Inkscape de la pieza Pulgar e índice) 
@@ -143,6 +145,10 @@ Con este concluye la **fase de análisis**: con el **modelo alámbrico** de nues
 ## Reto: Diseña tu pinza simple pasiva
   * ¿Serás capaz de diseñar la pinza basada en tu mano?. El reto se consigue si el diseño es fabricable (CAD, ensamblaje y planos)
   * Si quieres diseñar otra pinza sencilla, pero inspirada en otro mecanismo que no sea la mano, ¡Adelante! Da rienda suelta a tu imaginación!. ¡Lo importante es practicar!
+
+# TODO
+* Modelo alámbrico simplificado de la pinza (abierta y cerrada)
+* Estudio del modelo alámbrico --> Más adelante
 
 -----
 
