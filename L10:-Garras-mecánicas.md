@@ -144,6 +144,15 @@ Repetimos el proceso para **el dedo índice**. Partimos ahora de la misma circun
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-17-sintesis.svg)  
 
+Ponemos más **circunferencias** en las falanges del dedo, de diferentes diámetros y otra en la punta
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-18-sintesis.svg)  
+
+Añadimos **cuadriláteros** entre circunferencias consecutivas
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-19-sintesis.svg)  
+
+Ahora unimos todos los elementos para obtener la pieza del **dedo índice**
 
 
 # TODO
