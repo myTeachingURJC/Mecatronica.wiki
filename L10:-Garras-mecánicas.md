@@ -229,6 +229,10 @@ Extruimos la pieza **6mm**. Ya tenemos la **version 1** del **dedo gordo**
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-31-sintesis-3D-13.png)  
 
+Ahora creamos el **dedo índice** de manera similar. Creamos el cuerpo y añadimos un boceto. Lo dejamos **totalmente restringido**
+
+
+
 # TODO
 
 * Pasar el diseño 2D a 3D
