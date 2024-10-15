@@ -14,6 +14,7 @@
 * [Diseñando mi primera garra](#dise%C3%B1ando-mi-primera-garra)  
   * [Selección del elemento: nuestra mano](#selecci%C3%B3n-del-elemento-nuestra-mano)  
   * [Análisis de la pinza humana](#an%C3%A1lisis-de-la-pinza-humana)  
+  * [Síntesis del diseño](#s%C3%ADntesis-del-dise%C3%B1o)  
 * [Autor](#autor)  
 * [Licencia](#licencia)
 * [Créditos](#cr%C3%A9ditos)
