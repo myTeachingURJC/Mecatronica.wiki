@@ -140,6 +140,12 @@ La rellenamos de un color para verla mejor, y que destaque
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-16-sintesis.svg)    
 
+Repetimos el proceso para **el dedo índice**. Partimos ahora de la misma circunferencia anterior, que está sobre la articulación
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-17-sintesis.svg)  
+
+
+
 # TODO
   * ¡Infinitas piezas!. En nuestro caso el espacio se reduce porque hemos partido de un elemento (la mano) del que nos hemos inspirado
   * "Rellenamos" el modelo alámbrico con información de la mano --> Dibujo 2D (Inkscape de la pieza Pulgar e índice) 
