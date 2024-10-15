@@ -19,7 +19,7 @@
       * [Dedo pulgar](#dedo-pulgar)  
       * [Dedo índice](#dedo-%C3%ADndice)  
       * [Maqueta de las piezas 2D](#maqueta-de-las-piezas-2d)  
-    * [Construcción de las piezas en 3D](#construcci%C3%B3n-de-las-piezas-en-3d)  
+    * [Síntesis de las piezas 3D](#s%C3%ADntesis-de-las-piezas-3d)  
 * [Autor](#autor)  
 * [Licencia](#licencia)
 * [Créditos](#cr%C3%A9ditos)
