@@ -169,8 +169,8 @@ Tenemos que decidir **la escala**. La pinza podría ser muy grande o muy pequeñ
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-23-sintesis-piezas2D.svg)  
 
 # TODO
-    * Añadimos al menos una medida "Real" para fijar el tamaño (Pinza enorme? Pinza en escala 1:1?)
-  * Pasar el diseño 2D a 3D
+
+* Pasar el diseño 2D a 3D
     * Importar la imagen de 2D en Freecad (Por ejemplo en plano xy)
     * Calibrar la imagen!
     * Se puede diseñar de muchas formas. Nosotro usaremos Part Design y bocetos, que es lo más canónico
