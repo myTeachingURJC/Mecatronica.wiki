@@ -209,9 +209,13 @@ Al hacer el segundo click nos pide que introduzcamos la **distancia** real de la
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-26-sintesis-3D-08.png)  
 
-Ya tenemos la **imagen calibrada**. Ahora ponemos la transparencia al 50% y Pinchamos en **OK** para cerrar la ventana de tareas de la imagen
+Ya tenemos la **imagen calibrada**. Mostramos los ejes para ver **el origen de coordenadas** de Freecad (View/toggle cross axis). Ahora ponemos **la transparencia al 30%** y situamos el punto negro de la articulación en el **origen** de Freecad mediante las opciones **X distance** e **Y distance**. Por último pinchamos en **OK** para cerrar la ventana de tareas de la imagen
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-27-sintesis-3D-09.png)  
+
+Empezamos modelando el **dedo gordo**. Creamos un **cuerpo** nuevo, y lo llamamos **Dedo-gordo**. Creamos un **boceto nuevo**
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-28-sintesis-3D-10.png)  
 
 
 
