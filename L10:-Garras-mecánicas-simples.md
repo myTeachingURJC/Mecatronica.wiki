@@ -336,12 +336,11 @@ Y por último **los planos** de las piezas, para tener recopilados todos los det
 
 ### Planos del índice
 
-(DEBUG)  
-
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-43-plano-dedo-indice.svg)  
 
+(DEBUG)  
     
- # ¡A practicar!
+# ¡A practicar!
 
 * A diseñar sólo se aprende diseñando...
 * La herramienta no hace al ingeniero...Lo que te hace diseñar mejor es ¡PENSAR!
