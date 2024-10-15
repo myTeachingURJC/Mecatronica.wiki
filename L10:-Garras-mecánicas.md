@@ -168,6 +168,10 @@ Tenemos que decidir **la escala**. La pinza podría ser muy grande o muy pequeñ
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-23-sintesis-piezas2D.svg)  
 
+### Construcción de las piezas en 3D
+
+Ya tenemos una maqueta en 2D de las piezas, pero todavía no está el diseño resuelto. Nos falta darle volúmen y definir una unión entre las piezas que se pueda **construir**
+
 # TODO
 
 * Pasar el diseño 2D a 3D
