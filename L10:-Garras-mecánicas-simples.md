@@ -29,6 +29,7 @@
       * [Ensamblaje](#ensamblaje)  
   * [Construcción de la pinza simple](#construcci%C3%B3n-de-la-pinza-simple)  
     * [Lista de material](#lista-de-material)  
+    * [Planos del pulgar](#planos-del-pulgar)  
 * [Autor](#autor)  
 * [Licencia](#licencia)
 * [Créditos](#cr%C3%A9ditos)
