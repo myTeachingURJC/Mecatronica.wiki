@@ -33,7 +33,7 @@
 * [L9: Ensamblajes](https://github.com/myTeachingURJC/Mecatronica/wiki/L9:-Dise%C3%B1o-3D.-Ensamblajes)  
 
 ### Diseño de Estructuras mecánicas
-* [Garras Mecánicas](https://github.com/myTeachingURJC/Mecatronica/wiki/L10:-Garras-mec%C3%A1nicas)  
+* [Garras simples](https://github.com/myTeachingURJC/Mecatronica/wiki/L10:-Garras-mec%C3%A1nicas-simples)  
 
 
 ----
