@@ -211,6 +211,10 @@ Al hacer el segundo click nos pide que introduzcamos la **distancia** real de la
 
 Ya tenemos la **imagen calibrada**. Pinchamos en **OK** para cerrar la ventana de tareas de la imagen
 
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-27-sintesis-3D-09.png)  
+
+
+
 # TODO
 
 * Pasar el diseño 2D a 3D
