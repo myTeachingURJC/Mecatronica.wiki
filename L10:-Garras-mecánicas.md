@@ -261,6 +261,10 @@ Hacemos lo mismo con el **dedo índice** pero con el rebaje hacia el lado contra
 
 Ya tenemos las dos nuevas piezas: **Versión 2**. Hacemos el **ensamblaje** para comprobar su funcionamiento:
 
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-39-sintesis-3D-21.png)  
+
+Ahora el índice está justo encima del dedo gordo. En esta **animación** lo vemos. Para que se aprecie mejor que están perfectamente alineados, hacemos que el índice **atraviese** el dedo gordo
+
 
 
 
