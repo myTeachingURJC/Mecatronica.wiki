@@ -27,6 +27,7 @@
       * [Pinza versión 1](#pinza-versi%C3%B3n-1)  
       * [Pinza versión 2](#pinza-versi%C3%B3n-2)  
       * [Ensamblaje](#ensamblaje)  
+  * [Construcción de la pinza simple](#construcci%C3%B3n-de-la-pinza-simple)  
 * [Autor](#autor)  
 * [Licencia](#licencia)
 * [Créditos](#cr%C3%A9ditos)
