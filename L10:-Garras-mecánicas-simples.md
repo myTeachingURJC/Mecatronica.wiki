@@ -126,11 +126,15 @@ Nuestro punto de partida es el **modelo alámbrico**. A partir de él hay que di
 
 Como hemos partido de nuestra mano, utilizaremos sus dimensiones para **engordar** los segmentos del modelo alámbrico. Una forma de proceder es la siguiente
 
+#### Dedo Pulgar
+
 Comenzamos por el **dedo gordo**, que sabemos que es fijo. Dibujamos una **circunferencia** que contenta el **punto de contacto** con el otro dedo y que se encuentre dentro del propio dedo
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-12-sintesis.svg)  
 
 El **diámetro de esta circunferencia** es el que vamos a usar para la anchura de la pieza que hace de **dedo gordo**. Lo desplazamos horizontalmente al **codo** de la "L" y luego verticalmente a la **articulación**
+
+(DEBUG)
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-13-sintesis.svg)  
 
