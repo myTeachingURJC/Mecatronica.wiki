@@ -22,6 +22,7 @@
     * [Síntesis de las piezas 3D](#s%C3%ADntesis-de-las-piezas-3d)  
       * [Importando imágenes en FreeCAD](#importando-im%C3%A1genes-2d-en-freecad)  
       * [Boceto del pulgar](#boceto-del-pulgar)  
+      
 * [Autor](#autor)  
 * [Licencia](#licencia)
 * [Créditos](#cr%C3%A9ditos)
@@ -233,8 +234,6 @@ Ya tenemos la **imagen calibrada**. Mostramos los ejes para ver **el origen de c
 
 #### Boceto del pulgar
 
-(DEBUG)  
-
 Empezamos modelando el **dedo gordo**. Creamos un **cuerpo** nuevo, y lo llamamos **Dedo-gordo**. Creamos un **boceto nuevo**
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-28-sintesis-3D-10.png)  
@@ -246,6 +245,10 @@ Lo creamos hasta que esté totalmente restringido. El dibujo de Inkscape es orie
 Cerramos el boceto, y le damos un nombre
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-30-sintesis-3D-12.png)  
+
+#### Pulgar: Version 1
+
+(DEBUG)  
 
 Extruimos la pieza **6mm**. Ya tenemos la **version 1** del **dedo gordo**
 
