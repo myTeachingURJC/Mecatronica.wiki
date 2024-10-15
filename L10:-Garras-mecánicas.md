@@ -221,6 +221,9 @@ Lo creamos hasta que esté totalmente restringido. El dibujo de Inkscape es orie
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-29-sintesis-3D-11.png) 
 
+Cerramos el boceto, y le damos un nombre
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-30-sintesis-3D-12.png)  
 
 # TODO
 
