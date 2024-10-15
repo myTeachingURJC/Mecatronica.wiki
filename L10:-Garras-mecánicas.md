@@ -132,6 +132,13 @@ Dibujamos un **rectángulos** de altura el diámetro de las circunferencias, que
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-14-sintesis.svg)  
 
+Hacemos **la unión** de las 3 cincunferencias y los dos rectángulos. Con ello generamos la **pieza final** del **dedo gordo**
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-15-sintesis.svg)  
+
+La rellenamos de un color para verla mejor, y que destaque
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-16-sintesis.svg)    
 
 # TODO
   * ¡Infinitas piezas!. En nuestro caso el espacio se reduce porque hemos partido de un elemento (la mano) del que nos hemos inspirado
