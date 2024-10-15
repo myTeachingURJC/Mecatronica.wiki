@@ -185,13 +185,15 @@ Tenemos que decidir **la escala**. La pinza podría ser muy grande o muy pequeñ
 
 ### Síntesis de las piezas 3D
 
-(DEBUG)  
-
 Ya tenemos una maqueta en 2D de las piezas, pero todavía no está el diseño resuelto. Nos falta darle volúmen y definir una unión entre las piezas que se pueda **construir**
 
 Las piezas las vamos a diseñar en el banco de trabajo **Part Design** de FreeCad. Cada pieza es un **Cuerpo** construido a partir de un **boceto**, mediante extrusión
 
 Estos bocetos los vamos a crear "Calcando** el dibujo que ya tenemos en **Inkscape**. No hace falta calcarlo exactamente, lo usamos como aproximación. Usaremos el **plano xy** para el diseño de las piezas. **El origen** de coordenadas lo situamos en **la articulación**. Esto nos simplificará las operaciones y nos ahorrará trabajo (ya que la articulación es el punto común a ambas piezas)
+
+#### Importando imágenes 2D en FreeCAD
+
+(DEBUG)  
 
 Lo primero es importar la imagen **SVG** en Freecad. Creamos un documento nuevo y le damos a la opción del menú **File/Import**
 
