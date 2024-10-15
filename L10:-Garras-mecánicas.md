@@ -164,7 +164,7 @@ La coloreamos para que destaque:
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-22-sintesis.svg)  
 
-Tenemos que decidir **la escala**. La pinza podría ser muy grande o muy pequeña. Decicimos hacerla a la escala de la mano humano. Para ello hay que tomar una medida. Según mi mano, la longitud del pulgar hasta la proyección de la articulación es de unos 60mm **aproximadamente**
+Tenemos que decidir **la escala**. La pinza podría ser muy grande o muy pequeña. Decicimos hacerla a la escala de la mano humano. Para ello hay que tomar una medida. Según mi mano, la longitud del pulgar hasta la proyección de la articulación es de unos **60mm** aproximadamente
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-23-sintesis-piezas2D.svg)  
 
