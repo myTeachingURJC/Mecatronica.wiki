@@ -219,7 +219,7 @@ Empezamos modelando el **dedo gordo**. Creamos un **cuerpo** nuevo, y lo llamamo
 
 Lo creamos hasta que esté totalmente restringido. El dibujo de Inkscape es orientativo. Ahora en el boceto ponemos medidas exactas
 
-![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-28-sintesis-3D-10.png) 
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-29-sintesis-3D-11.png) 
 
 
 # TODO
