@@ -248,11 +248,15 @@ Cerramos el boceto, y le damos un nombre
 
 #### Pulgar: Version 1
 
-(DEBUG)  
-
-Extruimos la pieza **6mm**. Ya tenemos la **version 1** del **dedo gordo**
+Extruimos el boceto del pulgar **6mm** y ya tenemos la **version 1** del **dedo gordo**
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-31-sintesis-3D-13.png)  
+
+Esta pieza no será la definitiva, como veremos más adelante. De momento seguimos diseñando
+
+#### Dedo índice: Versión 1
+
+(DEBUG)  
 
 Ahora creamos el **dedo índice** de manera similar. Creamos el cuerpo y añadimos un boceto. Lo dejamos **totalmente restringido**
 
