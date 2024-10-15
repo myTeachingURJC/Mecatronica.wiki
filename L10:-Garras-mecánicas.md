@@ -189,6 +189,10 @@ Nos aparece una ventana indicando que seleccionemos como queremos abrir el fiche
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-24-sintesis-3D-03.png)  
 
+La imagen se nos mete en la **escena 3D**, en el **plano xy**
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-24-sintesis-3D-04.png)  
+
 # TODO
 
 * Pasar el diseño 2D a 3D
