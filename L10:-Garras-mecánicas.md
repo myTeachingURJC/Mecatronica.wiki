@@ -251,7 +251,13 @@ Una solución es añadir un **rebaje** en la parte del eje a cada una de las pie
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-36-sintesis-3D-18.png)  
 
-Este boceto se lo restamos (pocket) a la pieza actual. Nos queda así:
+Este boceto se lo restamos (pocket) a la pieza actual. Aprovechamos para cambiar el color para resaltar la pieza. Así nos queda:
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-37-sintesis-3D-19.png)  
+
+Hacemos lo mismo con el **dedo índice** pero con el rebaje hacia el lado contrario:
+
+
 
 
 
