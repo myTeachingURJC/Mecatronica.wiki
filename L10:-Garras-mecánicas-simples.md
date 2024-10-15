@@ -13,7 +13,7 @@
 * [Método de inspiración. Pasos](#m%C3%A9todo-de-inspiraci%C3%B3n-pasos)  
 * [Diseñando mi primera garra](#dise%C3%B1ando-mi-primera-garra)  
   * [Selección del elemento: nuestra mano](#selecci%C3%B3n-del-elemento-nuestra-mano)  
-  * [Análisis de la pinza humana](#an%C3%A1lisis-de-la-pinza-humana)  
+  * [Análisis de la pinza](#an%C3%A1lisis-de-la-pinza)  
   * [Síntesis del diseño](#s%C3%ADntesis-del-dise%C3%B1o)  
     * [Construcción de las piezas en 3D](#construcci%C3%B3n-de-las-piezas-en-3d)  
 * [Autor](#autor)  
@@ -55,7 +55,7 @@ Observamos nuestra mano. Apoyamos el **dedo pulgar** sobre una mesa y movemos el
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/pinza-simple-01.gif)  
 
-## Análisis de la pinza humana
+## Análisis de la pinza
 
 Miramos el movimiento de cómo funciona la **pinza de nuestra mano**, y sacamos estas conclusiones:
 
