@@ -197,6 +197,12 @@ Cambiamos a la **vista superior** para ver la imagen de frente
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-24-sintesis-3D-05.png)  
 
+Ahora vamos a **calibrar** la imagen para que se corresponda con medidas reales. Hacemos doble click en el nombre de la imagen, en el **árbol de operaciones** y luego pinchamos en **Calibrate** en la ventana nueva que aparece en **tareas**
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-24-sintesis-3D-06.png)  
+
+
+
 # TODO
 
 * Pasar el diseño 2D a 3D
