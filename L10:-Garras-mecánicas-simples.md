@@ -338,6 +338,8 @@ Y por último **los planos** de las piezas, para tener recopilados todos los det
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-43-plano-dedo-indice.svg)  
 
+# Estudiando el modelo alámbrico
+
 (DEBUG)  
     
 # ¡A practicar!
