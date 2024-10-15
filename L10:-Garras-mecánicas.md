@@ -257,7 +257,9 @@ Este boceto se lo restamos (pocket) a la pieza actual. Aprovechamos para cambiar
 
 Hacemos lo mismo con el **dedo índice** pero con el rebaje hacia el lado contrario:
 
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-38-sintesis-3D-20.png)  
 
+Ya tenemos las dos nuevas piezas: **Versión 2**. Hacemos el **ensamblaje** para comprobar su funcionamiento:
 
 
 
