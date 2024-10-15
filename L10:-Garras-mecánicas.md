@@ -237,6 +237,10 @@ Cerramos y lo extruimos
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-33-sintesis-3D-15.png)  
 
+Ya podemos crear la **primera versión de la pinza**, uniendo ambas piezas. Hacemos un **primer ensamblaje**
+
+
+
 # TODO
 
 * Pasar el diseño 2D a 3D
