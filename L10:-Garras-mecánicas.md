@@ -154,6 +154,13 @@ Añadimos **cuadriláteros** entre circunferencias consecutivas
 
 Ahora unimos todos los elementos para obtener la pieza del **dedo índice**
 
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-20-sintesis.svg)  
+
+La coloreamos para que destaque:
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-21-sintesis.svg)  
+
+**¡Ya tenemos una maqueta de las piezas en 2D!**
 
 # TODO
   * ¡Infinitas piezas!. En nuestro caso el espacio se reduce porque hemos partido de un elemento (la mano) del que nos hemos inspirado
