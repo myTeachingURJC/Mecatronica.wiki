@@ -17,6 +17,7 @@
   * [Síntesis del diseño](#s%C3%ADntesis-del-dise%C3%B1o)  
     * [Síntesis de las piezas en 2D](#s%C3%ADntesis-de-las-piezas-en-2d)  
       * [Dedo pulgar](#dedo-pulgar)  
+      * [Dedo índice](#dedo-%C3%ADndice)  
     * [Construcción de las piezas en 3D](#construcci%C3%B3n-de-las-piezas-en-3d)  
 * [Autor](#autor)  
 * [Licencia](#licencia)
