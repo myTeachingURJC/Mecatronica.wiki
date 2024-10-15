@@ -116,8 +116,17 @@ Con esto concluye la **fase de análisis**: con el **modelo alámbrico** de nues
 
 En la **fase de síntesis** creamos nuestra **garra simple** a partir del modelo alámbrico. Nuestro objetivo es diseñar **las piezas** de la garra, de manera que sea **fabricable**
 
+Nuestro punto de partida es el **modelo alámbrico**. A partir de él hay que diseñar la geometría de las piezas. ¡Hay infinitas piezas!. Nuestra misión es **encontrar una de las infinitas soluciones**. Habrá que tomar muchas decisiones para acotar el diseño
+
+Como hemos partido de nuestra mano, utilizaremos sus dimensiones para **engordar** los segmentos del modelo alámbrico. Una forma de proceder es la siguiente
+
+Comenzamos por el **dedo gordo**, que sabemos que es fijo. Dibujamos una **circunferencia** que contenta el **punto de contacto** con el otro dedo y que se encuentre dentro del propio dedo
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-12-sintesis.svg)  
+
+El **diámetro de esta circunferencia** es el que vamos a usar para la anchura de la pieza que hace de **dedo gordo**. Lo desplazamos al **codo** de la "L" y a la **articulación**
+
 # TODO
-* Fase de síntesis: Diseño de las piezas a partir del modelo alámbrico!
   * ¡Infinitas piezas!. En nuestro caso el espacio se reduce porque hemos partido de un elemento (la mano) del que nos hemos inspirado
   * "Rellenamos" el modelo alámbrico con información de la mano --> Dibujo 2D (Inkscape de la pieza Pulgar e índice) 
     * Tenemos un diseño 2D
