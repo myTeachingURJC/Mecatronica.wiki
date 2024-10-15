@@ -152,8 +152,6 @@ La rellenamos de un color para verla mejor, y que destaque
 
 #### Dedo índice
 
-(DEBUG)
-
 Repetimos el proceso para **el dedo índice**. Partimos ahora de la misma circunferencia anterior, que está sobre la articulación
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-17-sintesis.svg)  
@@ -173,6 +171,10 @@ Ahora unimos todos los elementos para obtener la pieza del **dedo índice**
 La coloreamos para que destaque:
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-21-sintesis.svg)  
+
+#### Maqueta de las piezas 2D
+
+(DEBUG)
 
 **¡Ya tenemos una maqueta de las piezas en 2D!**
 
