@@ -346,19 +346,20 @@ Y por último **los planos** de las piezas, para tener recopilados todos los det
 # Garra simple activa
 
 TODO
+
+* Añadir servo
     
 # ¡A practicar!
 
 * A diseñar sólo se aprende diseñando...
 * La herramienta no hace al ingeniero...Lo que te hace diseñar mejor es ¡PENSAR!
 
-## Reto: Diseña tu pinza simple pasiva
+## Reto 1: Diseña tu pinza simple pasiva
   * ¿Serás capaz de diseñar la pinza basada en tu mano?. El reto se consigue si el diseño es fabricable (CAD, ensamblaje y planos)
   * Si quieres diseñar otra pinza sencilla, pero inspirada en otro mecanismo que no sea la mano, ¡Adelante! Da rienda suelta a tu imaginación!. ¡Lo importante es practicar!
 
-# TODO
-* Modelo alámbrico simplificado de la pinza (abierta y cerrada)
-* Estudio del modelo alámbrico --> Más adelante
+## Reto 2: Diseña tu pinza simple activa
+* Modifica el diseño del reto 1 para añadir un servo
 
 -----
 
