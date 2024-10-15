@@ -257,8 +257,6 @@ Esta pieza no será la definitiva, como veremos más adelante. De momento seguim
 
 #### Dedo índice: Versión 1
 
-(DEBUG)  
-
 Ahora creamos el **dedo índice** de manera similar. Creamos el cuerpo y añadimos un boceto. Lo dejamos **totalmente restringido**
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-32-sintesis-3D-14.png)  
@@ -266,6 +264,10 @@ Ahora creamos el **dedo índice** de manera similar. Creamos el cuerpo y añadim
 Cerramos y lo extruimos 
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-33-sintesis-3D-15.png)  
+
+#### Pinza versión 1
+
+(DEBUG)  
 
 Ya podemos crear la **primera versión de la pinza**, uniendo ambas piezas. Hacemos un **primer ensamblaje**
 
