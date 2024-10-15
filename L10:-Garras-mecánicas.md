@@ -241,9 +241,15 @@ Ya podemos crear la **primera versión de la pinza**, uniendo ambas piezas. Hace
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-34-sintesis-3D-16.png)  
 
-Parace que está todo bien... PERO hay una pieza sobre otra. Si miramos la pinza de perfil vemos que el **índice** no se apoya contra el **pulgar**
+Parace que está todo bien... PERO hay una pieza sobre otra. Si miramos la pinza de perfil vemos que el **índice** no se apoya contra el **pulgar**. Están en paralelo
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-35-sintesis-3D-17.png)  
+
+Hay que volver a la **mesa de diseño**, y modicar las piezas para lograr que el índice y el pulgar se apoyen uno sobre otro
+
+Una solución es añadir un **rebaje** en la parte del eje a cada una de las piezas, para que una encaje sobre la otra
+
+
 
 
 # TODO
