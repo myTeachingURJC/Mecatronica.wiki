@@ -265,26 +265,17 @@ Ya tenemos las dos nuevas piezas: **Versión 2**. Hacemos el **ensamblaje** para
 
 Ahora el índice está justo encima del dedo gordo. En esta **animación** lo vemos. Para que se aprecie mejor que están perfectamente alineados, hacemos que el índice **atraviese** el dedo gordo
 
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-40-sintesis-3D-22.gif)  
+
+Por último mejoramos el ensamble para que se parezca lo más posible al final, y que **se pueda construir**. Hay que añadir un **tornillo** que haga de eje y una **tuerca autoblocante** de tope. Además añadimos una **moneda de 1€** para apreciar la escala
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-40-sintesis-3D-22.png)  
 
 
 
 # TODO
-
-* Pasar el diseño 2D a 3D
-    * Importar la imagen de 2D en Freecad (Por ejemplo en plano xy)
-    * Calibrar la imagen!
-    * Se puede diseñar de muchas formas. Nosotro usaremos Part Design y bocetos, que es lo más canónico
-    * Tip: Situar el origen en la articulación: lo hace más sencillo  
-    * Obtener los bocetos de las piezas, ya con sus medidas. ¡Calcar en Freecad! Pero como es dibujo técnico hay que restringuir el boceto (fijando todos sus grados de libertad!)
-      * Boceto del pulgar
-      * Boce del índice
-    * Los bocetos los extruimos, dando el mismo grosor (Dedos iguales). Por ejemplo 6mm
-    * Problema: Piezas en paralelo. ¡Los extremos nunca se tocan!
-      * Solución: Rebaje en la parte de los ejes
-    * Obtener las piezas con rebaje
-    * Hacer el ensamblaje (Montaje virtual). Ahí es donde vemos los problemas de las coliciones
-      * Con el ensamblaje determinamos qué otras partes necesitamos: Eje de rotación, y topes!
-    * Cuanto todo está ok --> Planos!!!!
+ 
+* Cuanto todo está ok --> Planos!!!!
     
  # ¡A practicar!
 
