@@ -271,6 +271,18 @@ Por último mejoramos el ensamble para que se parezca lo más posible al final, 
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-40-sintesis-3D-22.png)  
 
+En el ensamblaje añadimos **límites** a la articulación, para que el índice no atraviese el pulgar. Lo vemos en esta **animación**:
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-41-sintesis-3D-23.gif)  
+
+En este **ensamble** se han colocado todas las piezas sobre el **plano xy** para verlas. Son las que necesitamos para construir la pinza
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-41-ensamble-piezas.png) 
+
+Y por último **los planos** de las piezas, para tener recopilados todos los detalles de las piezas
+
+* **Dedo gordo**:
+
 
 
 # TODO
