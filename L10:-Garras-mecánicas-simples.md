@@ -1,6 +1,6 @@
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/Portada/Portada.png)  
 
-# Sesión 10: Garras Mecáncias
+# Sesión 10: Garras Mecáncias simples
 
 * **Tiempo**: 2h 
 * **Objetivos de la sesión**:
