@@ -247,7 +247,11 @@ Parace que está todo bien... PERO hay una pieza sobre otra. Si miramos la pinza
 
 Hay que volver a la **mesa de diseño**, y modicar las piezas para lograr que el índice y el pulgar se apoyen uno sobre otro
 
-Una solución es añadir un **rebaje** en la parte del eje a cada una de las piezas, para que una encaje sobre la otra
+Una solución es añadir un **rebaje** en la parte del eje a cada una de las piezas, para que una encaje sobre la otra. En el cuerpo del dedo gordo añadimos un boceto para hacer este rebaje. Nos basta con colocar un **cuadrado tangente a la circunferencia** que delimita la articulación
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-36-sintesis-3D-18.png)  
+
+Este boceto se lo restamos (pocket) a la pieza actual. Nos queda así:
 
 
 
