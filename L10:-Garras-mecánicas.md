@@ -201,7 +201,15 @@ Ahora vamos a **calibrar** la imagen para que se corresponda con medidas reales.
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-24-sintesis-3D-06.png)  
 
+El cursor nos cambia. Ahora hay que pinchamar en ambos extremos de la cota de 60mm. En esta imagen en pinchando en una línea paralela para que se vea lo que aparece. Nos aparece la distancia actual
 
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-25-sintesis-3D-07.png)  
+
+Al hacer el segundo click nos pide que introduzcamos la **distancia** real de la cota que hemos definido. En nuestro caso escribimos **60** y le damos al **Enter**
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-26-sintesis-3D-08.png)  
+
+Ya tenemos la **imagen calibrada**. Pinchamos en **OK** para cerrar la ventana de tareas de la imagen
 
 # TODO
 
