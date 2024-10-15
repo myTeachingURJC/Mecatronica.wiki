@@ -20,6 +20,7 @@
       * [Dedo índice](#dedo-%C3%ADndice)  
       * [Maqueta de las piezas 2D](#maqueta-de-las-piezas-2d)  
     * [Síntesis de las piezas 3D](#s%C3%ADntesis-de-las-piezas-3d)  
+      * [Importando imágenes en FreeCAD](#importando-im%C3%A1genes-2d-en-freecad)  
 * [Autor](#autor)  
 * [Licencia](#licencia)
 * [Créditos](#cr%C3%A9ditos)
