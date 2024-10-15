@@ -23,6 +23,7 @@
       * [Importando imágenes en FreeCAD](#importando-im%C3%A1genes-2d-en-freecad)  
       * [Boceto del pulgar](#boceto-del-pulgar)  
       * [Pulgar: Versión 1](#pulgar-version-1)  
+      * [Dedo índice: Versión 1](#dedo-%C3%ADndice-versi%C3%B3n-1)  
 * [Autor](#autor)  
 * [Licencia](#licencia)
 * [Créditos](#cr%C3%A9ditos)
