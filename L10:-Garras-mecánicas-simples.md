@@ -279,8 +279,6 @@ Parace que está todo bien... PERO hay una pieza sobre otra. Si miramos la pinza
 
 #### Pinza Versión 2
 
-(DEBUG)  
-
 Hay que volver a la **mesa de diseño**, y modicar las piezas para lograr que el índice y el pulgar se apoyen uno sobre otro
 
 Una solución es añadir un **rebaje** en la parte del eje a cada una de las piezas, para que una encaje sobre la otra. En el cuerpo del dedo gordo añadimos un boceto para hacer este rebaje. Nos basta con colocar un **cuadrado tangente a la circunferencia** que delimita la articulación
@@ -295,7 +293,13 @@ Hacemos lo mismo con el **dedo índice** pero con el rebaje hacia el lado contra
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-38-sintesis-3D-20.png)  
 
-Ya tenemos las dos nuevas piezas: **Versión 2**. Hacemos el **ensamblaje** para comprobar su funcionamiento:
+Ya tenemos las dos nuevas piezas: **Versión 2**
+
+#### Ensamblaje
+
+(DEBUG)  
+
+Hacemos el **ensamblaje** para comprobar el funcionamiento de las piezas versión 2
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-39-sintesis-3D-21.png)  
 
