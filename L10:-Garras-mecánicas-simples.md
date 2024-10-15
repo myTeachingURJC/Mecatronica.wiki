@@ -135,8 +135,6 @@ Comenzamos por el **dedo gordo**, que sabemos que es fijo. Dibujamos una **circu
 
 El **diámetro de esta circunferencia** es el que vamos a usar para la anchura de la pieza que hace de **dedo gordo**. Lo desplazamos horizontalmente al **codo** de la "L" y luego verticalmente a la **articulación**
 
-(DEBUG)
-
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-13-sintesis.svg)  
 
 Dibujamos un **rectángulos** de altura el diámetro de las circunferencias, que una las dos circunferencias horizontales. Ponemos otro rectángulo para unir la circunferencia central con la superior
@@ -150,6 +148,10 @@ Hacemos **la unión** de las 3 cincunferencias y los dos rectángulos. Con ello 
 La rellenamos de un color para verla mejor, y que destaque
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-16-sintesis.svg)    
+
+#### Dedo índice
+
+(DEBUG)
 
 Repetimos el proceso para **el dedo índice**. Partimos ahora de la misma circunferencia anterior, que está sobre la articulación
 
