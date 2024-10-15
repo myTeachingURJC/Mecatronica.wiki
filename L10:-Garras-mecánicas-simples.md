@@ -342,6 +342,10 @@ Y por último **los planos** de las piezas, para tener recopilados todos los det
 # Estudiando el modelo alámbrico
 
 (DEBUG)  
+
+# Garra simple activa
+
+TODO
     
 # ¡A practicar!
 
