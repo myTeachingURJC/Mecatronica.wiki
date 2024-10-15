@@ -239,6 +239,11 @@ Cerramos y lo extruimos
 
 Ya podemos crear la **primera versión de la pinza**, uniendo ambas piezas. Hacemos un **primer ensamblaje**
 
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-34-sintesis-3D-16.png)  
+
+Parace que está todo bien... PERO hay una pieza sobre otra. Si miramos la pinza de perfil vemos que el **índice** no se apoya contra el **pulgar**
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-35-sintesis-3D-17.png)  
 
 
 # TODO
