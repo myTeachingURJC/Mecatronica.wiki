@@ -329,13 +329,13 @@ En este **ensamble** se han colocado todas las piezas sobre el **plano xy** para
 
 ### Planos del Pulgar
 
-(DEBUG)  
-
 Y por último **los planos** de las piezas, para tener recopilados todos los detalles de las piezas
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-42-plano-dedo-gordo.svg)  
 
-* **Dedo índice**:
+### Planos del índice
+
+(DEBUG)  
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-43-plano-dedo-indice.svg)  
 
