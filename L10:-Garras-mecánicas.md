@@ -128,6 +128,11 @@ El **diámetro de esta circunferencia** es el que vamos a usar para la anchura d
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-13-sintesis.svg)  
 
+Dibujamos un **rectángulos** de altura el diámetro de las circunferencias, que una las dos circunferencias horizontales. Ponemos otro rectángulo para unir la circunferencia central con la superior
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-14-sintesis.svg)  
+
+
 # TODO
   * ¡Infinitas piezas!. En nuestro caso el espacio se reduce porque hemos partido de un elemento (la mano) del que nos hemos inspirado
   * "Rellenamos" el modelo alámbrico con información de la mano --> Dibujo 2D (Inkscape de la pieza Pulgar e índice) 
