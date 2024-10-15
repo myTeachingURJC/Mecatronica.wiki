@@ -225,6 +225,8 @@ Cerramos el boceto, y le damos un nombre
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-30-sintesis-3D-12.png)  
 
+Extruimos la pieza **6mm**. Ya tenemos la **version 1** del **dedo gordo**
+
 # TODO
 
 * Pasar el diseño 2D a 3D
