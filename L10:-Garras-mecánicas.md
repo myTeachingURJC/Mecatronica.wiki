@@ -193,6 +193,10 @@ La imagen se nos mete en la **escena 3D**, en el **plano xy**
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-24-sintesis-3D-04.png)  
 
+Cambiamos a la **vista superior** para ver la imagen de frente
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-24-sintesis-3D-05.png)  
+
 # TODO
 
 * Pasar el diseño 2D a 3D
