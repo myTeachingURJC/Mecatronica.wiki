@@ -107,6 +107,10 @@ El **dedo gordo** está también unido a la articulación. En el punto de contac
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-10-main-points.svg)  
 
+Con este concluye la **fase de análisis**: con el **modelo alámbrico** de nuestra **garra simple**
+
+(Dibujo)  
+
 # TODO
 * Modelo alámbrico simplificado de la pinza (abierta y cerrada)
 * Estudio del modelo alámbrico --> Más adelante
