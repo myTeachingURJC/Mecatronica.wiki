@@ -194,8 +194,6 @@ Estos bocetos los vamos a crear "Calcando** el dibujo que ya tenemos en **Inksca
 
 #### Importando imágenes 2D en FreeCAD
 
-(DEBUG)  
-
 Lo primero es importar la imagen **SVG** en Freecad. Creamos un documento nuevo y le damos a la opción del menú **File/Import**
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-24-sintesis-3D-01.png)  
@@ -231,6 +229,10 @@ Al hacer el segundo click nos pide que introduzcamos la **distancia** real de la
 Ya tenemos la **imagen calibrada**. Mostramos los ejes para ver **el origen de coordenadas** de Freecad (View/toggle cross axis). Ahora ponemos **la transparencia al 30%** y situamos el punto negro de la articulación en el **origen** de Freecad mediante las opciones **X distance** e **Y distance**. Por último pinchamos en **OK** para cerrar la ventana de tareas de la imagen
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L10/pinza-simple-diseno-27-sintesis-3D-09.png)  
+
+#### Boceto del pulgar
+
+(DEBUG)  
 
 Empezamos modelando el **dedo gordo**. Creamos un **cuerpo** nuevo, y lo llamamos **Dedo-gordo**. Creamos un **boceto nuevo**
 
