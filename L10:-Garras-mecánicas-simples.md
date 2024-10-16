@@ -366,7 +366,8 @@ Y por último **los planos** de las piezas, para tener recopilados todos los det
 
 ## Servos
 
-
+* Ejemplo 9: Mini-servo
+* Reto: Pinza simple con servo
 
 (DEBUG)  
 
