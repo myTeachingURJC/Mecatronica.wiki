@@ -357,6 +357,16 @@ Y por último **los planos** de las piezas, para tener recopilados todos los det
 
 # Garra simple activa
 
+🚧 TODO 🚧
+
+* La articulación tiene que estar actuada (no pasiva)
+* ¿Cómo la actuamos?
+* Una forma muy sencilla es usando Servos
+
+## Servos
+
+
+
 (DEBUG)  
 
 TODO
