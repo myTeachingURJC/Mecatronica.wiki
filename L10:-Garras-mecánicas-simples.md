@@ -33,6 +33,7 @@
     * [Planos del índice](#planos-del-%C3%ADndice)  
 * [Estudiando el modelo alámbrico](#estudiando-el-modelo-al%C3%A1mbrico)  
 * [Garra simple activa](#garra-simple-activa)  
+  * [Servos](#servos)  
 * [Autor](#autor)  
 * [Licencia](#licencia)
 * [Créditos](#cr%C3%A9ditos)
