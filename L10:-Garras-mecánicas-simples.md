@@ -32,6 +32,7 @@
     * [Planos del pulgar](#planos-del-pulgar)  
     * [Planos del índice](#planos-del-%C3%ADndice)  
 * [Estudiando el modelo alámbrico](#estudiando-el-modelo-al%C3%A1mbrico)  
+* [Garra simple activa](#garra-simple-activa)  
 * [Autor](#autor)  
 * [Licencia](#licencia)
 * [Créditos](#cr%C3%A9ditos)
