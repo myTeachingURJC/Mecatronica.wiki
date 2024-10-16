@@ -341,9 +341,22 @@ Y por último **los planos** de las piezas, para tener recopilados todos los det
 
 # Estudiando el modelo alámbrico
 
-(DEBUG)  
+🚧 TODO 🚧
+
+* Análisis cualitativo usando el Sketches de FreeCAD
+* Barra fija
+* Sólido rígido en 2D --> 3gdl
+* Sólido no rígitod (chicle) --> 4gdl
+* Pasar de barra chiche a rígida (sólida, 30mm de longitud)
+* Fijar posicion a origen --> 1 gdl
+* Restricción horizontal --> 0 gdl. Totalmente restringida
+* Dedo gordo -> L
+* Dedo índice 
+* Modelo alámbrico geométrico --> Forma de "dedo", con falanges
 
 # Garra simple activa
+
+(DEBUG)  
 
 TODO
 
