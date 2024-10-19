@@ -20,7 +20,13 @@ Para las explicaciones de clase se usará la [sesión S3: Estructuras mecánicas
 
 TODO
 
-* 
+* Partimos de la pinza simple simétrica. Recordatorio
+* Mejorando la pinza simple simétrica
+* Queremos aumentar la superficie de agarre
+* A mayor superficie, mayor fricción -> mejor agarre
+* Problema: Las superficies de agarre no permanecen paralelas para todos los objetos
+* Necesitamos un mecanismo para que siempre mantengan esa orientación
+
     
 # ¡A practicar!
 
