@@ -1,6 +1,6 @@
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/S03/Portada/Portada.png)  
 
-# Sesión 12: Garras Mecáncias simples y simétricas
+# Sesión 12: Garras paralelas
 
 * **Tiempo**: 2h 
 * **Objetivos de la sesión**:
