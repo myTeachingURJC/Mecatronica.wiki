@@ -35,6 +35,7 @@
 ### Diseño de Estructuras mecánicas
 * [L10: Garras simples](https://github.com/myTeachingURJC/Mecatronica/wiki/L10:-Garras-mec%C3%A1nicas-simples)  
 * [L11: Garras simples simétricas](https://github.com/myTeachingURJC/Mecatronica/wiki/L11:-Garras-mec%C3%A1nicas-simples-y-sim%C3%A9tricas)  
+* [L12: Garras paralelas](https://github.com/myTeachingURJC/Mecatronica/wiki/L12:-Garras-paralelas)  
 
 
 ----
