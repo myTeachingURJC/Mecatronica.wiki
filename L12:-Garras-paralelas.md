@@ -26,6 +26,15 @@ TODO
 * A mayor superficie, mayor fricción -> mejor agarre
 * Problema: Las superficies de agarre no permanecen paralelas para todos los objetos
 * Necesitamos un mecanismo para que siempre mantengan esa orientación
+* Estructura del paralelogramo
+* Modelo alámbrico del paralelogramo
+* Ejemplo de construcción
+* Añadir link en L para la pinza
+* Tenemos el dedo derecho
+* Ponemos el dedo izquierdo: 2 gdl
+* Modelo alámbrico de la pinza paralela (final)  
+* Construcción de la pinza
+
 
     
 # ¡A practicar!
