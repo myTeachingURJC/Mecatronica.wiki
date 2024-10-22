@@ -28,8 +28,14 @@ Utiliza [la web oficial de Kicad](https://www.kicad.org/) para instalarte la ver
 
 ## Descarga de la APPIMAGE
 
-En la web oficial de Kicad no está disponible la appimage, pero se puede descargar desde aquí: [Kicad-8.0.6.Appimage](https://sourceforge.net/projects/kicad-appimage/files/latest/download)  
+En la web oficial de Kicad no está disponible la appimage, pero se puede descargar desde aquí: [Kicad-8.0.6.Appimage](https://sourceforge.net/projects/kicad-appimage/files/latest/download)
+
+Luego le damos **permisos de ejecución**
 
 ## Arrancando Kicad la primera vez
+
+Arrancamos Kicad. Si es la primera vez nos aparecerá la siguiente ventana:
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L13/Kicad-01-inicio.png)  
 
 
