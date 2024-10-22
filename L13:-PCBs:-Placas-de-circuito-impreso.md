@@ -17,6 +17,12 @@
 
 # Introducción
 
+🚧 TODO 🚧
+
+# Proceso de diseño: Del prototipo al PCB
+
+🚧 TODO 🚧
+
 # Puesta en marcha de Kicad
 
 [KICAD](https://www.kicad.org/) es herramienta EDA que utilizaremos para el diseño de **PCBs**. Es una herramienta **Libre** y **Multiplataforma**, mantenida por la comunidad. Y que como todo este tipo de software, pertenece al **Patrimonio tecnológico de la humanidad**: Es un software de todos, que todos podemos utilizar, estudiar, modificar y distribuir
