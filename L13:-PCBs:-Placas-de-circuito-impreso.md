@@ -76,6 +76,15 @@ $V=5v$
 
 ## Selección del LED
 
+Lo siguiente es **seleccionar el LED**: color, tamaño, luminosidad... y lo más imporpante, obtener su **Hoja de datos** (Datasheet). En ella encontraremos **todos los detalles** que necesitamos para nuestro proyecto
+
+Como ejemplo del **típico LED** utilizaremos esta [Hoja de datos de un LED de Farnell](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L13/Doc/Datasheet-led-3mm-farnell.pdf) 
+
+> [!NOTE]
+> Las hojas de datos son documentos técnicos, con muchísima información. Normalmente mucha más de la necesaria para realizar el proyecto. Por eso hay que buscar en ellos la información que necesitamos. Muchas veces NO es fácil encontrarla
+
+
+
 🚧 TODO 🚧
 (DEBUG)  
 
