@@ -114,6 +114,7 @@ Lo encontramos en la primera página, en la tabla que pone **Absolut maximu rati
 Aplicando **la ley de ohm** obtenemos la **resistencia mínima** $R_{min}$:
 
 $$V=I.R \Rightarrow R_{min} = \frac{V}{I_{max}} = \frac{5}{30} = 167Ω$$ (aprox)  
+
 Como los valores de las resistencias **están normalizados**, no podemos utilizar el que queramos, utilizamos el valor más cercano superior a 167, lo que nos da: $R_{min}=180Ω$
 
 Hemos hecho el cálculo para la corriente máxima. Sin embargo no conviene estar cerca del límite. Por ello el fabricante suele recomendar un **valor típico**. Vamos a buscarlo en la hoja de datos:
