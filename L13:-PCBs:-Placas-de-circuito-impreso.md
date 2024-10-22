@@ -44,5 +44,7 @@ Se abre **Kicad 8** y otra ventana para indicar si queremos que nos informe de l
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L13/Kicad-02-updates.png)  
 
+Se nos abre la **Pantalla principal** de Kicad. En la parte superior es importante ver que pone **Kicad 8**
 
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L13/Kicad-03-main.png)  
 
