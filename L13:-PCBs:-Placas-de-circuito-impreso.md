@@ -67,6 +67,12 @@ Como **Ingenieros** tenemos que determinar **qué LED usar**, qué valor tendrá
 
 ## Tensión de alimentación del LED
 
+El valor de `V` dependerá de la **placa base** que estemos usando. Es la tensión que saldrá por sus pines, y que usaremos para encender el LED. Típicamente este valor será de **5 voltios**. Tal es el caso del **Arduino UNO** y la **Alhambra II**. Pero también podría ser de **3.3voltios** o incluso de **1.8 voltios**
+
+Para el ejemplo de esta sesión, queremos que la placa se conecte bien a un Arduino uno a la Alhambra-II FPGA, por lo que usaremos un valor de **5 Voltios**
+
+$V=5v$  
+
 🚧 TODO 🚧
 (DEBUG)  
 
