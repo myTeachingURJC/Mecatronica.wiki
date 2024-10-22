@@ -119,7 +119,7 @@ Como los valores de las resistencias **están normalizados**, no podemos utiliza
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L13/LED-06-datasheet-R.png)  
 
-El más cercano es 180. Por tanto tenemos que $R_{min}=180Ω$
+El más cercano es **180**. Por tanto tenemos que $R_{min}=180Ω$
 
 Hemos hecho el cálculo para la corriente máxima. Sin embargo no conviene estar cerca del límite. Por ello el fabricante suele recomendar un **valor típico**. Vamos a buscarlo en la hoja de datos:
 
