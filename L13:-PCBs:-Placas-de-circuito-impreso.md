@@ -52,6 +52,12 @@ El circuito para **encender un LED** es el siguiente:
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L13/LED-01-esquema.svg)  
 
+Los esquemas son parecidos a los **modelos alámbricos** de los sitemas mecánicos: nos enseñan lo **esencial** del diseño, y nos permiten calcular cosas, pero para construirlos tenemos que añadir más detalles
+
+En el esquema se han incluido los siguientes elementos:
+
+* **Conector**: Para conectar nuestra **Placa base** (Arduino, FPGA) a nuestra placa con el LED necesitamos un **conector**. Usamos el más sencillo: dos pines machos verticales. Por un PIN del conector se introduce el negativo de la alimentación (GND) y por el otro el valor de tensión a plicar al LED para encenderlo
+
 
 🚧 TODO 🚧
 
