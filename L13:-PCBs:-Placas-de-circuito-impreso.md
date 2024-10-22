@@ -64,6 +64,8 @@ En el esquema se han incluido los **3 elementos** necesarios de nuestro circuito
 
 Como **Ingenieros** tenemos que determinar **qué LED usar**, qué valor tendrá la tensión `V` de encendido del LED, y calcular el valor de la resistencia `R`
 
+## Tensión de alimentación del LED
+
 🚧 TODO 🚧
 (DEBUG)  
 
