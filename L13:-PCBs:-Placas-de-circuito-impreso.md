@@ -38,4 +38,5 @@ Arrancamos Kicad. Si es la primera vez nos aparecerá la siguiente ventana:
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L13/Kicad-01-inicio.png)  
 
+Indicamos que queremos arrancar con **la configuración por defecto**, y pulsamos en **OK**
 
