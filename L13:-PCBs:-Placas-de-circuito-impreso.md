@@ -28,3 +28,7 @@ Utiliza [la web oficial de Kicad](https://www.kicad.org/) para instalarte la ver
 ## Descarga de la APPIMAGE
 
 En la web oficial de Kicad no está disponible la appimage, pero se puede descargar desde aquí: [Kicad-8.0.6.Appimage](https://sourceforge.net/projects/kicad-appimage/files/latest/download)  
+
+## Arrancando Kicad la primera vez
+
+
