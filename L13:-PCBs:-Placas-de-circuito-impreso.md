@@ -73,6 +73,8 @@ Para el ejemplo de esta sesión, queremos que la placa se conecte bien a un Ardu
 
 $V=5v$  
 
+## Selección del LED
+
 🚧 TODO 🚧
 (DEBUG)  
 
