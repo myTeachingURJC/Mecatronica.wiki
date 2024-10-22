@@ -30,6 +30,13 @@ Para medir la continuidad usamos el **Polímetro**. La mayoría de polímetros t
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L13/Polimetro-01-continuidad.png)  
 
+Los elementos que se conectan al polímetro para realizar las mediciones se denominan **Sondas**. En el extremo de cada sonda hay un extremo metálico que se denomina **Punta**. Es con el que se realiza la medición
+
+Muchas veces no tenemos **Manos** suficientes para realizar la medición, por lo que resulta muy útil colocar unas **Pinzas metálicas** en las puntas, llamadas **cocodrilos**
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L13/Polimetro-02-cocodrilos.svg) 
+
+Los cocodrilos tienen un **muelle** que hace que estén cerrados cuando no se aplica fuerza, lo que nos permite conectar cables muy fácilmente para realizar **mediciones de cualquier tipo**, no sólo de continuidad
 
 # Proceso de diseño: Del prototipo al PCB
 
