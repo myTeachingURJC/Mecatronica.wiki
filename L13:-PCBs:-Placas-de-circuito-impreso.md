@@ -43,8 +43,17 @@ En esta imagen vemos cómo se mide la continuidad de un **cable dupont**, utiliz
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L13/Polimetro-03-cable.png)  
 
-
 # Proceso de diseño: Del prototipo al PCB
+
+Supongamos que queremos crear una **placa periférica** para conectar a nuestra **FPGA**, **Arduino** o **placa controladora** que estemos usando para construir nuestro robot. Esta placa puede ser cualquiera, incluida una muy compleja. Sin embargo, para **simplificar** las cosas utilizaremos como ejemplo un **placa con LEDs**
+
+Así que nuestro objeto es hacer una placa con dos o más, que se pueda conectar a **nuestra placa base**. El primer paso es diseñar el **esquema** del circuito. Lo conocemos con el nombre de **esquemático**
+
+## Dibujar el boceto del esquemático
+
+El **esquemático** lo crearemos con el programa **Kicad**. Sin embargo, todavía no lo sabemos manejar, y antes hay que introducir algunos conceptos. Así que primero lo dibujamos en una hoja, bien a mano, bien con el **Inkscape**. El objetivo es describir el circuito eléctricamente, y conocer qué **componentes** necesitamos, aunque todavía de manera genérica
+
+
 
 🚧 TODO 🚧
 
