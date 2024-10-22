@@ -62,7 +62,7 @@ En el esquema se han incluido los **3 elementos** necesarios de nuestro circuito
 
 * **Resistencia** de polarización. Es el elemento que **limita** la corriente que atraviesa el LED, y que viene determinada por **el fabricante**. Si el valor de la resistencia es muy bajo, circulará demasiada corriente por el LED y se romperá. Si el valor es muy alto, la corriente será baja y no lucirá correctamente. Será nuestra misión calcular el valor `R` de esta resistencia
 
-
+Como **Ingenieros** tenemos que determinar **qué LED usar**, qué valor tendrá la tensión `V` de encendido del LED, y calcular el valor de la resistencia `R`
 
 🚧 TODO 🚧
 (DEBUG)  
