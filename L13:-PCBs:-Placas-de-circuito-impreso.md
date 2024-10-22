@@ -13,6 +13,7 @@
 
 * [Introducción](#introducci%C3%B3n)  
 * [Polímetro y continuidad](#pol%C3%ADmetro-y-continuidad)  
+* [Calculando un circuito para encender un LED](#calculando-un-circuito-para-encender-un-led)  
 * [Proceso de diseño: Del prototipo al PCB](#proceso-de-dise%C3%B1o-del-prototipo-al-pcb)  
 * [Puesta en marcha de Kicad](#puesta-en-marcha-de-kicad)  
   * [Descarga de la APPimage](#descarga-de-la-appimage)  
