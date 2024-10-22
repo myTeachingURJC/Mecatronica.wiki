@@ -81,7 +81,7 @@ Lo siguiente es **seleccionar el LED**: color, tamaño, luminosidad... y lo más
 Como ejemplo del **típico LED** utilizaremos esta [Hoja de datos de un LED de Farnell](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L13/Doc/Datasheet-led-3mm-farnell.pdf) 
 
 > [!NOTE]
-> Las hojas de datos son documentos técnicos, con muchísima información. Normalmente mucha más de la necesaria para realizar el proyecto. Por eso hay que buscar en ellos la información que necesitamos. Muchas veces NO es fácil encontrarla
+> Las hojas de datos son **documentos técnicos**, con muchísima información. Normalmente hay mucha más de la necesaria para realizar el proyecto. Por eso hay que buscar en ellos la información que necesitamos. Y muchas veces NO es fácil encontrarla
 
 
 
