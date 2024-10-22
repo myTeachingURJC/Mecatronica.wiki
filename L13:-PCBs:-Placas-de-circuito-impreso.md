@@ -54,9 +54,14 @@ El circuito para **encender un LED** es el siguiente:
 
 Los esquemas son parecidos a los **modelos alámbricos** de los sitemas mecánicos: nos enseñan lo **esencial** del diseño, y nos permiten calcular cosas, pero para construirlos tenemos que añadir más detalles
 
-En el esquema se han incluido los siguientes **elementos**:
+En el esquema se han incluido los **3 elementos** necesarios de nuestro circuito: 
 
 * **Conector**: Para conectar nuestra **Placa base** (Arduino, FPGA) a nuestra placa con el LED necesitamos un **conector**. Usamos el más sencillo: **dos pines machos verticales**. Por un PIN del conector se introduce el **negativo** de la alimentación (`GND`) y por el otro el valor de **tensión** a plicar al LED para encenderlo (`V`)
+
+* **Diodo LED**. Es el elemento que se enciende. Tiene **polaridad**. Es decir, que hay que conectarlo con la orientación correcta para que se encienda
+
+* **Resistencia** de polarización. Es el elemento que **limita** la corriente que atraviesa el LED, y que viene determinada por **el fabricante**. Si el valor de la resistencia es muy bajo, circulará demasiada corriente por el LED y se romperá. Si el valor es muy alto, la corriente será baja y no lucirá correctamente. Será nuestra misión calcular el valor `R` de esta resistencia
+
 
 
 🚧 TODO 🚧
