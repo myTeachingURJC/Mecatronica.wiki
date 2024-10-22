@@ -40,3 +40,9 @@ Arrancamos Kicad. Si es la primera vez nos aparecerá la siguiente ventana:
 
 Indicamos que queremos arrancar con **la configuración por defecto**, y pulsamos en **OK**
 
+Se abre **Kicad 8** y otra ventana para indicar si queremos que nos informe de las actualizaciones. Pulsamos en **OK**
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L13/Kicad-02-updates.png)  
+
+
+
