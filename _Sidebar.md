@@ -37,7 +37,8 @@
 * [L11: Garras simples simétricas](https://github.com/myTeachingURJC/Mecatronica/wiki/L11:-Garras-mec%C3%A1nicas-simples-y-sim%C3%A9tricas)  
 * [L12: Garras paralelas](https://github.com/myTeachingURJC/Mecatronica/wiki/L12:-Garras-paralelas)  
 
-
+### Diseño de PCBs
+* [L13: PCBs: Placas de circuito impreso](https://github.com/myTeachingURJC/Mecatronica/wiki/L13:-PCBs:-Placas-de-circuito-impreso)  
 ----
 
 * [L5: Diseño digital. FPGAs Libres. Icestudio](https://github.com/myTeachingURJC/Mecatronica/wiki/L5:-Dise%C3%B1o-digital.-FPGAs-Libres.-Icestudio)  
