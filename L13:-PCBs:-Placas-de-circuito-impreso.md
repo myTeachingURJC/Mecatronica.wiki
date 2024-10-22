@@ -12,6 +12,7 @@
 # Contenido
 
 # Introducción
+  * [Puesta en marcha de Kicad](#puesta-en-marcha-de-kicad)  
 
 # Puesta en marcha de Kicad
 
