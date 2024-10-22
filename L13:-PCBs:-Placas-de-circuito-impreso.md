@@ -11,9 +11,12 @@
 
 # Contenido
 
+*
+* [Proceso de diseño: Del prototipo al PCB](#proceso-de-dise%C3%B1o-del-prototipo-al-pcb)  
 * [Puesta en marcha de Kicad](#puesta-en-marcha-de-kicad)  
   * [Descarga de la APPimage](#descarga-de-la-appimage)  
   * [Arrancando Kicad la primera vez](#arrancando-kicad-la-primera-vez)  
+
 
 # Introducción
 
