@@ -123,6 +123,8 @@ Hemos hecho el cálculo para la corriente máxima. Sin embargo no conviene estar
 🚧 TODO 🚧 
 (DEBUG)  
 
+R = 5/20mA = 250ohm --> 220 ohm
+
 # Proceso de diseño: Del prototipo al PCB
 
 Supongamos que queremos crear una **placa periférica** para conectar a nuestra **FPGA**, **Arduino** o **placa controladora** que estemos usando para construir nuestro robot. Esta placa puede ser cualquiera, incluida una muy compleja. Sin embargo, para **simplificar** las cosas utilizaremos como ejemplo un **placa con LEDs**
