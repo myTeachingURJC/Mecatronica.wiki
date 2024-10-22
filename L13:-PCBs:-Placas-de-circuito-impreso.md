@@ -91,6 +91,11 @@ En ella encontramos **los planos del LED**, y vemos todos sus detalles
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L13/LED-03-datasheet.png)  
 
+Vamos a fijarnos en **dos medidas** en concreto, que están marcadas en rojo:
+
+* **El diámetro del LED**: 3mm
+* **Separación entre las patas del LED**: 2.54mm
+
 🚧 TODO 🚧
 (DEBUG)  
 
