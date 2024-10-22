@@ -21,5 +21,8 @@
 
 La versión que utilizaremos es la última estable: **Kicad 8.0.6**
 
-Utiliza la web oficial de Kicad para instalarte la versión para tu sistema operativo. Pero para hacer una prueba rápida, y probarlo en los ordenadores del laboratorio descargaremos la **Appimage** de Kicad
+Utiliza [la web oficial de Kicad](https://www.kicad.org/) para instalarte la versión para tu sistema operativo. Pero para hacer una prueba rápida, y probarlo en los ordenadores del laboratorio descargaremos la **Appimage** de Kicad
 
+## Descarga de la APPIMAGE
+
+En la web oficial de Kicad no está disponible la appimage, pero se puede descargar desde aquí: [Kicad-8.0.6.Appimage](https://sourceforge.net/projects/kicad-appimage/files/latest/download)  
