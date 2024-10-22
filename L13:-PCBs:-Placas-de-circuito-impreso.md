@@ -98,7 +98,7 @@ Vamos a fijarnos en **dos medidas** en concreto, que están marcadas en rojo:
 
 * **El diámetro del LED**: 3mm. Es importante porque hay LEDs de varios diámetros. Los típicos son de **5mm** y **3mm**. Este diámetro, además, lo necesitamos si queremos empotrar el LED en un hueco. El LED de 3mm entra por un taladro de métrica 3
 
-* **Separación entre las patas del LED**: 2.54mm
+* **Separación entre las patas del LED**: 2.54mm. Recuerda este número: **2.54mm**. ¿Por qué este número? Tradicionalmente los diseños electrónicos vienen del mundo sajón, donde emplean el sistema de medida imperial, que para la longitud es la **pulgada**. En los PCBs se utiliza la unidad **mils**, que son **milésimas de pulgada**. Pues bien, la distancia de las patas del LED es de **100 mils**, que es igual a **2.54mm**
 
 🚧 TODO 🚧
 (DEBUG)  
