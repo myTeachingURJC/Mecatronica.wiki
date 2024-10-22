@@ -42,6 +42,8 @@
 * [L14: Tutorial de KiCAD](https://github.com/myTeachingURJC/Mecatronica/wiki/L14:-Tutorial-de-Kicad)  
 ----
 
+### Diseño de circuitos digitales
+
 * [L5: Diseño digital. FPGAs Libres. Icestudio](https://github.com/myTeachingURJC/Mecatronica/wiki/L5:-Dise%C3%B1o-digital.-FPGAs-Libres.-Icestudio)  
 * [L6: FPGAs (II). Domadores de bits](https://github.com/myTeachingURJC/Mecatronica/wiki/L6:-Dise%C3%B1o-digital-(II):-Domadores-de-bits)  
 * [L7: FPGAs (III). Señales y tiempo](https://github.com/myTeachingURJC/Mecatronica/wiki/L7:-Dise%C3%B1o-digital-(III):-Se%C3%B1ales-y-tiempo)  
