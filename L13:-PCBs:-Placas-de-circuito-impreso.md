@@ -83,7 +83,13 @@ Como ejemplo del **típico LED** utilizaremos esta [Hoja de datos de un LED de F
 > [!NOTE]
 > Las hojas de datos son **documentos técnicos**, con muchísima información. Normalmente hay mucha más de la necesaria para realizar el proyecto. Por eso hay que buscar en ellos la información que necesitamos. Y muchas veces NO es fácil encontrarla
 
+Echemos un vistazo a la **primera página**:
 
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L13/LED-02-datasheet.png)  
+
+En ella encontramos **los planos del LED**, y vemos todos sus detalles
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L13/LED-03-datasheet.png)  
 
 🚧 TODO 🚧
 (DEBUG)  
