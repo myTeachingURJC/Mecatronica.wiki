@@ -13,7 +13,7 @@
 
 # Introducción
   * [Puesta en marcha de Kicad](#puesta-en-marcha-de-kicad)  
-  * [Descarga de la APPimage](#descarga-de-la-appimage)  
+    * [Descarga de la APPimage](#descarga-de-la-appimage)  
 
 # Puesta en marcha de Kicad
 
