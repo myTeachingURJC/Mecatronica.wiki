@@ -39,6 +39,11 @@ Muchas veces no tenemos **Manos** suficientes para realizar la medición, por lo
 
 Los cocodrilos tienen un **muelle** que hace que estén cerrados cuando no se aplica fuerza, lo que nos permite conectar cables muy fácilmente para realizar **mediciones de cualquier tipo**, no sólo de continuidad
 
+En esta imagen vemos cómo se mide la continuidad de un **cable dupont**, utilizando los cocodrilos para agarrar los extremos. De esta forma no hay que usar las manos
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L13/Polimetro-03-cable.png)  
+
+
 # Proceso de diseño: Del prototipo al PCB
 
 🚧 TODO 🚧
