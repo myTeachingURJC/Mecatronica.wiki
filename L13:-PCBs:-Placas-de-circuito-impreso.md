@@ -43,6 +43,10 @@ En esta imagen vemos cómo se mide la continuidad de un **cable dupont**, utiliz
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L13/Polimetro-03-cable.png)  
 
+# Calculando un circuito para encender un LED
+
+🚧 TODO 🚧
+
 # Proceso de diseño: Del prototipo al PCB
 
 Supongamos que queremos crear una **placa periférica** para conectar a nuestra **FPGA**, **Arduino** o **placa controladora** que estemos usando para construir nuestro robot. Esta placa puede ser cualquiera, incluida una muy compleja. Sin embargo, para **simplificar** las cosas utilizaremos como ejemplo un **placa con LEDs**
