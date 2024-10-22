@@ -48,9 +48,9 @@ En esta imagen vemos cómo se mide la continuidad de un **cable dupont**, utiliz
 
 Como ejemplo para practicar con **placas reales** y **PCBs**, vamos hacer el **circuito más sencillo posible**: Encender un **LED**. Lo primero es dibujar el **esquema** del circuito, y **calcular** los valores necesarios
 
-El circuito para **encender un LED** es el siguiente, que ya conocemos:
+El circuito para **encender un LED** es el siguiente:
 
-
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L13/LED-01-esquema.svg)  
 
 
 🚧 TODO 🚧
