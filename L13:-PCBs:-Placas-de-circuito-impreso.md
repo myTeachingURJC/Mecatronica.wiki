@@ -103,6 +103,14 @@ Vamos a fijarnos en **dos medidas** en concreto, que están marcadas en rojo:
 
 ## Cálculo de la resistencia de polarización
 
+¿Qué valor usamos para la resistencia R? ¿Cómo la calculamos? Para ello tenemos que mirar la **hoja de datos** del LED, para encontrar la **corriente máxima** que puede circular por el LED
+
+A mayor corriente, más luce el LED. Pero hay un **límite**, que si se supera, el LED se rompe. Normalmente el fabricante proporciona el valor típico de la corriente, que es el que conviene utilizar. Vamos a buscarlo en la Hoja de datos
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L13/LED-04-datasheet-max.png)  
+
+Lo encontramos en la primera página, en la tabla que pone **Absolut maximu ratings**. Vemos que la corriente máxima ($I_F$) es de **30mA**
+
 🚧 TODO 🚧
 (DEBUG)  
 
