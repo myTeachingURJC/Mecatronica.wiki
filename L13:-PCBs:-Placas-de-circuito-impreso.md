@@ -100,6 +100,8 @@ Vamos a fijarnos en **dos medidas** en concreto, que están marcadas en rojo:
 
 * **Separación entre las patas del LED**: 2.54mm. Recuerda este número: **2.54mm**. ¿Por qué este número? Tradicionalmente los diseños electrónicos vienen del mundo sajón, donde emplean el sistema de medida imperial, que para la longitud es la **pulgada**. En los PCBs se utiliza la unidad **mils**, que son **milésimas de pulgada**. Pues bien, la distancia de las patas del LED es de **100 mils**, que es igual a **2.54mm**
 
+## Cálculo de la resistencia de polarización
+
 🚧 TODO 🚧
 (DEBUG)  
 
