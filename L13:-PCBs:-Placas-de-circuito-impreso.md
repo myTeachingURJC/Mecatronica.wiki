@@ -22,6 +22,15 @@
 
 🚧 TODO 🚧
 
+# Polímetro y continuidad
+
+Cuando se **construyen circuitos reales** la herramienta más indispensable es el **Medidor de continuidad**: Nos permite conocer si **dos puntos** están **eléctricamente conectados** o no. Es una herramienta que nos permite detectar problemas. Si no hay conectividad eléctrica entre dos puntos puede ser que el **cable** o la pista estén **rotos**, o que las conexiones entre los elementos no se han realizado bien o tienen algún problema
+
+Para medir la continuidad usamos el **Polímetro**. La mayoría de polímetros tienen una posición en la que **emiten un sonido** si hay continuidad
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L13/Polimetro-01-continuidad.png)  
+
+
 # Proceso de diseño: Del prototipo al PCB
 
 🚧 TODO 🚧
