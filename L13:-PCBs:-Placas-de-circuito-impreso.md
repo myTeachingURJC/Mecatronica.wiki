@@ -111,6 +111,10 @@ A mayor corriente, más luce el LED. Pero hay un **límite**, que si se supera, 
 
 Lo encontramos en la primera página, en la tabla que pone **Absolut maximu ratings**. Vemos que la corriente máxima ($I_F$) es de **30mA**
 
+Aplicando **la ley de ohm** obtenemos la resistencia mínima $R_{min}$:
+
+$$V=I.R \Rightarrow $R_{min}$ = \Frac{V}{I_{max}}$$
+
 🚧 TODO 🚧
 (DEBUG)  
 
