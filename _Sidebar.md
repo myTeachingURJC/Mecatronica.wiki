@@ -39,6 +39,7 @@
 
 ### Diseño de PCBs
 * [L13: PCBs: Placas de circuito impreso](https://github.com/myTeachingURJC/Mecatronica/wiki/L13:-PCBs:-Placas-de-circuito-impreso)  
+* [L14: Tutorial de KiCAD](https://github.com/myTeachingURJC/Mecatronica/wiki/L14:-Tutorial-de-Kicad)  
 ----
 
 * [L5: Diseño digital. FPGAs Libres. Icestudio](https://github.com/myTeachingURJC/Mecatronica/wiki/L5:-Dise%C3%B1o-digital.-FPGAs-Libres.-Icestudio)  
