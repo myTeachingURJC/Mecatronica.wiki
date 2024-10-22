@@ -96,7 +96,7 @@ En ella encontramos **los planos del LED**, y vemos todos sus detalles
 
 Vamos a fijarnos en **dos medidas** en concreto, que están marcadas en rojo:
 
-* **El diámetro del LED**: 3mm. Es importante porque hay LEDs de varios diámetros. Los típicos son de 5mm y 3mm. Este diámetro, además, lo necesitamos si queremos empotrar en LED en un hueco. El LED de 3mm entra por un taladro de métrica 3
+* **El diámetro del LED**: 3mm. Es importante porque hay LEDs de varios diámetros. Los típicos son de **5mm** y **3mm**. Este diámetro, además, lo necesitamos si queremos empotrar el LED en un hueco. El LED de 3mm entra por un taladro de métrica 3
 
 * **Separación entre las patas del LED**: 2.54mm
 
