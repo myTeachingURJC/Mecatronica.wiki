@@ -49,9 +49,6 @@
 * [L7: FPGAs (III). Señales y tiempo](https://github.com/myTeachingURJC/Mecatronica/wiki/L7:-Dise%C3%B1o-digital-(III):-Se%C3%B1ales-y-tiempo)  
 * [L8: Control digital de motores](https://github.com/myTeachingURJC/Mecatronica/wiki/L8:-Control-digital-de-motores)  
 
-### Diseño de PCBs
-### Diseño de Circuitos digitales en FPGA
-
 # Cursos Anteriores
 
 * [2023-2024](https://github.com/myTeachingURJC/Mecatronica/wiki/Mecatr%C3%B3nica-2023_2024)  
