@@ -48,3 +48,4 @@ Se nos abre la **Pantalla principal** de Kicad. En la parte superior es importan
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L13/Kicad-03-main.png)  
 
+¡Estamos listos para empezar!
