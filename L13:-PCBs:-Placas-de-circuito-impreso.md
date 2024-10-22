@@ -91,9 +91,13 @@ En ella encontramos **los planos del LED**, y vemos todos sus detalles
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L13/LED-03-datasheet.png)  
 
+> [!NOTE]
+> Dado que los planos del LED están en la hoja de datos... ¿Serías capaz de modelar el LED en 3D? ¿Podrías sacar tus propios planos a partir de ese diseño 3D? Se deja como **RETO**
+
 Vamos a fijarnos en **dos medidas** en concreto, que están marcadas en rojo:
 
-* **El diámetro del LED**: 3mm
+* **El diámetro del LED**: 3mm. Es importante porque hay LEDs de varios diámetros. Los típicos son de 5mm y 3mm. Este diámetro, además, lo necesitamos si queremos empotrar en LED en un hueco. El LED de 3mm entra por un taladro de métrica 3
+
 * **Separación entre las patas del LED**: 2.54mm
 
 🚧 TODO 🚧
