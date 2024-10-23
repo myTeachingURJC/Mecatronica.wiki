@@ -125,10 +125,14 @@ Hemos hecho el cálculo para la corriente máxima. Sin embargo no conviene estar
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L13/LED-05-datasheet-typ.png)  
 
+Lo encontramos camuflado en la segunda página. Vemos que el fabricante, para realizar las mediciones de otros parámetros, utiliza un **valor típico** de **20mA** para la corriente que atraviesa el LED
+
+Recalculamos el valor de la resistencia de polarización para una corriente de 20mA:
+
+$$V=I.R \Rightarrow R = \frac{V}{I} = \frac{5}{20mA} = 250Ω \Rightarrow R=220Ω $$ (aprox)  
+
 🚧 TODO 🚧 
 (DEBUG)  
-
-R = 5/20mA = 250ohm --> 220 ohm
 
 # Proceso de diseño: Del prototipo al PCB
 
