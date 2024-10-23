@@ -148,10 +148,6 @@ Por tanto, el **circuito mínimo** para **encender un LED** es el siguiente:
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L13/LED-08-cto3.svg)  
 
-
-🚧 TODO 🚧 
-(DEBUG)  
-
 # Proceso de diseño: Del prototipo al PCB
 
 Supongamos que queremos crear una **placa periférica** para conectar a nuestra **FPGA**, **Arduino** o **placa controladora** que estemos usando para construir nuestro robot. Esta placa puede ser cualquiera, incluida una muy compleja. Sin embargo, para **simplificar** las cosas utilizaremos como ejemplo un **placa con LEDs**
@@ -164,9 +160,11 @@ El **esquemático** lo crearemos con el programa **Kicad**. Sin embargo, todaví
 
 Este circuito ya lo hemos hecho en el apartado anterior. Lo ampliamos a **2 LEDs**:
 
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L13/Path2PCB-01-esquematico.svg)  
 
+🚧 TODO 🚧 
+(DEBUG)  
 
-🚧 TODO 🚧
 
 # Puesta en marcha de Kicad
 
