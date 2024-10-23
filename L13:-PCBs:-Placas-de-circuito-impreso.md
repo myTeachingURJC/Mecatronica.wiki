@@ -131,6 +131,8 @@ Recalculamos el valor de la resistencia de polarización para una corriente de 2
 
 $$V=I.R \Rightarrow R = \frac{V}{I} = \frac{5}{20mA} = 250Ω \Rightarrow R=220Ω $$  
 
+Obtenemos el valor de **220Ω**, que es el que solemos ver en la mayoría de los diseños. Ahora ya sabemos de dónde sale ese valor 😉
+
 🚧 TODO 🚧 
 (DEBUG)  
 
