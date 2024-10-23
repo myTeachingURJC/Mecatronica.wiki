@@ -191,7 +191,7 @@ Los puntos situados en **columnas diferentes** están **eléctricamente aislados
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L13/Path2PCB-03-breadboard.svg)  
 
-### Cables
+### Cables puente para prototipado
 
 
 🚧 TODO 🚧 
