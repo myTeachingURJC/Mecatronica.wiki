@@ -219,7 +219,7 @@ En esta foto se ven más detalles
 
 Tiras de conectores hembra, de 1 fila para soldar en placas de PCB. Los utilizaremos para construir placas que se puedan enchufar directamente a los pines machos de la Alhambra-II. Tienen un **paso de 2.54mm** (10 mils)
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/material-06-pines-hembra-pcb.png)  
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L13/Path2PCB-07-conector-hembra.png)  
 
 Se pueden comprar por separado, pero existen kits que incluyen además conectores macho rectos y acodados
 
