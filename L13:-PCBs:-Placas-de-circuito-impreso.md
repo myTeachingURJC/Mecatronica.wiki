@@ -229,9 +229,12 @@ Se pueden comprar por separado, pero existen kits que incluyen además conectore
 
 ### Conectores macho  
 
+
 🚧 TODO 🚧 
 
 ### Circuito con 2 LEDs
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L13/Path2PCB-08-prototipo.svg)  
 
 🚧 TODO 🚧 
 
