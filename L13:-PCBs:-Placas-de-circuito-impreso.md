@@ -163,9 +163,33 @@ Este circuito ya lo hemos hecho en el apartado anterior. Lo ampliamos a **2 LEDs
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L13/Path2PCB-01-esquematico.svg)  
 
+## Prototipo 1: Circuito en placa de prototipado
+
 🚧 TODO 🚧 
 (DEBUG)  
 
+## Prototipo 2: Circuito en placas de PCB prototipo
+
+🚧 TODO 🚧 
+(DEBUG)
+
+## Prototipo 3: Circuito en PCB prototipo
+
+🚧 TODO 🚧 
+(DEBUG)
+
+## Prototipo 4: PCB industrial
+
+🚧 TODO 🚧 
+(DEBUG)
+
+# Otros (Conceptos y terminología)
+* Tipos de componentes: pasantes (through-hole) y montaje superficial (SMD)
+* Placas: Simple cara, doble cara
+* Cara superior (Front), cara inferior (Back)
+* Taladros metalizados
+* Vías
+* Serigrafías
 
 # Puesta en marcha de Kicad
 
