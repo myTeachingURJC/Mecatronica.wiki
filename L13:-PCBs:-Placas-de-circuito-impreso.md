@@ -168,6 +168,15 @@ Este circuito ya lo hemos hecho en el apartado anterior. Lo ampliamos a **2 LEDs
 
 Llega el momento de implementar el circuito. Una primera opción es montarlo en una **Protoboard** o **placa de prototipado**. Esta es la **opción más rápida** y no requiere soldar ningún componente. Es la opción perfecta para aprender, y montar muchos circuitos rápidamente. Pero por otro lado es una solución **poco robusta**. Los cables se sueltan con facilidad, y hay que tener mucho cuidado. **No** es una opción para tener un **circuito permanente**
 
+Para hacer **circuitos** en placa de prototipado necesitamos los siguientes **elementos**
+
+* **Componentes del circuito**: LEDs, resistencias, chips... esto depende del circuito que estemos realizando. En nuestro ejemplo sencillo necesitamos **dos LEDs** y un **conector macho de 3 pines**
+* **Cables**: Para conectar eléctricamente los componentes
+* **Placa de prototipado**: Es donde se **Pinchan** los componentes y los cables
+
+### Placa de prototipado (Breadboard)  
+ 
+
 🚧 TODO 🚧 
 (DEBUG)  
 
