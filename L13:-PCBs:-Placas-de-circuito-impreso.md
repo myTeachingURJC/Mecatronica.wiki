@@ -234,7 +234,15 @@ Se pueden comprar por separado, pero existen kits que incluyen además conectore
 
 ### Circuito con 2 LEDs
 
+Siguiendo el **esquemático** montamos el circuito prototipo con los 2 LEDs. Así es como queda
+
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L13/Path2PCB-08-prototipo.svg)  
+
+Para conectarlo a la placa base usamos **3 cables dupont hembra-hembra**. Como estamos usando la protoboard, el conector macho de 3 pines en realidad NO ES NECESARIO. Podríamos usar directamente cables dupont macho-hembra, que pinchamos directamente en la protoboard
+
+Sin embargo, para luego convertirlo en la **placa final** sí necesitamos definir un conector
+
+(Foto de la placa conecatada a la Alhambra-II)  
 
 🚧 TODO 🚧 
 
