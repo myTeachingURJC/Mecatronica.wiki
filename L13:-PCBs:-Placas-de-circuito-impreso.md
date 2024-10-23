@@ -22,6 +22,7 @@
   * [Dibujar el boceto del esquemático](#dibujar-el-boceto-del-esquem%C3%A1tico)  
   * [Prototipo 1: Circuito en placa de prototipado](#prototipo-1-circuito-en-placa-de-prototipado)  
     * [Placa de prototipado (Breadboard)](#placa-de-prototipado-breadboard)  
+    * [Cables puente para prototipado](#cables-puente-para-prototipado)  
 * [Puesta en marcha de Kicad](#puesta-en-marcha-de-kicad)  
   * [Descarga de la APPimage](#descarga-de-la-appimage)  
   * [Arrancando Kicad la primera vez](#arrancando-kicad-la-primera-vez)  
