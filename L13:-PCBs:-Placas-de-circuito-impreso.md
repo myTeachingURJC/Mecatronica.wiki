@@ -19,6 +19,7 @@
   * [Cálculo de la resistencia de polarización](#c%C3%A1lculo-de-la-resistencia-de-polarizaci%C3%B3n)  
   * [Casos especiales: Conexión a placas Arduino o Alhambra-II (FPGA)](#casos-especiales-conexi%C3%B3n-a-placas-arduino-o-alhambra-ii-fpga)  
 * [Proceso de diseño: Del prototipo al PCB](#proceso-de-dise%C3%B1o-del-prototipo-al-pcb)  
+  * [Dibujar el boceto del esquemático](#dibujar-el-boceto-del-esquem%C3%A1tico)  
 * [Puesta en marcha de Kicad](#puesta-en-marcha-de-kicad)  
   * [Descarga de la APPimage](#descarga-de-la-appimage)  
   * [Arrancando Kicad la primera vez](#arrancando-kicad-la-primera-vez)  
