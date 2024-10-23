@@ -133,6 +133,10 @@ $$V=I.R \Rightarrow R = \frac{V}{I} = \frac{5}{20mA} = 250Ω \Rightarrow R=220Ω
 
 Obtenemos el valor de **220Ω**, que es el que solemos ver en la mayoría de los diseños. Ahora ya sabemos de dónde sale ese valor 😉
 
+El **circuito** nos queda así:
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L13/LED-07-cto2.svg)  
+
 🚧 TODO 🚧 
 (DEBUG)  
 
