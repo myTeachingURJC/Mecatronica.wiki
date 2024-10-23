@@ -140,6 +140,15 @@ El **circuito** nos queda así:
 
 ## Casos especiales: Conexión a placas Arduino o Alhambra-II (FPGA)  
 
+Para facilitar la conexión de LEDs, muchas placas **incorporan** la propia resistencia de polarización R. El objetivo fundamental es proteger los pines del procesador o la FPGA, de manera que la corriente máxima queda limitada
+
+La ventaja de esto es que **podemos conectar los LEDs directamente** sin tener que añadir resistencias adicionales. Si se añaden no pasa nada: el LED se sigue encenciendo, aunque con una intensidad ligeramente inferior
+
+Por tanto, el **circuito mínimo** para **encender un LED** es el siguiente:
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L13/LED-08-cto3.svg)  
+
+
 🚧 TODO 🚧 
 (DEBUG)  
 
