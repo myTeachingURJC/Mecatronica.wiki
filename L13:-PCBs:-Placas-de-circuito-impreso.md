@@ -194,6 +194,11 @@ Los puntos situados en **columnas diferentes** están **eléctricamente aislados
 
 ### Cables puente para prototipado
 
+Son cables que **ya están cortados** a diferentes longitudes y doblados, listos para conectar nuestros componentes pinchados en la placa de prototipado
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L13/Path2PCB-04-cables-puente.png)  
+
+* **Kit de 140 Cables puente** (2.45€): [Bricogeek](https://tienda.bricogeek.com/cables/831-kit-140-cables-puente-para-prototipado.html)  
 
 🚧 TODO 🚧 
 (DEBUG)  
