@@ -177,6 +177,20 @@ Para hacer **circuitos** en placa de prototipado necesitamos los siguientes **el
 
 ### Placa de prototipado (Breadboard)  
  
+Las **placas de prototipado** (Breadboard o protoboards) permite construir circuitos sencillos **pinchando** los componentes en ellas y **uniéndolos mediante cables** que también se pinchan en la propia placa, **sin necesidad de soldar**. Las hay de muchos tamaños. Una que se usa mucho es la versión **mini**, que tiene **170** agujeros distribuidos en dos bloques de **5 filas** y **17 columnas**
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L13/Path2PCB-02-breadboard.png)  
+
+* **Mini breadboard** (0.9€): [BricoGeek](https://tienda.bricogeek.com/herramientas-de-prototipado/211-mini-breadboard-adhesiva.html)  
+
+Los **agujeros** están separados una distancia de **2.54mm** (100mils) tanto horizontalmente como verticalmente. Recordemos que el LED tiene una separación de sus patas de exactamente esa cantidad: 2.54mm. Por ello se puede pinchar directamente en la protoboard sin doblar ni modificar las patas
+
+Desde el punto de vista **eléctrico**, los agujeros que están agrupados por columnas **son el mismo punto eléctrico**. Es decir, que todos ellos están unidos. Lo podemos comprobar **midiendo la continuidad** con el polímetro
+
+Los puntos situados en **columnas diferentes** están **eléctricamente aislados**
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L13/Path2PCB-03-breadboard.svg)  
+
 
 🚧 TODO 🚧 
 (DEBUG)  
