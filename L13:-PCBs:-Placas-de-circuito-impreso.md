@@ -225,9 +225,9 @@ Se pueden comprar por separado, pero existen kits que incluyen además conectore
 
 * **Kit de 60 Conectores de diferentes tipos**: [Amazon](https://www.amazon.es/dp/B01MDRPUFU/?coliid=I3GRIBV4DXCFTZ&colid=3CHKS27T4TZ5O&psc=1&ref_=list_c_wl_lv_ov_lig_dp_it)  
 
+### Conectores macho  
 
 🚧 TODO 🚧 
-(DEBUG)  
 
 ## Prototipo 2: Circuito en placas de PCB prototipo
 
