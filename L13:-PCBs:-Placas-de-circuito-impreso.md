@@ -137,6 +137,8 @@ El **circuito** nos queda así:
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L13/LED-07-cto2.svg)  
 
+## Casos especiales: Conexión a placas Arduino o Alhambra-II (FPGA)  
+
 🚧 TODO 🚧 
 (DEBUG)  
 
