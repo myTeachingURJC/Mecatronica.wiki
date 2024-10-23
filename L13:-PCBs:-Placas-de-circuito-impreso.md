@@ -230,6 +230,10 @@ Se pueden comprar por separado, pero existen kits que incluyen además conectore
 
 🚧 TODO 🚧 
 
+### Circuito con 2 LEDs
+
+🚧 TODO 🚧 
+
 ## Prototipo 2: Circuito en placas de PCB prototipo
 
 🚧 TODO 🚧 
