@@ -217,6 +217,8 @@ Los puntos situados en **columnas diferentes** están **eléctricamente aislados
 * Taladros metalizados
 * Vías
 * Serigrafías
+* [CT.16: Conexión de LEDs en la Alhambra II. Placa AP‐LED8‐THT](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.16:-Conexi%C3%B3n-de-LEDs-en-la-Alhambra-II.-Placa-AP%E2%80%90LED8%E2%80%90THT)  
+* Arquitectura computadores: [Circuitos cableados](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L2:-Practica-1#electr%C3%B3nica-digital-circuitos-cableados)  
 
 # Puesta en marcha de Kicad
 
