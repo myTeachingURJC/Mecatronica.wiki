@@ -214,6 +214,17 @@ En esta foto se ven más detalles
 * **Cables dupont Macho-hembra** (1.6€): [BricoGeek](https://tienda.bricogeek.com/cables/1362-cables-dupont-macho-hembra-20-cm-40-unidades.html)
 * **Cables dupont Hembra-hembra** (1.6€): [BricoGeek](https://tienda.bricogeek.com/cables/1363-cables-dupont-hembra-hembra-20-cm-40-unidades.html)  
 
+### Conectores hembra
+
+Tiras de conectores hembra, de 1 fila para soldar en placas de PCB. Los utilizaremos para construir placas que se puedan enchufar directamente a los pines machos de la Alhambra-II. Tienen un **paso de 2.54mm** (10 mils)
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/material-06-pines-hembra-pcb.png)  
+
+Se pueden comprar por separado, pero existen kits que incluyen además conectores macho rectos y acodados
+
+* **Kit de 60 Conectores de diferentes tipos**: [Amazon](https://www.amazon.es/dp/B01MDRPUFU/?coliid=I3GRIBV4DXCFTZ&colid=3CHKS27T4TZ5O&psc=1&ref_=list_c_wl_lv_ov_lig_dp_it)  
+
+
 🚧 TODO 🚧 
 (DEBUG)  
 
