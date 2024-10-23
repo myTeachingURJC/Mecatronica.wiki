@@ -129,7 +129,7 @@ Lo encontramos camuflado en la segunda página. Vemos que el fabricante, para re
 
 Recalculamos el valor de la resistencia de polarización para una corriente de 20mA:
 
-$$V=I.R \Rightarrow R = \frac{V}{I} = \frac{5}{20mA} = 250Ω \Rightarrow R=220Ω $$ (aprox)  
+$$V=I.R \Rightarrow R = \frac{V}{I} = \frac{5}{20mA} = 250Ω \Rightarrow R=220Ω $$  
 
 🚧 TODO 🚧 
 (DEBUG)  
