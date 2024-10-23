@@ -26,6 +26,7 @@
     * [Cables dupont](#cables-dupont)  
     * [Conectores hembra](#conectores-hembra)  
     * [Conectores macho](#conectores-macho)  
+    * [Circuito con 2 LEDs](#circuito-con-2-leds)  
 * [Puesta en marcha de Kicad](#puesta-en-marcha-de-kicad)  
   * [Descarga de la APPimage](#descarga-de-la-appimage)  
   * [Arrancando Kicad la primera vez](#arrancando-kicad-la-primera-vez)  
