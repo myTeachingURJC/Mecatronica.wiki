@@ -209,7 +209,7 @@ Son cables que tienen **dos pines** en sus extremos. Cada pin puede ser **macho*
 
 En esta foto se ven más detalles
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/material-05-cables-dupont-pines.svg)  
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L13/Path2PCB-06-cables-dupond.svg)  
 
 * **Cables dupont Macho-hembra** (1.6€): [BricoGeek](https://tienda.bricogeek.com/cables/1362-cables-dupont-macho-hembra-20-cm-40-unidades.html)
 * **Cables dupont Hembra-hembra** (1.6€): [BricoGeek](https://tienda.bricogeek.com/cables/1363-cables-dupont-hembra-hembra-20-cm-40-unidades.html)  
