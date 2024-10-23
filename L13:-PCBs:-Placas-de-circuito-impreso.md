@@ -205,7 +205,7 @@ Son cables que **ya están cortados** a diferentes longitudes y doblados, listos
 
 Son cables que tienen **dos pines** en sus extremos. Cada pin puede ser **macho** o **hembra**. En esta foto se muestran los dos tipos que vamos a usar: **Cable Hembra-hembra** y **cable macho-hembra**
 
-![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/blob/master/wiki/CT16-AP-LED8/material-04-cables-dupont.svg)  
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L13/Path2PCB-05-cables-dupond.svg)  
 
 En esta foto se ven más detalles
 
