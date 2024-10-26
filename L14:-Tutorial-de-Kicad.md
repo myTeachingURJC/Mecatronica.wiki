@@ -8,3 +8,7 @@
 
 # Introducción
 
+🚧 TODO 🚧
+(DEBUG)
+
+* Kicad 8.0.6
