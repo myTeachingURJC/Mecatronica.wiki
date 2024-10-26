@@ -24,7 +24,9 @@
 * Sale el error: Error: Input Power pin not driven by any Output Power Pins  
 * Añdir PWR_FLAG
 * Volver a pasar las reglas ERC: todo ok
-* Añadir footprints a componentes
-  * 
+* Añadir footprints a componentes (Doble click en componentes)
+  * Propiedad Footprint
+  * LED: LED_D3.0mm
+
 
 
