@@ -20,5 +20,11 @@
   * Conector de 3 pines: Conn_01x03_pin
   * Símbolo GND
 * Cablear: Símbolo Add wire
+* Comprobar circuito (ERC): Pinchar en icono
+* Sale el error: Error: Input Power pin not driven by any Output Power Pins  
+* Añdir PWR_FLAG
+* Volver a pasar las reglas ERC: todo ok
+* Añadir footprints a componentes
+  * 
 
 
