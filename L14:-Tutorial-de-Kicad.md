@@ -35,6 +35,8 @@
 * Definiendo el tamaño de la placa --> Capa Edges cut
 * Ajustes estéticos
 * Rutado de la placa: Solo cara de abajo (Botton)
+* Comprobación de placa (DRC)
+
 
 
 
