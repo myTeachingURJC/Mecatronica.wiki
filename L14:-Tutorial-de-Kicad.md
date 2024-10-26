@@ -27,6 +27,8 @@
 * Añadir footprints a componentes (Doble click en componentes)
   * Propiedad Footprint
   * LED: LED_D3.0mm
+  * Connector: Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical
+
 
 
 
