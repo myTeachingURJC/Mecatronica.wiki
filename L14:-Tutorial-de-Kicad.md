@@ -12,3 +12,8 @@
 (DEBUG)
 
 * Kicad 8.0.6
+* Proyecto nuevo: placa MECA-LEDS
+* Empezamos con el esquemático
+* File/page settings (o icono parte superior) -> Informacion sobre la placa: autor, fecha...
+* Insertar componentes
+  * 
