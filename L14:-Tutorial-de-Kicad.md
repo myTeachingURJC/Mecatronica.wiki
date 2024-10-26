@@ -28,6 +28,9 @@
   * Propiedad Footprint
   * LED: LED_D3.0mm
   * Connector: Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical
+* Empezamos el PCB!!
+* Page setting (icono) -> Información sobre la placa
+* Update PCB from schematics (icono) -> Se importan los componentes
 
 
 
