@@ -15,5 +15,10 @@
 * Proyecto nuevo: placa MECA-LEDS
 * Empezamos con el esquemático
 * File/page settings (o icono parte superior) -> Informacion sobre la placa: autor, fecha...
-* Insertar componentes
-  * 
+* Insertar componentes. Icono add simbols
+  * LED x 2
+  * Conector de 3 pines: Conn_01x03_pin
+  * Símbolo GND
+* Cablear: Símbolo Add wire
+
+
