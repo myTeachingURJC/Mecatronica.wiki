@@ -37,6 +37,7 @@
 * Rutado de la placa: Solo cara de abajo (Botton)
 * Comprobación de placa (DRC)
 * Ajustar tamaño de pistas
+* Plano de masa
 
 
 
