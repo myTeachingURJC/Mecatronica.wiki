@@ -31,6 +31,10 @@
 * Empezamos el PCB!!
 * Page setting (icono) -> Información sobre la placa
 * Update PCB from schematics (icono) -> Se importan los componentes
+* Hacer el placement: colocamos los componentes
+* Definiendo el tamaño de la placa --> Capa Edges cut
+* Ajustes estéticos
+* Rutado de la placa: Solo cara de abajo (Botton)
 
 
 
