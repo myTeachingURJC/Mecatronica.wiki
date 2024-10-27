@@ -158,11 +158,12 @@ Insertamos el **conector macho de 3 pines**. Pinchamos en el icono de insertar s
 
 Lo colocamos a la izquierda de los LEDs. La referencia que tiene es **J1**
 
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L14/SCH-add-component-10.png)  
+
 🚧 TODO 🚧  
 (DEBUG)
 
-* Insertar componentes. Icono add simbols
-  * Conector de 3 pines: Conn_01x03_pin
+* Insertar componentes. Icono add simbols  
   * Símbolo GND
 * Cablear: Símbolo Add wire
 * Comprobar circuito (ERC): Pinchar en icono
