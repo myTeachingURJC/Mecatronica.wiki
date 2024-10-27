@@ -18,6 +18,7 @@
     * [Componente LED](#componente-led)  
     * [Componente Conn_01x03_Pin](#componente-conn_01x03_pin)  
     * [Componente GND](#componente-gnd)  
+  * [Editando componentes](#editando-componentes)  
 
 # Introducción
 
