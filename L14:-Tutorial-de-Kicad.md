@@ -44,8 +44,11 @@ Detro del directorio de nuestro proyecto (MECA-TEST) encontramos **3 ficheros**:
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L14/New-project-04.png)  
 
-🚧 TODO 🚧  
-(DEBUG)
+Todos los **ficheros** son de **texto**. Y como tales los podemos abrir con cualquier **editor de textos**, como por ejemplo **vscode**. En este ejemplo podemos ver el fichero de proyecto **MECA-LEDS.kicad_pro** abierto. El formato es **JSON**
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L14/New-project-05.png)  
+
+Esto es muy importante, porque en cualquier momento se pueden **editar**, sin necesidad de utilizar Kicad. Y también se pueden **crear herramientas** para realizar **automatizaciones** fácilmente. Y por supuesto, te garantiza que **NUNCA PERDERÁS INFORMACION**. Estos ficheros siempre se podrán leer
 
 # Dibujando el esquemático
 
