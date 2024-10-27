@@ -177,6 +177,10 @@ Colocamos el componente a la derecha de los LEDs
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L14/SCH-add-component-12.png)  
 
+### Editando componentes
+
+
+
 🚧 TODO 🚧  
 (DEBUG)
 
