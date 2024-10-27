@@ -11,8 +11,13 @@
 * [Introducción](https://github.com/myTeachingURJC/Mecatronica/wiki/L14:-Tutorial-de-Kicad#introducci%C3%B3n)  
 
 
-
 # Introducción
+
+Vamos a aprender a diseñar un **PCB** muy sencillo: la placa **MECA-LEDs** que sólo tiene 2 LEDs y un conector. Utilizaremos la herramienta [Kicad](https://www.kicad.org/) (Versión 8). Por el camino aprenderemos la terminología y las ideas fundamentales de diseño de PCBs
+
+Para seguir este tutorial asegúrate que tienes **INSTALADO KICAD 8**, y que arranca bien. [Sigue las instrucción de la sesión anterior](https://github.com/myTeachingURJC/Mecatronica/wiki/L13:-PCBs:-Placas-de-circuito-impreso#puesta-en-marcha-de-kicad)
+
+# Creando el proyecto MECA-LEDS
 
 🚧 TODO 🚧
 (DEBUG)
