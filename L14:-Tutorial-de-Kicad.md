@@ -15,6 +15,7 @@
   * [Configuración de la página](#configuraci%C3%B3n-de-la-p%C3%A1gina)  
   * [Navegando por la hoja](#navegando-por-la-hoja)  
   * [Insertando los componentes](#insertando-los-componentes)  
+    * [Componente LED](#componente-led)  
 
 # Introducción
 
