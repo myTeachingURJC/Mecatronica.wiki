@@ -149,13 +149,13 @@ Repetimos el proceso para añadir **el segundo LED**
 
 Lo colocamos en otra parte de la hoja, por ejemplo debajo del LED anterior. La referencia que tiene asignada es **D2**. Por defecto estas referencias se añaden secuencialmente: D1,D2,D3...
 
+### Componente: Conn_01x03_Pin
 
 
 🚧 TODO 🚧  
 (DEBUG)
 
 * Insertar componentes. Icono add simbols
-  * LED x 2
   * Conector de 3 pines: Conn_01x03_pin
   * Símbolo GND
 * Cablear: Símbolo Add wire
