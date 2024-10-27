@@ -16,6 +16,7 @@
   * [Navegando por la hoja](#navegando-por-la-hoja)  
   * [Insertando los componentes](#insertando-los-componentes)  
     * [Componente LED](#componente-led)  
+    * [Componente Conn_01x03_Pin](#componente-conn_01x03_pin)  
 
 # Introducción
 
