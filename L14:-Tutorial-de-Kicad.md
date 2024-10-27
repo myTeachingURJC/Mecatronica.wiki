@@ -84,6 +84,10 @@ Se abre la ventana con el **formulario** para meter la información de la págin
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L14/SCH-page-settings-05.png)  
 
+La información que hemos escrito nos aparece en el cajetín de la esquina inferior derecha
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L14/SCH-page-settings-06.png)  
+
 🚧 TODO 🚧  
 (DEBUG)
 
