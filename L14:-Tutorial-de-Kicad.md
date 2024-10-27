@@ -152,6 +152,9 @@ Lo colocamos en otra parte de la hoja, por ejemplo debajo del LED anterior. La r
 
 ### Componente: Conn_01x03_Pin
 
+Insertamos el **conector macho de 3 pines**. Pinchamos en el icono de insertar símbolos y tecleamos "Conn_". Nos aparecen todos los tipos de conectores disponibles. Seleccionamos **Conn_01x03_Pin** y pinchamos en OK
+
+
 
 🚧 TODO 🚧  
 (DEBUG)
