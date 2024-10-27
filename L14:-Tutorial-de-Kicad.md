@@ -19,12 +19,12 @@ Para seguir este tutorial asegúrate que tienes **INSTALADO KICAD 8**, y que arr
 
 # Creando el proyecto MECA-LEDS
 
-🚧 TODO 🚧
+🚧 TODO 🚧  
 (DEBUG)
 
 # Dibujando el esquemático
 
-🚧 TODO 🚧
+🚧 TODO 🚧  
 (DEBUG)
 
 * Kicad 8.0.6
