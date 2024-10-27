@@ -80,6 +80,10 @@ Primero configuramos la página del esquemático, para determinar su tamaño y a
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L14/SCH-page-settings-04.png)  
 
+Se abre la ventana con el **formulario** para meter la información de la página. La escribimos y pinchamos en **OK**
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L14/SCH-page-settings-05.png)  
+
 🚧 TODO 🚧  
 (DEBUG)
 
