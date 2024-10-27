@@ -125,6 +125,12 @@ Se nos abre la ventana para **seleccionar el componentes** que queramos
 
 ### Componente: LED
 
+Hay que insertar **2 LEDS**. Empezamos por el primero. Escribimos **LED** en la parte superior para buscar todos los símbolos que hay en la biblioteca relacionados con los LEDs
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L14/SCH-add-component-04.png)  
+
+Hemos tenido suerte y el que buscamos aparece el primero. Lo seleccionamos y pinchamos en **OK**
+
 🚧 TODO 🚧  
 (DEBUG)
 
