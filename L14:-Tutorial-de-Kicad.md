@@ -45,7 +45,7 @@
 * Directorios de kicad
   * ~/.config/kicad
   * ~/.local/share/kicad
-
+  * Modelos 3D: ~/.local/share/kicad
 
 
 
