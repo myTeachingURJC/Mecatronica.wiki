@@ -11,6 +11,7 @@
 * [Introducción](https://github.com/myTeachingURJC/Mecatronica/wiki/L14:-Tutorial-de-Kicad#introducci%C3%B3n)  
 * [Creando el proyecto MECA-LEDS](#creando-el-proyecto-meca-leds)  
 * [Dibujando el esquemático](#dibujando-el-esquem%C3%A1tico)  
+  * [Abriendo el editor de esquemáticos]()  
   * [Configuración de la página](#configuraci%C3%B3n-de-la-p%C3%A1gina)  
 
 # Introducción
@@ -59,7 +60,7 @@ Lo ponemos aquí como recordatorio. Está formado por **2 LEDs** y un **conector
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L13/Path2PCB-01-esquematico.svg)  
 
-## Configuración de la página
+## Abriendo el editor de esquemáticos
 
 Desde la pantalla principal de Kicad hacemos doble click sobre el **esquemático**, para abrir el **editor de esquemáticos**
 
@@ -72,6 +73,8 @@ Si es **la primera vez** que lo ejecutamos nos aparece una **pantalla de configu
 Se abre el **editor de esquemáticos** de Kicad, que inicialmente está en blanco
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L14/SCH-page-settings-03.png)  
+
+## Configuración de la página
 
 🚧 TODO 🚧  
 (DEBUG)
