@@ -105,7 +105,7 @@ La **navegación** se hace muy **rápidamente** utilizando la rueda del ratón y
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L14/SCH-navigation-03.gif)  
 
-
+## Insertando los componentes
 
 
 
