@@ -21,9 +21,13 @@ Este es nuestro punto de partida:
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L13/Kicad-03-main.png)  
 
-
-
 # Creando el proyecto MECA-LEDS
+
+Lo primero es **crear un proyecto nuevo**. Pinchamos en el icono **New project**, o en **File/New project**
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L14/New-project-01.png)  
+
+
 
 🚧 TODO 🚧  
 (DEBUG)
