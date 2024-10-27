@@ -137,6 +137,13 @@ Y apretamos el **botón izquierdo** del ratón. El componente se queda en su sit
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L14/SCH-add-component-06.png)  
 
+Si apretamos en el icono que dice **Zoom objects** nos aparece el componente ocupando toda la pantalla
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L14/SCH-add-component-07.png)  
+
+Vemos que aparece el texto **D1**. Este valor es su **referencia**. Cada componente que insertemos tiene una **referencia única**. Típicamente se utiliza **una letras** seguida de **números**. Para los LEDs, como son en realidad diodos, se suele utiliza la letra **D**, seguida de un **Número**. Como es el primer LED insertado, se usa el número **1**
+
+Repetimos el proceso para añdir **el segundo LED**
 
 🚧 TODO 🚧  
 (DEBUG)
