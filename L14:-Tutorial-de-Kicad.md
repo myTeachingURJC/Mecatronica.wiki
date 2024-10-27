@@ -169,11 +169,13 @@ Por último añadimos el componente **GND**, que es la referencia de tensión (T
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L14/SCH-add-component-11.png)  
 
+Colocamos el componente a la derecha de los LEDs
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L14/SCH-add-component-12.png)  
+
 🚧 TODO 🚧  
 (DEBUG)
 
-* Insertar componentes. Icono add simbols  
-  * Símbolo GND
 * Cablear: Símbolo Add wire
 * Comprobar circuito (ERC): Pinchar en icono
 * Sale el error: Error: Input Power pin not driven by any Output Power Pins  
