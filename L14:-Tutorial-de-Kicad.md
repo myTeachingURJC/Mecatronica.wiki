@@ -17,6 +17,12 @@ Vamos a aprender a diseñar un **PCB** muy sencillo: la placa **MECA-LEDs** que 
 
 Para seguir este tutorial asegúrate que tienes **INSTALADO KICAD 8**, y que arranca bien. [Sigue las instrucción de la sesión anterior](https://github.com/myTeachingURJC/Mecatronica/wiki/L13:-PCBs:-Placas-de-circuito-impreso#puesta-en-marcha-de-kicad)
 
+Este es nuestro punto de partida:
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L13/Kicad-03-main.png)  
+
+
+
 # Creando el proyecto MECA-LEDS
 
 🚧 TODO 🚧  
