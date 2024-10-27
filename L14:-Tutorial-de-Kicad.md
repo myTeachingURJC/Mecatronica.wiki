@@ -114,6 +114,13 @@ Para **insertar componentes** hay que pinchar en el icono que dice **Add simbols
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L14/SCH-add-component-01.png)  
 
+Si es la primera vez que usamos Kicad, nos volverá a aparecer otro mensaje sobre las librerías. Dejamos marcada la opción por defecto y pinchamos en OK
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L14/SCH-add-component-02.png)  
+
+Se nos abre la ventana para **seleccionar el componentes** que queramos
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L14/SCH-add-component-03.png)  
 
 🚧 TODO 🚧  
 (DEBUG)
