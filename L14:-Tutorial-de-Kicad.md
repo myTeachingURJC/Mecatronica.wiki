@@ -13,6 +13,7 @@
 * [Dibujando el esquemático](#dibujando-el-esquem%C3%A1tico)  
   * [Abriendo el editor de esquemáticos](#abriendo-el-editor-de-esquem%C3%A1ticos)  
   * [Configuración de la página](#configuraci%C3%B3n-de-la-p%C3%A1gina)  
+  * [Navegando por la hoja](#navegando-por-la-hoja)  
 
 # Introducción
 
