@@ -28,6 +28,10 @@ Lo primero es **crear un proyecto nuevo**. Pinchamos en el icono **New project**
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L14/New-project-01.png)  
 
+En la ventana que aparece escribimos el nombre del proyecto: **MECA-LEDS**. Navegamos al directorio donde lo queremos alojar. En mi caso lo pongo dentro del directorio **Develop**, que cuelga de mi **HOME**. Por último pinchamos en **SAVE**
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L14/New-project-02.png)  
+
 
 
 🚧 TODO 🚧  
