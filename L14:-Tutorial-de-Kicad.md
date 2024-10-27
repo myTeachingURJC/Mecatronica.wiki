@@ -108,6 +108,11 @@ La **navegación** se hace muy **rápidamente** utilizando la rueda del ratón y
 
 ## Insertando los componentes
 
+El siguiente paso es añadir **los símbolos** de los componentes del esqsuemático, para después unirlos con cables. Tenemos que añadir 3 tipos de componentes: los **LEDs**, el **conector** y el **símbolo de GND**
+
+Para **insertar componentes** hay que pinchar en el icono que dice **Add simbols** en la barra vertical de la parte derecha
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L14/SCH-add-component-01.png)  
 
 
 🚧 TODO 🚧  
