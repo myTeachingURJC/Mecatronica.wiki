@@ -129,7 +129,14 @@ Hay que insertar **2 LEDS**. Empezamos por el primero. Escribimos **LED** en la 
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L14/SCH-add-component-04.png)  
 
-Hemos tenido suerte y el que buscamos aparece el primero. Lo seleccionamos y pinchamos en **OK**
+Hemos tenido suerte y el que buscamos aparece el primero. Lo seleccionamos y pinchamos en **OK**. Volvemos al esquemático y nos aparece el componente junto al cursor. Lo movemos hasta dejarlo en la posición que queremos
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L14/SCH-add-component-05.png)  
+
+Y apretamos el **botón izquierdo** del ratón. El componente se queda en su sitio. Como está seleccionado, en la parte izquierda vemos toda su información
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L14/SCH-add-component-06.png)  
+
 
 🚧 TODO 🚧  
 (DEBUG)
