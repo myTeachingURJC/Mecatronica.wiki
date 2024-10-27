@@ -61,13 +61,17 @@ Lo ponemos aquí como recordatorio. Está formado por **2 LEDs** y un **conector
 
 ## Configuración de la página
 
-Desde la pantalla principal de Kicad hacemos doble click sobre el **esquemático**
+Desde la pantalla principal de Kicad hacemos doble click sobre el **esquemático**, para abrir el **editor de esquemáticos**
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L14/SCH-page-settings-01.png)  
 
+Si es **la primera vez** que lo ejecutamos nos aparece una **pantalla de configuración** de la bibliotecas. Dejamos la opción que viene marcada por defecto y **pinchamos en OK**
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L14/SCH-page-settings-02.png)  
+
 Se abre el **editor de esquemáticos** de Kicad, que inicialmente está en blanco
 
-
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L14/SCH-page-settings-03.png)  
 
 🚧 TODO 🚧  
 (DEBUG)
