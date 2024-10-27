@@ -88,11 +88,11 @@ La información que hemos escrito nos aparece en el **cajetín** de la esquina i
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L14/SCH-page-settings-06.png)  
 
+## Navegando por la hoja
+
 🚧 TODO 🚧  
 (DEBUG)
 
-* Empezamos con el esquemático
-* File/page settings (o icono parte superior) -> Informacion sobre la placa: autor, fecha...
 * Insertar componentes. Icono add simbols
   * LED x 2
   * Conector de 3 pines: Conn_01x03_pin
