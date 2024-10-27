@@ -10,7 +10,7 @@
 
 * [Introducción](https://github.com/myTeachingURJC/Mecatronica/wiki/L14:-Tutorial-de-Kicad#introducci%C3%B3n)  
 * [Creando el proyecto MECA-LEDS](#creando-el-proyecto-meca-leds)  
-
+* [Dibujando el esquemático](#dibujando-el-esquem%C3%A1tico)  
 
 # Introducción
 
