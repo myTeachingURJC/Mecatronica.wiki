@@ -180,6 +180,7 @@ Colocamos el componente a la derecha de los LEDs
 
 ### Editando componentes
 
+Los componentes colocados los podemos **mover** y **rotar**, para posicionarlos exactamente como queremos
 
 
 🚧 TODO 🚧  
