@@ -154,7 +154,9 @@ Lo colocamos en otra parte de la hoja, por ejemplo debajo del LED anterior. La r
 
 Insertamos el **conector macho de 3 pines**. Pinchamos en el icono de insertar símbolos y tecleamos "Conn_". Nos aparecen todos los tipos de conectores disponibles. Seleccionamos **Conn_01x03_Pin** y pinchamos en OK
 
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L14/SCH-add-component-09.png)  
 
+Lo colocamos a la izquierda de los LEDs. La referencia que tiene es **J1**
 
 🚧 TODO 🚧  
 (DEBUG)
