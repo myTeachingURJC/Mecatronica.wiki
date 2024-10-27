@@ -38,6 +38,9 @@
 * Comprobación de placa (DRC)
 * Ajustar tamaño de pistas
 * Plano de masa
+* Origen de la placa: Place Grid origin
+* Origen de taladros
+
 
 
 
