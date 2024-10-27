@@ -2,11 +2,18 @@
 
 * **Tiempo**: 2h 
 * **Objetivos de la sesión**:
-  * TODO
+  * Mini-tutorial de Kicad
+  * Diseñar la placa MECA-LEDs, con 2 LEDs y un conector
+  * Aprender la terminología asociada al diseño de PCBs
 
 # Contenido
 
 # Introducción
+
+🚧 TODO 🚧
+(DEBUG)
+
+# Dibujando el esquemático
 
 🚧 TODO 🚧
 (DEBUG)
