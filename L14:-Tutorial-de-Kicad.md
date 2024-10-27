@@ -41,6 +41,10 @@
 * Origen de la placa: Place Grid origin
 * Origen de taladros
 
+# Otros
+* Directorios de kicad
+  * ~/.config/kicad
+  * ~/.local/share/kicad
 
 
 
