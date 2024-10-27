@@ -76,6 +76,10 @@ Se abre el **editor de esquemáticos** de Kicad, que inicialmente está en blanc
 
 ## Configuración de la página
 
+Primero configuramos la página del esquemático, para determinar su tamaño y añadir información: Título, fecha, etc... Pinchamos en el icono que dice **Page settings**
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L14/SCH-page-settings-04.png)  
+
 🚧 TODO 🚧  
 (DEBUG)
 
