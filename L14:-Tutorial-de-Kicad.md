@@ -109,6 +109,10 @@ La **navegación** se hace muy **rápidamente** utilizando la rueda del ratón y
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L14/SCH-navigation-03.gif)  
 
+Si dejamos apretada la **rueda del ratón** y lo arrastramos, logramos **desplazarnos** por el esquema en la dirección en la que nos movemos. El funcionamiento lo vemos en esta animación: 
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L14/SCH-navigation-04.gif)  
+
 ## Insertando los componentes
 
 El siguiente paso es añadir **los símbolos** de los componentes del esqsuemático, para después unirlos con cables. Tenemos que añadir 3 tipos de componentes: los **LEDs**, el **conector** y el **símbolo de GND**
