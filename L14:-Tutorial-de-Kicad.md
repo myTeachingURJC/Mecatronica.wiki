@@ -122,7 +122,7 @@ Se nos abre la ventana para **seleccionar el componentes** que queramos
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L14/SCH-add-component-03.png)  
 
-## Componente: LED
+### Componente: LED
 
 🚧 TODO 🚧  
 (DEBUG)
