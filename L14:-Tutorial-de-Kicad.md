@@ -91,6 +91,24 @@ La información que hemos escrito nos aparece en el **cajetín** de la esquina i
 
 ## Navegando por la hoja
 
+Antes de dibujar el esquemático vamos a **navegar por la hoja**, para tener soltura. Con la **rueda del ratón** hacemos **Zóom** para acercar o alejar. Se hace siempre hacia la posición del cursor
+
+Acercamos el cursor al **cajetín** y hacemos **zoom para acercarnos**
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L14/SCH-navigation-01.png)  
+
+Vemos mejor los detalles del cajetín. Si queremos volver a ver la página completa pinchamos en el icono **Zoom to fit** (o pulsamos la tecla HOME)
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L14/SCH-navigation-02.png)  
+
+La **navegación** se hace muy **rápidamente** utilizando la rueda del ratón y moviendo el cursor a las diferentes zonas, como se muestra en esta **animación**
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L14/SCH-navigation-03.gif)  
+
+
+
+
+
 🚧 TODO 🚧  
 (DEBUG)
 
