@@ -162,6 +162,12 @@ Lo colocamos a la izquierda de los LEDs. La referencia que tiene es **J1**
 
 Los conectores tienen un **número para identificar** cada unos de sus **pines**, comenzando por 1. Estos números los vemos en el propio símbolo del componente: 1, 2 y 3. Esta información es muy importante, porque cada pin llevará una **señal diferente**, que tenemos que **identificar**
 
+### Componente: GND
+
+Por último añadimos el componente **GND**, que es la referencia de tensión (Tensión de 0v). Buscamos por **GND**, lo seleccionamos y pinchamos en OK
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L14/SCH-add-component-11.png)  
+
 🚧 TODO 🚧  
 (DEBUG)
 
