@@ -32,7 +32,17 @@ En la ventana que aparece escribimos el nombre del proyecto: **MECA-LEDS**. Nave
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L14/New-project-02.png)  
 
+Se crea el proyecto nuevo dentro de la **carpeta MECA-LEDS** situada en el path donde hemos creado el proyecto. En la parte inferior se puede ver el path completo
 
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L14/New-project-03.png)  
+
+Detro del directorio de nuestro proyecto (MECA-TEST) encontramos **3 ficheros**:
+
+* **MECA-LEDS.kicad_pro**: Projecto de Kicad
+* **MECA-LEDS.kicad_sch**: Esquemático de la placa
+* **MECA-LEDS.kicad_pcb**: PCB de la placa
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L14/New-project-04.png)  
 
 🚧 TODO 🚧  
 (DEBUG)
