@@ -160,6 +160,8 @@ Lo colocamos a la izquierda de los LEDs. La referencia que tiene es **J1**
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L14/SCH-add-component-10.png)  
 
+Los conectores tienen un **número para identificar** cada unos de sus **pines**, comenzando por 1. Estos números los vemos en el propio símbolo del componente: 1, 2 y 3. Esta información es muy importante, porque cada pin llevará una **señal diferente**, que tenemos que **identificar**
+
 🚧 TODO 🚧  
 (DEBUG)
 
