@@ -52,6 +52,14 @@ Esto es muy importante, porque en cualquier momento se pueden **editar**, sin ne
 
 # Dibujando el esquemático
 
+El primer paso es **dibujar el esquemático** de la placa. Ya lo conocemos porque lo hicimos en la sesión anterior, dibujándolo en "papel". Ahora lo tenemos que pasar a **Kicad** para crear el PCB a partir de él
+
+Lo ponemos aquí como recordatorio. Está formado por 2 LEDs y un **conector de 3 pines**:
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L13/Path2PCB-01-esquematico.svg)  
+
+
+
 🚧 TODO 🚧  
 (DEBUG)
 
