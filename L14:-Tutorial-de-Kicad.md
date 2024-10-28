@@ -238,6 +238,15 @@ Se cambia la orientación y el LED D1 apunta ahora hacia la derecha. Sólo se ca
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L14/SCH-edit-component-10-D1.png)  
 
+El texto `LED` lo hacemos invisible, porque ya sabemos que es un LED al ver el símbolo. No necesitamos que aparezca el texto. Y la referencia **D1** la movemos para que está más cerca del símbolo. Esto ya lo sabemos hacer (es igual que antes). Así es como queda:
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L14/SCH-edit-component-11-D1.png)  
+
+Repetimos para el LED **D2**, y aprovechamos para mover los LEDs y dejarlos más juntos
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L14/SCH-edit-component-12-D2.png)  
+
+
 
 
 🚧 TODO 🚧  
