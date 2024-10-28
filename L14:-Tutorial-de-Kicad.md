@@ -308,7 +308,7 @@ Tenemos nuestras dos primeras **patas** de dos componentes unidas
   * ~/.config/kicad
   * ~/.local/share/kicad
   * Modelos 3D: ~/.local/share/kicad
-
+* Modelos 3D para MECA-LEDS: [meca-leds-3dmodels.zip](https://github.com/myTeachingURJC/Mecatronica/raw/refs/heads/main/wiki/L14/Download/meca-leds-3dmodels.zip)   
 
 
 
