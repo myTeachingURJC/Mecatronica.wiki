@@ -213,7 +213,21 @@ Colocamos el conector alineado con el LED superior
 
 El **movimiento** de componentes se usa con mucha frecuencia por lo que se puede hacer de manera más rápida seleccionando el componente y apretando la tecla `M`. A partir de ahora lo haremos así
 
+Para que el esquemático quede más limpio, vamos a **ocultar** el nombre del componente. No queremos que aparezca: "Conn_01x03_Pin". Seleccionamos SOLO esa etiqueta:
 
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L14/SCH-edit-component-06-J1.png)  
+
+En el panel de la izquierda vemos las propiedades de este texto. Desmarcamos la opción **Visible** para que se oculte
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L14/SCH-edit-component-07-J1.png)  
+
+Finalmente movemos la referencia **J1** para que está más cerca del conector. Seleccionamos el texto **J1**, apretamos la tecla 'M' y posicionamos el texto
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L14/SCH-edit-component-08-J1.png)  
+
+Nuestro conector **J1** ya está listo
+
+#### Editando los LEDs D1 y D2
 
 🚧 TODO 🚧  
 (DEBUG)
