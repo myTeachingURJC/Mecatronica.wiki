@@ -230,6 +230,16 @@ Nuestro conector **J1** ya está listo
 
 #### Editando los LEDs D1 y D2
 
+Empezamos por el LED D1. Para que sea igual que en el esquemático de referencia, vamos a cambiar su orientación para que apunte hacia la derecha. Tenemos que aplicar la transformación **Mirror**. Seleccionamos el LED, apretamos el **Botón derecho** del ratón y pinchamos en la opción **Transform Selection/Mirror horizontally**
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L14/SCH-edit-component-09-D1.png)  
+
+Se cambia la orientación y el LED D1 apunta ahora hacia la derecha. Sólo se cambia la orientación del símbolo. El texto permanece en su orientación normal, para poder leerlo
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L14/SCH-edit-component-10-D1.png)  
+
+
+
 🚧 TODO 🚧  
 (DEBUG)
 
