@@ -257,6 +257,7 @@ En el esquemático de referencia tenemos 2 símbolos de GND. Así que hacemos **
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L14/SCH-edit-component-14-GND.png)  
 
+### Tirando cables
 
 🚧 TODO 🚧  
 (DEBUG)
