@@ -246,7 +246,15 @@ Repetimos para el LED **D2**, y aprovechamos para mover los LEDs y dejarlos más
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L14/SCH-edit-component-12-D2.png)  
 
+#### Editando GND
 
+Editamos la etiqueta **GND** para ponerla más cerca del símbolo
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L14/SCH-edit-component-13-GND.png)  
+
+En el esquemático de referencia tenemos 2 símbolos de GND. Así que hacemos **Copy & Paste** y lo situamos debejo del pin 1 del conector **J1**
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L14/SCH-edit-component-14-GND.png)  
 
 
 🚧 TODO 🚧  
