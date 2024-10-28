@@ -260,6 +260,24 @@ En el esquemático de referencia tenemos 2 símbolos de GND. Así que hacemos **
 
 ### Tirando cables
 
+Llega el momento de **unir eléctricamente** los compoentes. Usamos la herramienta **Wire**. Primero pinchamos en el icono para tirar cables. El cursor nos cambia, indicando que estamos en modo de **tirar cables**
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L14/SCH-Wire-01.png)  
+
+Nos fijamos que todas las patas de los componentes tienen un **círculo**. Eso nos indica que es el **Punto de conexión** con otros componentes. Vamos tirar el primer cable uniendo el **pin 1** del conector **J1** con la pata izquierda del LED **D1**
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L14/SCH-Wire-02.png)  
+
+Pinchamos en el **primer punto** (izquierdo) y nos vemos hacia el punto de la derecha. Aparece un **cable verde**:
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L14/SCH-Wire-03.png)  
+
+Ahora pinchamos en el **segundo punto** (derecha) para finalizar el cable. Esto es lo que nos queda:
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L14/SCH-Wire-04.png)  
+
+Tenemos nuestras dos primeras **patas** de dos componentes unidas
+
 🚧 TODO 🚧  
 (DEBUG)
 
