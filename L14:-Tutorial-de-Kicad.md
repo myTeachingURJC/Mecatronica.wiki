@@ -19,6 +19,7 @@
     * [Componente Conn_01x03_Pin](#componente-conn_01x03_pin)  
     * [Componente GND](#componente-gnd)  
   * [Editando componentes](#editando-componentes)  
+    * [Editando el conector J1](#editando-el-conector-j1)  
 
 # Introducción
 
