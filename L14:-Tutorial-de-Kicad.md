@@ -180,7 +180,27 @@ Colocamos el componente a la derecha de los LEDs
 
 ### Editando componentes
 
-Los componentes colocados los podemos **mover** y **rotar**, para posicionarlos exactamente como queremos. También podemos modicar sus propiedades
+Los componentes colocados los podemos **mover** y **rotar**, para posicionarlos exactamente como queremos. También podemos modificar sus propiedades
+
+Vamos a dejar los componentes en **posiciones** y **orientaciones** similares a las mostradas en el **esquemático original**:
+
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L13/Path2PCB-01-esquematico.svg)  
+
+#### Editando el conector J1
+
+Comenzamos por el **conector J1**. Lo vamos a **rotar** para que quede en posición vertical. Lo **seleccionamos**, pinchando en el componente con el **botón izquierdo** del ratón. Sabemos que está correctamente seleccionado si **se ponen en azul TODOS los elementos** del componente: Referencia, nombre, pines... Esto es importante porque se pueden seleccionar atributos aislados. No es nuesdtro caso
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L14/SCH-edit-component-01-J1.png)  
+
+Apretamos el **botón derecho** para desplegar las opciones que tiene. Si por error hemos seleccionado sólo una de las propiedades, el menú que aparece será diferente al mostrado en esta figura
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L14/SCH-edit-component-02-J1.png)  
+
+Seleccionamos la opción **Transform selection** y luego **Rotate Clockwise** para realizar una rotación en sentido horario. Así es como queda nuestro componente:
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L14/SCH-edit-component-03-J1.png)  
+
+
 
 
 🚧 TODO 🚧  
