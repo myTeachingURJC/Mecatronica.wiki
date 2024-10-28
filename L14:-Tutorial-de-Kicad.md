@@ -201,6 +201,17 @@ Seleccionamos la opción **Transform selection** y luego **Rotate Clockwise** pa
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L14/SCH-edit-component-03-J1.png)  
 
+Esta operación de rotación se puede realizar **más rápidamente** seleccionando el componente y **apretando la tecla** `R` las veces necesarias para colocarlo en la orientación requerida
+
+El componente también lo podemos mover de la misma manera que antes: Lo seleccionamos, apretamos el **botón derecho** del ratón y le damos a la opción **MOVE**
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L14/SCH-edit-component-04-J1.png)  
+
+Colocamos el conector alineado con el LED superior
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L14/SCH-edit-component-05-J1.png)  
+
+El **movimiento** de componentes se usa con mucha frecuencia por lo que se puede hacer de manera más rápida seleccionando el componente y apretando la tecla `M`. A partir de ahora lo haremos así
 
 
 
