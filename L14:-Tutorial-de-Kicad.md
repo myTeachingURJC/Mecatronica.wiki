@@ -20,6 +20,7 @@
     * [Componente GND](#componente-gnd)  
   * [Editando componentes](#editando-componentes)  
     * [Editando el conector J1](#editando-el-conector-j1)  
+    * [Editando los LEDs D1 y D2](#editando-los-leds-d1-y-d2)  
 
 # Introducción
 
