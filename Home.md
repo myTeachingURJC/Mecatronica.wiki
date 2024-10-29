@@ -100,8 +100,8 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
 ## Calendario de presentaciones
 
 | Miércoles 4-Dic | Lunes 09-Dic | Miércoles 11-Dic | Lunes 16-Dic | Miércoles 18-Dic |
-|-------------|--------------|------------------|--------------|------------------|
-|    X        |  X           |        X         |   X          |  X               |
+|-----------------|--------------|------------------|--------------|------------------|
+|    GT5,GT9      |  GT12,       |        GT7       | GT1, GT11,GT6|  GT8             |
 
 # Presentaciones
 
