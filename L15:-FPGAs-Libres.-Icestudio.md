@@ -298,6 +298,10 @@ Una vez re-arrancado Icestudio, verás todas las nuevas colecciones:
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L05/collection-12.png)
 
+### Instalando colecciones con la herramienta icm
+
+TODO
+
 ## Instala Icestudio en tu portátil
 
 * [Descarga la última versión disponible](https://downloads.icestudio.io/), para tu plataforma (Linux/Mac/Windows)
