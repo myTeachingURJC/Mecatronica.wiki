@@ -301,6 +301,12 @@ Una vez re-arrancado Icestudio, verás todas las nuevas colecciones:
 
 ### Instalando colecciones con la herramienta icm
 
+Para facilitar la instalación de colección (Mientras se integra en Icestudio), se puede utilizar la herramienta [ICM](https://pypi.org/project/icm/): Icestudio Collection Manager. Es una herramienta creada en python para la consola, que permite instalar colecciones fácil y rápidamente
+
+Asegúrate que al menos **has instalado 1 colección** previamente, para asegurarte de que se han creado todos los directorios necesarios en tu sistema 
+
+
+
 TODO
 
 ## Instala Icestudio en tu portátil
