@@ -99,6 +99,9 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
 
 ## Calendario de presentaciones
 
+* **Asignaciones TEMPORALES**. Pendiente de espera del resto de grupos
+* Si hay más de 3 grupos un día, se realizará un sorte entre los miembros de ese día para que elijan otra fecha
+
 | Miércoles 4-Dic | Lunes 09-Dic | Miércoles 11-Dic | Lunes 16-Dic | Miércoles 18-Dic |
 |-----------------|--------------|------------------|--------------|------------------|
 |    GT5,GT9      |  GT12,       |        GT7       | GT1, GT11,GT6|  GT8             |
