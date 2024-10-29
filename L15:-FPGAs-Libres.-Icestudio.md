@@ -211,7 +211,7 @@ Este es nuestro **circuito hola mundo**: Un **bit constante a 1** que está cone
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L05/icestudio-19.png)
 
-Para **Cargar** el circuito en nuestra **FPGA** simplemente nos vamos a la opción del menú **Herramienas/Cargar**:
+Para **Cargar** el circuito en nuestra **FPGA** pinchamos en el icono de la esquina inferior derecha: UPLOAD (También lo podemos hacer desde la opción del menú **Herramienas/Cargar**
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L05/icestudio-20.png)
 
