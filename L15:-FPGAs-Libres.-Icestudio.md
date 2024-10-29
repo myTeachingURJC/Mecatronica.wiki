@@ -327,12 +327,19 @@ Si todo ha ido bien te saldrá algo parecido a esto:
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L05/icm-01.png)  
 
-Instala todas las colecciones que necesitamos con este comando:
+Segúrate que te aparecen los 3 Checks verdes!! ✅ ✅ ✅ 
 
+Instala las colecciones que necesitamos con este comando:
 
+```bash
+icm install iceWires iceIO iceGates iceMux iceCoders iceFF iceRegs Collection-Jedi
+```
 
+Puedes ver todas las colecciones disponibles para instalar con este comando:
 
-TODO
+```bash
+icm lsgit
+```
 
 ## Instala Icestudio en tu portátil
 
