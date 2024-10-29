@@ -28,6 +28,7 @@
   * [Instalando la colección iceK](#instalando-la-colecci%C3%B3n-icek)  
   * [Comprobando la colección iceK](#comprobando-la-colecci%C3%B3n-icek)  
   * [Instalando más colecciones](#instalando-m%C3%A1s-colecciones)
+  * [Instalando colecciones con la herramienta ICM](#instalando-colecciones-con-la-herramienta-icm)  
 * [Instala Icestudio en tu portátil](#instala-icestudio-en-tu-port%C3%A1til)  
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
 * [Conclusiones](#conclusiones)  
