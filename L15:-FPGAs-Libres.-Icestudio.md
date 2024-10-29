@@ -305,6 +305,31 @@ Para facilitar la instalación de colección (Mientras se integra en Icestudio),
 
 Asegúrate que al menos **has instalado 1 colección** previamente, para asegurarte de que se han creado todos los directorios necesarios en tu sistema 
 
+Para instalar **icm** en tu ordenador (tuyo o del laboratorio) lo mejor es crear un **entorno virtual** para no romper ninguna dependencia. Abre un terminal y ejecuta estos comandos de tu **HOME**
+
+```bash
+python3 -m venv icm
+. icm/bin/activate
+```
+
+Se crea el directorio **icm** y te mete en el entorno virtual `icm`. Dentro del entorno virtual ejecuta este comando para instalar icm:
+
+```bash
+pip install icm
+```
+
+Y ahora lo vamos a probar:
+
+```bash
+icm info
+```
+Si todo ha ido bien te saldrá algo parecido a esto:
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L05/icm-01.png)  
+
+Instala todas las colecciones que necesitamos con este comando:
+
+
 
 
 TODO
