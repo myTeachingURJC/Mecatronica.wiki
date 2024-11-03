@@ -74,6 +74,7 @@
     * [Constante en binario y hexadecimal](#constante-en-binario-y-hexadecimal)  
   * [Reto 11: Separando y juntando buses](#reto-11-separando-y-juntando-buses)  
     * [Separando la constante de 8 bits en 2 de 4 bits](#separando-la-constante-de-8-bits-en-2-de-4-bits)  
+    * [Juntar dos buses de 4 bits en uno de 8 bits](#juntar-dos-buses-de-4-bits-en-uno-de-8-bits)  
 * [Animaciones en los LEDs](#animaciones-en-los-leds)  
   * [Encendiendo un Pixel](#encendiendo-un-pixel)  
   * [Moviendo el pixel con el pulsador](#moviendo-el-pixel-con-el-pulsador)  
