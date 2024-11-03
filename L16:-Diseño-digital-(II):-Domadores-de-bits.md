@@ -1265,6 +1265,14 @@ Para practicar y aprender más del **pensamiento hardware**, vamos a **mover LED
 
 En los **videojuegos** tenemos una pantalla con muchos píxeles. Nosotros usaremos una que tiene sólo **8 píxeles** (Los 8 LEDs). Uno de esos píxeles será nuestro **personaje**, que se moverá  por este universo de 8 pixeles
 
+Para realizar estos ejemplos necesitas instalar las siguientes colecciones:
+
+* [iceCounter](https://github.com/FPGAwars/iceCounter):  Contadores binarios
+* [iceComp](https://github.com/FPGAwars/iceComp): Comparadores
+* [iceArith](https://github.com/FPGAwars/iceArith): Aritmética con números enteros
+* [iceHeart](https://github.com/FPGAwars/iceHeart): Corazones!
+* [iceInputs](https://github.com/FPGAwars/iceInputs):  Pulsadores
+
 ### Encendiendo un pixel
 
 Empezamos **encendiendo un único pixel**, correspondiente a **nuestro personaje**. En nuestro universo, de momento, sólo puede estar nuestro personaje, que tiene el **tamaño de 1 pixel**
