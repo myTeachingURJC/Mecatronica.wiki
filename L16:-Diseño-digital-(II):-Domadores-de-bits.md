@@ -79,6 +79,7 @@
   * [Encendiendo un Pixel](#encendiendo-un-pixel)  
   * [Moviendo el pixel con el pulsador](#moviendo-el-pixel-con-el-pulsador)  
   * [V3: Pixel móvil](#v3-pixel-movil)  
+  * [V4: Construye tu propio controlador](#v4-construye-tu-propio-contador)  
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
 * [Conclusiones](#conclusiones)  
 * [Autores](#autores)
