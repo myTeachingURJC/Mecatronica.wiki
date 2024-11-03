@@ -1326,17 +1326,17 @@ Colocamos un **Multiplexor de 2-1** para seleccionar **qué velocidad**, `-1` ó
 
 ### V6: Movimiento adelante/atrás con teclas
 
-🚧 TODO 🚧
-(DEBUG)  
+Ahora queremos que la partícula esté parada, en estado normal. Al apretar un pulsador que se mueve hacia adelante, y al apretar el otro hacia atrás. Ahora tenemos 3 valores que para la velocidad: `0` (parado), `1` (Adelante) y `-1` atrás. Según el que apliquemos para sumárselo a la posición actual conseguimos los diferentes movimientos
 
-([videojuego-06-pixel-adelante-atras-teclas.ice](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/Ejemplos/videojuego-06-pixel-adelante-atras-teclas.ice))
+Para lograrlo encadenamos **dos multiplexores 2-1**
 
-* Con SW1 el pixel se mueve a la siguiente posicion
-* Con SW2 se mueve a la anterior
-* Hay sumar 3 valores: 0, -1 ó 1 según lo que tenga que hacer el pixel
-* Usamos multiplexores encadenados
+([videojuego-06-pixel-adelante-atras-teclas.ice](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/Ejemplos/videojuego-06-pixel-adelante-atras-teclas.ice))  
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/pixel-10.png)  
 
 ### Pixel Gravedad
+
+🚧 TODO 🚧
+(DEBUG)  
 
 ([Pixel-gravedad.ice](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/Ejemplos/Pixel-gravedad.ice))
 
