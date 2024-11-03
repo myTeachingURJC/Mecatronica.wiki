@@ -1225,6 +1225,33 @@ Los **cables** que van por los buses se pueden **extrar** o **inyectar**. Esto l
 
 #### Separando la constante de 8 bits en 2 de 4 bits
 
+Partimos de una constante de 8 bits, inicializada por ejemplo con el valor 0xAA, y la vamos a separar en dos **BUSES** de 4 bits. Colocamos el bloque **Split-half** para dividirlo en dos bloques iguales, cada uno de **4 bits**
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-11-Split-01.png)  
+
+En esta **animación** lo vemos en acción:
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-11-Split-02.gif)  
+
+Añadimos **dos salidas** de bus de **4 bits** y lo **cableamos** todo
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-11-Split-03.png)  
+
+Cargamos el circuito. El resultado es el mismo que en el ejemplo anterior: En los LEDs vemos el patrón 🔴⚫🔴⚫🔴⚫🔴⚫
+
+#### Juntar dos buses de 4 bits en uno de 8 bits
+
+Ahora vamos a realizar la operación opuesta: juntamos los dos buses de 4-bits en uno de 8-bits. Utilizamos el bloque **Join-half**
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-11-Split-04.png)  
+
+En esta **animación** lo vemos en funcionamiento:
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-11-Split-06.gif)  
+
+Tiramos los cables y ponemos una salida de bus de 8 bits para conectar a los 8 LEDs:
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-11-Split-07.png)  
 
 🚧 TODO 🚧
 (DEBUG)  
