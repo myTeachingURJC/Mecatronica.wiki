@@ -81,6 +81,7 @@
   * [V3: Pixel móvil](#v3-pixel-movil)  
   * [V4: Construye tu propio controlador](#v4-construye-tu-propio-contador)  
   * [v5: Controlando el movimiento con un pulsador](#v5-controlando-el-movimiento-con-un-pulsador)  
+  * [V6: Movimiento adelante/atrás con teclas](#v6-movimiento-adelanteatr%C3%A1s-con-teclas)  
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
 * [Conclusiones](#conclusiones)  
 * [Autores](#autores)
