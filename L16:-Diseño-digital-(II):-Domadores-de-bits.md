@@ -1304,6 +1304,17 @@ En esta **animación** se muestra el funcionamiento:
 
 ### V4: Construye tu propio contador
 
+Con la versión actual la partículo **sólo puede moverse en un sentido**, ya que el contador sólo se incrementa una unidad. Si queremos que se mueva en el sentido contrario, tenemos que restar una unidad. Es decir, hay que crear nuestro propio **contador personalizado**. ¿Cómo hacemos eso?
+
+Construir un contador es muy sencillo. Basta con incluir un **registro**, que almacena la **posición actual**, y un sumado para calcular la **siguiente posición**. El número que usamos para sumar es **la velociad**, y ahora puede variar. Si es `1` se mueve en un sentido y si es `-1` hacia el otro. Basta cambiar esa constante para cambiar el sentido del movimiento
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/pixel-08.png)  
+
+Utilizamos un corazón configurado a **6 Hz** (por ejemplo) para actualizar la posición actual del píxel. En todo momento la posición actual está en el registro, y la siguiente está esperando a su entrada. Cuando llega el pulso del corazón, el registro se actualiza a la posición siguiente y se calcula de nuevo la siguiente, que queda a la espera de ser calculada en el siguiente pulso
+
+
+ 
+
 🚧 TODO 🚧
 (DEBUG)  
 
