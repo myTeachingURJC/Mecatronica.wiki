@@ -1361,14 +1361,6 @@ Se recopilan aquí todos los ejercicios para practicar
 * **Reto 6-1**: Circuito para encender un LED al apretar un pulsador. En paralelo debe haber otro pulsador conectado a un LED a través de una puerta NOT
 * **Reto 7-1**: Con un único pulsador haz que se enciendan los LEDs pares al apretarlo, y los impares al soltarlo
 
-## Resumen de tareas a realizar
-
-TODO
-
-## Conclusiones
-
-TODO
-
 # Autores
 
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
