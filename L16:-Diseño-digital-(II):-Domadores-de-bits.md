@@ -1351,6 +1351,16 @@ Se utiliza un **autómata** de dos estados para controlar la partícula. Un esta
 ([Pixel-gravedad.ice](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/Ejemplos/Pixel-gravedad.ice))  
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/pixel-11.png)  
 
+## Retos para hacer
+
+Se recopilan aquí todos los ejercicios para practicar
+
+* **Reto 2-1**: Haz un circuito para encender 4 LEDs
+* **Reto 2-2**: Haz un circuito para encender 8 LEDs
+* **Reto 5-1**: Haz un circuito para encender los LEDs pares con un pulsador y los impares con el otro. Utiliza las etiquetas `Boton1` y `Boton2`
+* **Reto 6-1**: Conecta el otro pulsador a otro LED, sin NOT, para comparar
+
+
 ## Resumen de tareas a realizar
 
 TODO
