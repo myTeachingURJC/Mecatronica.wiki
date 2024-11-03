@@ -1312,18 +1312,11 @@ Construir un contador es muy sencillo. Basta con incluir un **registro**, que al
 
 Utilizamos un corazón configurado a **6 Hz** (por ejemplo) para actualizar la posición actual del píxel. En todo momento la posición actual está en el registro, y la siguiente está esperando a su entrada. Cuando llega el pulso del corazón, el registro se actualiza a la posición siguiente y se calcula de nuevo la siguiente, que queda a la espera de ser calculada en el siguiente pulso
 
-
- 
+### V5: Controlando el movimiento con un pulsador
 
 🚧 TODO 🚧
 (DEBUG)  
 
-* Cambiar frecuencia a 6Hz (Divisor: 2_000_000)
-* El contador de 3 bits lo re-hacemos desde 0, a partir de un registro de 3 bits y un sumador de 3 bits
-* El sistema de visualizacion lo separamos
-* Si cambiamos la velocidad a -1 el led se mueve hacia atrás
-
-### V5: Contralando el movimiento con un pulsador
 ([videojuego-05-pixel-adelante-atras.ice](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/Ejemplos/videojuego-05-pixel-adelante-atras.ice))
 
 * Al apretar el pulsador SW1, el pixel se mueve hacia atrás. Al soltarlo hacia adelante
