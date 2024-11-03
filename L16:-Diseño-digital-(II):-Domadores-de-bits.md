@@ -80,6 +80,7 @@
   * [Moviendo el pixel con el pulsador](#moviendo-el-pixel-con-el-pulsador)  
   * [V3: Pixel móvil](#v3-pixel-movil)  
   * [V4: Construye tu propio controlador](#v4-construye-tu-propio-contador)  
+  * [v5: Controlando el movimiento con un pulsador](#v5-controlando-el-movimiento-con-un-pulsador)  
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
 * [Conclusiones](#conclusiones)  
 * [Autores](#autores)
