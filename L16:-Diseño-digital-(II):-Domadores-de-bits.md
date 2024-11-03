@@ -1222,7 +1222,12 @@ En esta imagen se ven los valores introducidos en las constantes:
 
 Los **cables** que van por los buses se pueden **extrar** o **inyectar**. Esto lo hacemos con los bloques **Split** y **Join** de la colección [iceWires](https://github.com/FPGAwars/iceWires/wiki)  
 
-* Separar la constante de 8 bits en 2 de 4
+#### Separando la constante de 8 bits en 2 de 4 bits
+
+
+🚧 TODO 🚧
+(DEBUG)  
+
 * Volver a juntarla con Join
 * Mostrar resultado en 8 leds
 
