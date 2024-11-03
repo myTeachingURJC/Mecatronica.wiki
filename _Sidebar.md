@@ -45,7 +45,7 @@
 ### Diseño de circuitos digitales
 
 * [L15: FPGAs Libres. Icestudio](https://github.com/myTeachingURJC/Mecatronica/wiki/L15:-FPGAs-Libres.-Icestudio)  
-* [L6: FPGAs (II). Domadores de bits](https://github.com/myTeachingURJC/Mecatronica/wiki/L6:-Dise%C3%B1o-digital-(II):-Domadores-de-bits)  
+* [L16: FPGAs (II). Domadores de bits](https://github.com/myTeachingURJC/Mecatronica/wiki/L16:-Dise%C3%B1o-digital-(II):-Domadores-de-bits)  
 * [L7: FPGAs (III). Señales y tiempo](https://github.com/myTeachingURJC/Mecatronica/wiki/L7:-Dise%C3%B1o-digital-(III):-Se%C3%B1ales-y-tiempo)  
 * [L8: Control digital de motores](https://github.com/myTeachingURJC/Mecatronica/wiki/L8:-Control-digital-de-motores)  
 
