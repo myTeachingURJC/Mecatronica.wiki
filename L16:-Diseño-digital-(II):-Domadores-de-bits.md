@@ -1358,8 +1358,8 @@ Se recopilan aquí todos los ejercicios para practicar
 * **Reto 2-1**: Haz un circuito para encender 4 LEDs
 * **Reto 2-2**: Haz un circuito para encender 8 LEDs
 * **Reto 5-1**: Haz un circuito para encender los LEDs pares con un pulsador y los impares con el otro. Utiliza las etiquetas `Boton1` y `Boton2`
-* **Reto 6-1**: Conecta el otro pulsador a otro LED, sin NOT, para comparar
-
+* **Reto 6-1**: Circuito para encender un LED al apretar un pulsador. En paralelo debe haber otro pulsador conectado a un LED a través de una puerta NOT
+* **Reto 7-1**: Con un único pulsador haz que se enciendan los LEDs pares al apretarlo, y los impares al soltarlo
 
 ## Resumen de tareas a realizar
 
