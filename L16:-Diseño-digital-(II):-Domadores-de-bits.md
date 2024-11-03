@@ -1336,12 +1336,12 @@ Para lograrlo encadenamos **dos multiplexores 2-1**
 
 ### Pixel Gravedad
 
-🚧 TODO 🚧
-(DEBUG)  
+Este es un ejemplo más avanzado en el que el pixel "Salta" y cae por gravedad. Ahora la velocidad no es constante, sino que se actualiza en cada tic de **update**
 
-([Pixel-gravedad.ice](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/Ejemplos/Pixel-gravedad.ice))
+Se utiliza un **autómata** de dos estados para controlar la partícula. Un estado es para indicar que la partícula está en **reposo** y el otro en **movimiento**. Para transitar de uno a otro se analizan dos transiciones. La transición de **arranque** se produce cuando se está en el estado inicial y se aprieta el pulsador. La transición del movimiento al modo reposo se produce si estamos en el estado de movimiento, la posición actual es 0 y la velocidad es negativa
 
-Ejemplo más avanzado en el que el pixel "salta" y cae por gravedad
+([Pixel-gravedad.ice](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/Ejemplos/Pixel-gravedad.ice))  
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/pixel-11.png)  
 
 ## Resumen de tareas a realizar
 
