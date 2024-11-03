@@ -1254,12 +1254,6 @@ Tiramos los cables y ponemos una salida de bus de 8 bits para conectar a los 8 L
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/Reto-11-Split-07.png)  
 
-🚧 TODO 🚧
-(DEBUG)  
-
-* Volver a juntarla con Join
-* Mostrar resultado en 8 leds
-
 ## Animaciones en los LEDs
 
 Para practicar y aprender más del **pensamiento hardware**, vamos a **mover LEDs**, como si fuesen elementos de un **videojuego retro**, pero hecho exclusivamente con Hardware
@@ -1304,7 +1298,10 @@ Queremos que el pixel se mueve con un movimiento rectilineo uniforme.
 
 En esta **animación** se muestra el funcionamiento:
 
-(Animacion)  
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/pixel-07.gif)  
+
+🚧 TODO 🚧
+(DEBUG)  
 
 ### V4: Construye tu propio contador
 
