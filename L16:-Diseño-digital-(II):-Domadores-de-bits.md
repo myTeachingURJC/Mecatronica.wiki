@@ -1315,15 +1315,19 @@ Utilizamos un corazón configurado a **6 Hz** (por ejemplo) para actualizar la p
 
 ### V5: Controlando el movimiento con un pulsador
 
+Ahora que podemos **cambiar el sentido** de desplazamiento del pixel, vamos a hacer que ocurra al **apretar un pulsador**. Si el pulsador no está apretado, el pixel se mueve en un sentido. Si dejamos apretado el pulsador `SW1`, el pixel se mueve en el sentido contrario
+
+Colocamos un **Multiplexor de 2-1** para seleccionar **qué velocidad**, `-1` ó `1`, sumar a la posición actual. Si el pulsador NO está apretado (0), se usa el `1`,pero al apretar el pulsasor (1) se usa el `1`
+
+([videojuego-05-pixel-adelante-atras.ice](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/Ejemplos/videojuego-05-pixel-adelante-atras.ice))
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/pixel-09.png)  
+
+
+### V6: Movimiento adelante/atrás con teclas
+
 🚧 TODO 🚧
 (DEBUG)  
 
-([videojuego-05-pixel-adelante-atras.ice](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/Ejemplos/videojuego-05-pixel-adelante-atras.ice))
-
-* Al apretar el pulsador SW1, el pixel se mueve hacia atrás. Al soltarlo hacia adelante
-* Hay que sumar 1 ó -1 según si se ha apretado el pulsador o no
-
-### V6: Movimiento adelante/atrás con teclas
 ([videojuego-06-pixel-adelante-atras-teclas.ice](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L06/Ejemplos/videojuego-06-pixel-adelante-atras-teclas.ice))
 
 * Con SW1 el pixel se mueve a la siguiente posicion
