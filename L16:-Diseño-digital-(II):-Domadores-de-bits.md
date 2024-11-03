@@ -1301,10 +1301,10 @@ En esta **animación** se muestra el funcionamiento:
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/pixel-07.gif)  
 
+### V4: Construye tu propio contador
+
 🚧 TODO 🚧
 (DEBUG)  
-
-### V4: Construye tu propio contador
 
 * Cambiar frecuencia a 6Hz (Divisor: 2_000_000)
 * El contador de 3 bits lo re-hacemos desde 0, a partir de un registro de 3 bits y un sumador de 3 bits
