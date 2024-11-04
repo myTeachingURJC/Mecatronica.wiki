@@ -104,12 +104,12 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
 
 | Miércoles 4-Dic      | Lunes 09-Dic | Miércoles 11-Dic | Lunes 16-Dic | Miércoles 18-Dic |
 |----------------------|--------------|------------------|--------------|------------------|
-|    GT5,GT9,GT3,GT10  |  GT12,       |        GT7       | GT1, GT11,GT6|  GT8,GT2         |
+|    GT3,GT5,GT9,GT10  |  GT12,       |        GT7       | GT1, GT6,GT11|  GT2,GT8         |
 
 * **Grupo GT4**: NO HA ENVIADO FECHA DE EXPOSICION!
+* Sorteo: Usaremos esta app web: https://es.piliapp.com/random/wheel/
 
 # Presentaciones
-
 
 # Autor
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
