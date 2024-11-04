@@ -99,16 +99,13 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
 
 ## Calendario de presentaciones
 
-* **Asignaciones TEMPORALES**. Pendiente de espera del resto de grupos
-* Si hay más de 3 grupos un día, se realizará un sorteo entre los miembros de ese día para que elijan otra fecha
+| Miércoles 4-Dic      | Lunes 09-Dic | Miércoles 11-Dic | Lunes 16-Dic  | Miércoles 18-Dic |
+|----------------------|--------------|------------------|---------------|------------------|
+|    GT3,GT5,GT9       |  GT12        |        GT7       | GT1, GT6,GT11 |  GT2,GT8         |
 
-| Miércoles 4-Dic      | Lunes 09-Dic | Miércoles 11-Dic | Lunes 16-Dic | Miércoles 18-Dic |
-|----------------------|--------------|------------------|--------------|------------------|
-|    GT3,GT5,GT9,  |  GT12,       |        GT7       | GT1, GT6,GT11|  GT2,GT8         |
-
-* **Grupo GT4**: NO HA ENVIADO FECHA DE EXPOSICION!
+* **Grupo GT4**: NO HA ENVIADO FECHA DE EXPOSICION!. Se les asignará una unilateralmente
 * **Grupo GT10**: Por SORTEO realizado el dia 4-Nov-2024, tienen que elegir otro día
-* Sorteo: Usaremos esta app web: https://es.piliapp.com/random/wheel/
+* Sorteo: Se usó esta app web: https://es.piliapp.com/random/wheel/
 
 # Presentaciones
 
