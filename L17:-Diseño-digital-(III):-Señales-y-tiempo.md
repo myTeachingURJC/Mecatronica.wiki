@@ -395,7 +395,7 @@ Es el mismo circuito de los circuitos anteriores, pero con los cálculos rehecho
 
 Ya sabemos cómo generar señales con un periodo determinado, calculado en **ciclos del sistema**. No hay más que utilizar un **contador del sistema módulo M** e introducir por su entrada el número que nos determina por cuánto hay que dividir el reloj del sistema, como hemos hecho en los apartados anteriores
 
-Por tanto, para tener un generador capaz de sacar **varias frecuencias** a su salida, sólo hay que tener **precalculados** estos valores de los divisores e introducirlos por la entrada **max** del contador
+Por tanto, para tener un generador capaz de sacar **varias frecuencias** a su salida, sólo hay que tener **precalculados** estos valores de los divisores e introducirlos por la entrada **M** del contador
 
 ### Ejemplo 15: Contador a dos frecuencias
 
