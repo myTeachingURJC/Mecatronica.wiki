@@ -446,6 +446,10 @@ Observa que el TONO se está generando constantemente. Simplemente que lo enviam
 
 Prueba el circuito. Al apretar el pulsador se escuchará el tono de 1Khz. ¡Que empiece la fiesta!😎
 
+### Ejemplo 18: Emitir nota DO
+
+
+
 
 🚧 TODO 🚧
 (DEBUG)  
