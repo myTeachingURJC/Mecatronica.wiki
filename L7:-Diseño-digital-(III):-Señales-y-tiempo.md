@@ -459,6 +459,12 @@ Usamamos el valor **45802/2** como módulo para obtener una frecuencia del doble
 
 ### Ejemplo 19: Emitir nota DO, usando un corazón
 
+Para simplificar la generación de las notas, utilizamos un **Corazón básico**, que encapsula en su interior el contador módulo M y el biestable T. Así podemos generar la frecuencia de la nota DO directamente, pasándola como parámetro al corazón
+
+([19-Nota-DO-corazon-pulsador.ice](https://github.com/myTeachingURJC/Mecatronica/raw/refs/heads/main/wiki/L07/Examples/19-Nota-DO-corazon-pulsador.ice))  
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L07/Audio-03-DO-corazon.png)  
+
+El funcionamiento es exactamente igual que el ejemplo 18: al apretar el pulsador se emite la nota DO
 
 🚧 TODO 🚧
 (DEBUG)  
