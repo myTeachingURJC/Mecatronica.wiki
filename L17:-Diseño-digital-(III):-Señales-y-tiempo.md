@@ -145,9 +145,8 @@ Los contadores también tiene una **entrada de reset** opcional, que cuando se p
 
 Este es un contador que va desde 0 hasta 5 y vuelve a comenzar, contando cada pulsación del botón. Al apretar el pulsador SW2 (reset), se inicializa a 0
 
-![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L07/counter-06.png)
-
 ([03-contador-Modulo-6-rst.ice](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L07/Examples/03-contador-Modulo-6-rst.ice))  
+![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L07/counter-06.png)
 
 ### Contadores del sistema 
 
