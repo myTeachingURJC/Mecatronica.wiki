@@ -152,7 +152,7 @@ Este es un contador que va desde 0 hasta 5 y vuelve a comenzar, contando cada pu
 
 Los contadores más básicos son los **contadores del sistema**. No tienen entrada de **cnt**, sino que se **incrementan** con cada **ciclo de reloj** del sistema. Al llegar al valor más alto vuelven a comenzar desde 0. Pueden tener también opcionalmente la entrada de reset
 
-![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L07/syscounter-01.png)
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L07/syscounter-01.svg)
 
 ¿Qué ocurre si conectamos un **contador del sistema** directamente a los **LEDs**? El contador va tan rápido que no lo vemos parpadear. Simplemente veremos los LEDs encendidos
 
