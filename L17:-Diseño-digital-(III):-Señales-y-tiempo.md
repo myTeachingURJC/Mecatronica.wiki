@@ -302,15 +302,13 @@ Para comprobar el resultado usamos el **LEDoscopio**
 
 Diseñar un generador de señal de 50Hz. Hacemos los cálculos:
 
-* M = 12000000 / 50 = 240000. Nuestra señal tiene un perido exacto de 240000 ciclos. Como nos ha salido que M es un número exacto, el cálculo será exacto y generaremos una señal exactamente de 50Hz
+* M = 12000000 / 50 = 240000. Nuestra señal tiene un perido exacto de **240000 ciclos**. Como nos ha salido que M es un número exacto, el cálculo será exacto y generaremos una señal exactamente de **50Hz**
 
-* El valor máximo es de 240000 - 1 = 239999
-
-* Para Representar el número 239999 necesitamos: **18 bits**. Desde python lo podemos calcular así:
+* Para Representar el número 240000 necesitamos: **18 bits**. Desde python lo podemos calcular así:
 
 ```python
 import math
-math.ceil(math.log2(239999))
+math.ceil(math.log2(240000))
 ```
 
 Para nuestro circuito necesitamos un **contador del sistema** de al menos **18 bits** inicializado con un **valor máximo** de **239999**. En nuestro circuito hemos usado uno de 20 bits (Tiene que tener 18 ó más bits)
