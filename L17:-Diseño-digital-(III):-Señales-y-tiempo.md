@@ -129,7 +129,7 @@ Los contadores **módulo M** tienen una entrada denominada **M** por donde se in
 
 #### Ejemplo 2: Contador manual módulo 3
 
-Este es un ejemplo de un contador mánual que cuenta hasta 2 y vuelve a empezar: 0,1,2,0,1,2,0...  Se introduce la constante 2 por su entrada **max** para establecer el valor máximo del contador
+Este es un ejemplo de un contador mánual que cuenta hasta 2 y vuelve a empezar: 0,1,2,0,1,2,0...  Se introduce la constante 3 por su entrada **M** para establecer el valor del módulo del contador
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L07/counter-04.png)
 
