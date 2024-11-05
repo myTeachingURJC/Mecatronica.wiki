@@ -415,6 +415,11 @@ En este ejemplo se utilizan 8 frecuencias: desde 1 hasta 8Hz. Los valores de los
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L07/gen_variable-02.png)
 
+## Jugando con el Audio
+
+🚧 TODO 🚧
+(DEBUG)  
+
 ## ¡A practicar!
 
 ### Reto 1: Generar notas musicales
