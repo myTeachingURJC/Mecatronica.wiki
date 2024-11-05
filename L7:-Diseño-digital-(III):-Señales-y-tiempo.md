@@ -469,23 +469,25 @@ El funcionamiento es exactamente igual que el ejemplo 18: al apretar el pulsador
 
 ### Ejemplo 20: Emitir la secuencia DO-RE-MI  
 
+Este circuito toca secuencialmente las notas DO-RE-MI-SILENCIO. Cada vez que se aprieta el pulsador se toca la nota siguiente, siguiendo la secuencia anterior
+
+Para secuencializar las notas se utiliza un **autómata de 4 estados**. En el estado inicial se está en silencio. En los siguientes tres estados se tocan las notas DO, RE y MI, y se vuelve al estado inicial
+
+Mediante multiplexores encadenados se selecciona qué nota es la que enviar al zumbador
+
 ([20-DO-RE-MI.ice](https://github.com/myTeachingURJC/Mecatronica/raw/refs/heads/main/wiki/L07/Examples/20-DO-RE-MI.ice))  
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L07/Audio-04-DO-RE-MI.png)  
 
-🚧 TODO 🚧
-(DEBUG)  
 
 ## ¡A practicar!
 
 ### Reto 1: Generar notas musicales
 
-Haz los cálculos necesarios para implementar 8 generadores de las frecuencias correspondientes a las notas do-re-mi-fa. Prueba los generadores de manera independiente
+Haz los cálculos necesarios para implementar 8 generadores de las frecuencias correspondientes a las notas do-re-mi-fa-sol-la-si, utilizando directamente contadores Módulo M. Prueba los generadores de manera independiente
 
 ### Reto 2: Tocar la escala musical
 
-¿Serías capaz de hacer un circuito que toque las 4 notas musicales anteriores una a continuación de la otra? Cada nota debe durar 1 segundo y luego pasar a la siguiente.
-
-Pista: Pon los 4 generadores en paralelo y usa un multiplexor de 4 a 1 para seleccionar entre ellos
+Haz un circuito que toque la escala musical (do-re-mi-fa-sol-la-si-silencio) de forma continuada. Al apretar el pulsador SW1 se activa el modo **mute**, y deja de sonar. Si se aprieta de nuevo SW2, se desativa el mute y se oyen las notas
 
 # Autores
 
