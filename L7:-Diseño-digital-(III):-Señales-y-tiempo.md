@@ -426,6 +426,26 @@ Para emitir un tono de 1Khz, calculamos **el divisor** que hay que usar: Cuánto
 
 $$Divisor: M = \frac{F_{sys}}{F_o} = \frac{12Mhz}{1Khz} = \frac{12000000}{1000} = 12000 $$
 
+Para **divir la señal del sistema** entre M usamos un **Contador Módulo M**
+
+La señal que obtenemos a la salida del divisor tiene frecuencia **1Khz**, PERO su **ciclo de trabajo** es **muy bajo**. Es decir, **transmitirmos muy poca potencia**. Un forma sencilla de obtener un ciclo de trabajo del 50% para cualquier señal es pasarla por un biestable T. Cuando llega el pulso de la señal cambia a `1`, y en el siguiente pulso a `0`. El problema es que la nueva señal tiene ahora el **doble de periodo** (mitad de la frecuencia). En nuestro caso obtenemos una **señal de 500Hz** con un ciclo de trabajo del **50%**
+
+Bien lo que hacemos que es utilizamos **la mitad del divisor calculado** para obtener una señal de frecuencia doble de la que queremos: 2Khz, con poca energía. Al pasarla por el **biestable T** se convierte en una de 1Khz con ciclo del 50%. Y ahora ya sí que se puede escuchar el tono
+
+(Enlace al .ice)  
+(Circuito)  
+
+La forma rápida de hacerlo es calcular el **divisor** para la **frecuencia objetivo** que queremos. Nos da M. Pero en el contador introducimos **M/2**. Con esto sabemos que a la salida del biestable tenemos la frecuencia objetivo
+
+Para que el Tono sólo se escuche al apretar un pulsador, utilizamos una **puerta AND** de habilitación. Hacemos la AND entre el tono y la salida del pulsador (s). Cuando NO apretamos el pulsador su valor es '0'. Por la entrada correspondiente de la AND llega un `0` y por tanto la salida es **siempre 0**. No se produce ningún sonido
+
+Sin embargo, al apretar el pulsador la pata de la AND pasa a valer `1`. La salida de la AND ahora será exactamente igual a la entrada de la otra pata, por donde viene el Tono de 1Khz. Es decir, que esta AND nos permite dejar pasar o NO el tono
+
+Observa que el TONO se está generando constantemente. Simplemente que lo enviamos al zumbador sólo cuando nos conviene
+
+Prueba el circuito. Al apretar el pulsador se escuchará el tono de 1Khz. ¡Que empiece la fiesta!😎
+
+
 🚧 TODO 🚧
 (DEBUG)  
 
