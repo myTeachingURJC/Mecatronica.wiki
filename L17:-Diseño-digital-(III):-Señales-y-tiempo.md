@@ -289,11 +289,10 @@ A partir de **M** y **N** ya podemos hacer nuestro circuito. Por la **salida max
 
 Diseñar un generador de señal de 3Mhz. Hacemos los cálculos:
 
-* M = 12/3 = 4.  **Módulo del contador**: 4
-* **Valor máximo**: M-1 = 3
+* M = 12  /3 = 4.  **Módulo del contador**: 4
 * **Número de bits** para representar el número 3: 2 bits
 
-Necesitamos un contador del sistema **módulo 4**, de **2 bits**,inicializado con el **valor máximo 3**:
+Necesitamos un contador del sistema **módulo 4**, de **2 bits**
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L07/signal-04.png)
 
