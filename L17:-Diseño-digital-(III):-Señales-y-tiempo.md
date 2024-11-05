@@ -131,7 +131,7 @@ Los contadores **módulo M** tienen una entrada denominada **M** por donde se in
 
 Este es un ejemplo de un contador mánual que cuenta hasta 2 y vuelve a empezar: 0,1,2,0,1,2,0...  Se introduce la constante 3 por su entrada **M** para establecer el valor del módulo del contador
 
-![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L07/counter-04.png)
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L07/counter-04.svg)
 
 Cuando el contador alcanza el valor máximo 2, se enciende el LED 7
 
