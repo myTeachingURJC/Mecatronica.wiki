@@ -418,6 +418,8 @@ En este ejemplo se utilizan 8 frecuencias: desde 1 hasta 8Hz. Los valores de los
 
 ## Jugando con el Audio
 
+Vamos a centrarnos ahora exclusivamente en el audio, para resumir y asimilar todos los conceptos aprendidos
+
 🚧 TODO 🚧
 (DEBUG)  
 
