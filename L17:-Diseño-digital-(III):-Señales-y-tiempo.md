@@ -1,9 +1,8 @@
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L07/Portada/Portada.png)
 
-# Sesión Laboratorio 7
+# Sesión Laboratorio 17
 
 * **Tiempo**: 2h
-* **Fecha**: Lunes, 14 de Nov de 2022
 * **Objetivos de la sesión**: 
   * Aprender a diseñar e implementar generadores de frecuencia fija y variable en hardware
   * Estudiar los contadores y sus tipos
