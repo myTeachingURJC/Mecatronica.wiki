@@ -456,6 +456,8 @@ Usamamos el valor **45802/2** como módulo para obtener una frecuencia del doble
 ([18-Nota-DO-pulsador.ice](https://github.com/myTeachingURJC/Mecatronica/raw/refs/heads/main/wiki/L07/Examples/18-Nota-DO-pulsador.ice))  
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L07/Audio-02-DO.png)  
 
+### Ejemplo 19: Emitir nota DO, usando un corazón
+
 
 🚧 TODO 🚧
 (DEBUG)  
