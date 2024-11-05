@@ -260,11 +260,9 @@ La frecuencia también es la misma con independencia de la **posición del tic**
 
 ### Estructura del generador de frecuencia
 
-Un **generador de frecuencia F** se implementa usando un **contador módulo M del sistema**, utilizando la **salida max** para obtener la señal. El módulo del contador (M) es el **divisor**. La señal de salida tiene una frecuencia dada por Fs = F/M, donde F es la frecuencia del reloj del sistema y M el módulo del 
+Un **generador de frecuencia F** se implementa usando un **contador módulo M del sistema**, utilizando la **salida max** para obtener la señal. El módulo del contador (M) es el **divisor**. La señal de salida tiene una frecuencia dada por Fs = F/M, donde F es la frecuencia del reloj del sistema y M el módulo
 
-El **valor máximo** de entrada siempre es el módulo - 1: `max = M - 1`
-
-![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L07/signal-03.png)
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L07/signal-03.svg)
 
 La mayoría de las veces es más fácil **pensar en periodos** que en frecuencia. Visto de esta forma, el **periodo de la señal de salida** es igual al módulo multiplicado por T:  `Ts = T*M`. Es decir, que **el módulo M es el PERIODO EN CICLOS**
 
