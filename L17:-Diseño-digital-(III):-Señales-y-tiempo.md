@@ -125,7 +125,7 @@ Un **contador módulo M** es el que **cuenta** desde **0** hasta **M-1** y vuelv
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L07/counter-03.svg)
 
-Los contadores **módulo M** tienen una entrada denominada **max** por donde se introduce el **valor máximo** que puede alcanzar el contador. Por ejemplo, si introducimos el **valor 5**, se trata de un contador **módulo 6** (cuenta desde 0 hasta 5, un total de 6 valores)
+Los contadores **módulo M** tienen una entrada denominada **M** por donde se introduce el **módulo** del contador. Por ejemplo, si introducimos el **valor 6**, se trata de un contador **módulo 6** (cuenta desde 0 hasta 5, un total de 6 valores)
 
 #### Ejemplo 2: Contador manual módulo 3
 
