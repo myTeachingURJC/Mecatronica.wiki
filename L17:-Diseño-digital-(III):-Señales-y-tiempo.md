@@ -281,9 +281,7 @@ Los pasos a seguir son los siguientes:
 
 1. A partir de Fs **obtenemos M** mediante la ecuación: `Fs = F/M`, donde F es la frecuencia del sistema (12Mhz en nuestro caso). Despejando M tenemos que `M =  12000000/Fs` (Donde Fs está dada en Hz). El módulo M ES UN NUMERO ENTERO. Por lo que es necesario RENDONDEAR la operación. Esto introducirá errores (es decir, que no podremos generar siempre las señales de una frecuencia exacta)
 
-2. **Obtener el valor máximo del contador**: Siempre será M-1
-
-3. **Obtener el número de bits del cotnador** (N):  Es el número de bits necesarios para poder almacenar el valor máximo. Esto se puede calcular por aproximación o bien utilizando la fórmula: `N = ceil(log2(M-1))`. Donde `ceil` es la función que devuelve el número entero mayor a la cantidad dada. (Ej. ceil(3.4)=4)
+2. **Obtener el número de bits del cotnador** (N):  Es el número de bits necesarios para poder almacenar el valor máximo. Esto se puede calcular por aproximación o bien utilizando la fórmula: `N = ceil(log2(M-1))`. Donde `ceil` es la función que devuelve el número entero mayor a la cantidad dada. (Ej. ceil(3.4)=4)
 
 A partir de **M** y **N** ya podemos hacer nuestro circuito. Por la **salida max** del contador tendremos nuestra **señal de frecuencia Fs**
 
