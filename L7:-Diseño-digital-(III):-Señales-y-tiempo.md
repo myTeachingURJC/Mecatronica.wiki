@@ -453,8 +453,8 @@ Para emitir la nota DO seguimos el mismo procedimiento. Buscamos primero la frec
 
 Usamamos el valor **45802/2** como módulo para obtener una frecuencia del doble (2 * 262Hz), que luego al pasarla por el Biestable T nos da **262**
 
-(Enlace al circuito)  
-(Dibujo)  
+([18-Nota-DO-pulsador.ice](https://github.com/myTeachingURJC/Mecatronica/raw/refs/heads/main/wiki/L07/Examples/18-Nota-DO-pulsador.ice))  
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L07/Audio-02-DO.png)  
 
 
 🚧 TODO 🚧
