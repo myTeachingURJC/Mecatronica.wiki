@@ -50,6 +50,7 @@
   * [Ejemplo 17: Emitir Tono de 1Khz](#ejemplo-17-emitir-tono-de-1khz)  
   * [Ejemplo 18: Emitir nota DO](#ejemplo-18-emitir-nota-do)  
   * [Ejemplo 19: Emitir nota DO, usando un corazón](#ejemplo-19-emitir-nota-do-usando-un-coraz%C3%B3n)  
+  * [Ejemplo 20: Emitir la secuencia de DO-RE-MI](#ejemplo-20-emitir-la-secuencia-do-re-mi)  
 * [¡A practicar!](#a-practicar)   
   * [Reto 1: Generar notas musicales](#reto-1-generar-notas-musicales)  
   * [Reto 2: Tocar la escala musical](#reto-2-tocar-la-escala-musical)  
