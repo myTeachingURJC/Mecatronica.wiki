@@ -449,7 +449,12 @@ Prueba el circuito. Al apretar el pulsador se escuchará el tono de 1Khz. ¡Que 
 
 ### Ejemplo 18: Emitir nota DO
 
+Para emitir la nota DO seguimos el mismo procedimiento. Buscamos primero la frecuencia. La nota DO tiene una frecuencia de **262Hz** (4ª octava). Siguiendo el mismo procedimiento calculamos el divisor: $M = frac{12000000}{262} = 45802$ (aprox)  
 
+Usamamos el valor **45802/2** como módulo para obtener una frecuencia del doble (2 * 262Hz), que luego al pasarla por el Biestable T nos da **262**
+
+(Enlace al circuito)  
+(Dibujo)  
 
 
 🚧 TODO 🚧
