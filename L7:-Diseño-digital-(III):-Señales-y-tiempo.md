@@ -49,6 +49,7 @@
 * [Jugando con el Audio](#jugando-con-el-audio)  
   * [Ejemplo 17: Emitir Tono de 1Khz](#ejemplo-17-emitir-tono-de-1khz)  
   * [Ejemplo 18: Emitir nota DO](#ejemplo-18-emitir-nota-do)  
+  * [Ejemplo 19: Emitir nota DO, usando un corazón](#ejemplo-19-emitir-nota-do-usando-un-coraz%C3%B3n)  
 * [¡A practicar!](#a-practicar)   
   * [Reto 1: Generar notas musicales](#reto-1-generar-notas-musicales)  
   * [Reto 2: Tocar la escala musical](#reto-2-tocar-la-escala-musical)  
