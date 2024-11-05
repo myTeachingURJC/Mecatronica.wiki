@@ -466,7 +466,7 @@ Para simplificar la generación de las notas, utilizamos un **Corazón básico**
 
 El funcionamiento es exactamente igual que el ejemplo 18: al apretar el pulsador se emite la nota DO
 
-### Ejemplo 20: Emitir nota DO, usando un corazón
+### Ejemplo 20: Emitir la secuencia DO-RE-MI  
 
 ([20-DO-RE-MI.ice](https://github.com/myTeachingURJC/Mecatronica/raw/refs/heads/main/wiki/L07/Examples/20-DO-RE-MI.ice))  
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L07/Audio-04-DO-RE-MI.png)  
