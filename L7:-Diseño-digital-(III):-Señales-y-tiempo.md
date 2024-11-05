@@ -47,6 +47,7 @@
   * [Ejemplo 15: Contador a dos frecuencias](#ejemplo-15-contador-a-dos-frecuencias)  
   * [Ejemplo 16: Usando tablas para almacenar los divisores](#ejemplo-16-usando-tablas-para-almacenar-los-divisores)  
 * [Jugando con el Audio](#jugando-con-el-audio)  
+  * [Ejemplo 17: Emitir Tono de 1Khz](#ejemplo-17-emitir-tono-de-1khz)  
 * [¡A practicar!](#a-practicar)   
   * [Reto 1: Generar notas musicales](#reto-1-generar-notas-musicales)  
   * [Reto 2: Tocar la escala musical](#reto-2-tocar-la-escala-musical)  
