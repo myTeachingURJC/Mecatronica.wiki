@@ -433,8 +433,8 @@ La señal que obtenemos a la salida del divisor tiene frecuencia **1Khz**, PERO 
 
 Bien lo que hacemos que es utilizamos **la mitad del divisor calculado** para obtener una señal de frecuencia doble de la que queremos: 2Khz, con poca energía. Al pasarla por el **biestable T** se convierte en una de 1Khz con ciclo del 50%. Y ahora ya sí que se puede escuchar el tono
 
-(Enlace al .ice)  
-(Circuito)  
+([17-Tono-1Khz-pulsador.ice](https://github.com/myTeachingURJC/Mecatronica/raw/refs/heads/main/wiki/L07/Examples/17-Tono-1Khz-pulsador.ice))  
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L07/Audio-01-1Khz.png)  
 
 La forma rápida de hacerlo es calcular el **divisor** para la **frecuencia objetivo** que queremos. Nos da M. Pero en el contador introducimos **M/2**. Con esto sabemos que a la salida del biestable tenemos la frecuencia objetivo
 
