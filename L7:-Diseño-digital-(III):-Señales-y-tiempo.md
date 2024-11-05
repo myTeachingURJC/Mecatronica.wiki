@@ -424,7 +424,7 @@ Vamos a centrarnos ahora exclusivamente en el audio, para resumir y asimilar tod
 
 Para emitir un tono de 1Khz, calculamos **el divisor** que hay que usar: Cuánto tenemos que dividir la frecuencia del sistema (12Mhz en la Alhambra-II) para obtener la **frecuencia objetivo** ($F_o$) de 1Khz:
 
-$$Divisor: M = \frac{F_{sys}{F_o} = \frac{12Mhz}{1Khz} = \frac{12000000}{1000} = 12000 $$
+$$Divisor: M = \frac{F_{sys}}{F_o} = \frac{12Mhz}{1Khz} = \frac{12000000}{1000} = 12000 $$
 
 🚧 TODO 🚧
 (DEBUG)  
