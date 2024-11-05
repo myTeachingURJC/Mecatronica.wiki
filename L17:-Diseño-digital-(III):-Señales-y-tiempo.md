@@ -311,7 +311,7 @@ import math
 math.ceil(math.log2(240000))
 ```
 
-Para nuestro circuito necesitamos un **contador del sistema** de al menos **18 bits** inicializado con un **valor máximo** de **239999**. En nuestro circuito hemos usado uno de 20 bits (Tiene que tener 18 ó más bits)
+Para nuestro circuito necesitamos un **contador del sistema** de al menos **18 bits** inicializado con un **valor máximo** de **240000**. En nuestro circuito hemos usado uno de 20 bits (Tiene que tener 18 ó más bits)
 
 Este es el circuito:
 
