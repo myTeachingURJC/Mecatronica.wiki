@@ -101,11 +101,7 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
 
 | Miércoles 4-Dic      | Lunes 09-Dic | Miércoles 11-Dic | Lunes 16-Dic  | Miércoles 18-Dic |
 |----------------------|--------------|------------------|---------------|------------------|
-|    GT3,GT5,GT9       |  GT12        |        GT7       | GT1, GT6,GT11 |  GT2,GT8         |
-
-* **Grupo GT4**: NO HA ENVIADO FECHA DE EXPOSICION!. Se les asignará una unilateralmente
-* **Grupo GT10**: Por SORTEO realizado el dia 4-Nov-2024, tienen que elegir otro día
-* Sorteo: Se usó esta app web: https://es.piliapp.com/random/wheel/
+|    GT3,GT5,GT9       |  GT12, GT4   |  GT7, GT10       | GT1, GT6,GT11 |  GT2,GT8         |
 
 # Presentaciones
 
