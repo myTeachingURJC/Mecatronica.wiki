@@ -1307,6 +1307,7 @@ Queremos que el pixel se mueve con un movimiento rectilineo uniforme.
 
 * Queremos que el pixel se mueva sólo, con **movimiento rectilineo uniforme**. Para ello hay que hacer que el **contador** de 3 bits, que define la posición de la partícula se incremente periódicamente. Utilizamos un **Corazón**. Es un bloque que está en la colección **IceHeart** que genera un pulso (tic) con la frecuencia que le indiquemos. Como queremos que el pixel se mueva despacio, configuramos su frecuencia para que sea de 1 Hz. De esta forma el contador se actualiza cada segundo, lo que hace que la partícula avance cada segundo
 
+([videojuego-03-pixel-movil-corazon.ice](https://github.com/myTeachingURJC/Mecatronica/raw/refs/heads/main/wiki/L06/Ejemplos/videojuego-03-pixel-movil-corazon.ice))  
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L06/pixel-06.png)  
 
 En esta **animación** se muestra el funcionamiento:
