@@ -38,6 +38,7 @@ Asignatura de **Mecatrónica** que se imparte en el grado de [Robótica Software
 * [María Teresa Ortega Trigueros](https://github.com/mtortega2021) 
 * [Mayorquín Posadas, Sebastián Andrés](https://github.com/SamthinkGit) 
 * [García benítez, Arantxa](https://github.com/Arantxagb)
+* Placa prestada: B07-090
 
 ### ✅(GT5) Grupo de trabajo 5
 
