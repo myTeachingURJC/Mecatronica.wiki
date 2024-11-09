@@ -72,6 +72,7 @@ Para encender el **LED al 10%**, necesitamos una anchura de pulso de `W = 0.1 * 
 
 Para comprobar que la señal generada es correcta, además de mostrarla por el **LED0**, la mediremos con el **analizador lógico**
 
+([01-PWM-50hz-CT10.ice](https://github.com/myTeachingURJC/Mecatronica/raw/refs/heads/main/wiki/L08/Examples/01-PWM-50hz-CT10.ice))  
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L08/pwm-01.png)
 
 Esto es lo que obtenemos en el **analizador lógico**
