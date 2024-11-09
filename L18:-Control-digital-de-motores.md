@@ -1,6 +1,6 @@
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L08/Portada/Portada.png)
 
-# Sesión Laboratorio 8
+# Sesión Laboratorio 18
 
 * **Tiempo**: 2h
 * **Objetivos de la sesión**: 
