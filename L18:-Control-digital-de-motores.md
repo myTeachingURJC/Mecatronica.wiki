@@ -161,6 +161,14 @@ En este ejemplo el servo comienza en el Centro. Al apretar `SW2` el servo se mue
 🚧 TODO 🚧  
 (DEBUG)  
 
+* Fotos y dibujos. Descripción de un servo de rotación continua
+* Mismos cálculos! El controlador es compatible entre servos normales y de rotación continua
+* Ejemplo 6: Movimiento izquierda-derecha con pulsadores: La única diferencia y quevan en la dirección contraria a los servos normales
+* ¡Calibración! Utilizar el ejemplo 6 para que la rueda no se mueva cuando no hay botones apretados
+
+
+
+
 ## Práctica: Robot diferencial mínimo
 
 * **Configuración**:
