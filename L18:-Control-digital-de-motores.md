@@ -58,7 +58,7 @@ La **anchura W** (en ciclos) la calculamos **multiplicando el ciclo de trabajo p
 
 $$ W (ciclos) = P.T $$  
 
-Así, por ejemplo, si queremos un **ciclo de trabajo del 50%**, a una **frecuencia de 50Hz** (240_000 ciclos), la anchura del pulso debe ser de W = 0.5 * 240_000 = 120_000 Ciclos
+Así, por ejemplo, si queremos un **ciclo de trabajo del 50%**, a una **frecuencia de 50Hz** (240_000 ciclos), la anchura del pulso debe ser de `W = 0.5 * 240_000 = 120_000 Ciclos`
 
 ### Ejemplo 1: Señal PWM de 50Hz y ciclo de trabajo del 10%
 
