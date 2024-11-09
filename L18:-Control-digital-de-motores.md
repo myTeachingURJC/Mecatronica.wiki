@@ -127,7 +127,7 @@ Lo primero que vamos a hacer es calcular **la anchura del pulso en ciclos**. Vam
 
 Para ello basta con **dividir** esta anchura (Ton) entre el **Periodo del reloj** del sistema (T). En el caso de la Alhambra II el periodo del sistema es de 1 / 12Mhz. O lo que es lo mismo: Multiplicar **Ton** por la frecuencia: Ton * 12Mhz
 
-* **Extremo izquierdo**: $$ \frac{T_{on}}{T} = \frac{2ms}{12Mhz} = 2.10^-3 * 12*1e6 = 24000 $$
+* **Extremo izquierdo**: $ \frac{T_{on}}{T} = \frac{2ms}{12Mhz} = 2.10^-3 * 12*1e6 = 24000 $
 * **Centro**: Ton/T = 1.5*1e-3 * 12*1e6 =  18000
 * **Extremo derecho**: 1e-3 * 12*1e6 = 12000
 
