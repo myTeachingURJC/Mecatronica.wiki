@@ -56,9 +56,7 @@ El **Ciclo de trabajo** (P) nos indica la cantidad de potencia que se transmite.
 
 La **anchura W** (en ciclos) la calculamos **multiplicando el ciclo de trabajo por el periodo**:
 
-```
-W (ciclos) = P * T
-```
+$$ W (ciclos) = P.T $$  
 
 Así, por ejemplo, si queremos un **ciclo de trabajo del 50%**, a una **frecuencia de 50Hz** (240_000 ciclos), la anchura del pulso debe ser de W = 0.5 * 240_000 = 120_000 Ciclos
 
