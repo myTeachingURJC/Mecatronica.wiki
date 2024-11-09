@@ -92,6 +92,7 @@ Vamos a hacer ahora que el mismo LED0 luzca a dos intensidades diferentes, que s
 
 Los valores `W0` y `W1` los introducimos al **comparador**, usando un **multiplexor 2-1**. Cuando el pulsador está apretado se envía W1, por lo que el LED luce más. Cuando se suelta, la potencia cae al 10% y el LED0 baja su intensidad
 
+([02-PWM-50hz-LED-2-intensidades.ice](https://github.com/myTeachingURJC/Mecatronica/raw/refs/heads/main/wiki/L08/Examples/02-PWM-50hz-LED-2-intensidades.ice))  
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/L08/pwm-04.png)
 
 ### Ejemplo 3: LEDs a 8 intensidades con tabla
