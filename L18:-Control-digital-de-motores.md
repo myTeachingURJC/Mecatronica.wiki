@@ -141,7 +141,7 @@ Resumimos los **resultados** en esta tabla
 | Centro            | 1.5      | 18000       |
 | Extremo derecho   | 1        | 12000       |
 
-Usamos un multiplexor para seleccionar la anchura que queremos, con el pulsador:
+Usamos un **multiplexor** para seleccionar la anchura que queremos, con el pulsador:
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L08/pwm-06.png)  
 
