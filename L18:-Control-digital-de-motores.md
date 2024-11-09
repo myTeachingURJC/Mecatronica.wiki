@@ -155,6 +155,11 @@ En este ejemplo el servo comienza en el Centro. Al apretar `SW2` el servo se mue
 
 **RETO**: ¿Sabrías cómo modificar este circuito para que el servo se mueva a **3 posiciones** con cada **pulsación de un botón**?. Pista: puedes utilizar una **Tabla** como la mostrada en el **ejemplo 3**. También puedes utilizar un **autómata** como los vistos en la **sesión L16** para la partícula o en la **sesión L17** para tocar las notas musicales
 
+## Servos de rotación contínua
+
+🚧 TODO 🚧  
+(DEBUG)  
+
 ## Práctica: Robot diferencial mínimo
 
 * **Configuración**:
