@@ -48,7 +48,7 @@ En los circuitos que vamos a realizar, utilizaremos como unidades los **ciclos d
 
 En todos los ejemplos vamos a utilizar una frecuencia de 50Hz (aunque podría ser cualquier otra). Para calcular el periodo en ciclos simplemente dividimos la frecuencia del sistema (12Mhz) entre la frecuencia objetivo:
 
-$$ T = \frac{12Mhz}{50Hz} = \frac{12_000_000 Hz}{50 Hz} = 240_000 Ciclos $$ 
+$$ T = \frac{12Mhz}{50Hz} = \frac{12000000 Hz}{50 Hz} = 240000 Ciclos $$ 
 
 ```
 T = 12Mhz / 50Hz = 12_000_000 Hz / 50 Hz = 240_000 Ciclos
