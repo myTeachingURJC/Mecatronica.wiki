@@ -19,6 +19,7 @@
 * [Control de servos](#control-de-servos)  
   * [Ejemplo 4: Servo a dos posiciones](#ejemplo-4-servo-a-dos-posiciones)   
   * [Ejemplo 5: Servo a tres posiciones](#ejemplo-5-servo-a-tres-posiciones)  
+* [Servos de rotación contínua](#servos-de-rotaci%C3%B3n-cont%C3%ADnua)  
 * TODO
 * [Conclusiones](#conclusiones)  
 * [Autores](#autores)
