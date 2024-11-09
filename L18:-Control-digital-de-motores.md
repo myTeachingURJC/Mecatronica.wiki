@@ -151,7 +151,7 @@ Usamos un **multiplexor** para seleccionar la anchura que queremos, con el pulsa
 
 En este ejemplo el servo comienza en el Centro. Al apretar `SW2` el servo se mueve a la derecha. Al apretar `SW1` lo hace hacia la izquierda. Se utilizan **multiplexores encadenados** para seleccionar estas tres posiciones
 
-([Cto-05-movimientos-temporizados.ice](https://github.com/myTeachingURJC/Mecatronica/raw/refs/heads/main/wiki/L08/Examples/Cto-05-movimientos-temporizados.ice))  
+([05-Servos-tres-posiciones.ice](https://github.com/myTeachingURJC/Mecatronica/raw/refs/heads/main/wiki/L08/Examples/05-Servos-tres-posiciones.ice))  
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L08/pwm-07.png)  
 
 **RETO 1**: ¿Sabrías cómo modificar este circuito para que el servo se mueva a **3 posiciones** con cada **pulsación de un botón**?. Pista: puedes utilizar una **Tabla** como la mostrada en el **ejemplo 3**. También puedes utilizar un **autómata** como los vistos en la **sesión L16** para la partícula o en la **sesión L17** para tocar las notas musicales
