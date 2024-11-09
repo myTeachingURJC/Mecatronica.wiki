@@ -148,8 +148,9 @@ Usamos un **multiplexor** para seleccionar la anchura que queremos, con el pulsa
 
 ### Ejemplo 5: Servo a tres posiciones
 
-En este ejemplo el servo comienza en el Centro. Al apretar `SW2` el servo se mueve a la derecha. Al apretar `SW1` lo hace hacia la izquierda. Se utilizan multiplexores encadenados para seleccionar estas tres posiciones
+En este ejemplo el servo comienza en el Centro. Al apretar `SW2` el servo se mueve a la derecha. Al apretar `SW1` lo hace hacia la izquierda. Se utilizan **multiplexores encadenados** para seleccionar estas tres posiciones
 
+([Cto-05-movimientos-temporizados.ice](https://github.com/myTeachingURJC/Mecatronica/raw/refs/heads/main/wiki/L08/Examples/Cto-05-movimientos-temporizados.ice))  
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L08/pwm-07.png)  
 
 ## Práctica: Robot diferencial mínimo
