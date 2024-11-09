@@ -143,6 +143,7 @@ Resumimos los **resultados** en esta tabla
 
 Usamos un **multiplexor** para seleccionar la anchura que queremos, con el pulsador:
 
+([04-Servos-dos-posiciones.ice](https://github.com/myTeachingURJC/Mecatronica/raw/refs/heads/main/wiki/L08/Examples/04-Servos-dos-posiciones.ice))  
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/L08/pwm-06.png)  
 
 ### Ejemplo 5: Servo a tres posiciones
