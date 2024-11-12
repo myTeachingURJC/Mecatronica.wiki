@@ -2,15 +2,7 @@
 
 ---
 
-## TEORÍA
-
 * [S0: Presentación](https://github.com/myTeachingURJC/Mecatronica/wiki/S0:-Presentaci%C3%B3n-de-la-asignatura)  
-* [S1: Robots](https://github.com/myTeachingURJC/Mecatronica/wiki/S1:-Robots)  
-* [S2: Estructuras mecánicas](https://github.com/myTeachingURJC/Mecatronica/wiki/S2:-Estructuras-mec%C3%A1nicas)  
-* [S3: Estructuras mecánicas (II)](https://github.com/myTeachingURJC/Mecatronica/wiki/S3:-Estructuras-mec%C3%A1nicas-(II))  
-* [S4: Estructuras mecánicas (III)](https://github.com/myTeachingURJC/Mecatronica/wiki/S4:-Estructuras-mec%C3%A1nicas-(III))   
-* [S5: Sensores binarios](https://github.com/myTeachingURJC/Mecatronica/wiki/S5:-Sensores-binarios)  
-* [S6: Comunicaciones](https://github.com/myTeachingURJC/Mecatronica/wiki/S6:-Comunicaciones)  
 
 ## PRÁCTICA
 
@@ -39,7 +31,6 @@
 ### Diseño de PCBs
 * [L13: PCBs: Placas de circuito impreso](https://github.com/myTeachingURJC/Mecatronica/wiki/L13:-PCBs:-Placas-de-circuito-impreso)  
 * [L14: Tutorial de KiCAD](https://github.com/myTeachingURJC/Mecatronica/wiki/L14:-Tutorial-de-Kicad)  
-----
 
 ### Diseño de circuitos digitales
 
@@ -48,6 +39,16 @@
 * [L17: FPGAs (III). Señales y tiempo](https://github.com/myTeachingURJC/Mecatronica/wiki/L17:-Dise%C3%B1o-digital-(III):-Se%C3%B1ales-y-tiempo)  
 * [L18: Control digital de motores](https://github.com/myTeachingURJC/Mecatronica/wiki/L18:-Control-digital-de-motores)  
 * [S7: Procesadores en FPGA: RISC-V](https://github.com/myTeachingURJC/Mecatronica/wiki/S7:-Procesadores-en-FPGA:-RISC-V)  
+
+## TEORÍA
+
+* [S1: Robots](https://github.com/myTeachingURJC/Mecatronica/wiki/S1:-Robots)  
+* [S2: Estructuras mecánicas](https://github.com/myTeachingURJC/Mecatronica/wiki/S2:-Estructuras-mec%C3%A1nicas)  
+* [S3: Estructuras mecánicas (II)](https://github.com/myTeachingURJC/Mecatronica/wiki/S3:-Estructuras-mec%C3%A1nicas-(II))  
+* [S4: Estructuras mecánicas (III)](https://github.com/myTeachingURJC/Mecatronica/wiki/S4:-Estructuras-mec%C3%A1nicas-(III))   
+* [S5: Sensores binarios](https://github.com/myTeachingURJC/Mecatronica/wiki/S5:-Sensores-binarios)  
+* [S6: Comunicaciones](https://github.com/myTeachingURJC/Mecatronica/wiki/S6:-Comunicaciones)  
+
 
 # Cursos Anteriores
 
