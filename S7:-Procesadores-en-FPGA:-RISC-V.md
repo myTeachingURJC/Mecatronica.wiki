@@ -71,19 +71,19 @@ La memoria de código (ROM) comienza en la **dirección 0** y llega hasta la **0
 
 ### El procesador FemtoRV
 
-TODO
+🚧 TODO
 
 ### Memoria ROM
 
-TODO
+🚧 TODO
 
 ### Puerto de salida
 
-TODO
+🚧 TODO
 
 ### Glue Logic
 
-TODO
+🚧 TODO
 
 ### Implementación en Icestudio
 
