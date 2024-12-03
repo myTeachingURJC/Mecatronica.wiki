@@ -145,9 +145,9 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
   * **Preparación**: 14:20h
   * **Presentación**: 14:30-14:50
   * **Preguntas/comentarios**: 14:50
-* Github del proyecto: 🚧[TODO]()
-* Wiki del proyecto: 🚧[TODO]()
-* Descripción: 🚧TODO
+* Github del proyecto: [KANTAM](https://github.com/LiamSaboridoSueiro/Mecatronica-Proyecto)  
+* Wiki del proyecto: [KANTAM](https://github.com/LiamSaboridoSueiro/Mecatronica-Proyecto/wiki)  
+* Descripción: Recrear el robot Kantam de la serie de Shin Chan
 * Integrantes del grupo:
   * [Saborido Sueiro, Liam](https://github.com/LiamSaboridoSueiro)  
   * [Pasca , Ioana Carmen](https://github.com/ioana-pasca) 
