@@ -114,9 +114,9 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
   * **Preparación**: 13h
   * **Presentación**: 13:10-13:30
   * **Preguntas/comentarios**: 13:30
-* Github del proyecto: 🚧[TODO]()
-* Wiki del proyecto: 🚧[TODO]()
-* Descripción: 🚧TODO
+* Github del proyecto: 🚧[VENDING MACHINE](https://github.com/Elisajmj/Mecatronica-Proyecto)
+* Wiki del proyecto: 🚧[VENDING MACHINE](https://github.com/Elisajmj/Mecatronica-Proyecto/wiki/Proyecto-Vending-Machine)
+* Descripción: Máquina expendedora
 * Integrantes del grupo:
   * [Perales Díez, Sofía](https://github.com/sperales2020)
   * [Prieto Núñez, Santiago](https://github.com/sprieton)
