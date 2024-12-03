@@ -130,9 +130,9 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
   * **Preparación**: 13:40h
   * **Presentación**: 13:50-14:10
   * **Preguntas/comentarios**: 14:10
-* Github del proyecto: 🚧[TODO]()
-* Wiki del proyecto: 🚧[TODO]()
-* Descripción: 🚧TODO
+* Github del proyecto: [KILLER QUEEN](https://github.com/srobledo2021/Mecatronica-Proyecto)
+* Wiki del proyecto: [KILLER QUEEN](https://github.com/srobledo2021/Mecatronica-Proyecto/wiki)
+* Descripción: Tanque móvil holonómico y teleoperado, capaz de identificar objetivos y y apuntarles de forma autónoma
 * Integrantes del grupo:
    * [Robledo Sarrión, Sergio](https://github.com/srobledo2021)
    * [Lozano Torralbo, Javier](https://github.com/jlozanot2021)
