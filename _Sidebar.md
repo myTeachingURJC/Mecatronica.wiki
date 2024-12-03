@@ -52,10 +52,10 @@
 * [S6: Comunicaciones](https://github.com/myTeachingURJC/Mecatronica/wiki/S6:-Comunicaciones)  
 
 ## SESIONES ESPECIALES
-* [Mecatrónica en un proyecto Real I](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/SE/1_mecatronica.pdf?raw=true)  
-* [Mecatrónica en un proyecto Real II](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/SE/2_mecatronica.pdf?raw=true)  
-* [Mecatrónica en un proyecto Real III](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/SE/3_mecatronica.pdf?raw=true)  
-* [Mecatrónica en un proyecto Real IV](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/SE/4_mecatronica.pdf?raw=true)  
+* [SE1. Mecatrónica en un proyecto Real](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/SE/1_mecatronica.pdf?raw=true)  
+* [SE2. Mecatrónica en un proyecto Real](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/SE/2_mecatronica.pdf?raw=true)  
+* [SE3. Mecatrónica en un proyecto Real](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/SE/3_mecatronica.pdf?raw=true)  
+* [SE3. Mecatrónica en un proyecto Real](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/SE/4_mecatronica.pdf?raw=true)  
 
 # Cursos Anteriores
 
