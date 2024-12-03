@@ -52,7 +52,7 @@
 * [S6: Comunicaciones](https://github.com/myTeachingURJC/Mecatronica/wiki/S6:-Comunicaciones)  
 
 ## SESIONES ESPECIALES
-
+* [Mecatrónica en un proyecto Real I](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/SE/1_mecatronica.pdf?raw=true)  
 
 # Cursos Anteriores
 
