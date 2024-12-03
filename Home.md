@@ -107,6 +107,53 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
 
 # Presentaciones
 
+## Miércoles, 4-Dic-2024
+
+### Grupo 1 (GT3)
+* **Hora**: 
+  * **Preparación**: 13h
+  * **Presentación**: 13:10-13:30
+  * **Preguntas/comentarios**: 13:30
+* Github del proyecto: 🚧[TODO]()
+* Wiki del proyecto: 🚧[TODO]()
+* Descripción: 🚧TODO
+* Integrantes del grupo:
+  * [Perales Díez, Sofía](https://github.com/sperales2020)
+  * [Prieto Núñez, Santiago](https://github.com/sprieton)
+  * [Matos Juárez, Elisa Jazmín](https://github.com/Elisajmj)
+
+🚧
+![]()  
+
+### Grupo 5 (GT5)
+* **Hora**: 
+  * **Preparación**: 13:40h
+  * **Presentación**: 13:50-14:10
+  * **Preguntas/comentarios**: 14:10
+* Github del proyecto: 🚧[TODO]()
+* Wiki del proyecto: 🚧[TODO]()
+* Descripción: 🚧TODO
+* Integrantes del grupo:
+   * [Robledo Sarrión, Sergio](https://github.com/srobledo2021)
+   * [Lozano Torralbo, Javier](https://github.com/jlozanot2021)
+   * [Carlos Escarcena](https://github.com/cescarcena2021)
+🚧
+![]()  
+
+### Grupo 9 (GT9)
+* **Hora**: 
+  * **Preparación**: 14:20h
+  * **Presentación**: 14:30-14:50
+  * **Preguntas/comentarios**: 14:50
+* Github del proyecto: 🚧[TODO]()
+* Wiki del proyecto: 🚧[TODO]()
+* Descripción: 🚧TODO
+* Integrantes del grupo:
+  * [Saborido Sueiro, Liam](https://github.com/LiamSaboridoSueiro)  
+  * [Pasca , Ioana Carmen](https://github.com/ioana-pasca) 
+🚧
+![]()  
+
 # Autores
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
 * [Prof. Juan Sebastián Cely](https://juanscelyg.github.io/)  
