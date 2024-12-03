@@ -107,8 +107,9 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
 
 # Presentaciones
 
-# Autor
+# Autores
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+* Prof. Juan Sebastián Cely
 
 ![](https://github.com/myTeachingURJC/Mecatronica/raw/main/wiki/Portada/logos-urjc-gsyc-peloto.png)
 
