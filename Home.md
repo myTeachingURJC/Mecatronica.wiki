@@ -103,13 +103,13 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
 
 | Miércoles 4-Dic      | Lunes 09-Dic | Miércoles 11-Dic | Lunes 16-Dic  | Miércoles 18-Dic |
 |----------------------|--------------|------------------|---------------|------------------|
-|    GT3,GT5,GT9       |  GT12, GT4   |  GT7, GT10       | GT1, GT6,GT11 |  GT2,GT8,GT13    |
+|    GT3,GT5,GT9       |  GT4, GT12   |  GT7, GT10       | GT1, GT6,GT11 |  GT2,GT8,GT13    |
 
 # Presentaciones
 
 ## Miércoles, 4-Dic-2024
 
-### Grupo 1 (GT3)
+### Grupo 3 (GT3)
 * **Hora**: 
   * **Preparación**: 13h
   * **Presentación**: 13:10-13:30
@@ -156,6 +156,25 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/Curso-2024-2025/GT9.jpg)  
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/Curso-2024-2025/GT9-kantam.jpg)  
+
+### Grupo 4 (GT4)
+* **Hora**: 
+  * **Preparación**: 13h
+  * **Presentación**: 13:10-13:30
+  * **Preguntas/comentarios**: 13:30
+* Github del proyecto: []()
+* Wiki del proyecto: []()
+* Descripción: 
+* Integrantes del grupo:
+  * [De la Torre Avalos, Jimena](https://github.com/jimenade)  
+  * [María Teresa Ortega Trigueros](https://github.com/mtortega2021) 
+  * [Mayorquín Posadas, Sebastián Andrés](https://github.com/SamthinkGit) 
+  * [García benítez, Arantxa](https://github.com/Arantxagb)
+
+![]()  
+![]()  
+
+
 
 # Autores
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
