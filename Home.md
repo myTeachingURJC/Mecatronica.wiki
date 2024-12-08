@@ -174,7 +174,19 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
 ![]()  
 ![]()  
 
+### Grupo 12 (GT12)
+* **Hora**: 
+  * **Preparación**: 13:40h
+  * **Presentación**: 13:50-14:10
+  * **Preguntas/comentarios**: 14:10
+* Github del proyecto: []()
+* Wiki del proyecto: []()
+* Descripción: 
+* Integrantes del grupo:
+  * [Fernández de la Cruz, Eva](https://github.com/evafc003)  
 
+![]()  
+![]()  
 
 # Autores
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
