@@ -153,8 +153,9 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
 * Integrantes del grupo:
   * [Saborido Sueiro, Liam](https://github.com/LiamSaboridoSueiro)  
   * [Pasca , Ioana Carmen](https://github.com/ioana-pasca) 
-🚧
-![]()  
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/Curso-2024-2025/GT9.jpg)  
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/Curso-2024-2025/GT9-kantam.jpg)  
 
 # Autores
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
