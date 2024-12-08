@@ -179,9 +179,9 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
   * **Preparación**: 13:40h
   * **Presentación**: 13:50-14:10
   * **Preguntas/comentarios**: 14:10
-* Github del proyecto: []()
-* Wiki del proyecto: []()
-* Descripción: 
+* Github del proyecto: [Cascarrabias-9000](https://github.com/evafc003/Mecatronica-Proyectos)
+* Wiki del proyecto: [Cascarrabias-9000](https://github.com/evafc003/Mecatronica-Proyectos/wiki)  
+* Descripción: Re-interpretación de la famosa useless box
 * Integrantes del grupo:
   * [Fernández de la Cruz, Eva](https://github.com/evafc003)  
 
