@@ -122,8 +122,8 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
   * [Prieto Núñez, Santiago](https://github.com/sprieton)
   * [Matos Juárez, Elisa Jazmín](https://github.com/Elisajmj)
 
-🚧
-![]()  
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/Curso-2024-2025/GT3.jpg)  
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/Curso-2024-2025/GT3-vending-machine.jpg)  
 
 ### Grupo 5 (GT5)
 * **Hora**: 
