@@ -162,9 +162,9 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
   * **Preparación**: 13h
   * **Presentación**: 13:10-13:30
   * **Preguntas/comentarios**: 13:30
-* Github del proyecto: []()
-* Wiki del proyecto: []()
-* Descripción: 
+* Github del proyecto: [Proyecto EVA](https://github.com/jimenade/Mecatronica-proyectos)  
+* Wiki del proyecto: [Proyecto EVA](https://github.com/jimenade/Mecatronica-proyectos/wiki)  
+* Descripción: 🚧 TODO 🚧 
 * Integrantes del grupo:
   * [De la Torre Avalos, Jimena](https://github.com/jimenade)  
   * [María Teresa Ortega Trigueros](https://github.com/mtortega2021) 
