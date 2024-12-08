@@ -137,8 +137,10 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
    * [Robledo Sarrión, Sergio](https://github.com/srobledo2021)
    * [Lozano Torralbo, Javier](https://github.com/jlozanot2021)
    * [Carlos Escarcena](https://github.com/cescarcena2021)
-🚧
-![]()  
+
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/Curso-2024-2025/GT5.jpg)  
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/Curso-2024-2025/GT5-killer-queen.jpg)  
+
 
 ### Grupo 9 (GT9)
 * **Hora**: 
