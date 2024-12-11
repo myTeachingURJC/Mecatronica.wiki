@@ -164,15 +164,15 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
   * **Preguntas/comentarios**: 13:30
 * Github del proyecto: [Proyecto EVA](https://github.com/jimenade/Mecatronica-proyectos)  
 * Wiki del proyecto: [Proyecto EVA](https://github.com/jimenade/Mecatronica-proyectos/wiki)  
-* Descripción: 🚧 TODO 🚧 
+* Descripción: Replicación del robot EVA 
 * Integrantes del grupo:
   * [De la Torre Avalos, Jimena](https://github.com/jimenade)  
   * [María Teresa Ortega Trigueros](https://github.com/mtortega2021) 
   * [Mayorquín Posadas, Sebastián Andrés](https://github.com/SamthinkGit) 
   * [García benítez, Arantxa](https://github.com/Arantxagb)
 
-![]()  
-![]()  
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/Curso-2024-2025/GT4.jpg)   
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/Curso-2024-2025/GT4-EVA.jpg)  
 
 
 
