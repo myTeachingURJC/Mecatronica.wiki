@@ -174,6 +174,8 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
 ![]()  
 ![]()  
 
+
+
 ### Grupo 12 (GT12)
 * **Hora**: 
   * **Preparación**: 13:40h
@@ -184,6 +186,42 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
 * Descripción: Re-interpretación de la famosa useless box
 * Integrantes del grupo:
   * [Fernández de la Cruz, Eva](https://github.com/evafc003)  
+
+![]()  
+![]()  
+
+### Grupo 7 (GT7)
+* **Hora**: 
+  * **Preparación**: 13h
+  * **Presentación**: 13:10-13:30
+  * **Preguntas/comentarios**: 13:30
+* Github del proyecto: []()  
+* Wiki del proyecto: []()  
+* Descripción: 🚧 TODO 🚧 
+* Integrantes del grupo:
+  * [Sánchez Fernández, Pablo](https://github.com/psanchezf2021)
+  * [Izquierdo Hernández, Javier](https://github.com/javizqh)
+  * [Peral del Pino, Iker](https://github.com/iperal2021)
+  * [Moreno García, Luis](https://github.com/lmorenog2021)
+
+![]()  
+![]()  
+
+
+
+### Grupo 10 (GT10)
+* **Hora**: 
+  * **Preparación**: 13:40h
+  * **Presentación**: 13:50-14:10
+  * **Preguntas/comentarios**: 14:10
+* Github del proyecto: []()
+* Wiki del proyecto: []()  
+* Descripción: 🚧 TODO 🚧 
+* Integrantes del grupo:
+  * [Alcocer Quesada, Guillermo](https://github.com/GuilleAQ)  
+  * [Pascual Guijarro, Vera Teresa](https://github.com/vtpascual2021)  
+  * [Roldan sandua, antonio](https://github.com/andoniroldan)  
+  * [Fisher del Río, Jonathan](https://github.com/jfisher2021)  
 
 ![]()  
 ![]()  
