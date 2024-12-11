@@ -214,9 +214,9 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
   * **Preparación**: 13:40h
   * **Presentación**: 13:50-14:10
   * **Preguntas/comentarios**: 14:10
-* Github del proyecto: []()
-* Wiki del proyecto: []()  
-* Descripción: 🚧 TODO 🚧 
+* Github del proyecto: [Robot Bombero](https://github.com/vtpascual2021/Mecatronica-Proyecto)  
+* Wiki del proyecto: [Robot Bombero](https://github.com/vtpascual2021/Mecatronica-Proyecto/wiki)  
+* Descripción: Robot bombero
 * Integrantes del grupo:
   * [Alcocer Quesada, Guillermo](https://github.com/GuilleAQ)  
   * [Pascual Guijarro, Vera Teresa](https://github.com/vtpascual2021)  
