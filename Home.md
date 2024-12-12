@@ -226,6 +226,25 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/Curso-2024-2025/GT10.jpg)  
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/Curso-2024-2025/GT10-Robot-bombero.jpg)  
 
+### Grupo 1 (GT1)
+* **Fecha**: 16-Dic-2024
+* **Hora**: 
+  * **Preparación**: 13h
+  * **Presentación**: 13:10-13:30
+  * **Preguntas/comentarios**: 13:30
+* Github del proyecto: []()
+* Wiki del proyecto: []()
+* Descripción: 🚧
+* Integrantes del grupo:
+  * [Bautista Barajas, Rubén](https://github.com/Ruben249)  
+  * [Víctor Jiménez Trueba](https://github.com/vjimenez2021)  
+  * [Mario Delicado Díaz](https://github.com/mdelicado2021)  
+
+![]()  
+![]() 
+
+
+
 # Autores
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
 * [Prof. Juan Sebastián Cely](https://juanscelyg.github.io/)  
