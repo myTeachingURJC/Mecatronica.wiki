@@ -204,8 +204,8 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
   * [Peral del Pino, Iker](https://github.com/iperal2021)
   * [Moreno García, Luis](https://github.com/lmorenog2021)
 
-![]()  
-![]()  
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/Curso-2024-2025/GT7.jpg)  
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/Curso-2024-2025/GT7-warhammer40K.jpg)  
 
 
 
