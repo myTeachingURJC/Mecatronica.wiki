@@ -197,7 +197,7 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
   * **Preguntas/comentarios**: 13:30
 * Github del proyecto: [Warhammer 40k](https://github.com/forge-world-6798/Mecatronica-Proyecto)  
 * Wiki del proyecto: [Warhammer 40k](https://github.com/forge-world-6798/Mecatronica-Proyecto/wiki) 
-* Descripción: Recreación del robot Ranchise warhammer 40k
+* Descripción: Recreación del robot Warhammer 40k
 * Integrantes del grupo:
   * [Sánchez Fernández, Pablo](https://github.com/psanchezf2021)
   * [Izquierdo Hernández, Javier](https://github.com/javizqh)
