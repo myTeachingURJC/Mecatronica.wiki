@@ -240,6 +240,35 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
   * [Víctor Jiménez Trueba](https://github.com/vjimenez2021)  
   * [Mario Delicado Díaz](https://github.com/mdelicado2021)  
 
+### Grupo 6 (GT6)
+* **Hora**: 
+  * **Preparación**: 13:40h
+  * **Presentación**: 13:50-14:10
+  * **Preguntas/comentarios**: 14:10
+* Github del proyecto: []()
+* Wiki del proyecto: []()
+* Descripción: 
+* Integrantes del grupo:
+   
+
+![]()  
+![]()  
+
+### Grupo 11 (GT11)
+* **Hora**: 
+  * **Preparación**: 14:20h
+  * **Presentación**: 14:30-14:50
+  * **Preguntas/comentarios**: 14:50
+* Github del proyecto: []()  
+* Wiki del proyecto: []()  
+* Descripción: 
+* Integrantes del grupo:
+  
+
+![]()  
+![]()  
+
+
 # Autores
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
 * [Prof. Juan Sebastián Cely](https://juanscelyg.github.io/)  
