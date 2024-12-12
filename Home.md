@@ -227,6 +227,7 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/Curso-2024-2025/GT10-Robot-bombero.jpg)  
 
 ### Grupo 1 (GT1)
+
 * **Fecha**: 16-Dic-2024
 * **Hora**: 
   * **Preparación**: 13h
@@ -240,7 +241,12 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
   * [Víctor Jiménez Trueba](https://github.com/vjimenez2021)  
   * [Mario Delicado Díaz](https://github.com/mdelicado2021)  
 
+![]()  
+![]()  
+
 ### Grupo 6 (GT6)
+
+* **Fecha**: 16-Dic-2024
 * **Hora**: 
   * **Preparación**: 13:40h
   * **Presentación**: 13:50-14:10
@@ -249,12 +255,16 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
 * Wiki del proyecto: []()
 * Descripción: 
 * Integrantes del grupo:
+  * [Acosta Joaquim, Oriana](https://github.com/ori1710) 
+  * [Ceballos Morales, Daniel](https://github.com/cebaldan5) 🌎 
+  * [Roa Fernández, Laura](https://github.com/lroa2019)  
    
-
 ![]()  
 ![]()  
 
 ### Grupo 11 (GT11)
+
+* **Fecha**: 16-Dic-2024
 * **Hora**: 
   * **Preparación**: 14:20h
   * **Presentación**: 14:30-14:50
@@ -263,7 +273,10 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
 * Wiki del proyecto: []()  
 * Descripción: 
 * Integrantes del grupo:
-  
+  * [Martín Mínguez, Jorge](https://github.com/jmartinm2021)  
+  * [Sánchez Denegri, Rebeca](https://github.com/rsanchez2021) 
+  * [Jiménez García, José Miguel](https://github.com/jmjimenez2020)  
+
 
 ![]()  
 ![]()  
