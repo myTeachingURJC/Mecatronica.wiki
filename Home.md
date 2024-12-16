@@ -233,8 +233,8 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
   * **Preparación**: 13h
   * **Presentación**: 13:10-13:30
   * **Preguntas/comentarios**: 13:30
-* Github del proyecto: [Follow Gesture](https://github.com/Ruben249/Mecatronica-Proyecto/tree/main)  
-* Wiki del proyecto: [Follow Gesture](https://github.com/Ruben249/Mecatronica-Proyecto/wiki)  
+* Github del proyecto: [J3S3](https://github.com/Ruben249/Mecatronica-Proyecto/tree/main)  
+* Wiki del proyecto: [J3S3](https://github.com/Ruben249/Mecatronica-Proyecto/wiki)  
 * Descripción: implementar un sistema que permita al robot Elegoo V4 identificar una mano humana y seguir sus movimientos
 * Integrantes del grupo:
   * [Bautista Barajas, Rubén](https://github.com/Ruben249)  
