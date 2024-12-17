@@ -157,6 +157,8 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/Curso-2024-2025/GT9.jpg)  
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/Curso-2024-2025/GT9-kantam.jpg)  
 
+## Lunes, 9-Dic-2024
+
 ### Grupo 4 (GT4)
 * **Hora**: 
   * **Preparación**: 13h
@@ -189,6 +191,8 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/Curso-2024-2025/GT-12.jpg)  
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/Curso-2024-2025/GT-12-Cascarrabias.jpg)  
+
+## Miércoles, 11-Dic-2024
 
 ### Grupo 7 (GT7)
 * **Hora**: 
@@ -225,6 +229,8 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
 
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/Curso-2024-2025/GT10.jpg)  
 ![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/Curso-2024-2025/GT10-Robot-bombero.jpg)  
+
+## Lunes, 16-Dic-2024
 
 ### Grupo 1 (GT1)
 
@@ -276,6 +282,57 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
   * [Martín Mínguez, Jorge](https://github.com/jmartinm2021)  
   * [Sánchez Denegri, Rebeca](https://github.com/rsanchez2021) 
   * [Jiménez García, José Miguel](https://github.com/jmjimenez2020)  
+
+![]()  
+![]()  
+
+## Miércoles, 18-Dic-2024
+
+### Grupo 2 (GT2)
+
+* **Hora**: 
+  * **Preparación**: 13h
+  * **Presentación**: 13:10-13:30
+  * **Preguntas/comentarios**: 13:30
+* Github del proyecto: [🚧TODO]()  
+* Wiki del proyecto: [🚧TODO]()  
+* Descripción: 🚧TODO
+* Integrantes del grupo:
+  * [Pancracio Manso, Marvin](https://github.com/mpancracio2020)
+  * [Muñoz Suárez, Moisés](https://github.com/mmunozs2020)
+  * [Bárcena Mena, Víctor](https://github.com/vbarcena2020)
+
+![]()  
+![]()  
+
+### Grupo 8 (GT8)
+
+* **Hora**: 
+  * **Preparación**: 13:40h
+  * **Presentación**: 13:50-14:10
+  * **Preguntas/comentarios**: 14:10
+* Github del proyecto: [🚧TODO]()
+* Wiki del proyecto: [🚧TODO]()  
+* Descripción: 🚧TODO
+* Integrantes del grupo:
+  * [Marí Marí, Toni](https://github.com/ToniLMM)  
+  * Moncho, Nicolás](https://github.com/nicogmon)  
+  * [Martínez Albendea, Ana](https://github.com/ana-martinezal2021)  
+   
+![]()  
+![]()  
+
+### Grupo 13 (GT13)
+
+* **Hora**: 
+  * **Preparación**: 14:20h
+  * **Presentación**: 14:30-14:50
+  * **Preguntas/comentarios**: 14:50
+* Github del proyecto: [🚧TODO]()  
+* Wiki del proyecto:  [🚧TODO]()
+* Descripción: 🚧TODO
+* Integrantes del grupo:
+  * [Cruz Rodríguez, Alba](https://github.com/acruzr2021)  
 
 ![]()  
 ![]()  
