@@ -316,7 +316,7 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
 * Descripción: 🚧TODO
 * Integrantes del grupo:
   * [Marí Marí, Toni](https://github.com/ToniLMM)  
-  * Moncho, Nicolás](https://github.com/nicogmon)  
+  * [Moncho, Nicolás](https://github.com/nicogmon)  
   * [Martínez Albendea, Ana](https://github.com/ana-martinezal2021)  
    
 ![]()  
