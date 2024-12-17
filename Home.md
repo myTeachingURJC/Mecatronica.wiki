@@ -276,8 +276,8 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
   * **Presentación**: 14:30-14:50
   * **Preguntas/comentarios**: 14:50
 * Github del proyecto: [Robot Mantequilla](https://github.com/jmartinm2021/Proyecto-Mecatronica)  
-* Wiki del proyecto: Sin wiki de momento  
-* Descripción: 🚧
+* Wiki del proyecto: [Robot Mantequilla](https://github.com/jmartinm2021/Proyecto-Mecatronica/wiki)  
+* Descripción: Recrear el Robot Mantequilla de la serie Rick and Morty
 * Integrantes del grupo:
   * [Martín Mínguez, Jorge](https://github.com/jmartinm2021)  
   * [Sánchez Denegri, Rebeca](https://github.com/rsanchez2021) 
