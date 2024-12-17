@@ -328,9 +328,9 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
   * **Preparación**: 14:20h
   * **Presentación**: 14:30-14:50
   * **Preguntas/comentarios**: 14:50
-* Github del proyecto: [🚧TODO]()  
-* Wiki del proyecto:  [🚧TODO]()
-* Descripción: 🚧TODO
+* Github del proyecto: [Brzo robótico](https://github.com/acruzr2021/Mecatronica-Proyecto)  
+* Wiki del proyecto:  [Brazo robótico](https://github.com/acruzr2021/Mecatronica-Proyecto/wiki)
+* Descripción: Brazo robótico
 * Integrantes del grupo:
   * [Cruz Rodríguez, Alba](https://github.com/acruzr2021)  
 
