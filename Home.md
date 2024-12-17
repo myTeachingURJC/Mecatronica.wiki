@@ -257,8 +257,8 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
   * **Preparación**: 13:40h
   * **Presentación**: 13:50-14:10
   * **Preguntas/comentarios**: 14:10
-* Github del proyecto: [Robot Educativo Roombot](https://github.com/ori1710/Mecatronica-proyecto)
-* Wiki del proyecto: [Robot Educativo Roombot](https://github.com/ori1710/Mecatronica-proyecto/wiki)  
+* Github del proyecto: [Robot Educativo RoomPig](https://github.com/ori1710/Mecatronica-proyecto)
+* Wiki del proyecto: [Robot Educativo RoomPig](https://github.com/ori1710/Mecatronica-proyecto/wiki)  
 * Descripción: Robot móvil educativo
 * Integrantes del grupo:
   * [Acosta Joaquim, Oriana](https://github.com/ori1710) 
