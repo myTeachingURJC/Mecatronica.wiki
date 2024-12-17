@@ -295,7 +295,7 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
   * **Presentación**: 13:10-13:30
   * **Preguntas/comentarios**: 13:30
 * Github del proyecto: [🚧TODO]()  
-* Wiki del proyecto: [🚧TODO]()  
+* Wiki del proyecto: [Proyecto Zeus](https://github.com/mpancracio2020/Mecatronica-Proyecto/wiki)  
 * Descripción: 🚧TODO
 * Integrantes del grupo:
   * [Pancracio Manso, Marvin](https://github.com/mpancracio2020)
