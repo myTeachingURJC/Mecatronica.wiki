@@ -283,8 +283,8 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
   * [Sánchez Denegri, Rebeca](https://github.com/rsanchez2021) 
   * [Jiménez García, José Miguel](https://github.com/jmjimenez2020)  
 
-![]()  
-![]()  
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/Curso-2024-2025/GT11.jpg)  
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/Curso-2024-2025/GT11-mantequilla.jpg)  
 
 ## Miércoles, 18-Dic-2024
 
