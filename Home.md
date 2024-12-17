@@ -294,9 +294,9 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
   * **Preparación**: 13h
   * **Presentación**: 13:10-13:30
   * **Preguntas/comentarios**: 13:30
-* Github del proyecto: [🚧TODO]()  
+* Github del proyecto: [Proyecto Zeus](https://github.com/mpancracio2020/Mecatronica-Proyecto)  
 * Wiki del proyecto: [Proyecto Zeus](https://github.com/mpancracio2020/Mecatronica-Proyecto/wiki)  
-* Descripción: 🚧TODO
+* Descripción: Mano Robótica
 * Integrantes del grupo:
   * [Pancracio Manso, Marvin](https://github.com/mpancracio2020)
   * [Muñoz Suárez, Moisés](https://github.com/mmunozs2020)
