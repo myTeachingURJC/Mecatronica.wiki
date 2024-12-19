@@ -302,8 +302,8 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
   * [Muñoz Suárez, Moisés](https://github.com/mmunozs2020)
   * [Bárcena Mena, Víctor](https://github.com/vbarcena2020)
 
-![]()  
-![]()  
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/Curso-2024-2025/GT2.jpg)  
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/Curso-2024-2025/GT2-Zeus.jpg)  
 
 ### Grupo 8 (GT8)
 
