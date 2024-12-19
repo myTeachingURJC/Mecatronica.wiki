@@ -311,8 +311,8 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
   * **Preparación**: 13:40h
   * **Presentación**: 13:50-14:10
   * **Preguntas/comentarios**: 14:10
-* Github del proyecto: [Serpiente robótica](https://github.com/nicogmon/Mecatronica-Proyectos)
-* Wiki del proyecto: [Serpiente robótica](https://github.com/nicogmon/Mecatronica-Proyectos/wiki)  
+* Github del proyecto: [Ajolote](https://github.com/nicogmon/Mecatronica-Proyectos)  
+* Wiki del proyecto: [Ajolote](https://github.com/nicogmon/Mecatronica-Proyectos/wiki)  
 * Descripción: Serpiente robótica
 * Integrantes del grupo:
   * [Marí Marí, Toni](https://github.com/ToniLMM)  
