@@ -319,8 +319,8 @@ De Lunes a Jueves, de 9h a 15h (Siempre que haya un técnico de laboratorio)
   * [Moncho, Nicolás](https://github.com/nicogmon)  
   * [Martínez Albendea, Ana](https://github.com/ana-martinezal2021)  
    
-![]()  
-![]()  
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/Curso-2024-2025/GT8.jpg)  
+![](https://github.com/myTeachingURJC/Mecatronica/blob/main/wiki/Curso-2024-2025/GT8-ajolote.jpg)  
 
 ### Grupo 13 (GT13)
 
